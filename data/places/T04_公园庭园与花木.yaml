@@ -1,0 +1,5070 @@
+- id: P00020
+  name_cn: 滨离宫恩赐庭园
+  name_ja: 浜離宮恩賜庭園
+  grade: 5
+  cat_id: T04-01-01
+  area_id: J02-04
+  highlight: 潮入池、茶屋与汐留高楼同框，喜欢庭园摄影的人值得单独排时间。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都中央区滨离宫庭园1-1
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 红叶
+  - 梅花
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 汐留站 都营大江户线 百合鸥线 步行7分钟
+  hours: '9:00～17:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 年末年初'
+  fee: 普通费用:300日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/20/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/hama-rikyu/
+  verified_at: '2026-12-20'
+- id: P00022
+  name_cn: 六义园
+  name_ja: 六義園
+  grade: 5
+  cat_id: T04-01-01
+  area_id: J05-05
+  highlight: 环池道路把假山和庭园景致逐段展开，红叶季值得单独安排。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都文京区本驹込6丁目
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 红叶
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 驹込站 JR山手线 南北线 步行7分钟
+  hours: '9:00～17:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 年末年初 12月29日～1月1日'
+  fee: 普通费用:300日元
+  notes: 实际在文京区本驹込，最近站为驹込。片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/22/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/rikugien/
+  verified_at: '2026-12-20'
+- id: P00024
+  name_cn: 小石川后乐园
+  name_ja: 小石川後楽園
+  grade: 5
+  cat_id: T04-01-01
+  area_id: J05-01
+  highlight: 在东京巨蛋边能看到以中国和日本名胜取景的庭园，适合慢走看桥与水景。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都文京区后乐1-6-6
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 红叶
+  - 梅花
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 饭田桥站 都营大江户线 步行3分钟
+  hours: '9:00～17:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 年末年初 闭园日：年末年初（12月29日～1月1日）'
+  fee: 普通费用:300日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/24/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/koishikawakorakuen/
+  verified_at: '2026-12-20'
+- id: PC0209
+  name_cn: 横滨三溪园
+  name_ja: 三溪園
+  grade: 5
+  cat_id: T04-01-01
+  area_id: R01-03
+  highlight: 原三溪打造的池泉回游名园，移建京都镰仓等地17栋古建筑与三重塔，四季赏梅樱红叶俱佳，适合留出半天慢逛。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市中区本牧三之谷58-1
+  tags:
+  - 园林
+  - 历史建筑
+  - 赏花
+  - 红叶
+  - 户外
+  - 摄影
+  transport: JR根岸站乘市营巴士至本牧三溪园前步行约5分钟
+  hours: 9:00-17:00（16:30停止入园）；12/29-12/31休园
+  fee: 成人900日元，中小学生200日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 内苑部分古建筑室内仅特定开放日可参观
+  source_name: 运营方／机构
+  source_url: https://www.sankeien.or.jp/
+  extra_url: https://www.sankeien.or.jp/price-service/
+  verified_at: '2026-12-22'
+  aliases: Sankeien Garden 三溪园 横滨三溪园
+- id: P00019
+  name_cn: 旧芝离宫恩赐庭园
+  name_ja: 旧芝離宮恩賜庭園
+  grade: 4
+  cat_id: T04-01-01
+  area_id: J03-04
+  highlight: 旧芝离宫恩赐庭园的看点包括东京湾、日本庭园、池塘，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区海岸一丁目
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 滨松町站 JR山手线 北出口 步行1分钟
+  hours: 9:00～17:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟
+  fee: 普通费用:150日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/19/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/kyu-shiba-rikyu/
+  verified_at: '2026-12-20'
+- id: P00025
+  name_cn: 清澄庭园
+  name_ja: 清澄庭園
+  grade: 4
+  cat_id: T04-01-01
+  area_id: J08-05
+  highlight: 清澄庭园的看点包括日本庭园、茶室、池塘，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区清澄3-3-9
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 清澄白河站 大江户线 半藏门线 A3出口 步行3分钟
+  hours: '9:00～17:00 周一至周五 周六 周日 ※入场截止时间为营业结束前30分钟 / 休息日: 年末年初'
+  fee: 普通费用:150日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/25/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/kiyosumi/
+  verified_at: '2026-12-20'
+- id: P00424
+  name_cn: 殿谷户庭园
+  name_ja: 殿ヶ谷戸庭園
+  grade: 4
+  cat_id: T04-01-01
+  area_id: J37-01
+  highlight: 殿谷户庭园的看点包括竹林、日本庭园、茶室，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都国分寺市南町2
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  transport: 国分寺站 JR中央线 西武国分寺线 西武多摩湖线 步行2分钟
+  hours: '9:00～17:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 年末年初 12月29日～1月1日闭园'
+  fee: 普通费用:150日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/424/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/tonogayato/
+  verified_at: '2026-12-20'
+- id: P00510
+  name_cn: 旧安田庭园
+  name_ja: 旧安田庭園
+  grade: 4
+  cat_id: T04-01-01
+  area_id: J07-03
+  highlight: 旧安田庭园的看点包括刀剑、隅田川、日本庭园，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都墨田区横网1-12-1
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  - 步行
+  transport: 两国站 JR总武线 大江户线 步行5分钟
+  hours: '9:00～19:30 周一至周五 周六 周日 节假日 9:00～18:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 / 休息日: 年末年初'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/510/index.html
+  extra_url: https://www.city.sumida.lg.jp/sisetu_info/kouen/kunai_park_annai/sumida_park/park08.html
+  verified_at: '2026-12-20'
+- id: P00638
+  name_cn: 八芳园
+  name_ja: 八芳園
+  grade: 4
+  cat_id: T04-01-01
+  area_id: J03-09
+  highlight: 八芳园的看点包括德川家康、红叶、樱花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区白金台1-1-1
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 红叶
+  - 步行
+  - 地铁
+  - 信用卡
+  - 现金
+  transport: 白金台站 东京Metro地铁南北线 都营三田线 2号出口 步行1分钟
+  hours: '10:00～21:00 周一至周五 周六 周日 节假日 ※因店铺、设施或楼层而异 ※因季节或时期而有所变动 / 休息日: 年末年初 ※暑假闭馆 ※茶室的营业时间如下。 周六、周日及周一 11:00～15:00'
+  fee: 费用因店铺或设施而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/638/index.html
+  extra_url: https://www.happo-en.com/
+  verified_at: '2026-12-20'
+- id: P00832
+  name_cn: 肥后细川庭园
+  name_ja: 肥後細川庭園
+  grade: 4
+  cat_id: T04-01-01
+  area_id: J05-03
+  highlight: 肥后细川庭园的看点包括瀑布、樱花、菖蒲，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都文京区目白台1-1-22
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 梅花
+  - 免费
+  - 步行
+  transport: 早稻田站 都电荒川线 步行5分钟
+  hours: '9:00～17:00 周一至周五 周六 周日 节假日 9:00～16:30 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 年末年初'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/832/index.html
+  extra_url: https://www.city.bunkyo.lg.jp/b036/p004891.html
+  verified_at: '2026-12-20'
+- id: PC0210
+  name_cn: 大田黑公园
+  name_ja: 大田黒公園
+  grade: 4
+  cat_id: T04-01-01
+  area_id: J15-03
+  highlight: 音乐评论家大田黑元雄宅邸改建的回游式日本庭园，入口百年银杏与池畔红叶极美，秋季夜间点灯很受欢迎。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都杉並区荻窪3-33-12
+  tags:
+  - 园林
+  - 红叶
+  - 银杏
+  - 户外
+  - 免费
+  - 步行
+  transport: JR・东京地铁荻洼站南口步行约10分钟
+  hours: 9:00-17:00（16:30停止入园）；12/29-1/1休园
+  fee: 免费（秋季点灯期间另收协力金）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 园内禁止使用三脚架及写生，秋季红叶点灯需核实当年日期
+  source_name: 运营方／机构
+  source_url: https://ogikubo3gardens.jp/ootaguro/
+  extra_url: https://www.city.suginami.tokyo.jp/s100/shisetsu/14632.html
+  verified_at: '2026-12-22'
+  aliases: Otaguro Park 大田黑公园 荻洼三庭园
+- id: PC0211
+  name_cn: 明治神宫御苑
+  name_ja: 明治神宮御苑
+  grade: 4
+  cat_id: T04-01-01
+  area_id: J13-02
+  highlight: 明治神宫南参道旁的皇室渊源庭园，内有清正井、隔云亭与初夏1500株花菖蒲田，喧闹原宿中格外清幽。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区代々木神園町1-1
+  tags:
+  - 园林
+  - 赏花
+  - 历史
+  - 户外
+  - 步行
+  transport: JR原宿站步行约8分钟（位于明治神宫境内）
+  hours: 9:00-16:30（11-2月至16:00，6月延长开放）
+  fee: 维持协力金500日元
+  reservation: 无需预约
+  related_id: P00076
+  status: 正常开放
+  notes: 花菖蒲季清正井可能排队限流
+  source_name: 运营方／机构
+  source_url: https://www.meijijingu.or.jp/midokoro/gyoen/
+  verified_at: '2026-12-22'
+  aliases: Meiji Jingu Inner Garden 清正井 明治神宫内苑
+- id: P00396
+  name_cn: 毛利庭园
+  name_ja: 毛利庭園
+  grade: 3
+  cat_id: T04-01-01
+  area_id: J03-02
+  highlight: 毛利庭园的看点包括江户时代，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区六本木6
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  transport: 六本木站 日比谷线 1C出口
+  hours: '7:00～23:00 周一至周五 周六 周日 节假日 / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/396/index.html
+  extra_url: https://www.roppongihills.com/zh-CHS/green/
+  verified_at: '2026-12-20'
+- id: P00438
+  name_cn: 京王百草园
+  name_ja: 京王百草園
+  grade: 3
+  cat_id: T04-01-01
+  area_id: J35-01
+  highlight: 京王百草园的看点包括野鸟、梅花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都日野市百草560
+  tags:
+  - 散步
+  - 自然
+  - 梅花
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 百草园站 京王线 步行10分钟
+  hours: '9:00～17:00 周一 周二 周四 周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 周三 年末年初 休息日逢节假日则次日休息'
+  fee: 普通费用:500日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/438/index.html
+  extra_url: https://www.keio-mogusaen.jp/cn/
+  verified_at: '2026-12-20'
+- id: P00644
+  name_cn: 丰岛区立 目白庭园
+  name_ja: 豊島区立 目白庭園
+  grade: 3
+  cat_id: T04-01-01
+  area_id: J16-04
+  highlight: 丰岛区立 目白庭园的看点包括瀑布、茶室，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都丰岛区目白3-20-18
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  - 步行
+  transport: 目白站 JR山手线 步行5分钟
+  hours: '9:00～17:00 周一至周五 周六 周日 9:00～19:00 周一至周五 周六 周日 ※因季节或时期而有所变动 / 休息日: 年末年初 休息日逢节假日则次日休息 ※第1、第4个周一'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/644/index.html
+  extra_url: https://sites.google.com/mejirogarden.com/parkmanegement/%E3%83%9B%E3%83%BC%E3%83%A0
+  verified_at: '2026-12-20'
+- id: PC0212
+  name_cn: 北镰仓长寿寺枯山水庭园
+  name_ja: 長寿寺庭園
+  grade: 4
+  cat_id: T04-01-02
+  area_id: R03-02
+  highlight: 足利尊氏宅邸遗址上的禅寺，书院三面环绕白砂与青苔枯山水庭园，仅春秋特定日开放，人少清幽极具京都韵味。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県鎌倉市山ノ内1503
+  tags:
+  - 园林
+  - 枯山水
+  - 季节限定
+  - 红叶
+  - 禅意
+  transport: JR北镰仓站步行约15分钟
+  hours: 10:00-15:00（仅春秋限定曜日公开，雨天中止）
+  fee: 成人300日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 仅4-6月及10-12月初旬的周五至周日等限定日开放，雨天闭门，出行前务必核对开放日
+  source_name: 当地观光／商店街协会
+  source_url: https://www.trip-kamakura.com/facility/detail.php?id=52
+  extra_url: https://www.trip-kamakura.com/event/detail.php?id=12
+  verified_at: '2026-12-22'
+  aliases: Chojuji Temple Garden 长寿禅寺 北镰仓枯山水
+- id: PC0213
+  name_cn: 镰仓净妙寺喜泉庵枯山水庭园
+  name_ja: 浄妙寺 喜泉庵
+  grade: 4
+  cat_id: T04-01-02
+  area_id: R03-01
+  highlight: 镰仓五山第五位净妙寺内的复兴茶室与杉苔枯山水石庭，可盘坐檐下品抹茶与和果子，静赏禅意山石布局。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県鎌倉市浄明寺3-8-31
+  tags:
+  - 园林
+  - 枯山水
+  - 茶室
+  - 禅意
+  - 摄影
+  transport: JR镰仓站东口乘京急巴士至净明寺站步行约2分钟
+  hours: 10:00-16:30（净妙寺9:00-16:30）
+  fee: 入寺100日元，喜泉庵抹茶套餐另付（约660日元起）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 与报国寺相邻，可串联安排
+  source_name: 运营方／机构
+  source_url: https://tokasan-jomyoji.com/kisenan.html
+  extra_url: https://www.tokasan-jomyoji.com/
+  verified_at: '2026-12-22'
+  aliases: Jomyoji Kisen-an 净妙寺 喜泉庵 镰仓枯山水
+- id: PC0214
+  name_cn: 镰仓瑞泉寺庭园
+  name_ja: 瑞泉寺庭園
+  grade: 4
+  cat_id: T04-01-02
+  area_id: R03-01
+  highlight: 梦窗国师1327年借天然镰仓石岩盘凿刻而成的国指定名胜禅宗石庭，也是镰仓时代仅存的古庭园遗构，四季花木葱郁。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県鎌倉市二階堂710
+  tags:
+  - 园林
+  - 枯山水
+  - 国指定名胜
+  - 赏花
+  - 户外
+  transport: JR镰仓站东口乘京急巴士至大塔宫站步行约15分钟
+  hours: 9:00-17:00（10-3月至16:30）
+  fee: 成人200日元，中小学生100日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 水仙与梅花季尤为清雅，需走一段山路
+  source_name: 运营方／机构
+  source_url: https://www.kamakura-zuisenji.or.jp/admission/
+  extra_url: https://www.trip-kamakura.com/facility/detail.php?id=45
+  verified_at: '2026-12-22'
+  aliases: Zuisenji Garden 瑞泉寺 梦窗国师庭园
+- id: PC0215
+  name_cn: MOA美术馆茶之庭
+  name_ja: MOA美術館 茶の庭
+  grade: 4
+  cat_id: T04-01-03
+  area_id: R41-01
+  highlight: MOA美术馆内依山势营造的典雅茶庭，汇集复原尾形光琳屋敷、竹林露地、片桐门与一白庵茶室，新绿与红叶时节极美。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 静岡県熱海市桃山町26-2
+  tags:
+  - 园林
+  - 茶庭
+  - 艺术
+  - 红叶
+  - 抹茶
+  transport: JR热海站乘东海巴士至MOA美术馆终点约7分钟
+  hours: 9:30-16:30（最终入馆16:00）；周四及换展期休馆
+  fee: 含在MOA美术馆门票内（成人约1760日元起）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 需购MOA美术馆门票入内，一白庵点茶另收费
+  source_name: 运营方／机构
+  source_url: https://www.moaart.or.jp/about/restaurant/ippakuan/
+  extra_url: https://www.moaart.or.jp/guide/
+  verified_at: '2026-12-22'
+  aliases: MOA Museum Tea Garden 一白庵 光琳屋敷 热海茶庭
+- id: PC0216
+  name_cn: 镰仓一条惠观山庄
+  name_ja: 一条恵観山荘
+  grade: 4
+  cat_id: T04-01-03
+  area_id: R03-01
+  highlight: 江户初期京都皇族别邸整体移建镰仓的重要文化财，溪畔露地茶庭、枯山水与季节花手水相映，可在杨梅亭歇脚品茶。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県鎌倉市浄明寺5-1-10
+  tags:
+  - 园林
+  - 茶庭
+  - 历史建筑
+  - 绣球花
+  - 红叶
+  transport: JR镰仓站东口乘京急巴士至净明寺站步行约2分钟
+  hours: 10:00-16:00（最终入园15:30）；不定休，依官网月历
+  fee: 入园700日元（绣球花季与红叶季1000日元）；山荘内导览另付
+  reservation: 无需预约
+  status: 正常开放
+  notes: 主建筑内部参观需另购导览券并遵守场次，休园日不固定需提前看官网
+  source_name: 运营方／机构
+  source_url: https://ekan-sanso.jp/
+  extra_url: https://www.trip-kamakura.com/facility/detail.php?id=89
+  verified_at: '2026-12-22'
+  aliases: Ichijo Ekan Sanso 一条惠观山庄 镰仓茶庭
+- id: PC0217
+  name_cn: 小田原松永纪念馆茶庭
+  name_ja: 小田原市郷土文化館分館 松永記念館
+  grade: 3
+  cat_id: T04-01-03
+  area_id: R09-01
+  highlight: 近代实业家兼大茶人松永耳庵的旧宅与池泉露地茶庭，保存国登录有形文化财老榉庄与茶室叶雨庵，秋枫掩映且免费开放。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県小田原市板橋941-1
+  tags:
+  - 园林
+  - 茶庭
+  - 历史建筑
+  - 红叶
+  - 免费
+  transport: 箱根登山铁道箱根板桥站步行约10分钟
+  hours: 9:00-17:00（茶室外侧庭园同，老榉庄至16:00）；年末年初休馆
+  fee: 免费（包场使用茶室另计）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 箱根游览前后顺路可停，茶室包场需提前预约
+  source_name: 自治体官网
+  source_url: https://www.city.odawara.kanagawa.jp/public-i/facilities/matsunaga/
+  extra_url: https://www.odawara-kankou.com/spot/spot_area/matsunaga.html
+  verified_at: '2026-12-22'
+  aliases: Matsunaga Memorial Hall 老榉庄 叶雨庵 小田原茶庭
+- id: P00075
+  name_cn: 新宿御苑
+  name_ja: 新宿御苑
+  grade: 5
+  cat_id: T04-01-04
+  area_id: J04-09
+  highlight: 不同风格园林与开阔草坪并存，春樱秋叶时尤其适合慢走拍照。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新宿区内藤町11
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 红叶
+  - 步行
+  - 地铁
+  - 信用卡
+  - 现金
+  transport: 新宿御苑前站 东京Metro地铁丸之内线 1号出口 步行5分钟
+  hours: '9:00～16:30 周二至周五 周六 周日 节假日 ※因店铺、设施或楼层而异 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 普通费用:500日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/75/index.html
+  extra_url: https://www.env.go.jp/garden/shinjukugyoen/english/index.html
+  verified_at: '2026-12-20'
+- id: PC0218
+  name_cn: 横滨港见丘公园
+  name_ja: 港の見える丘公園
+  grade: 4
+  cat_id: T04-01-04
+  area_id: R01-03
+  highlight: 俯瞰横滨港与海湾大桥的山丘西洋公园，以山手111番馆与英国馆为背景的英式玫瑰庭园四季繁花不断，免费开放。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市中区山手町114
+  tags:
+  - 园林
+  - 西式庭园
+  - 赏花
+  - 海景
+  - 免费
+  - 夜景
+  transport: 港未来线元町·中华街站6号出口步行约5分钟
+  hours: 全天开放（园内洋馆9:30-17:00）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 可与山手西洋馆及元町商店街串联游览
+  source_name: 自治体官网
+  source_url: https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/midori-koen/koen/koen/daihyoteki/kouen007.html
+  extra_url: https://www.welcome.city.yokohama.jp/spot/details.php?bbid=182
+  verified_at: '2026-12-22'
+  aliases: Harbor View Park Minato-no-Mieru Oka Park 港见丘公园 英式玫瑰园
+- id: PC0219
+  name_cn: 箱根强罗公园
+  name_ja: 箱根強羅公園
+  grade: 4
+  cat_id: T04-01-04
+  area_id: R10-02
+  highlight: 1914年开园的日本最古老法式整形庭园，依斜坡布局喷泉、玫瑰园、热带植物馆与白云洞茶苑，持箱根周游券可免费入园。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県足柄下郡箱根町強羅1300
+  tags:
+  - 园林
+  - 西式庭园
+  - 赏花
+  - 户外
+  - 亲子
+  transport: 箱根登山缆车公园下站步行约1分钟
+  hours: 9:00-17:00（最终入园16:30）
+  fee: 成人650日元（持箱根周游券免费）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 园内坡道较多，吹玻璃与陶艺体验需另收费
+  source_name: 运营方／机构
+  source_url: https://www.hakonenavi.jp/gorapark/
+  verified_at: '2026-12-22'
+  aliases: Hakone Gora Park 强罗公园 法式庭园
+- id: PC0220
+  name_cn: 山手意大利山庭园
+  name_ja: 山手イタリア山庭園
+  grade: 3
+  cat_id: T04-01-04
+  area_id: R01-03
+  highlight: 明治时期意大利领事馆旧址上的几何整形水景庭园，环绕外交官之家与布拉夫18番馆，露台可远眺港未来天际线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市中区山手町16
+  tags:
+  - 园林
+  - 西式庭园
+  - 洋馆
+  - 摄影
+  - 免费
+  transport: JR石川町站元町口步行约5分钟
+  hours: 公园全天开放（洋馆9:30-17:00）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 适合作为山手西洋馆漫步路线起点或终点
+  source_name: 运营方／机构
+  source_url: https://www.hama-midorinokyokai.or.jp/park/italia/
+  verified_at: '2026-12-22'
+  aliases: Yamate Italian Garden 意大利山庭园 外交官之家
+- id: P00421
+  name_cn: 旧古河庭园
+  name_ja: 旧古河庭園
+  grade: 5
+  cat_id: T04-01-05
+  area_id: J17-04
+  highlight: 洋馆、玫瑰与日式庭园形成三段景观，花季更值得绕路。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都北区西原1
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 上中里站 京滨东北线 步行7分钟
+  hours: '9:00～17:00 周一至周五 周六 周日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 年末年初'
+  fee: 普通费用:150日元
+  notes: 实际在北区西原，建议查上中里站或西ケ原站。片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/421/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/kyu-furukawa/
+  verified_at: '2026-12-20'
+- id: P00420
+  name_cn: 旧岩崎邸庭园
+  name_ja: 旧岩崎邸庭園
+  grade: 4
+  cat_id: T04-01-05
+  area_id: J06-03
+  highlight: 旧岩崎邸庭园的看点包括西式建筑，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区池之端1
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  - 地铁
+  - 信用卡
+  - 现金
+  transport: 汤岛站 东京Metro地铁千代田线 步行3分钟
+  hours: '9:00～17:00 周一至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 年末年初'
+  fee: 普通费用:400日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/420/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/kyu-iwasaki-tei/
+  verified_at: '2026-12-20'
+- id: PC0221
+  name_cn: 旧朝仓家住宅庭园
+  name_ja: 重要文化財 旧朝倉家住宅
+  grade: 4
+  cat_id: T04-01-05
+  area_id: J13-06
+  highlight: 藏在代官山时髦街区中的大正时代国重要文化财木造大宅与斜坡回游庭园，塌塌米廊下望去满眼石灯笼与枫树。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区猿楽町29-20
+  tags:
+  - 园林
+  - 历史建筑
+  - 红叶
+  - 室内
+  - 步行
+  transport: 东急东横线代官山站步行约5分钟
+  hours: 10:00-18:00（11-2月至16:30）；周一及年末年初休馆
+  fee: 成人100日元，中小学生50日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 入宅需脱鞋并穿袜子，周一逢节假日顺延至次日休馆
+  source_name: 自治体官网
+  source_url: https://www.city.shibuya.tokyo.jp/shisetsu/bunka-shisetsu/asakura/asakura_00004.html
+  verified_at: '2026-12-22'
+  aliases: Former Asakura House Kyu Asakura House 旧朝仓家住宅
+- id: P00002
+  name_cn: 葛饰区山本亭
+  name_ja: 葛飾区山本亭
+  grade: 3
+  cat_id: T04-01-05
+  area_id: J22-01
+  highlight: 葛饰区山本亭的看点包括茶室，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都葛饰区柴又7-19-32
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  - 现金
+  transport: 柴又站 京成金町线 步行8分钟
+  hours: '9:00～17:00 周一至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 休息日逢节假日则次日休息 ※每月第3个周二及12月第3个周二、三、四'
+  fee: 普通费用:100日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/2/index.html
+  extra_url: https://www.katsushika-kanko.com/yamamoto/?hl=en
+  verified_at: '2026-12-20'
+- id: P00599
+  name_cn: 旧安田楠雄邸庭园
+  name_ja: 旧安田楠雄邸庭園
+  grade: 3
+  cat_id: T04-01-05
+  area_id: J05-05
+  highlight: 旧安田楠雄邸庭园的看点包括日本庭园，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都文京区千驮木5-20-18
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  - 地铁
+  - 现金
+  transport: 千駄木站 东京Metro地铁千代田线 1号出口 | 步行7分钟
+  hours: '10:30～16:00 周三 周六 ※入场截止时间为营业结束前60分钟 / 休息日: 周一 周二 周四 周五 周日 年末年初 不定期休息 有夏季及冬季闭馆'
+  fee: 普通费用:500日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/599/index.html
+  extra_url: http://www.national-trust.or.jp/protection/index.php?c=protection_view&pk=1491201890
+  verified_at: '2026-12-20'
+- id: P00600
+  name_cn: 旧白洲邸 武相庄
+  name_ja: 旧白洲邸 武相荘
+  grade: 3
+  cat_id: T04-01-05
+  area_id: J32-01
+  highlight: 鹤川站附近可安排旧白洲邸 武相庄（旧宅庭园），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都町田市能谷7-3-2
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  - 现金
+  transport: 鹤川站 小田急小田原线 北出口 步行15分钟
+  hours: '10:00～17:00 周二至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 ※有夏季及冬季闭馆。此外，也会因包场活动等临时休馆'
+  fee: 普通费用:1,500日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/600/index.html
+  extra_url: https://buaiso.com/ki/info/introduction_en
+  verified_at: '2026-12-20'
+- id: P01210
+  name_cn: 练马区立牧野纪念庭园
+  name_ja: 練馬区立牧野記念庭園
+  grade: 3
+  cat_id: T04-01-05
+  area_id: J20-01
+  highlight: 大泉学园站附近可安排练马区立牧野纪念庭园（旧宅庭园），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都练马区东大泉6-34-4
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  - 步行
+  transport: 大泉学园站 西武池袋线 步行5分钟
+  hours: '9:00～17:00 周一 周三 周四 周五 周六 周日 节假日 ※因店铺、设施或楼层而异 / 休息日: 周二 年末年初 休息日逢节假日则次日休息'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1210/index.html
+  extra_url: https://www.makinoteien.jp/en-makino/
+  verified_at: '2026-12-20'
+- id: P00255
+  name_cn: 国营昭和纪念公园
+  name_ja: 国営昭和記念公園
+  grade: 5
+  cat_id: T04-02-01
+  area_id: J25-02
+  highlight: 春季花田和秋季银杏都有规模，园区广，建议先确定入口和路线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都立川市绿町3173
+  tags:
+  - 散步
+  - 自然
+  - 亲子
+  - 银杏
+  - 步行
+  - 现金
+  transport: 西立川站 JR青梅线 西立川口 步行2分钟
+  hours: '※因季节或时期而有所变动 / 休息日: 年末年初 ※1月第3个周一至周五'
+  fee: 普通费用:450日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/255/index.html
+  extra_url: https://www.showakinen-koen.jp/guide-chinese/
+  verified_at: '2026-12-20'
+- id: P00482
+  name_cn: 上野恩赐公园
+  name_ja: 上野恩賜公園
+  grade: 5
+  cat_id: T04-02-01
+  area_id: J06-03
+  highlight: 从池畔走到博物馆群，适合把赏樱、散步和看展串成一天。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区上野公园5-20
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 免费
+  - 步行
+  transport: 上野站 JR线 公园出口 步行5分钟
+  hours: '休息日: 年末年初'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/482/index.html
+  extra_url: https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno
+  verified_at: '2026-12-20'
+- id: P00624
+  name_cn: 井之头恩赐公园
+  name_ja: 井の頭恩賜公園
+  grade: 5
+  cat_id: T04-02-01
+  area_id: J26-01
+  highlight: 从吉祥寺步行进入池畔绿地，适合与三鹰美术馆及商店街合并安排。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都武蔵野市御殿山1-18-31
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 必须预约
+  - 步行
+  transport: 井之头公园站 井之头线 步行1分钟
+  reservation: 需预约
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/624/index.html
+  extra_url: https://www.kensetsu.metro.tokyo.lg.jp/jimusho/seibuk/inokashira
+  verified_at: '2026-12-20'
+- id: P00021
+  name_cn: 代代木公园
+  name_ja: 代々木公園
+  grade: 4
+  cat_id: T04-02-01
+  area_id: J13-04
+  highlight: 代代木公园的看点包括足球、自行车，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都涩谷区代代木神园町/涩谷区神南2
+  map_url: https://www.google.com/maps/search/?api=1&query=%E4%BB%A3%E3%80%85%E6%9C%A8%E5%85%AC%E5%9C%92%20%E4%B8%9C%E4%BA%AC%E9%83%BD%E6%B6%A9%E8%B0%B7%E5%8C%BA%E4%BB%A3%E4%BB%A3%E6%9C%A8%E7%A5%9E%E5%9B%AD%E7%94%BA%2F%E6%B6%A9%E8%B0%B7%E5%8C%BA%E7%A5%9E%E5%8D%972
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  - 步行
+  - 地铁
+  transport: 代代木公园站 东京Metro地铁千代田线 步行3分钟
+  hours: '※无营业时间限制（公园等设施） / 休息日: 全年无休 例行开园 ※服务中心及各设施将于年末年初关闭。'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/21/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/yoyogi/
+  verified_at: '2026-12-20'
+- id: P00026
+  name_cn: 日比谷公园
+  name_ja: 日比谷公園
+  grade: 4
+  cat_id: T04-02-01
+  area_id: J01-05
+  highlight: 日比谷公园的看点包括银杏、草坪、明治时代，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都千代田区 日比谷公园
+  tags:
+  - 散步
+  - 自然
+  - 银杏
+  - 步行
+  transport: 霞关站 丸之内线 千代田线 步行2分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/26/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/hibiya/
+  verified_at: '2026-12-20'
+- id: P00613
+  name_cn: 新宿中央公园
+  name_ja: 新宿中央公園
+  grade: 4
+  cat_id: T04-02-01
+  area_id: J04-02
+  highlight: 新宿中央公园的看点包括草坪、游乐设施，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新宿区西新宿2-11
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  transport: 都厅前站 大江户线 A5号出口 步行1分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/613/index.html
+  extra_url: https://shinjukuchuo-park.jp/ch1/
+  verified_at: '2026-12-20'
+- id: P01114
+  name_cn: 水元公园
+  name_ja: 水元公園
+  grade: 4
+  cat_id: T04-02-01
+  area_id: J22-04
+  highlight: 水元公园的看点包括野鸟，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都葛饰区水元公园
+  tags:
+  - 散步
+  - 自然
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1114/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/mizumoto/
+  verified_at: '2026-12-20'
+- id: P01191
+  name_cn: 飞鸟山公园
+  name_ja: 飛鳥山公園
+  grade: 4
+  cat_id: T04-02-01
+  area_id: J17-01
+  highlight: 飞鸟山公园的看点包括樱花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都北区王子1-1-3
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 免费
+  - 步行
+  transport: 王子站 JR京滨东北线 南出口 步行1分钟
+  hours: '休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1191/index.html
+  extra_url: https://www.city.kita.tokyo.jp/jutaku/koen/asukayamapark/index.html
+  verified_at: '2026-12-20'
+- id: PC0222
+  name_cn: 生田绿地
+  name_ja: 生田緑地
+  grade: 4
+  cat_id: T04-02-01
+  area_id: R02-03
+  highlight: 川崎市多摩丘陵上最大的自然绿地公园，集结日本民家园、冈本太郎美术馆、天文馆与湿生植物谷地，适合亲子一日游。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県川崎市多摩区枡形7-1-4
+  tags:
+  - 公园
+  - 自然
+  - 亲子
+  - 户外
+  - 免费
+  - 徒步
+  transport: 小田急线向丘游园站南口步行约13分钟
+  hours: 公园全天开放（园内各馆约9:30-17:00，周一多休馆）
+  fee: 入园免费（园内美术馆、民家园等另收费）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 丘陵坡道较多，建议穿舒适步行鞋；可与藤子·F·不二雄博物馆联游
+  source_name: 运营方／机构
+  source_url: https://www.ikutaryokuti.jp/
+  extra_url: https://www.ikutaryokuti.jp/shisetsu.html
+  verified_at: '2026-12-22'
+  aliases: Ikuta Ryokuchi Park 生田绿地 川崎生田绿地
+- id: P00023
+  name_cn: 驹泽奥林匹克公园
+  name_ja: 駒沢オリンピック公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J12-07
+  highlight: 驹泽奥林匹克公园的看点包括棒球、足球、网球，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都世田谷区驹泽公园/目黑区东东丘2丁目、八云5丁目
+  map_url: https://www.google.com/maps/search/?api=1&query=%E9%A7%92%E6%B2%A2%E3%82%AA%E3%83%AA%E3%83%B3%E3%83%94%E3%83%83%E3%82%AF%E5%85%AC%E5%9C%92%20%E4%B8%9C%E4%BA%AC%E9%83%BD%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA%E9%A9%B9%E6%B3%BD%E5%85%AC%E5%9B%AD%2F%E7%9B%AE%E9%BB%91%E5%8C%BA%E4%B8%9C%E4%B8%9C%E4%B8%982%E4%B8%81%E7%9B%AE%E3%80%81%E5%85%AB%E4%BA%915%E4%B8%81%E7%9B%AE
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 亲子
+  - 步行
+  transport: 驹泽大学站 东急田园都市线 步行约20分钟
+  hours: '休息日: ※因设施而异'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/23/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/komazawa-olympic/
+  verified_at: '2026-12-20'
+- id: P00092
+  name_cn: 明治神宫外苑
+  name_ja: 明治神宮外苑
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J04-06
+  highlight: 秋季两侧银杏形成金色林荫道，绘画馆目前整修闭馆。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都新宿区霞丘町1-1
+  tags:
+  - 散步
+  - 自然
+  - 夜间
+  - 银杏
+  - 地铁
+  transport: 外苑前站 东京Metro地铁银座线
+  hours: '※因店铺、设施或楼层而异 / 休息日: 不定期休息'
+  fee: 费用因店铺或设施而异
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/92/index.html
+  extra_url: http://www.meijijingugaien.jp/english/
+  verified_at: '2026-12-20'
+- id: P00104
+  name_cn: 中野中央公园
+  name_ja: 中野セントラルパーク
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J14-01
+  highlight: 中野中央公园的看点包括喷泉，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都中野区中野4-10-1（东楼）、中野4-10-2（南楼）
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  - 步行
+  transport: 中野站 JR中央线 北出口 步行5分钟
+  hours: '※无营业时间限制（公园等设施） ※因店铺、设施或楼层而异 / 休息日: 不定期休息'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/104/index.html
+  extra_url: https://www.nakano-centralpark.jp/
+  verified_at: '2026-12-20'
+- id: P00285
+  name_cn: 狭山池公园
+  name_ja: 狭山池公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J50-01
+  highlight: 狭山池公园的看点包括多摩川、池塘，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都瑞穂町箱根崎712
+  tags:
+  - 散步
+  - 自然
+  - 亲子
+  - 免费
+  - 步行
+  transport: 箱根崎站 JR八高线 东出口 步行15分钟
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/285/index.html
+  extra_url: https://www.ittenbee-tokyomizuho.jp/
+  verified_at: '2026-12-20'
+- id: P00391
+  name_cn: 六道山公园
+  name_ja: 六道山公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J50-01
+  highlight: 六道山公园的看点包括富士山、樱花、红砖，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都瑞穂町石畑2261
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 富士山
+  - 亲子
+  - 免费
+  - 步行
+  transport: 箱根崎站 JR八高线 东出口 步行40分钟
+  hours: '休息日: 展望塔开放时间 3月至10月：9:00至16:30 11月至2月：9:00至16:00'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/391/index.html
+  extra_url: https://www.ittenbee-tokyomizuho.jp/
+  verified_at: '2026-12-20'
+- id: P00395
+  name_cn: 南山园地
+  name_ja: 南ヶ山園地
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J55-01
+  highlight: 南山园地的看点包括草坪，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都利岛村
+  tags:
+  - 散步
+  - 自然
+  - 待核交通
+  - 免费
+  hours: '※无营业时间限制（公园等设施） / 休息日: 全年无休'
+  fee: 免费
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/395/index.html
+  verified_at: '2026-12-20'
+- id: P00419
+  name_cn: 秋留台公园
+  name_ja: 秋留台公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J48-03
+  highlight: 秋留台公园的看点包括樱花、玫瑰、草坪，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都秋溜野市二宫 平泽
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 免费
+  - 步行
+  transport: 东秋留站 JR五日市线 步行15分钟
+  hours: '8:30～17:30 / 休息日: 年末年初'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/419/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/akirudai/
+  verified_at: '2026-12-20'
+- id: P00422
+  name_cn: 小金井公园
+  name_ja: 小金井公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J33-02
+  highlight: 小金井公园的看点包括蒸汽机车、樱花、赏花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 小金井市樱町3、关野町1・2、小平市花小金井南町3、西东京市向台6、樱堤3
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 赏花
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/422/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/koganei/
+  verified_at: '2026-12-20'
+- id: P00423
+  name_cn: 都立芝公园
+  name_ja: 都立芝公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J03-04
+  highlight: 都立芝公园的看点包括古坟、东京塔、溪谷，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区芝公园1、2、3、4丁目
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 红叶
+  - 银杏
+  - 步行
+  transport: 芝公园站 三田线 步行2分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/423/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/siba/
+  verified_at: '2026-12-20'
+- id: P00425
+  name_cn: 户山公园
+  name_ja: 戸山公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J04-08
+  highlight: 户山公园的看点包括樱花、赏花、游乐设施，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新宿区户山1、2、3丁目、大久保3丁目
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 赏花
+  - 步行
+  transport: 西早稻田站 副都心线 步行10分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/425/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/toyama/
+  verified_at: '2026-12-20'
+- id: P00426
+  name_cn: 光丘公园
+  name_ja: 光が丘公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J20-03
+  highlight: 光丘公园的看点包括野鸟、红叶、樱花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都练马区光丘2，4丁目/练马区旭町2丁目/板桥区赤冢新町3丁目
+  map_url: https://www.google.com/maps/search/?api=1&query=%E5%85%89%E3%81%8C%E4%B8%98%E5%85%AC%E5%9C%92%20%E4%B8%9C%E4%BA%AC%E9%83%BD%E7%BB%83%E9%A9%AC%E5%8C%BA%E5%85%89%E4%B8%982%EF%BC%8C4%E4%B8%81%E7%9B%AE%2F%E7%BB%83%E9%A9%AC%E5%8C%BA%E6%97%AD%E7%94%BA2%E4%B8%81%E7%9B%AE%2F%E6%9D%BF%E6%A1%A5%E5%8C%BA%E8%B5%A4%E5%86%A2%E6%96%B0%E7%94%BA3%E4%B8%81%E7%9B%AE
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 红叶
+  - 银杏
+  - 必须预约
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 光丘站 都营大江户线 步行8分钟
+  hours: '※无营业时间限制（公园等设施） ※因店铺、设施或楼层而异 / 休息日: 年末年初 收费设施及园内商店会于年末年初暂时关闭'
+  fee: 免费 · 费用因店铺或设施而异
+  reservation: 需预约
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/426/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/hikarigaoka/
+  verified_at: '2026-12-20'
+- id: P00428
+  name_cn: 舍人公园
+  name_ja: 舎人公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J21-05
+  highlight: 舍人公园的看点包括棒球、网球、池塘，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都足立区舍人公园、西伊兴町、舍人町、入谷町、古千谷1、2丁目/皿沼3丁目
+  map_url: https://www.google.com/maps/search/?api=1&query=%E8%88%8E%E4%BA%BA%E5%85%AC%E5%9C%92%20%E4%B8%9C%E4%BA%AC%E9%83%BD%E8%B6%B3%E7%AB%8B%E5%8C%BA%E8%88%8D%E4%BA%BA%E5%85%AC%E5%9B%AD%E3%80%81%E8%A5%BF%E4%BC%8A%E5%85%B4%E7%94%BA%E3%80%81%E8%88%8D%E4%BA%BA%E7%94%BA%E3%80%81%E5%85%A5%E8%B0%B7%E7%94%BA%E3%80%81%E5%8F%A4%E5%8D%83%E8%B0%B71%E3%80%812%E4%B8%81%E7%9B%AE%2F%E7%9A%BF%E6%B2%BC3%E4%B8%81%E7%9B%AE
+  tags:
+  - 散步
+  - 自然
+  hours: '休息日: 公园服务中心于年末年初关闭'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/428/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/toneri/
+  verified_at: '2026-12-20'
+- id: P00430
+  name_cn: 府中之森公园
+  name_ja: 府中の森公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J29-01
+  highlight: 府中之森公园的看点包括喷泉、樱花、日本庭园，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都府中市浅间町1丁目、绿町2丁目、天神町2丁目
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 步行
+  transport: 东府中站 京王线 步行10分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/430/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/fuchunomori/
+  verified_at: '2026-12-20'
+- id: P00433
+  name_cn: 石神井公园
+  name_ja: 石神井公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J20-04
+  highlight: 石神井公园的看点包括樱花、池塘，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都练马区石神井台1、2丁目、石神井町5丁目
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 步行
+  transport: 石神井公园站 西武池袋线 步行7分钟
+  hours: ※无营业时间限制（公园等设施）
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/433/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/shakujii/
+  verified_at: '2026-12-20'
+- id: P00495
+  name_cn: 象征长廊公园
+  name_ja: シンボルプロムナード公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J03-08
+  highlight: 象征长廊公园的看点包括东京湾、夜景、樱花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都东京都港区台场1、2丁目江东区青海1丁目、2丁目江东区有明2丁目、3丁目
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 绣球花
+  - 免费
+  - 步行
+  transport: 东京电讯站 临海线 步行1分钟
+  hours: '※无营业时间限制（公园等设施） / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/495/index.html
+  extra_url: https://www.tptc.co.jp/park/01_04
+  verified_at: '2026-12-20'
+- id: P00509
+  name_cn: 羽根木公园
+  name_ja: 羽根木公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J12-01
+  highlight: 羽根木公园的看点包括网球、梅花、草坪，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都世田谷区代田4-38-52
+  tags:
+  - 散步
+  - 自然
+  - 梅花
+  - 步行
+  transport: 梅丘站 小田急线 步行5分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/509/index.html
+  extra_url: https://www.city.setagaya.lg.jp/mokuji/kusei/012/015/001/010/d00004240.html
+  verified_at: '2026-12-20'
+- id: P00707
+  name_cn: 二子玉川公园
+  name_ja: 二子玉川公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J12-03
+  highlight: 二子玉川公园的看点包括富士山、多摩川、野餐，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都世田谷区玉川1-16-1
+  tags:
+  - 散步
+  - 自然
+  - 富士山
+  - 步行
+  transport: 二子玉川站 东急田园都市线 步行9分钟
+  hours: ※因季节或时期而有所变动
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/707/index.html
+  extra_url: https://futako-tamagawa-park.ces-net.jp/
+  verified_at: '2026-12-20'
+- id: P00708
+  name_cn: 北之丸公园
+  name_ja: 北の丸公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J01-10
+  highlight: 北之丸公园的看点包括德川家康、樱花、江户时代，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都千代田区 北之丸公园1-1
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 步行
+  - 现金
+  transport: 九段下站 东西线 半藏门线 都营新宿线 2号出口 步行5分钟
+  hours: '※无营业时间限制（公园等设施） ※因店铺、设施或楼层而异 / 休息日: 不定期休息'
+  fee: 免费 · 费用因店铺或设施而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/708/index.html
+  extra_url: https://www.env.go.jp/garden/kokyogaien/english/kitanomaru_garden.html
+  verified_at: '2026-12-20'
+- id: P00780
+  name_cn: 立川公园
+  name_ja: 立川公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J25-01
+  highlight: 立川公园的看点包括樱花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都立川市柴崎町、锦町
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 免费
+  - 步行
+  transport: 柴崎体育馆站 多摩单轨电车 步行1分钟
+  hours: '※无营业时间限制（公园等设施） ※24小时营业 / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/780/index.html
+  extra_url: https://www.city.tachikawa.lg.jp.c.aho.hp.transer.com/koenryokuchi/kanko/kanko/kankospot/koen/tachikawa.html
+  verified_at: '2026-12-20'
+- id: P00871
+  name_cn: 本乡供水所公苑
+  name_ja: 本郷給水所公苑
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J05-02
+  highlight: 本乡供水所公苑的看点包括玫瑰、西式庭园、赏花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都文京区本乡2-7
+  tags:
+  - 散步
+  - 自然
+  - 赏花
+  - 免费
+  - 步行
+  transport: 本乡三丁目站 丸之内线 步行7分钟
+  hours: '7:00～19:00 周一至周五 周六 周日 节假日 9:00～17:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 / 休息日: 年末年初 ※12月28日～1月4日'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/871/index.html
+  extra_url: https://www.city.bunkyo.lg.jp/bosai/midori/kuritukouen/kouen/hongoukyuusuijyokouen.html
+  verified_at: '2026-12-20'
+- id: P00901
+  name_cn: 砧公园
+  name_ja: 砧公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J12-03
+  highlight: 砧公园的看点包括樱花、儿童游乐、自行车，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都世田谷区砧公园1-1
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 步行
+  transport: 用贺站 田园都市线 步行20分钟
+  hours: '休息日: 年末年初'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/901/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/kinuta/
+  verified_at: '2026-12-20'
+- id: P01014
+  name_cn: 黑川清流公园
+  name_ja: 黒川清流公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J35-01
+  highlight: 黑川清流公园的看点包括溪流，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都日野市东丰田3-16-1
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  transport: 丰田站 JR中央线 北出口 步行10分钟
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1014/index.html
+  extra_url: https://shinsenhino.com/%E6%97%A5%E9%87%8E%E3%81%AE%E3%81%BF%E3%81%A9%E3%81%93%E3%82%8D/%E6%97%A5%E9%87%8E%E3%81%AE%E3%82%B9%E3%83%9D%E3%83%83%E3%83%88/%E6%B0%B4%E8%BE%BA/%E9%BB%92%E5%B7%9D%E6%B8%85%E6%B5%81%E5%85%AC%E5%9C%92.php
+  verified_at: '2026-12-20'
+- id: P01058
+  name_cn: 芦花恒春园
+  name_ja: 蘆花恒春園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J12-01
+  highlight: 芦花恒春园的看点包括樱花、银杏、竹林，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都世田谷区粕谷1-20-1
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 银杏
+  - 免费
+  - 步行
+  transport: 芦花公园站 京王线 南出口 步行15分钟
+  hours: '※因店铺、设施或楼层而异 ※24小时营业 / 休息日: 年末年初'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1058/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/rokakoshun-en/
+  verified_at: '2026-12-20'
+- id: P01083
+  name_cn: 野川公园
+  name_ja: 都立野川公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J31-02
+  highlight: 野川公园的看点包括网球、樱花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都调布市野水1、2丁目、小金井市东町1丁目、三鹰市大泽2、3、6丁目
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 步行
+  transport: 多磨站 西武多摩川线 步行15分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1083/index.html
+  extra_url: https://musashinoparks.com/kouen/nogawa/
+  verified_at: '2026-12-20'
+- id: P01084
+  name_cn: 武藏国分寺公园
+  name_ja: 都立武蔵国分寺公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J37-01
+  highlight: 武藏国分寺公园的看点包括瀑布，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都国分寺市泉町2丁目、西元町2丁目
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  transport: 西国分寺站 JR中央线 JR武藏野线 步行7分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1084/index.html
+  extra_url: https://musashinoparks.com/kouen/musasikoku/
+  verified_at: '2026-12-20'
+- id: P01086
+  name_cn: 武藏野公园
+  name_ja: 都立武蔵野公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J33-02
+  highlight: 武藏野公园的看点包括棒球、喷泉、红叶，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都小金井市前原町2丁目、东町5丁目、中町1丁目、府中市多磨町2、3丁目
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 红叶
+  - 步行
+  transport: 新小金井站 西武多摩川线 步行15分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1086/index.html
+  extra_url: https://musashinoparks.com/kouen/musasino/
+  verified_at: '2026-12-20'
+- id: P01087
+  name_cn: 狭山公园
+  name_ja: 狭山公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J36-01
+  highlight: 狭山公园的看点包括夕阳、樱花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都东村山市多摩湖町2、3丁目、东大和市多摩湖4丁目
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 步行
+  transport: 多摩湖站 西武多摩湖线 步行3分钟
+  hours: '※无营业时间限制（公园等设施） / 休息日: 年末年初 管理处年末年初闭馆'
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1087/index.html
+  extra_url: https://sayamaparks.com/kouen/sayama/
+  verified_at: '2026-12-20'
+- id: P01089
+  name_cn: 上野毛自然公园
+  name_ja: 上野毛自然公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J12-03
+  highlight: 上野毛自然公园的看点包括樱花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都世田谷区上野毛2-17-19
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 步行
+  transport: 上野毛站 大井町线 步行5分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1089/index.html
+  extra_url: https://www.city.setagaya.lg.jp/mokuji/kusei/012/015/001/010/d00023430.html
+  verified_at: '2026-12-20'
+- id: P01100
+  name_cn: 青山公园
+  name_ja: 青山公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J03-02
+  highlight: 青山公园的看点包括樱花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区六本木7丁目 / 南青山1丁目
+  map_url: https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B1%B1%E5%85%AC%E5%9C%92%20%E4%B8%9C%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%E5%85%AD%E6%9C%AC%E6%9C%A87%E4%B8%81%E7%9B%AE%20%2F%20%E5%8D%97%E9%9D%92%E5%B1%B11%E4%B8%81%E7%9B%AE
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 步行
+  - 地铁
+  transport: 乃木坂站 东京Metro地铁千代田线 步行5分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1100/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/aoyama/
+  verified_at: '2026-12-20'
+- id: P01101
+  name_cn: 浮间公园
+  name_ja: 浮間公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J17-02
+  highlight: 浮间公园的看点包括樱花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都北区浮间2丁目 / 板桥区舟渡2丁目
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%B5%AE%E9%96%93%E5%85%AC%E5%9C%92%20%E4%B8%9C%E4%BA%AC%E9%83%BD%E5%8C%97%E5%8C%BA%E6%B5%AE%E9%97%B42%E4%B8%81%E7%9B%AE%20%2F%20%E6%9D%BF%E6%A1%A5%E5%8C%BA%E8%88%9F%E6%B8%A12%E4%B8%81%E7%9B%AE
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 免费
+  - 步行
+  transport: 浮间舟渡站 JR埼京线 步行1分钟
+  hours: '周一至周五 周六 周日 节假日 ※无营业时间限制（公园等设施） / 休息日: 年末年初 浮间公园全年24小时开放 浮间公园服务中心年末年初休息'
+  fee: 免费
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1101/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/ukima/
+  verified_at: '2026-12-20'
+- id: P01102
+  name_cn: 木场公园
+  name_ja: 木場公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J08-08
+  highlight: 木场公园的看点包括网球、烧烤，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区木场4、5丁目／平野4丁目／三好4丁目／东阳6丁目
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  transport: 木场站 东西线 步行5分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1102/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/kiba/
+  verified_at: '2026-12-20'
+- id: P01103
+  name_cn: 祖师谷公园
+  name_ja: 祖師谷公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J12-01
+  highlight: 祖师谷公园的看点包括网球，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都世田谷区上祖师谷3、4丁目
+  tags:
+  - 散步
+  - 自然
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1103/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/soshigaya/
+  verified_at: '2026-12-20'
+- id: P01107
+  name_cn: 东大和南公园
+  name_ja: 東大和南公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J41-01
+  highlight: 东大和南公园的看点包括棒球、网球，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都东大和市樱丘2、3丁目
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  transport: 玉川上水站 拜岛线 多摩单轨电车 步行5分钟
+  hours: ※无营业时间限制（公园等设施）
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1107/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/higashiyamato-minami/
+  verified_at: '2026-12-20'
+- id: P01108
+  name_cn: 筱崎公园
+  name_ja: 篠崎公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J23-05
+  highlight: 筱崎公园的看点包括棒球，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江户川区上筱崎1、4丁目／筱崎町5、6、7、8丁目／西筱崎1、2丁目／谷河内2丁目／南筱崎町4丁目
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 筱崎站 都营新宿线 步行13分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1108/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/shinozaki/
+  verified_at: '2026-12-20'
+- id: P01111
+  name_cn: 大泉中央公园
+  name_ja: 大泉中央公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J20-05
+  highlight: 大泉中央公园的看点包括棒球、喷泉、野鸟，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都练马区大泉学园町9丁目
+  tags:
+  - 散步
+  - 自然
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1111/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/oizumi-chuo/
+  verified_at: '2026-12-20'
+- id: P01112
+  name_cn: 樱丘公园
+  name_ja: 桜ヶ丘公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J45-02
+  highlight: 樱丘公园的看点包括明治天皇，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都多摩市连光寺3、5丁目
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  hours: '※无营业时间限制（公园等设施） / 休息日: 全年无休 年末年初 樱丘公园服务中心年末年初关闭'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1112/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/sakuragaoka/
+  verified_at: '2026-12-20'
+- id: P01113
+  name_cn: 城北中央公园
+  name_ja: 城北中央公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J20-01
+  highlight: 城北中央公园的看点包括棒球、网球，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都练马区冰川台1丁目／羽泽3丁目／板桥区樱川1丁目／小茂根5丁目
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  transport: 上板桥站 东武东上线 南出口 步行15分钟
+  hours: '※无营业时间限制（公园等设施） / 休息日: 年末年初'
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1113/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/johoku-chuo/
+  verified_at: '2026-12-20'
+- id: P01115
+  name_cn: 赤冢公园
+  name_ja: 赤塚公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J19-03
+  highlight: 赤冢公园的看点包括棒球、网球、樱花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都板桥区高岛平3丁目／德丸7、8丁目／四叶2丁目／大门／赤冢4、5、8丁目
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 银杏
+  - 步行
+  transport: 高岛平站 三田线 步行10分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1115/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/akatsuka/
+  verified_at: '2026-12-20'
+- id: P01116
+  name_cn: 东村山中央公园
+  name_ja: 東村山中央公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J36-01
+  highlight: 东村山中央公园的看点包括游乐设施，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都东村山市富士见町5丁目
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  transport: 八坂站 多摩湖线 步行6分钟
+  hours: '8:30～17:30 周一至周五 周六 周日 节假日 / 休息日: 年末年初'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1116/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/higashimurayama-chuo/
+  verified_at: '2026-12-20'
+- id: P01119
+  name_cn: 和田堀公园
+  name_ja: 和田堀公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J15-01
+  highlight: 和田堀公园的看点包括烧烤，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都杉并区大宫1、2丁目 / 成田东1、2丁目 / 成田西1丁目 / 堀之内1、2丁目 / 松之木1丁目
+  map_url: https://www.google.com/maps/search/?api=1&query=%E5%92%8C%E7%94%B0%E5%A0%80%E5%85%AC%E5%9C%92%20%E4%B8%9C%E4%BA%AC%E9%83%BD%E6%9D%89%E5%B9%B6%E5%8C%BA%E5%A4%A7%E5%AE%AB1%E3%80%812%E4%B8%81%E7%9B%AE%20%2F%20%E6%88%90%E7%94%B0%E4%B8%9C1%E3%80%812%E4%B8%81%E7%9B%AE%20%2F%20%E6%88%90%E7%94%B0%E8%A5%BF1%E4%B8%81%E7%9B%AE%20%2F%20%E5%A0%80%E4%B9%8B%E5%86%851%E3%80%812%E4%B8%81%E7%9B%AE%20%2F%20%E6%9D%BE%E4%B9%8B%E6%9C%A81%E4%B8%81%E7%9B%AE
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  transport: 西永福站 井之头线 步行15分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1119/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/wadabori/
+  verified_at: '2026-12-20'
+- id: P01129
+  name_cn: 药师池公园四季彩之社 药师池
+  name_ja: 薬師池公園四季彩の社 薬師池
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J32-02
+  highlight: 药师池公园四季彩之社 药师池的看点包括江户时代，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都町田市野津町3270号
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  transport: 町田站 小田急线 JR横滨线
+  hours: '6:00～18:00 周一至周五 周六 周日 节假日 6:00～19:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1129/index.html
+  extra_url: https://www.city.machida.tokyo.jp/bunka/park/shisetu/shikisai_no_mori/park01.html
+  verified_at: '2026-12-20'
+- id: P01143
+  name_cn: 富士森公园
+  name_ja: 富士森公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J24-01
+  highlight: 富士森公园的看点包括网球、樱花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都八王子市台町2丁目2
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 免费
+  transport: 八王子站 JR中央线
+  hours: '※无营业时间限制（公园等设施） / 休息日: 全年无休 不定期休息 公园全年无休；网球场、棒球场、田径场有营业时间及休息日（不定休）。'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1143/index.html
+  extra_url: https://www.city.hachioji.tokyo.jp/shisetsu/009/p011941.html
+  verified_at: '2026-12-20'
+- id: P01145
+  name_cn: 武藏关公园 富士见池
+  name_ja: 武蔵関公園 富士見池
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J20-01
+  highlight: 武藏关公园 富士见池的看点包括红叶、池塘、赏花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都练马区关町北3-45-1
+  tags:
+  - 散步
+  - 自然
+  - 红叶
+  - 赏花
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 东伏见站 西武新宿线 步行5分钟
+  hours: ※入场截止时间为营业结束前30分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1145/index.html
+  extra_url: https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/fukei/nerima_park/kunai/omonakoen/musashiseki.html
+  verified_at: '2026-12-20'
+- id: P01147
+  name_cn: 哲学堂公园
+  name_ja: 哲学堂公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J14-04
+  highlight: 哲学堂公园的看点包括池塘，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都中野区松丘1-34-28
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  - 步行
+  transport: 新井药师前站 西武新宿线 北出口 步行12分钟
+  hours: '8:00～17:00 周一至周五 周六 周日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: ※12月29日～12月31日'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1147/index.html
+  extra_url: https://www.tetsugakudo.jp/en/
+  verified_at: '2026-12-20'
+- id: P01148
+  name_cn: 宇喜田公园
+  name_ja: 宇喜田公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J23-02
+  highlight: 宇喜田公园的看点包括棒球、日本庭园，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江户川区北葛西3丁目／宇喜田町
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  transport: 西葛西站 东西线 步行13分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1148/index.html
+  extra_url: https://tokyo-eastpark.com/parksearch/ukita
+  verified_at: '2026-12-20'
+- id: P01149
+  name_cn: 大岛小松川公园
+  name_ja: 大島小松川公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J08-05
+  highlight: 大岛小松川公园的看点包括足球、网球，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区大岛9丁目 / 江户川区小松川1丁目
+  map_url: https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E5%B3%B6%E5%B0%8F%E6%9D%BE%E5%B7%9D%E5%85%AC%E5%9C%92%20%E4%B8%9C%E4%BA%AC%E9%83%BD%E6%B1%9F%E4%B8%9C%E5%8C%BA%E5%A4%A7%E5%B2%9B9%E4%B8%81%E7%9B%AE%20%2F%20%E6%B1%9F%E6%88%B7%E5%B7%9D%E5%8C%BA%E5%B0%8F%E6%9D%BE%E5%B7%9D1%E4%B8%81%E7%9B%AE
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  transport: 东大岛站 都营新宿线 步行3分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1149/index.html
+  extra_url: https://tokyo-eastpark.com/parksearch/ohjima
+  verified_at: '2026-12-20'
+- id: P01150
+  name_cn: 尾久之原公园
+  name_ja: 尾久の原公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J18-04
+  highlight: 尾久之原公园的看点包括溪流、樱花、池塘，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都荒川区东尾久7丁目 / 町屋5丁目
+  map_url: https://www.google.com/maps/search/?api=1&query=%E5%B0%BE%E4%B9%85%E3%81%AE%E5%8E%9F%E5%85%AC%E5%9C%92%20%E4%B8%9C%E4%BA%AC%E9%83%BD%E8%8D%92%E5%B7%9D%E5%8C%BA%E4%B8%9C%E5%B0%BE%E4%B9%857%E4%B8%81%E7%9B%AE%20%2F%20%E7%94%BA%E5%B1%8B5%E4%B8%81%E7%9B%AE
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 步行
+  transport: 熊野前站 日暮里舍人线 都电荒川线 步行10分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1150/index.html
+  extra_url: https://tokyo-eastpark.com/parksearch/ogunohara
+  verified_at: '2026-12-20'
+- id: P01151
+  name_cn: 龟户中央公园
+  name_ja: 亀戸中央公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J08-06
+  highlight: 龟户中央公园的看点包括网球，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区龟户8、9丁目
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  transport: 龟户水神站 东武龟户线 步行2分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1151/index.html
+  extra_url: https://tokyo-eastpark.com/parksearch/kameido
+  verified_at: '2026-12-20'
+- id: P01152
+  name_cn: 猿江恩赐公园
+  name_ja: 猿江恩賜公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J08-05
+  highlight: 猿江恩赐公园的看点包括棒球、网球，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区住吉2丁目／毛利2丁目
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  transport: 住吉站 都营新宿线 半藏门线 A3出口 步行2分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1152/index.html
+  extra_url: https://tokyo-eastpark.com/parksearch/sarueonshi
+  verified_at: '2026-12-20'
+- id: P01153
+  name_cn: 中川公园
+  name_ja: 中川公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J21-01
+  highlight: 中川公园的看点包括红叶、樱花、儿童游乐，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都足立区中川5丁目
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 红叶
+  - 步行
+  transport: 龟有站 JR常磐线 步行15分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1153/index.html
+  extra_url: https://tokyo-eastpark.com/parksearch/nakagawa
+  verified_at: '2026-12-20'
+- id: P01154
+  name_cn: 东绫濑公园
+  name_ja: 東綾瀬公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J21-01
+  highlight: 东绫濑公园的看点包括棒球、网球、樱花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都足立区东绫濑1、2、3丁目／绫濑3、5、6丁目／谷中1丁目
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 步行
+  transport: 绫濑站 JR常磐线 千代田线 步行1分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1154/index.html
+  extra_url: https://tokyo-eastpark.com/parksearch/higashiayase
+  verified_at: '2026-12-20'
+- id: P01156
+  name_cn: 梦之岛公园
+  name_ja: 夢の島公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J08-08
+  highlight: 梦之岛公园的看点包括棒球、樱花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区梦之岛1、2丁目
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 免费
+  - 步行
+  transport: 新木场站 JR京叶线 有乐町线 临海线 步行7分钟
+  hours: '※无营业时间限制（公园等设施） / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1156/index.html
+  extra_url: https://www.yumenoshima.jp/zh/park
+  verified_at: '2026-12-20'
+- id: P01181
+  name_cn: 锅岛松涛公园
+  name_ja: 鍋島松濤公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J13-01
+  highlight: 锅岛松涛公园的看点包括樱花、池塘、游乐设施，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都涩谷区 松涛2-10-7
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 免费
+  - 步行
+  transport: 神泉站 京王井之头线 步行8分钟
+  hours: '※无营业时间限制（公园等设施） / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1181/index.html
+  extra_url: https://www.city.shibuya.tokyo.jp/shisetsu/koen/kuritsu-koen/park_nabesima.html
+  verified_at: '2026-12-20'
+- id: P01199
+  name_cn: 行船公园
+  name_ja: 行船公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J23-02
+  highlight: 行船公园的看点包括日本庭园、池塘，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江户川区北葛西3-2-1
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  - 步行
+  transport: 西葛西站 东西线 北出口 步行15分钟
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1199/index.html
+  extra_url: https://www.city.edogawa.tokyo.jp/e066/kuseijoho/gaiyo/shisetsuguide/bunya/koendobutsuen/gyosen.html
+  verified_at: '2026-12-20'
+- id: P01200
+  name_cn: 水车公园
+  name_ja: 水車公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J19-03
+  highlight: 水车公园的看点包括日本庭园，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都板桥区德水亭区域：四叶1-16、水车区域：四叶1-17
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  - 步行
+  transport: 下赤冢站 东武东上线 步行20分钟
+  hours: '9:00～16:30 周一至周五 周六 周日 节假日 / 休息日: 年末年初'
+  fee: 免费
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1200/index.html
+  extra_url: https://www.city.itabashi.tokyo.jp/bousai/kouen/kouen/suisha/1006633.html
+  verified_at: '2026-12-20'
+- id: P01240
+  name_cn: 陵南公园
+  name_ja: 陵南公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J24-03
+  highlight: 陵南公园的看点包括棒球、自行车，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都八王子市长房町／东浅川町
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  - 步行
+  transport: 高尾站 JR中央线 京王高尾线 步行20分钟
+  hours: '8:30～17:30 周一至周五 周六 周日 节假日 / 休息日: 年末年初 停车场使用时间：8:30～17:00'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1240/index.html
+  extra_url: https://tamaparks.com/kouen/ryonan/
+  verified_at: '2026-12-20'
+- id: PC0223
+  name_cn: 埼玉县立大宫公园
+  name_ja: 埼玉県大宮公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: R27-01
+  highlight: 紧邻武藏一宫冰川神社的百年县立公园，入选日本赏樱名所百选，拥有千株樱花、赤松林、小动物园与历史民俗博物馆。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 埼玉県さいたま市大宮区高鼻町4
+  tags:
+  - 公园
+  - 赏花
+  - 樱花
+  - 亲子
+  - 免费
+  - 步行
+  transport: 东武野田线大宫公园站或北大宫站步行约10分钟
+  hours: 全天开放（园内小动物园与博物馆各有开放时间）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 可与大宫冰川神社及大宫盆栽村串联半日游
+  source_name: 自治体官网
+  source_url: https://www.pref.saitama.lg.jp/omiya-park/
+  verified_at: '2026-12-22'
+  aliases: Omiya Park 大宫公园 埼玉大宫公园
+- id: PC0224
+  name_cn: 成田山公园
+  name_ja: 成田山公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: R17-01
+  highlight: 紧邻成田山新胜寺大本堂后方的16.5公顷大片池泉自然公园，梅花、樱花、紫藤与秋枫轮番登场，转机间隙即可逛。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 千葉県成田市成田1
+  tags:
+  - 公园
+  - 园林
+  - 红叶
+  - 赏花
+  - 免费
+  - 步行
+  transport: JR・京成成田站步行约15分钟（经成田山新胜寺境内）
+  hours: 全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 与成田山新胜寺无缝相连，适合参拜后顺路散步
+  source_name: 当地观光／商店街协会
+  source_url: http://www.nrtk.jp/enjoy/attraction/naritasan-park.html
+  verified_at: '2026-12-22'
+  aliases: Naritasan Park 成田山公园 成田公园
+- id: PC0225
+  name_cn: 有栖川宫纪念公园
+  name_ja: 有栖川宮記念公園
+  grade: 3
+  cat_id: T04-02-01
+  area_id: J03-03
+  highlight: 南麻布使馆区旁依台地起伏打造的自然派日本庭园式公园，溪流、瀑布与钓鱼池隐于浓荫之中，紧邻东京都立中央图书馆。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区南麻布5-7-29
+  tags:
+  - 公园
+  - 园林
+  - 自然
+  - 免费
+  - 步行
+  transport: 东京地铁日比谷线广尾站1号出口步行约3分钟
+  hours: 全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 秋日银杏与红叶倒映溪池颇为雅致，非常适合广尾散步休憩
+  source_name: 运营方／机构
+  source_url: https://minato-park.jp/azabu/parks/arisugawa/
+  verified_at: '2026-12-22'
+  aliases: Arisugawa-no-miya Memorial Park 有栖川宫纪念公园 广尾公园
+- id: P00296
+  name_cn: 赤羽自然观察公园
+  name_ja: 赤羽自然観察公園
+  grade: 2
+  cat_id: T04-02-01
+  area_id: J17-02
+  highlight: 赤羽站附近可安排赤羽自然观察公园（都市综合公园），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都北区赤羽西5丁目2−34
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  - 步行
+  transport: 赤羽站 JR埼京线 JR京滨东北线 西出口 步行15分钟
+  hours: 8:00～18:00 周一至周五 周六 周日 节假日 8:00～16:30 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/296/index.html
+  extra_url: https://akabane-parks.com/
+  verified_at: '2026-12-20'
+- id: P00387
+  name_cn: 都立六仙公园
+  name_ja: 都立六仙公園
+  grade: 2
+  cat_id: T04-02-01
+  area_id: J43-01
+  highlight: 田无站附近可安排都立六仙公园（都市综合公园），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都东久留米市中央町3丁目
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  - 巴士
+  transport: 田无站 西武新宿线 Aeon Mall东久留米巴士站 步行10分钟
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/387/index.html
+  extra_url: https://musashinoparks.com/kouen/rokusen/
+  verified_at: '2026-12-20'
+- id: P00484
+  name_cn: 东京临海广域防灾公园
+  name_ja: 東京臨海広域防災公園
+  grade: 2
+  cat_id: T04-02-01
+  area_id: J08-02
+  highlight: 有明站附近可安排东京临海广域防灾公园（都市综合公园），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区有明3-8-35
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  - 步行
+  - 现金
+  transport: 有明站 百合海鸥号 步行2分钟
+  hours: '6:00～20:00 周一至周五 周六 周日 节假日 9:30～17:00 周二至周五 周六 周日 节假日 ※因店铺、设施或楼层而异 ※入场截止时间为营业结束前30分钟 / 休息日: 年末年初 休息日逢节假日则次日休息 ※防灾体验学习设施为每周一休息 ※每周一及每月第二个周二闭馆'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/484/index.html
+  extra_url: https://www.tokyorinkai-koen.jp/cn/
+  verified_at: '2026-12-20'
+- id: P00957
+  name_cn: 大神山公园
+  name_ja: 大神山公園
+  grade: 2
+  cat_id: T04-02-01
+  area_id: J62-01
+  highlight: 大神山公园（都市综合公园），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都小笠原村 父岛
+  tags:
+  - 散步
+  - 自然
+  - 需要过夜
+  hours: '休息日: 全年无休'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/957/index.html
+  extra_url: https://www.tokyo-park.or.jp/nature/ogasawara/
+  verified_at: '2026-12-20'
+- id: P01117
+  name_cn: 武藏野中央公园
+  name_ja: 武蔵野中央公園
+  grade: 2
+  cat_id: T04-02-01
+  area_id: J26-02
+  highlight: 武藏野中央公园（都市综合公园），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都武蔵野市八幡町2丁目
+  tags:
+  - 散步
+  - 自然
+  hours: '休息日: 全年无休 公园入场无休。服务中心等部分设施会于年末年初关闭。'
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1117/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/musashino-chuo/
+  verified_at: '2026-12-20'
+- id: P01155
+  name_cn: 明治公园
+  name_ja: 明治公園
+  grade: 2
+  cat_id: T04-02-01
+  area_id: J04-06
+  highlight: 国立竞技场站附近可安排明治公园（都市综合公园），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都涩区千驮谷1丁目／新宿区霞丘町
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  transport: 国立竞技场站 大江户线 步行2分钟
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1155/index.html
+  extra_url: https://www.meiji-park.com/
+  verified_at: '2026-12-20'
+- id: P01157
+  name_cn: 横网町公园
+  name_ja: 横網町公園
+  grade: 2
+  cat_id: T04-02-01
+  area_id: J07-03
+  highlight: 两国站附近可安排横网町公园（都市综合公园），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都墨田区横网2-3-25
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  - 步行
+  transport: 两国站 大江户线 A1出口 步行2分钟
+  hours: '※无营业时间限制（公园等设施） / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1157/index.html
+  extra_url: https://tokyoireikyoukai.or.jp/multilingual/ch.html
+  verified_at: '2026-12-20'
+- id: P01260
+  name_cn: 平和之森公园
+  name_ja: 平和の森公園
+  grade: 2
+  cat_id: T04-02-01
+  area_id: J11-01
+  highlight: 平和岛站附近可安排平和之森公园（都市综合公园），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都大田区平和之森公园2-1
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  - 步行
+  transport: 平和岛站 京急本线 步行10分钟
+  hours: '休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1260/index.html
+  extra_url: http://www.city.ota.tokyo.jp/shisetsu/park/heiwanomori.html
+  verified_at: '2026-12-20'
+- id: P01725
+  name_cn: 蒙奇奇公园
+  name_ja: モンチッチ公園
+  grade: 2
+  cat_id: T04-02-01
+  area_id: J22-05
+  highlight: 蒙奇奇公园（都市综合公园），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都葛饰区西新小岩5-2-4、5-7-7
+  tags:
+  - 散步
+  - 自然
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1725/index.html
+  verified_at: '2026-12-20'
+- id: PC0226
+  name_cn: 品川区立池田山公园
+  name_ja: 池田山公園
+  grade: 3
+  cat_id: T04-02-02
+  area_id: J09-01
+  highlight: 旧备前冈山藩池田家下屋敷高台改建的静谧街区庭园，借地形打造池泉瀑布与观景小亭，人少清幽适合独处散心。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都品川区東五反田5-4-35
+  tags:
+  - 公园
+  - 园林
+  - 红叶
+  - 户外
+  - 免费
+  - 步行
+  transport: JR・都营浅草线五反田站步行约15分钟，或南北线白金台站步行约12分钟
+  hours: 7:30-17:00（7-8月至18:00）；12/29-1/3休园
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 住宅区内请保持安静
+  source_name: 自治体官网
+  source_url: https://www.city.shinagawa.tokyo.jp/shisetsu/chiikishisetsu/1008264/1008267.html
+  verified_at: '2026-12-22'
+  aliases: Ikedayama Park 池田山公园 五反田池田山
+- id: PC0227
+  name_cn: 新宿区立甘泉园公园
+  name_ja: 甘泉園公園
+  grade: 3
+  cat_id: T04-02-02
+  area_id: J04-08
+  highlight: 藏在早稻田大学旁的德川清水家下屋敷遗址口袋庭园，山吹池泉、石灯笼与秋枫精巧雅致，逛早大或神田川顺路可进。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区西早稲田3-5
+  tags:
+  - 公园
+  - 园林
+  - 红叶
+  - 户外
+  - 免费
+  - 步行
+  transport: 都电荒川线面影桥站步行约5分钟，或东西线早稻田站步行约7分钟
+  hours: 7:00-19:00（11-2月至17:00）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 与肥后细川庭园隔神田川相望，可一并漫步
+  source_name: 自治体官网
+  source_url: https://www.city.shinjuku.lg.jp/seikatsu/file15_03_00011.html
+  verified_at: '2026-12-22'
+  aliases: Kansen-en Park 甘泉园公园 早稻田甘泉园
+- id: PC0228
+  name_cn: 目黑区立菅刈公园
+  name_ja: 菅刈公園
+  grade: 3
+  cat_id: T04-02-02
+  area_id: J10-01
+  highlight: 明治元勋西乡从道宅邸旧址改建的精致街区公园，一隅复原昔日大名下屋敷池泉回游日本庭园与和馆，逛中目黑或代官山可顺路歇脚。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都目黒区青葉台2-11-25
+  tags:
+  - 公园
+  - 园林
+  - 历史
+  - 免费
+  - 步行
+  transport: 东急东横线・日比谷线中目黑站步行约12分钟，或池尻大桥站步行约10分钟
+  hours: 公园全天开放（日本庭园部分9:00-17:00，冬季至16:30）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 与西乡山公园仅一街之隔，两处小公园适合串联散步
+  source_name: 自治体官网
+  source_url: https://www.city.meguro.tokyo.jp/douro/shisetsu/sports/sugekari.html
+  verified_at: '2026-12-22'
+  aliases: Sugekari Park 目黑菅刈公园 西乡从道宅邸
+- id: P01124
+  name_cn: 龟有公园
+  name_ja: 亀有公園
+  grade: 2
+  cat_id: T04-02-02
+  area_id: J22-02
+  highlight: 龟有站附近可安排龟有公园（社区口袋公园），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都葛饰区龟有5-36-1
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  - 步行
+  transport: 龟有站 JR常磐线 北出口 步行3分钟
+  hours: '※无营业时间限制（公园等设施） / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1124/index.html
+  verified_at: '2026-12-20'
+- id: PC0229
+  name_cn: 冈仓天心纪念公园
+  name_ja: 岡倉天心記念公園
+  grade: 2
+  cat_id: T04-02-02
+  area_id: J06-05
+  highlight: 谷中静巷中日本美术院旧址改建的小巧纪念公园，六角堂内安置平栉田中雕塑的天心坐像，谷根千散步可顺路歇脚。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都台東区谷中5-7-10
+  tags:
+  - 公园
+  - 人文
+  - 历史
+  - 免费
+  - 步行
+  transport: JR・京成日暮里站步行约8分钟，或千代田线千驮木站步行约7分钟
+  hours: 全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 规模不大，适合谷中银座与朝仓雕塑馆之间顺路停留
+  source_name: 自治体官网
+  source_url: https://t-navi.city.taito.lg.jp/spot/1105
+  verified_at: '2026-12-22'
+  aliases: Okakura Tenshin Memorial Park 冈仓天心纪念公园 谷中六角堂
+- id: P00506
+  name_cn: 台东区立隅田公园
+  name_ja: 台東区立隅田公園
+  grade: 4
+  cat_id: T04-02-03
+  area_id: J06-01
+  highlight: 台东区立隅田公园的看点包括东京晴空塔、隅田川、樱花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区浅草7-1 其他
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 晴空塔
+  - 步行
+  transport: 浅草站 东武伊势崎线 银座线 筑波快线 步行5分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/506/index.html
+  extra_url: https://t-navi.city.taito.lg.jp/spot/1011
+  verified_at: '2026-12-20'
+- id: PS049
+  name_cn: 五反田亲水广场
+  name_ja: 五反田ふれあい水辺広場
+  grade: 3
+  cat_id: T04-02-03
+  area_id: J09-01
+  highlight: 适合沿目黑川散步，冬季可从这里开始看河岸的粉色灯饰。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都品川区東五反田2-9
+  tags:
+  - 散步
+  - 自然
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/ev125/index.html
+  verified_at: '2026-12-20'
+- id: P00902
+  name_cn: 善福寺川绿地
+  name_ja: 善福寺川緑地
+  grade: 2
+  cat_id: T04-02-03
+  area_id: J15-01
+  highlight: 善福寺川绿地的看点包括樱花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都杉并区砧公园1-1
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/902/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/zempukujigawa-ryokuchi/
+  verified_at: '2026-12-20'
+- id: P00916
+  name_cn: 大横川亲水公园
+  name_ja: 大横川親水公園
+  grade: 2
+  cat_id: T04-02-03
+  area_id: J07-02
+  highlight: 大横川亲水公园的看点包括东京晴空塔、红叶，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都墨田区吾妻桥 3～绿4
+  tags:
+  - 散步
+  - 自然
+  - 红叶
+  - 晴空塔
+  - 步行
+  transport: 东京晴空塔站 晴空塔线 步行5分钟
+  hours: '※因店铺、设施或楼层而异 / 休息日: 全年无休'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/916/index.html
+  extra_url: https://www.city.sumida.lg.jp/sisetu_info/kouen/kunai_park_annai/sumida_park/park60.html
+  verified_at: '2026-12-20'
+- id: P01055
+  name_cn: 汐入公园
+  name_ja: 汐入公園
+  grade: 2
+  cat_id: T04-02-03
+  area_id: J18-03
+  highlight: 汐入公园的看点包括烧烤，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都荒川区南千住8丁目
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  transport: 南千住站 JR线 日比谷线 筑波快线 步行12分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1055/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/shioiri/
+  verified_at: '2026-12-20'
+- id: P01062
+  name_cn: 江户川公园
+  name_ja: 江戸川公園
+  grade: 2
+  cat_id: T04-02-03
+  area_id: J05-03
+  highlight: 江户川公园的看点包括樱花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都文京区关口2-1
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 免费
+  - 步行
+  transport: 江户川桥站 有乐町线 步行3分钟
+  hours: '※无营业时间限制（公园等设施） ※24小时营业 / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1062/index.html
+  extra_url: https://www.city.bunkyo.lg.jp/bosai/midori/kuritukouen/kouen/edogawa.html
+  verified_at: '2026-12-20'
+- id: P01095
+  name_cn: 荒川·砂町水边公园
+  name_ja: 荒川・砂町水辺公園
+  grade: 2
+  cat_id: T04-02-03
+  area_id: J08-09
+  highlight: 南砂町站附近可安排荒川·砂町水边公园（河滨公园），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区东砂3丁目至新砂3丁目
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  - 地铁
+  transport: 南砂町站 东京Metro地铁东西线
+  hours: '※无营业时间限制（公园等设施） / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1095/index.html
+  extra_url: https://www.city.koto.lg.jp/
+  verified_at: '2026-12-20'
+- id: P01097
+  name_cn: 仙台堀川公园
+  name_ja: 仙台堀川公園
+  grade: 2
+  cat_id: T04-02-03
+  area_id: J08-09
+  highlight: 仙台堀川公园的看点包括樱花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区北砂6丁目～东阳6丁目
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 免费
+  - 步行
+  transport: 南砂町站 东西线 步行10分钟
+  hours: '※无营业时间限制（公园等设施） / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1097/index.html
+  extra_url: https://www.city.koto.lg.jp/
+  verified_at: '2026-12-20'
+- id: P01098
+  name_cn: 古石场川亲水公园
+  name_ja: 古石場川親水公園
+  grade: 2
+  cat_id: T04-02-03
+  area_id: J08-04
+  highlight: 古石场川亲水公园的看点包括牡丹、赏花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区牡丹2丁目
+  tags:
+  - 散步
+  - 自然
+  - 赏花
+  - 免费
+  - 步行
+  transport: 门前仲町站 东西线 步行5分钟
+  hours: '※无营业时间限制（公园等设施） / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1098/index.html
+  extra_url: https://www.city.koto.lg.jp/
+  verified_at: '2026-12-20'
+- id: P01099
+  name_cn: 横十间川亲水公园
+  name_ja: 横十間川親水公園
+  grade: 2
+  cat_id: T04-02-03
+  area_id: J08-07
+  highlight: 横十间川亲水公园的看点包括菖蒲，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区扇桥3丁目～东阳6丁目
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  - 现金
+  transport: 东阳町站 东西线 步行10分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1099/index.html
+  extra_url: https://www.city.koto.lg.jp/470705/machizukuri/kasenkoen/shinsuikoen/17620.html
+  verified_at: '2026-12-20'
+- id: P01106
+  name_cn: 东白须公园
+  name_ja: 東白鬚公園
+  grade: 2
+  cat_id: T04-02-03
+  area_id: J07-02
+  highlight: 东白须公园的看点包括隅田川，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都墨田区堤通2丁目
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  transport: 钟之渊站 东武伊势崎线 步行10分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1106/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/higashi-shirahige/
+  verified_at: '2026-12-20'
+- id: P01190
+  name_cn: 清濑溪流公园
+  name_ja: 清瀬せせらぎ公園
+  grade: 2
+  cat_id: T04-02-03
+  area_id: J42-01
+  highlight: 秋津站附近可安排清濑溪流公园（河滨公园），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都清濑市中里2-1471
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  transport: 秋津站 西武池袋线 步行20分钟
+  hours: ※无营业时间限制（公园等设施）
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1190/index.html
+  extra_url: https://www.city.kiyose.lg.jp/siseijouhou/machizukuri/kouen/1004502/1004515.html
+  verified_at: '2026-12-20'
+- id: P01268
+  name_cn: 釜之渊公园
+  name_ja: 釜の淵公園
+  grade: 2
+  cat_id: T04-02-03
+  area_id: J28-01
+  highlight: 釜之渊公园的看点包括多摩川、樱花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都青梅市大柳町1392
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 现金
+  hours: '※无营业时间限制（公园等设施） / 休息日: 全年无休'
+  fee: 费用因店铺或设施而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1268/index.html
+  extra_url: https://www.omekanko.gr.jp/spot/80201/
+  verified_at: '2026-12-20'
+- id: P00039
+  name_cn: 台场海滨公园
+  name_ja: お台場海浜公園
+  grade: 4
+  cat_id: T04-02-04
+  area_id: J03-08
+  highlight: 在沙滩与步道远眺彩虹大桥，日落后适合拍对岸灯火和水面倒影。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区台场1-4
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  transport: 台场海滨公园站 百合海鸥号 步行5分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/39/index.html
+  verified_at: '2026-12-20'
+- id: P00277
+  name_cn: 葛西临海公园
+  name_ja: 葛西臨海公園
+  grade: 4
+  cat_id: T04-02-04
+  area_id: J23-01
+  highlight: 葛西临海公园的看点包括富士山、摩天轮，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江户川区临海町6
+  tags:
+  - 散步
+  - 自然
+  - 富士山
+  - 步行
+  transport: 葛西临海公园站 JR京叶线 步行1分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/277/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/kasairinkai/
+  verified_at: '2026-12-20'
+- id: PB122
+  name_cn: 横滨山下公园
+  name_ja: 山下公園
+  grade: 4
+  cat_id: T04-02-04
+  area_id: R01-02
+  highlight: 从岸边看港湾船只和海湾大桥，适合把元町、中华街与海边串成步行路线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市中区山下町279
+  tags:
+  - 散步
+  - 自然
+  - 海景
+  - 步行
+  - 待核交通
+  transport: 涩谷乘东横线接港未来线至元町中华街站，步行约3分钟。
+  notes: 周边一日游候选，出行前请按日期确认往返班次与末段接驳。
+  source_name: 当地观光／商店街协会
+  source_url: https://www.welcome.city.yokohama.jp/spot/details.php?+bbid=190
+  verified_at: '2026-12-20'
+- id: P00492
+  name_cn: （都）大井埠头中央海滨公园
+  name_ja: （都）大井ふ頭中央海浜公園
+  grade: 3
+  cat_id: T04-02-04
+  area_id: J09-03
+  highlight: （都）大井埠头中央海滨公园的看点包括棒球、网球、野鸟，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都品川区八潮4丁目
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 免费
+  hours: '※无营业时间限制（公园等设施） / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/492/index.html
+  extra_url: https://tokyo-south-seaside-parks.com/oi-park/
+  verified_at: '2026-12-20'
+- id: P00494
+  name_cn: 城南岛海滨公园
+  name_ja: 城南島海浜公園
+  grade: 3
+  cat_id: T04-02-04
+  area_id: J11-03
+  highlight: 城南岛海滨公园的看点包括东京湾、露营、烧烤，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都大田区城南岛4-2-2
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  transport: 大森站 JR线
+  hours: '※无营业时间限制（公园等设施） / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/494/index.html
+  extra_url: https://tokyo-south-seaside-parks.com/jonanjima/
+  verified_at: '2026-12-20'
+- id: P00856
+  name_cn: 潮风公园
+  name_ja: 潮風公園
+  grade: 3
+  cat_id: T04-02-04
+  area_id: J09-03
+  highlight: 潮风公园的看点包括东京湾、彩虹大桥，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都品川区东八潮1、2
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  - 步行
+  transport: 台场站 百合海鸥号 步行5分钟
+  hours: '※24小时营业 / 休息日: 全年无休'
+  fee: 免费
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/856/index.html
+  extra_url: https://www.tptc.co.jp/park/01_03
+  verified_at: '2026-12-20'
+- id: P01077
+  name_cn: 大森故乡滨边公园
+  name_ja: 大森ふるさとの浜辺公園
+  grade: 3
+  cat_id: T04-02-04
+  area_id: J11-03
+  highlight: 平和岛站附近可安排大森故乡滨边公园（海滨公园），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都大田区故乡滨边公园1-1其他
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  - 步行
+  transport: 平和岛站 京急本线 步行15分钟
+  hours: '休息日: 海滨区域从上午5点半开放至晚上9点（12月29日至31日闭园）'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1077/index.html
+  extra_url: http://www.city.ota.tokyo.jp/shisetsu/park/oomorifurusatonohamabe.html
+  verified_at: '2026-12-20'
+- id: P01160
+  name_cn: 青海南埠头公园
+  name_ja: 青海南ふ頭公園
+  grade: 3
+  cat_id: T04-02-04
+  area_id: J08-03
+  highlight: 青海南埠头公园的看点包括日本庭园，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区青海2丁目
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  - 步行
+  transport: 电讯中心站 百合海鸥号 步行4分钟
+  hours: '※无营业时间限制（公园等设施） / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1160/index.html
+  extra_url: https://www.tptc.co.jp/park/01_09
+  verified_at: '2026-12-20'
+- id: P01166
+  name_cn: 芝浦南埠头公园
+  name_ja: 芝浦南ふ頭公園
+  grade: 3
+  cat_id: T04-02-04
+  area_id: J03-11
+  highlight: 芝浦南埠头公园的看点包括东京湾、彩虹大桥，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区海岸3丁目
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  hours: 8:00～21:00 周一至周五 周六 周日 节假日
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1166/index.html
+  extra_url: https://tokyo-south-seaside-parks.com/other-parks/
+  verified_at: '2026-12-20'
+- id: P01169
+  name_cn: 新木场公园
+  name_ja: 新木場公園
+  grade: 3
+  cat_id: T04-02-04
+  area_id: J08-08
+  highlight: 新木场公园的看点包括东京湾、烧烤，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区新木场2丁目
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  - 步行
+  transport: 新木场站 JR京叶线 有乐町线 临海线 步行7分钟
+  hours: '※无营业时间限制（公园等设施） / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1169/index.html
+  extra_url: https://www.tptc.co.jp/park/03_04
+  verified_at: '2026-12-20'
+- id: P01171
+  name_cn: 辰巳之森海滨公园
+  name_ja: 辰巳の森海浜公園
+  grade: 3
+  cat_id: T04-02-04
+  area_id: J08-01
+  highlight: 辰巳站附近可安排辰巳之森海滨公园（海滨公园），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区辰巳2-1-35
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  - 步行
+  transport: 辰巳站 有乐町线 2号出口 步行7分钟
+  hours: '※无营业时间限制（公园等设施） / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1171/index.html
+  extra_url: https://www.tptc.co.jp/park/03_01
+  verified_at: '2026-12-20'
+- id: P01173
+  name_cn: 春海桥公园
+  name_ja: 春海橋公園
+  grade: 3
+  cat_id: T04-02-04
+  area_id: J08-01
+  highlight: 春海桥公园的看点包括东京湾，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区丰洲2丁目
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  - 步行
+  transport: 丰洲站 百合海鸥号 步行3分钟
+  hours: '※无营业时间限制（公园等设施） / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1173/index.html
+  extra_url: https://www.tptc.co.jp/park/02_02
+  verified_at: '2026-12-20'
+- id: P01175
+  name_cn: 水之广场公园
+  name_ja: 水の広場公園
+  grade: 3
+  cat_id: T04-02-04
+  area_id: J08-02
+  highlight: 东京国际展览中心站附近可安排水之广场公园（海滨公园），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区青海1、2丁目 / 有明3丁目
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%B0%B4%E3%81%AE%E5%BA%83%E5%A0%B4%E5%85%AC%E5%9C%92%20%E4%B8%9C%E4%BA%AC%E9%83%BD%E6%B1%9F%E4%B8%9C%E5%8C%BA%E9%9D%92%E6%B5%B71%E3%80%812%E4%B8%81%E7%9B%AE%20%2F%20%E6%9C%89%E6%98%8E3%E4%B8%81%E7%9B%AE
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  - 步行
+  transport: 东京国际展览中心站 百合海鸥号 步行1分钟
+  hours: '※无营业时间限制（公园等设施） / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1175/index.html
+  extra_url: https://www.tptc.co.jp/park/02_04
+  verified_at: '2026-12-20'
+- id: P00270
+  name_cn: 东京都檜原都民森林
+  name_ja: 東京都檜原都民の森
+  grade: 4
+  cat_id: T04-02-05
+  area_id: J52-03
+  highlight: 东京都檜原都民森林的看点包括瀑布、徒步，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都桧原村7146
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  - 巴士
+  - 现金
+  transport: 武藏五日市站 JR五日市线 乘坐巴士75分钟
+  hours: '9:30～16:00 周二至周五 周六 周日 节假日 9:30～17:30 周二至周五 周六 周日 节假日 ※因季节或时期而有所变动 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※旺季（黄金周、夏季、红叶季）时周一也会开园'
+  fee: 免费
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/270/index.html
+  extra_url: https://www.hinohara-mori.jp/
+  verified_at: '2026-12-20'
+- id: P00388
+  name_cn: 野山北·六道山公园
+  name_ja: 野山北・六道山公園
+  grade: 3
+  cat_id: T04-02-05
+  area_id: J44-02
+  highlight: 野山北·六道山公园的看点包括夕阳、湿地、江户时代，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都武蔵村山市瑞穗町石畑、殿谷、高根、本町3·5·6、三木、岸
+  tags:
+  - 散步
+  - 自然
+  hours: '※无营业时间限制（公园等设施） / 休息日: 年末年初 旅游服务中心、里山民宅于年末年初闭馆'
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/388/index.html
+  extra_url: https://sayamaparks.com/kouen/noyama/
+  verified_at: '2026-12-20'
+- id: P00389
+  name_cn: 八国山绿地
+  name_ja: 八国山緑地
+  grade: 3
+  cat_id: T04-02-05
+  area_id: J36-01
+  highlight: 八国山绿地（森林公园），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都东村山市诹访町2·3丁目、多摩湖町4丁目
+  tags:
+  - 散步
+  - 自然
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/389/index.html
+  extra_url: https://sayamaparks.com/kouen/hachikokuyama/
+  verified_at: '2026-12-20'
+- id: P00900
+  name_cn: 小山田绿地
+  name_ja: 小山田緑地
+  grade: 3
+  cat_id: T04-02-05
+  area_id: J32-01
+  highlight: 小山田绿地的看点包括池塘，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都町田市上小山田町，下小山田町
+  tags:
+  - 散步
+  - 自然
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/900/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/oyamadaryokuchi/
+  verified_at: '2026-12-20'
+- id: P01082
+  name_cn: 浅间山公园
+  name_ja: 都立浅間山公園
+  grade: 3
+  cat_id: T04-02-05
+  area_id: J29-01
+  highlight: 浅间山公园的看点包括富士山、多摩川，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都府中市浅间町4丁目、若松町5丁目
+  tags:
+  - 散步
+  - 自然
+  - 富士山
+  - 步行
+  - 巴士
+  transport: 东府中站 京王线 浅间山公园巴士站下车 步行1分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1082/index.html
+  extra_url: https://musashinoparks.com/kouen/sengenyama/
+  verified_at: '2026-12-20'
+- id: P01088
+  name_cn: 东大和公园
+  name_ja: 東大和公園
+  grade: 3
+  cat_id: T04-02-05
+  area_id: J41-01
+  highlight: 武藏大和站附近可安排东大和公园（森林公园），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都东大和市湖畔3丁目/高木1丁目/狭山3丁目/奈良桥2丁目
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E5%A4%A7%E5%92%8C%E5%85%AC%E5%9C%92%20%E4%B8%9C%E4%BA%AC%E9%83%BD%E4%B8%9C%E5%A4%A7%E5%92%8C%E5%B8%82%E6%B9%96%E7%95%943%E4%B8%81%E7%9B%AE%2F%E9%AB%98%E6%9C%A81%E4%B8%81%E7%9B%AE%2F%E7%8B%AD%E5%B1%B13%E4%B8%81%E7%9B%AE%2F%E5%A5%88%E8%89%AF%E6%A1%A52%E4%B8%81%E7%9B%AE
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  transport: 武藏大和站 多摩湖线 步行15分钟
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1088/index.html
+  extra_url: https://sayamaparks.com/kouen/higashiyamato/
+  verified_at: '2026-12-20'
+- id: P01105
+  name_cn: 长沼公园
+  name_ja: 長沼公園
+  grade: 3
+  cat_id: T04-02-05
+  area_id: J24-01
+  highlight: 长沼站附近可安排长沼公园（森林公园），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都八王子市长沼町／下柚木
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  transport: 长沼站 京王线 步行5分钟
+  hours: '休息日: 全年无休 管理的樱丘公园服务中心年末年初关闭'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1105/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/naganuma/
+  verified_at: '2026-12-20'
+- id: P01109
+  name_cn: 小山内里公园
+  name_ja: 小山内裏公園
+  grade: 3
+  cat_id: T04-02-05
+  area_id: J32-01
+  highlight: 小山内里公园的看点包括池塘，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都町田市小山丘2、4丁目 / 八王子市南大泽4、5丁目、鑓水2丁目
+  map_url: https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E5%B1%B1%E5%86%85%E8%A3%8F%E5%85%AC%E5%9C%92%20%E4%B8%9C%E4%BA%AC%E9%83%BD%E7%94%BA%E7%94%B0%E5%B8%82%E5%B0%8F%E5%B1%B1%E4%B8%982%E3%80%814%E4%B8%81%E7%9B%AE%20%2F%20%E5%85%AB%E7%8E%8B%E5%AD%90%E5%B8%82%E5%8D%97%E5%A4%A7%E6%B3%BD4%E3%80%815%E4%B8%81%E7%9B%AE%E3%80%81%E9%91%93%E6%B0%B42%E4%B8%81%E7%9B%AE
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  - 步行
+  transport: 多摩境站 相模原线 步行10分钟
+  hours: '8:30～17:30 周一至周五 周六 周日 节假日 / 休息日: 年末年初 12月29日至1月3日'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1109/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/oyamadairi/
+  verified_at: '2026-12-20'
+- id: P01110
+  name_cn: 小峰公园
+  name_ja: 小峰公園
+  grade: 3
+  cat_id: T04-02-05
+  area_id: J48-01
+  highlight: 小峰公园的看点包括野鸟，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都秋溜野市留原、高尾
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  transport: 武藏五日市站 JR五日市线 步行25分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1110/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/komine/
+  verified_at: '2026-12-20'
+- id: P01219
+  name_cn: 小宫公园
+  name_ja: 小宮公園
+  grade: 3
+  cat_id: T04-02-05
+  area_id: J24-01
+  highlight: 小宫公园的看点包括樱花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都八王子市大谷町／晓町2丁目
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1219/index.html
+  extra_url: https://tamaparks.com/kouen/komiya/
+  verified_at: '2026-12-20'
+- id: PC0230
+  name_cn: GINZA SIX 屋顶庭园
+  name_ja: GINZA SIX ガーデン
+  grade: 4
+  cat_id: T04-02-06
+  area_id: J02-01
+  highlight: 银座面积最大的约4000平米空中花园，配水盘、草坪与回游木道，可360度望银座街景、东京塔与晴空塔，夜间氛围尤佳。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区銀座6-10-1 GINZA SIX 屋上
+  tags:
+  - 屋顶花园
+  - 夜景
+  - 摄影
+  - 免费
+  - 步行
+  transport: 东京地铁银座站A3出口步行约2分钟
+  hours: 7:00-23:00（恶劣天气可能关闭）
+  fee: 免费
+  reservation: 无需预约
+  related_id: P00260
+  status: 正常开放
+  notes: 严禁使用三脚架，大风或强降雨时临时闭园
+  source_name: 当地观光／商店街协会
+  source_url: https://www.ginza.jp/landmark/12686
+  verified_at: '2026-12-22'
+  aliases: GINZA SIX Garden GINZA SIX Rooftop 银座六号屋顶花园
+- id: PC0231
+  name_cn: 涩谷区立宫下公园屋顶绿地
+  name_ja: 渋谷区立宮下公園
+  grade: 4
+  cat_id: T04-02-06
+  area_id: J13-01
+  highlight: 架设在MIYASHITA PARK商业体顶层的330米长空中公园，集大草坪、抱石攀岩墙、沙滩排球场与星巴克于一体，尽览涩谷铁道与夜景。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区神宮前6-20-10 MIYASHITA PARK 4F
+  tags:
+  - 屋顶花园
+  - 公园
+  - 城市景观
+  - 夜景
+  - 免费
+  - 步行
+  transport: JR・地铁涩谷站B1出口步行约3分钟
+  hours: 8:00-23:00（运动设施需另预约收费）
+  fee: 入园免费（攀岩墙、球场等另收费）
+  reservation: 无需预约
+  related_id: P01844
+  status: 正常开放
+  notes: 傍晚买咖啡坐草坪看山手线列车穿梭极有东京都市感
+  source_name: 运营方／机构
+  source_url: https://www.miyashita-park.tokyo/
+  verified_at: '2026-12-22'
+  aliases: Shibuya Miyashita Park Rooftop 宫下公园屋顶
+- id: P00649
+  name_cn: 目黑天空庭园
+  name_ja: 目黒天空庭園
+  grade: 3
+  cat_id: T04-02-06
+  area_id: J10-01
+  highlight: 目黑天空庭园的看点包括富士山、樱花、日本庭园，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都目黑区大桥1-9-2
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 富士山
+  - 免费
+  - 步行
+  transport: 池尻大桥站 田园都市线 步行3分钟
+  hours: '7:00～21:00 周一至周五 周六 周日 节假日 / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/649/index.html
+  extra_url: https://www.city.meguro.tokyo.jp/douro/shisetsu/sports/tenku.html
+  verified_at: '2026-12-20'
+- id: PC0232
+  name_cn: 东急广场表参道原宿表原之森
+  name_ja: おもはらの森
+  grade: 3
+  cat_id: T04-02-06
+  area_id: J13-03
+  highlight: 神宫前十字路口上方的6楼森林系屋顶露台，榉树绿荫与阶梯座椅环绕星巴克，逛表参道和原宿时最适合上来吹风歇脚。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区神宮前4-30-3 東急プラザ表参道「オモカド」6F
+  tags:
+  - 屋顶花园
+  - 休闲
+  - 咖啡
+  - 免费
+  - 步行
+  transport: 东京地铁明治神宫前站5号出口步行约1分钟
+  hours: 8:30-22:00（依商业体营业调整）
+  fee: 免费
+  reservation: 无需预约
+  related_id: P00695
+  status: 正常开放
+  notes: 周末下午座位较紧张，冬季常有小型灯饰
+  source_name: 运营方／机构
+  source_url: https://omokado.tokyu-plaza.com/
+  verified_at: '2026-12-22'
+  aliases: Omohara Forest 表原之森 东急广场表参道屋顶
+- id: P00429
+  name_cn: 向岛百花园
+  name_ja: 向島百花園
+  grade: 4
+  cat_id: T04-03-01
+  area_id: J07-04
+  highlight: 向岛百花园的看点包括日本庭园、江户时代，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都墨田区东向岛3丁目
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 东向岛站 东武晴空塔线 步行8分钟
+  hours: '9:00～17:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 年末年初 12月29日～1月3日闭园（1月1日～1月3日因墨田区七福神巡礼将开放部分区域）'
+  fee: 普通费用:150日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/429/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/format/index032.html
+  verified_at: '2026-12-20'
+- id: P00431
+  name_cn: 神代植物公园
+  name_ja: 神代植物公園
+  grade: 4
+  cat_id: T04-03-01
+  area_id: J31-01
+  highlight: 神代植物公园的看点包括樱花、玫瑰、梅花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都调布市深大寺元町2、5丁目、深大寺北町1、2丁目、深大寺南町4、5丁目
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 梅花
+  - 信用卡
+  - 现金
+  hours: '9:30～17:00 周二至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前60分钟 / 休息日: 周一 休息日逢节假日则次日休息'
+  fee: 普通费用:500日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/431/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/jindai/
+  verified_at: '2026-12-20'
+- id: PC0233
+  name_cn: 箱根湿生花园
+  name_ja: 箱根湿生花園
+  grade: 4
+  cat_id: T04-03-01
+  area_id: R10-05
+  highlight: 以湿原、川沼与高山植物为主题的生态植物园，沿着木栈道可近距离观赏水芭蕉、日光黄萓等约1700种野生草木。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県足柄下郡箱根町仙石原817
+  tags:
+  - 植物园
+  - 湿地
+  - 赏花
+  - 户外
+  - 自然
+  transport: 箱根登山巴士仙石案内所前站步行约8分钟
+  hours: 9:00-17:00（最终入园16:30）；12月-次年3月中旬冬季休园
+  fee: 成人700日元，小学生400日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 每年12/1至次年3/19左右冬季闭园，出发前请核对开园日
+  source_name: 运营方／机构
+  source_url: https://hakone-shisseikaen.com/
+  extra_url: https://www.hakone.or.jp/552
+  verified_at: '2026-12-22'
+  aliases: Hakone Botanical Garden of Wetlands 箱根湿生花园
+- id: P00339
+  name_cn: 八丈植物公园
+  name_ja: 八丈植物公園
+  grade: 3
+  cat_id: T04-03-01
+  area_id: J60-01
+  highlight: 八丈植物公园的看点包括游乐设施，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都八丈町大贺乡2843
+  tags:
+  - 散步
+  - 自然
+  - 待核交通
+  - 免费
+  hours: '※无营业时间限制（公园等设施） ※因店铺、设施或楼层而异 / 休息日: 全年无休 可能会因台风靠近等气象情况而闭馆'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/339/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/hachijo/
+  verified_at: '2026-12-20'
+- id: P00359
+  name_cn: 东京大学大学院理学系研究科附属植物园
+  name_ja: 東京大学大学院理学系研究科附属植物園
+  grade: 3
+  cat_id: T04-03-01
+  area_id: J05-02
+  highlight: 东京大学大学院理学系研究科附属植物园的看点包括德川吉宗、樱花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都文京区白山3-7-1
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 现金
+  hours: '9:00～16:30 周二至周五 周六 周日 节假日 ※因店铺、设施或楼层而异 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 定休日逢节假日则下一个工作日闭园'
+  fee: 普通费用:500日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/359/index.html
+  extra_url: https://koishikawa-bg.jp/en/
+  verified_at: '2026-12-20'
+- id: P00868
+  name_cn: 花木园
+  name_ja: 花木園
+  grade: 3
+  cat_id: T04-03-01
+  area_id: J28-01
+  highlight: 花木园的看点包括儿童游乐、游乐设施、烧烤，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都青梅市小曾木4-2615-1
+  tags:
+  - 散步
+  - 自然
+  - 巴士
+  transport: 东青梅站 JR青梅线 北出口 「小曾木诊疗所」巴士站
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/868/index.html
+  extra_url: https://www.city.ome.tokyo.jp/soshiki/24/1001.html
+  verified_at: '2026-12-20'
+- id: P00958
+  name_cn: 小笠原亚热带农业中心
+  name_ja: 小笠原亜熱帯農業センター
+  grade: 3
+  cat_id: T04-03-01
+  area_id: J62-01
+  highlight: 小笠原亚热带农业中心（植物园），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都小笠原村 父岛字小曲
+  tags:
+  - 散步
+  - 自然
+  - 需要过夜
+  - 免费
+  - 步行
+  - 巴士
+  transport: 村营巴士“农业中心” 扇浦线 农业中心展示区 步行5分钟
+  hours: '8:30～16:30 周一至周五 周六 周日 节假日 / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/958/index.html
+  extra_url: https://www.soumu.metro.tokyo.lg.jp/07ogasawara/farm/index.html
+  verified_at: '2026-12-20'
+- id: P01001
+  name_cn: 多摩市立绿色生活中心
+  name_ja: 多摩市立グリーンライブセンター
+  grade: 3
+  cat_id: T04-03-01
+  area_id: J45-01
+  highlight: 多摩中心站附近可安排多摩市立绿色生活中心（植物园），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都多摩市落合2-35 多摩中央公园内
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  transport: 多摩中心站 多摩单轨电车 步行7分钟
+  hours: '9:30～17:00 周二至周五 周六 周日 节假日 / 休息日: 周一 年末年初 不定期休息 ※周一逢节假日则照常营业，隔日休息。'
+  fee: 免费 · 费用因体验内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1001/index.html
+  extra_url: https://tama-glc.jp/
+  verified_at: '2026-12-20'
+- id: P01226
+  name_cn: 多摩森林科学园
+  name_ja: 多摩森林科学園
+  grade: 3
+  cat_id: T04-03-01
+  area_id: J24-03
+  highlight: 多摩森林科学园的看点包括樱花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都八王子市廿里町1833-81
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 步行
+  - 现金
+  transport: 高尾站 JR中央线 京王高尾线 北出口 步行10分钟
+  hours: '9:30～16:00 周二至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1226/index.html
+  extra_url: https://www.ffpri.go.jp/tmk/en/index.html
+  verified_at: '2026-12-20'
+- id: PC0234
+  name_cn: 国立科学博物馆筑波实验植物园
+  name_ja: 国立科学博物館 筑波実験植物園
+  grade: 3
+  cat_id: T04-03-01
+  area_id: R52-02
+  highlight: 国立科学博物馆直属研究型植物园，占地约14公顷并配热带资源与热带雨林温室，常举办珍稀兰花与蘑菇特展。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 茨城県つくば市天久保4-1-1
+  tags:
+  - 植物园
+  - 温室
+  - 科普
+  - 亲子
+  - 雨天可玩
+  transport: 筑波快线筑波站乘巴士至筑波实验植物园站步行约3分钟
+  hours: 9:00-16:30（最终入园16:00）；周一及年末年初休园
+  fee: 成人320日元，高中生以下免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 周一逢节假日开园并顺延次日休园
+  source_name: 运营方／机构
+  source_url: https://tbg.kahaku.go.jp/
+  extra_url: https://tbg.kahaku.go.jp/riyou/nyuen.html
+  verified_at: '2026-12-22'
+  aliases: Tsukuba Botanical Garden 筑波植物园 筑波实验植物园
+- id: P00483
+  name_cn: 东京都梦之岛热带植物馆
+  name_ja: 東京都夢の島熱帯植物館
+  grade: 4
+  cat_id: T04-03-02
+  area_id: J08-08
+  highlight: 新木场站附近可安排东京都梦之岛热带植物馆（温室），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区梦之岛2-1-2
+  tags:
+  - 散步
+  - 自然
+  - 亲子
+  - 步行
+  - 地铁
+  - 信用卡
+  - 现金
+  transport: 新木场站 JR京叶线 东京Metro地铁有乐町线 临海线 步行15分钟
+  hours: '9:30～17:00 周二至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前60分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※入场截止时间为16:00 ※若周一逢节假日，则下一个周二闭馆 ※年末年初（12/29～1/3）闭馆 ※绿之日及都民日免费开放'
+  fee: 普通费用:250日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/483/index.html
+  extra_url: https://www.yumenoshima.jp/zh/botanicalhall
+  verified_at: '2026-12-20'
+- id: PC0235
+  name_cn: 小田原花卉花园热带圆顶温室
+  name_ja: 小田原フラワーガーデン トロピカルドーム温室
+  grade: 3
+  cat_id: T04-03-02
+  area_id: R09-01
+  highlight: 玻璃穹顶内全年盛开约300种热带与亚热带花木，翡翠葛花季极惊艳，园外还相连300品种溪流梅园与玫瑰区。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県小田原市久野3798-5
+  tags:
+  - 温室
+  - 赏花
+  - 室内
+  - 亲子
+  - 雨天可玩
+  transport: 伊豆箱根铁道大雄山线饭田冈站步行约20分钟，或小田原站乘巴士约30分钟
+  hours: 9:00-17:00（温室最终入馆16:30）；周一及节假日次日休园
+  fee: 公园免费；热带圆顶温室成人200日元，中小学生100日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 3-5月翡翠葛（ヒスイカズラ）花期最值得专访
+  source_name: 运营方／机构
+  source_url: https://www.kanagawaparks.com/odawarafg/
+  verified_at: '2026-12-22'
+  aliases: Odawara Flower Garden Tropical Dome 小田原花卉花园 热带圆顶
+- id: PC0236
+  name_cn: 板桥区立热带环境植物馆
+  name_ja: 板橋区立熱帯環境植物館
+  grade: 3
+  cat_id: T04-03-02
+  area_id: J19-03
+  highlight: 利用清扫工场余热运作的东南亚雨林温室，划分潮汐、低地雨林与云雾林冷室，地下还自带迷你水族馆，雨天亲子极友好。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都板橋区高島平8-29-2
+  tags:
+  - 温室
+  - 植物
+  - 室内
+  - 雨天可玩
+  - 亲子
+  transport: 都营三田线高岛平站东口步行约7分钟
+  hours: 10:00-18:00（最终入馆17:30）；周一及年末年初休馆
+  fee: 成人260日元，中小学生130日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 门票亲民，周六日对中小学生常有免费政策，周一休馆（节假日顺延）
+  source_name: 运营方／机构
+  source_url: https://www.seibu-la.co.jp/nettaikan/
+  verified_at: '2026-12-22'
+  aliases: Itabashi Tropical Environment Botanical Garden Nettaikan 板桥热带植物馆
+- id: PC0237
+  name_cn: 涩谷区亲近植物中心
+  name_ja: 渋谷区ふれあい植物センター
+  grade: 3
+  cat_id: T04-03-02
+  area_id: J13-01
+  highlight: 2023年翻新重开的日本最小级都市温室植物园，主打可种植与品尝的城市农艺概念，温室绿意搭配轻食咖啡很出片。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区東2-25-37
+  tags:
+  - 温室
+  - 植物
+  - 室内
+  - 咖啡
+  - 雨天可玩
+  - 步行
+  transport: JR・地铁涩谷站新南口步行约12分钟
+  hours: 10:00-21:00（最终入园20:30）；周一及年末年初休园
+  fee: 入园100日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 二楼咖啡空间营业时间与植物园同步，周一逢节假日顺延休园
+  source_name: 运营方／机构
+  source_url: https://sbgf.jp/
+  extra_url: https://www.city.shibuya.tokyo.jp/shisetsu/bunka-shisetsu/bunka-shisetsu/fureai.html
+  verified_at: '2026-12-22'
+  aliases: Shibuya Botanical Garden Fureai 涩谷植物中心 涩谷温室
+- id: PC0238
+  name_cn: 大宫盆栽村蔓青园
+  name_ja: 蔓青園
+  grade: 4
+  cat_id: T04-03-03
+  area_id: R27-03
+  highlight: 大宫盆栽村历史最悠久的代表性老字号盆栽园，江户时代起传承至今，松柏类大品盆栽气势宏大，逛盆栽美术馆必顺访。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 埼玉県さいたま市北区盆栽町285
+  tags:
+  - 盆栽
+  - 传统文化
+  - 园林
+  - 免费
+  - 步行
+  transport: JR宇都宫线土吕站东口步行约7分钟，或东武野田线大宫公园站步行约8分钟
+  hours: 9:00-17:00；周四定休
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 园内禁止擅自触碰盆栽，拍照前建议向园方示意
+  source_name: 当地观光／商店街协会
+  source_url: https://omiyabonsaimura.com/navi01/bonsaien_manseien.html
+  extra_url: https://omiyabonsai.jp/ja/gardens/
+  verified_at: '2026-12-22'
+  aliases: Manseien Bonsai Garden 蔓青园 大宫盆栽村
+- id: PC0239
+  name_cn: 春花园 BONSAI 美术馆
+  name_ja: 春花園BONSAI美術館
+  grade: 4
+  cat_id: T04-03-03
+  area_id: J23-05
+  highlight: 盆栽大师小林国雄创立的数寄屋造庭园盆栽馆，锦鲤池畔陈列千余盆珍贵古松盆栽，可顺道体验抹茶或盆栽手作。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江戸川区新堀1-29-16
+  tags:
+  - 盆栽
+  - 园林
+  - 传统文化
+  - 体验
+  - 摄影
+  transport: JR小岩站乘京成巴士至京叶口步行约3分钟，或都营新宿线瑞江站乘巴士
+  hours: 10:00-17:00（最终入馆16:30）；周一休馆（节假日照常）
+  fee: 入馆1000日元（含抹茶与点心，依最新公告为准）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 盆栽制作体验需提前预约
+  source_name: 运营方／机构
+  source_url: https://kunio-kobayashi.com/access.html
+  extra_url: https://www.city.edogawa.tokyo.jp/foreign/yumei/bonsai.html
+  verified_at: '2026-12-22'
+  aliases: Shunkaen Bonsai Museum 春花园盆栽美术馆 小林国雄盆栽
+- id: PQ007
+  name_cn: 大宫盆栽美术馆
+  name_ja: さいたま市大宮盆栽美術館
+  grade: 4
+  cat_id: T04-03-03
+  area_id: R27-03
+  highlight: 想看树形、盆器与陈列方法，可在盆栽村留出慢慢比较的时间。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 埼玉县埼玉市 · さいたま市大宮盆栽美術館
+  map_url: https://www.google.com/maps/search/?api=1&query=%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%E5%A4%A7%E5%AE%AE%E7%9B%86%E6%A0%BD%E7%BE%8E%E8%A1%93%E9%A4%A8%20%E5%9F%BC%E7%8E%89%E5%8E%BF
+  tags:
+  - 散步
+  - 自然
+  - 待核交通
+  - 步行
+  transport: 东京站乘JR宇都宫线到土吕站，步行约5分钟。
+  notes: 核对常规交通方向。车次、接驳、游玩时长和返程待按出行日核实。
+  source_name: 日本国家旅游局
+  source_url: https://www.japan.travel/en/spot/1520/
+  verified_at: '2026-12-20'
+- id: PC0240
+  name_cn: 大宫盆栽村芙蓉园
+  name_ja: 芙蓉園
+  grade: 3
+  cat_id: T04-03-03
+  area_id: R27-03
+  highlight: 大宫盆栽村内以杂木类盆栽见长的名园，春嫩叶秋红叶的枫树与山毛榉盆景极富四季诗意，距离大宫盆栽美术馆步行即达。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 埼玉県さいたま市北区盆栽町96
+  tags:
+  - 盆栽
+  - 传统文化
+  - 园林
+  - 免费
+  - 步行
+  transport: 东武野田线大宫公园站步行约5分钟
+  hours: 9:00-17:00；周四定休
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 尊重园内礼仪，切勿触碰盆景枝叶
+  source_name: 运营方／机构
+  source_url: https://www.bonsai-art-museum.jp/ja/about/omiya/
+  extra_url: https://omiyabonsai.jp/ja/gardens/
+  verified_at: '2026-12-22'
+  aliases: Fuyoen Bonsai Garden 芙蓉园 大宫盆栽村
+- id: PQ008
+  name_cn: 羊山公园芝樱之丘
+  name_ja: 羊山公園 芝桜の丘
+  grade: 5
+  cat_id: T04-03-04
+  area_id: R30-01
+  highlight: 春季芝樱形成大面积色块，花期以外可降低优先级。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 埼玉县秩父市 · 羊山公園 芝桜の丘
+  map_url: https://www.google.com/maps/search/?api=1&query=%E7%BE%8A%E5%B1%B1%E5%85%AC%E5%9C%92%20%E8%8A%9D%E6%A1%9C%E3%81%AE%E4%B8%98%20%E5%9F%BC%E7%8E%89%E5%8E%BF
+  tags:
+  - 散步
+  - 自然
+  - 待核交通
+  - 步行
+  transport: 池袋搭西武特急至西武秩父约90分钟，另加步行。
+  notes: 核对常规交通方向。车次、接驳、游玩时长和返程待按出行日核实。
+  source_name: 日本国家旅游局
+  source_url: https://www.japan.travel/en/spot/1528/
+  verified_at: '2026-12-20'
+- id: PQ014
+  name_cn: 国营常陆海滨公园
+  name_ja: 国営ひたち海浜公園
+  grade: 5
+  cat_id: T04-03-04
+  area_id: R51-01
+  highlight: 春看蓝色粉蝶花，秋看红色地肤，出发前先查花况。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 茨城县常陆那珂市 · 国営ひたち海浜公園
+  map_url: https://www.google.com/maps/search/?api=1&query=%E5%9B%BD%E5%96%B6%E3%81%B2%E3%81%9F%E3%81%A1%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92%20%E8%8C%A8%E5%9F%8E%E5%8E%BF
+  tags:
+  - 散步
+  - 自然
+  - 待核交通
+  - 步行
+  - 巴士
+  transport: 东京站特急约80分钟至胜田站，转巴士至海滨公园西口再步行。
+  notes: 核对常规交通方向。车次、接驳、游玩时长和返程待按出行日核实。
+  source_name: 日本国家旅游局
+  source_url: https://www.japan.travel/en/experiences-in-japan/1034/
+  verified_at: '2026-12-20'
+- id: P00405
+  name_cn: 町田大丽花园
+  name_ja: 町田ダリア園
+  grade: 3
+  cat_id: T04-03-04
+  area_id: J32-01
+  highlight: 町田大丽花园的看点包括古董，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都町田市山崎町1213-1
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  - 现金
+  transport: 町田站 JR线 小田急线 北一号 步行10分钟
+  hours: '9:30～16:30 周一至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 全年无休 ※仅开园期间无休 ※开园期间为6月下旬至11月上旬'
+  fee: 普通费用:550日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/405/index.html
+  extra_url: http://www.dahlia-machida.com/
+  verified_at: '2026-12-20'
+- id: P01008
+  name_cn: 上野东照宫牡丹苑
+  name_ja: 上野東照宮ぼたん苑
+  grade: 3
+  cat_id: T04-03-04
+  area_id: J06-03
+  highlight: 上野站附近可安排上野东照宫牡丹苑（花田），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区上野公园9-88 上野东照宫
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  - 地铁
+  - 现金
+  transport: 上野站 JR线 东京Metro地铁银座线 东京Metro地铁日比谷线 京成本线 步行5分钟
+  hours: ※因季节或时期而有所变动
+  fee: 普通费用:1,000日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1008/index.html
+  extra_url: https://uenobotanen.com/chinese/
+  verified_at: '2026-12-20'
+- id: P01128
+  name_cn: 町田药师池公园 四季彩之社 牡丹园
+  name_ja: 町田薬師池公園 四季彩の杜 ぼたん園
+  grade: 3
+  cat_id: T04-03-04
+  area_id: J32-01
+  highlight: 町田药师池公园 四季彩之社 牡丹园的看点包括赏花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都町田市野津田町2274-1
+  tags:
+  - 散步
+  - 自然
+  - 赏花
+  - 现金
+  transport: 町田站 小田急线 JR横滨线
+  hours: '8:30～16:00 周一至周五 周六 周日 / 休息日: 全年无休'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1128/index.html
+  extra_url: https://www.city.machida.tokyo.jp/bunka/park/shisetu/shikisai_no_mori/machidabotan.html
+  verified_at: '2026-12-20'
+- id: PQ013
+  name_cn: 水户偕乐园
+  name_ja: 偕楽園
+  grade: 5
+  cat_id: T04-03-05
+  area_id: R50-01
+  highlight: 梅花季是专程前往的理由，还可以沿千波湖看园林与湖景。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 茨城县水户市 · 偕楽園
+  map_url: https://www.google.com/maps/search/?api=1&query=%E5%81%95%E6%A5%BD%E5%9C%92%20%E8%8C%A8%E5%9F%8E%E5%8E%BF
+  tags:
+  - 散步
+  - 自然
+  - 待核交通
+  - 梅花
+  - 巴士
+  transport: 东京站搭常磐线特急约70分钟到水户，转巴士约20分钟。
+  notes: 核对常规交通方向。车次、接驳、游玩时长和返程待按出行日核实。
+  source_name: 日本国家旅游局
+  source_url: https://www.japan.travel/en/spot/1469/
+  verified_at: '2026-12-20'
+- id: P00539
+  name_cn: 池上梅园
+  name_ja: 池上梅園
+  grade: 4
+  cat_id: T04-03-05
+  area_id: J11-04
+  highlight: 池上梅园的看点包括观景台、梅花、茶室，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都大田区池上2-2-13
+  tags:
+  - 散步
+  - 自然
+  - 梅花
+  - 现金
+  transport: 西马込站 浅草线 南出口 10分钟
+  hours: '9:00～16:30 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 2月、3月无闭园日'
+  fee: 普通费用:100日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/539/index.html
+  extra_url: https://www.city.ota.tokyo.jp/shisetsu/park/ikegamibaien.html
+  verified_at: '2026-12-20'
+- id: PC0241
+  name_cn: 小田原曾我梅林
+  name_ja: 曽我梅林
+  grade: 4
+  cat_id: T04-03-05
+  area_id: R09-01
+  highlight: 关东屈指可数的大型白梅产区，约35000株梅树在2月织出连绵花海，晴日可将漫山白梅与富士山、箱根群山一并入镜。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県小田原市曽我別所282周辺
+  tags:
+  - 梅园
+  - 赏花
+  - 富士山
+  - 摄影
+  - 户外
+  - 免费
+  transport: JR御殿场线下曾我站步行约15分钟
+  hours: 全天开放（2月梅花祭摊位约9:00-16:00）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 多为农家果园，请沿指定步道赏花勿进入农田
+  source_name: 当地观光／商店街协会
+  source_url: https://soganosato.com/
+  extra_url: https://soganosato.com/access.html
+  verified_at: '2026-12-22'
+  aliases: Soga Plum Grove Soga Bairin 曾我别所梅林 小田原梅林
+- id: PC0242
+  name_cn: 热海梅园
+  name_ja: 熱海梅園
+  grade: 4
+  cat_id: T04-03-05
+  area_id: R41-02
+  highlight: 1886年开园，以“日本最早绽放的梅花与最晚转红的红叶”著称，园内460余株古梅与五座小桥瀑布相映成趣。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 静岡県熱海市梅園町8-11
+  tags:
+  - 梅园
+  - 赏花
+  - 红叶
+  - 园林
+  - 户外
+  transport: JR伊东线来宫站步行约10分钟
+  hours: 全天开放（梅花祭收费时段8:30-16:00）
+  fee: 平日免费；1-3月梅花祭期间成人300日元（热海住宿客100日元）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 11月下旬至12月上旬红叶祭与1-3月梅花祭最热闹
+  source_name: 自治体官网
+  source_url: https://www.city.atami.lg.jp/shisetsu/bunka/1002057/1002058.html
+  extra_url: https://www.ataminews.gr.jp/spot/105
+  verified_at: '2026-12-22'
+  aliases: Atami Plum Garden 热海梅园
+- id: P00869
+  name_cn: 梅花公园
+  name_ja: 梅の公園
+  grade: 3
+  cat_id: T04-03-05
+  area_id: J28-01
+  highlight: 日向和田站附近可安排梅花公园（梅园），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都青梅市梅乡4-527
+  tags:
+  - 散步
+  - 自然
+  - 梅花
+  - 免费
+  - 步行
+  transport: 日向和田站 JR青梅线 步行15分钟
+  hours: '※无营业时间限制（公园等设施） / 休息日: 全年无休'
+  fee: 免费
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/869/index.html
+  extra_url: https://www.omekanko.gr.jp/spot/81501/
+  verified_at: '2026-12-20'
+- id: P01209
+  name_cn: 田柄梅林公园
+  name_ja: 田柄梅林公園
+  grade: 3
+  cat_id: T04-03-05
+  area_id: J20-03
+  highlight: 田柄梅林公园的看点包括梅花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都练马区田柄5-5-2
+  tags:
+  - 散步
+  - 自然
+  - 梅花
+  - 步行
+  transport: 光丘站 大江户线 步行10分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1209/index.html
+  extra_url: https://www.nerimakanko.jp.c.afl.hp.transer.com/spot/detail.php?spot_id=s000000029
+  verified_at: '2026-12-20'
+- id: P01247
+  name_cn: 圣迹蒲田梅屋敷公园
+  name_ja: 聖蹟蒲田梅屋敷公園
+  grade: 3
+  cat_id: T04-03-05
+  area_id: J11-02
+  highlight: 圣迹蒲田梅屋敷公园的看点包括梅花，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都大田区蒲田3-25-6
+  tags:
+  - 散步
+  - 自然
+  - 梅花
+  - 免费
+  - 步行
+  transport: 梅屋敷站 京急本线 步行5分钟
+  hours: ※无营业时间限制（公园等设施）
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1247/index.html
+  extra_url: http://www.city.ota.tokyo.jp/shisetsu/park/umeyashiki.html
+  verified_at: '2026-12-20'
+- id: PC0243
+  name_cn: 横滨英式花园
+  name_ja: 横浜イングリッシュガーデン
+  grade: 4
+  cat_id: T04-03-06
+  area_id: R01-04
+  highlight: 栽培约2200品种玫瑰的知名英式花园，长达50米的玫瑰拱门隧道极具梦幻感，除春秋玫瑰外夏初绣球与秋万圣布景也很出彩。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市西区西平沼町6-1
+  tags:
+  - 玫瑰园
+  - 赏花
+  - 西式庭园
+  - 摄影
+  - 户外
+  transport: 相铁线平沼桥站步行约10分钟，或横滨站西口乘免费接驳巴士
+  hours: 10:00-18:00（12-2月至17:00，最终入园闭园前30分钟）；年末年初休
+  fee: 成人700-1500日元（按花季浮动）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 5月盛花期门票较高且清晨设摄影早入场时段，周三接驳巴士停运
+  source_name: 运营方／机构
+  source_url: https://y-eg.jp/
+  extra_url: https://y-eg.jp/access/
+  verified_at: '2026-12-22'
+  aliases: Yokohama English Garden 横滨玫瑰园 横滨英国花园
+- id: PC0244
+  name_cn: 热海 ACAO FOREST
+  name_ja: ACAO FOREST
+  grade: 4
+  cat_id: T04-03-06
+  area_id: R41-01
+  highlight: 坐落于相模滩断崖上的20万坪山海花园，由13座主题玫瑰与香草园串联，隈研吾设计的海景咖啡馆COEDA HOUSE就在园顶。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 静岡県熱海市上多賀1027-8
+  tags:
+  - 玫瑰园
+  - 海景
+  - 建筑
+  - 咖啡
+  - 摄影
+  - 户外
+  transport: JR热海站乘免费接驳巴士或东海巴士至ACAO FOREST约15分钟
+  hours: 9:00-17:00（最终入园16:00）；周二可能定休（依官网日历）
+  fee: 成人2500日元左右（花季与网上购票价有浮动）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 可先乘园内接驳车直达山顶再一路下坡游览，轻松省力
+  source_name: 运营方／机构
+  source_url: https://acao.jp/forest
+  extra_url: https://www.ataminews.gr.jp/spot/7
+  verified_at: '2026-12-22'
+  aliases: Acao Forest Acao Herb & Rose Garden 赤尾香草玫瑰园 COEDA HOUSE
+- id: PC0245
+  name_cn: 生田绿地玫瑰园
+  name_ja: 生田緑地ばら苑
+  grade: 4
+  cat_id: T04-03-06
+  area_id: R02-03
+  highlight: 前身为向丘游园的“秘密花园”，仅在每年5月与10-11月两季限定免费开放，山坡上约800品种、3300株玫瑰蔚为壮观。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県川崎市多摩区長尾2-8-1
+  tags:
+  - 玫瑰园
+  - 赏花
+  - 季节限定
+  - 免费
+  - 户外
+  transport: 小田急线向丘游园站南口步行约13分钟
+  hours: 春秋季限定开园（平日10:00-16:30，周末9:00-16:30，依当年公告）
+  fee: 免费（鼓励募捐维持费）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 非春秋开放季完全闭园，出发前务必核对当年开园日期
+  source_name: 运营方／机构
+  source_url: https://www.ikuta-rose.jp/
+  verified_at: '2026-12-22'
+  aliases: Ikuta Ryokuchi Rose Garden 向丘游园玫瑰园 生田绿地蔷薇苑
+- id: PC0246
+  name_cn: 练马区立四季之香玫瑰园
+  name_ja: 練馬区立 四季の香ローズガーデン
+  grade: 4
+  cat_id: T04-03-06
+  area_id: J20-03
+  highlight: 以“玫瑰香气”与色彩分区规划的区立免费玫瑰园，汇集约340品种玫瑰与香草园，春秋盛花期芳香扑鼻且维护极精细。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都練馬区光が丘5-2-6
+  tags:
+  - 玫瑰园
+  - 赏花
+  - 园林
+  - 户外
+  - 免费
+  - 摄影
+  transport: 都营大江户线光丘站A4出口步行约6分钟
+  hours: 9:00-17:00；周二及年末年初休园（5月、10月无休期以官网为准）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 5月中下旬及10月中下旬为最佳赏花期，紧邻光丘公园
+  source_name: 运营方／机构
+  source_url: https://www.shikinokaori-rose-garden.com/
+  extra_url: https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/fukei/rosegarden/rosegarden.html
+  verified_at: '2026-12-22'
+  aliases: Shiki no Kaori Rose Garden 四季之香玫瑰园 光丘玫瑰园
+- id: P00860
+  name_cn: 堀切菖蒲园
+  name_ja: 堀切菖蒲園
+  grade: 4
+  cat_id: T04-03-07
+  area_id: J22-01
+  highlight: 堀切菖蒲园的看点包括江户时代，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都葛饰区堀切2-19-1
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  - 步行
+  transport: 堀切菖蒲园站 京成本线 步行约10分钟
+  hours: '9:00～17:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 / 休息日: 年末年初'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/860/index.html
+  extra_url: https://www.city.katsushika.lg.jp/institution/1000096/1006888.html
+  verified_at: '2026-12-20'
+- id: P00541
+  name_cn: 小岩菖蒲园
+  name_ja: 小岩菖蒲園
+  grade: 3
+  cat_id: T04-03-07
+  area_id: J23-03
+  highlight: 小岩菖蒲园的看点包括棒球，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江户川区北小岩4-37
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  - 步行
+  transport: 江户川站 京成线 步行5分钟
+  hours: '※24小时营业 / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/541/index.html
+  extra_url: https://www.city.edogawa.tokyo.jp/e066/kuseijoho/gaiyo/shisetsuguide/bunya/koendobutsuen/koiwa.html
+  verified_at: '2026-12-20'
+- id: P00867
+  name_cn: 吹上菖蒲公园
+  name_ja: 吹上しょうぶ公園
+  grade: 3
+  cat_id: T04-03-07
+  area_id: J28-01
+  highlight: 东青梅站附近可安排吹上菖蒲公园（菖蒲园），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都青梅市吹上425
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  - 现金
+  transport: 东青梅站 JR青梅线 北出口 步行15分钟
+  hours: '※因店铺、设施或楼层而异 / 休息日: 全年无休 ※节庆期间每天开园 ※停车费：普通车辆300日元，大型车辆1,000日元（仅限3月至5月、9月至11月的周末及节假日收费）'
+  fee: 普通费用:200日元 · 费用因店铺或设施而异
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/867/index.html
+  extra_url: https://www.omekanko.gr.jp/spot/81301/
+  verified_at: '2026-12-20'
+- id: P00877
+  name_cn: 北山公园
+  name_ja: 北山公園
+  grade: 3
+  cat_id: T04-03-07
+  area_id: J36-02
+  highlight: 东村山站附近可安排北山公园（菖蒲园），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都东村山市野口町4-50
+  tags:
+  - 散步
+  - 自然
+  - 免费
+  - 步行
+  transport: 东村山站 西武新宿线 西出口 步行20分钟
+  hours: '※24小时营业 / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/877/index.html
+  extra_url: https://www.city.higashimurayama.tokyo.jp/shisetsu/koen/kitayama/index.html
+  verified_at: '2026-12-20'
+- id: P01202
+  name_cn: 菖蒲沼公园
+  name_ja: 足立区立しょうぶ沼公園
+  grade: 3
+  cat_id: T04-03-07
+  area_id: J21-01
+  highlight: 北绫濑站附近可安排菖蒲沼公园（菖蒲园），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都足立区谷中2-4-1
+  tags:
+  - 散步
+  - 自然
+  - 步行
+  transport: 北绫濑站 千代田线 步行1分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1202/index.html
+  extra_url: https://www.city.adachi.tokyo.jp/k-iji/shisetsu/koen/010.html
+  verified_at: '2026-12-20'
+- id: P00045
+  name_cn: 千鸟之渊绿道
+  name_ja: 千鳥ヶ淵緑道
+  grade: 4
+  cat_id: T04-04-01
+  area_id: J01-10
+  highlight: 九段下站附近可安排千鸟之渊绿道（樱花林荫道），适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都千代田区 九段南2丁目
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  - 夜间
+  - 步行
+  transport: 九段下站 东西线 半藏门线 都营新宿线 2号出口 步行5分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/45/index.html
+  extra_url: https://visit-chiyoda.tokyo.c.ie.hp.transer.com/
+  verified_at: '2026-12-20'
+- id: P00103
+  name_cn: 目黑川
+  name_ja: 目黒川
+  grade: 4
+  cat_id: T04-04-01
+  area_id: J10-01
+  highlight: 目黑川的看点包括东京湾、啤酒，适合把附近的散步路线安排在这里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都目黑区、世田谷区、品川区
+  tags:
+  - 散步
+  - 自然
+  - 樱花
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/103/index.html
+  verified_at: '2026-12-20'
+- id: PC0247
+  name_cn: 播磨坂樱并木
+  name_ja: 播磨坂さくら並木
+  grade: 4
+  cat_id: T04-04-01
+  area_id: J05-03
+  highlight: 文京区小石川约500米宽阔缓坡大道，约120株染井吉野樱在中央绿道上空交织成粉色花隧，氛围比热门景点更悠闲。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都文京区小石川4丁目・5丁目境
+  tags:
+  - 樱花
+  - 林荫道
+  - 赏花
+  - 免费
+  - 步行
+  - 摄影
+  transport: 东京地铁丸之内线茗荷谷站步行约7分钟
+  hours: 全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 3月下旬至4月上旬举办文京樱花祭，附近小石川植物园可顺访
+  source_name: 自治体官网
+  source_url: https://www.city.bunkyo.lg.jp/b014/p003751.html
+  extra_url: https://b-kanko.jp/spot/251
+  verified_at: '2026-12-22'
+  aliases: Harimazaka Cherry Blossom Avenue 播磨坂 播磨坂樱花道
+- id: PC0248
+  name_cn: 镰仓段葛樱并木
+  name_ja: 段葛
+  grade: 4
+  cat_id: T04-04-01
+  area_id: R03-01
+  highlight: 源赖朝所筑的鹤冈八幡宫高架表参道，二之鸟居至三之鸟居约500米夹道栽植数百株樱花与石灯笼，春日花拱极富古都气韵。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県鎌倉市小町2丁目・雪ノ下1丁目
+  tags:
+  - 樱花
+  - 林荫道
+  - 历史
+  - 免费
+  - 步行
+  - 摄影
+  transport: JR・江之电镰仓站东口步行约5分钟
+  hours: 全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 直通鹤冈八幡宫，春季清晨前往可避开人潮
+  source_name: 运营方／机构
+  source_url: https://www.hachimangu.or.jp/
+  verified_at: '2026-12-22'
+  aliases: Dankazura Wakamiya Oji 段葛 若宫大路樱花道
+- id: PC0249
+  name_cn: 国立大学通樱并木
+  name_ja: 大学通り桜並木
+  grade: 3
+  cat_id: T04-04-01
+  area_id: J38-01
+  highlight: 从JR国立站南口笔直延伸的一桥大学门前林荫道，春赏漫天樱花与油菜花同框、秋看金色银杏，文教街区质感极佳。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都国立市中1丁目・東1丁目周辺
+  tags:
+  - 樱花
+  - 银杏
+  - 林荫道
+  - 免费
+  - 步行
+  - 摄影
+  transport: JR中央线国立站南口出站即达
+  hours: 全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 站前天桥是拍摄樱花大道延伸透视的经典位置
+  source_name: 当地观光／商店街协会
+  source_url: https://kunimachi.jp/
+  verified_at: '2026-12-22'
+  aliases: Kunitachi Daigaku Dori 国立大学通 一桥大学樱花大道
+- id: PC0250
+  name_cn: 明治神宫外苑银杏并木
+  name_ja: 明治神宮外苑いちょう並木
+  grade: 5
+  cat_id: T04-04-02
+  area_id: J03-07
+  highlight: 东京最具代表性的300米四列银杏大道，146棵修剪成圆锥形的银杏沿远近法排布直指圣德纪念绘画馆，11月下旬金黄震撼。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区北青山2-1周辺
+  tags:
+  - 银杏
+  - 秋景
+  - 林荫道
+  - 摄影
+  - 免费
+  - 步行
+  transport: 东京地铁银座线外苑前站4a出口或青山一丁目站步行约3-5分钟
+  hours: 全天开放
+  fee: 免费
+  reservation: 无需预约
+  related_id: P00092
+  status: 正常开放
+  notes: 11月下旬周末人流极大，建议工作日上午8点前前往拍照
+  source_name: 运营方／机构
+  source_url: https://www.meijijingugaien.jp/information/access-map.html
+  extra_url: https://www.kanko-shinjuku.jp/spot/-/article_442.html
+  verified_at: '2026-12-22'
+  aliases: Meiji Jingu Gaien Ginkgo Avenue 神宫外苑银杏大道 外苑银杏并木
+- id: PC0251
+  name_cn: 丸之内行幸通银杏并木
+  name_ja: 行幸通りイチョウ並木
+  grade: 4
+  cat_id: T04-04-02
+  area_id: J01-01
+  highlight: 连接东京站丸之内站舍与皇居和田仓门的73米宽礼宾大道，深秋双排金黄银杏与红砖车站、摩天楼同框，大气而从容。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区丸の内1丁目・2丁目
+  tags:
+  - 银杏
+  - 城市景观
+  - 林荫道
+  - 摄影
+  - 免费
+  - 步行
+  transport: JR东京站丸之内中央口出站即达
+  hours: 全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 11月下旬至12月上旬最佳，可与丸之内仲通冬季点灯同游
+  source_name: 当地观光／商店街协会
+  source_url: https://www.marunouchi.com/
+  verified_at: '2026-12-22'
+  aliases: Gyoko-dori Ginkgo Avenue 行幸通 丸之内银杏大道
+- id: PC0252
+  name_cn: 八王子甲州街道银杏并木
+  name_ja: 甲州街道いちょう並木
+  grade: 4
+  cat_id: T04-04-02
+  area_id: J24-03
+  highlight: 沿国道20号从追分町延绵至高尾站入口约4公里的壮观银杏长廊，约770株高大银杏在11月中旬化作金色隧道，适合搭高尾山同游。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都八王子市追分町〜高尾町（国道20号沿い）
+  tags:
+  - 银杏
+  - 秋景
+  - 林荫道
+  - 免费
+  - 步行
+  transport: JR中央线西八王子站或高尾站北口步行约5分钟
+  hours: 全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 11月中旬常举办八王子银杏祭，步行路段较长建议挑高尾站附近精华段
+  source_name: 当地观光／商店街协会
+  source_url: https://www.hkc.or.jp/
+  verified_at: '2026-12-22'
+  aliases: Koshu Kaido Ginkgo Avenue 八王子银杏大道 甲州街道银杏
+- id: PC0253
+  name_cn: 横滨日本大通银杏并木
+  name_ja: 日本大通りイチョウ並木
+  grade: 3
+  cat_id: T04-04-02
+  area_id: R01-02
+  highlight: 日本首条西式林荫街道，两侧矗立神奈川县厅本厅舍等近代洋风建筑，深秋银杏与邻近山下公园通连成绵长金秋街景。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市中区日本大通
+  tags:
+  - 银杏
+  - 近代建筑
+  - 林荫道
+  - 免费
+  - 步行
+  - 摄影
+  transport: 港未来线日本大通站出站即达
+  hours: 全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 11月下旬至12月上旬最美，沿街咖啡露天座氛围极好
+  source_name: 自治体官网
+  source_url: https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/doro/anzenshisetsu/yasashii/gairoju/rekishi.html
+  verified_at: '2026-12-22'
+  aliases: Nihon Odori Ginkgo Avenue 日本大通银杏 横滨银杏大道
+- id: PC0254
+  name_cn: 日光伊吕波坂
+  name_ja: いろは坂
+  grade: 5
+  cat_id: T04-04-03
+  area_id: R46-02
+  highlight: 连接日光市区与中禅寺湖的48道盘山发夹弯景观公路，海拔落差约440米，10月中下旬满山红黄渐变堪称关东红叶之巅。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 栃木県日光市細尾町〜中宮祠
+  tags:
+  - 红叶
+  - 山景
+  - 自驾
+  - 巴士观景
+  - 户外
+  - 免费
+  transport: JR・东武日光站乘东武巴士往中禅寺温泉・汤元温泉方向途经
+  hours: 全天通行（上下行分道单行）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 10月中下旬周末严重拥堵，强烈建议早班巴士出发并在明智平眺望全景
+  source_name: 当地观光／商店街协会
+  source_url: https://www.nikko-kankou.org/spot/9
+  verified_at: '2026-12-22'
+  aliases: Irohazaka Winding Road 伊吕波山道 日光伊吕波坂
+- id: PC0255
+  name_cn: 河口湖红叶回廊
+  name_ja: 河口湖もみじ回廊
+  grade: 5
+  cat_id: T04-04-03
+  area_id: R34-01
+  highlight: 河口湖北岸梨川两岸绵延约150米、60余株古枫构成的红叶隧道，11月上中旬红叶祭期间夜间点灯，还可兼赏湖畔富士山。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 山梨県南都留郡富士河口湖町河口
+  tags:
+  - 红叶
+  - 富士山
+  - 摄影
+  - 夜景
+  - 免费
+  transport: 河口湖站乘周游红线巴士至久保田一竹美术馆站步行即达
+  hours: 全天开放（红叶祭点灯通常至21:30左右）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 11月上中旬最旺，紧邻久保田一竹美术馆与红叶隧道
+  source_name: 当地观光／商店街协会
+  source_url: https://fujisan.ne.jp/sightseeing/4218/
+  extra_url: https://www.yamanashi-kankou.jp/kankou/spot/p1_4534.html
+  verified_at: '2026-12-22'
+  aliases: Kawaguchiko Maple Corridor Momiji Kairo 河口湖枫叶回廊
+- id: PC0256
+  name_cn: 箱根美术馆神仙乡苔庭与红叶
+  name_ja: 箱根美術館 神仙郷
+  grade: 5
+  cat_id: T04-04-03
+  area_id: R10-02
+  highlight: 获国指定名胜的强罗幽静园林，约130种青翠苔藓铺满地面，11月200余株红叶与竹林、茶室真和亭交织出箱根最华丽的秋景。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県足柄下郡箱根町強羅1300
+  tags:
+  - 红叶
+  - 园林
+  - 苔庭
+  - 茶室
+  - 摄影
+  transport: 箱根登山缆车公园上站步行约1分钟
+  hours: 9:30-16:30（12-3月至16:00）；周四休馆（11月红叶期无休）
+  fee: 成人1300日元左右（含美术馆与庭园，网购有优惠）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 11月红叶盛期特别开放石乐园区域，紧邻箱根强罗公园可联游
+  source_name: 运营方／机构
+  source_url: https://shinsenkyo.jp/
+  extra_url: https://moaart.or.jp/hakone/
+  verified_at: '2026-12-22'
+  aliases: Hakone Museum of Art Shinsenkyo Moss Garden 箱根神仙乡 苔庭
+- id: PC0257
+  name_cn: 伊香保温泉河鹿桥
+  name_ja: 河鹿橋
+  grade: 4
+  cat_id: T04-04-03
+  area_id: R56-01
+  highlight: 伊香保温泉石段街最深处汤元溪谷上的朱红拱桥，10月下旬至11月中旬枫叶染红溪畔并实施夜间点灯，颇有秘境韵味。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 群馬県渋川市伊香保町伊香保586-2付近
+  tags:
+  - 红叶
+  - 温泉街
+  - 摄影
+  - 夜景
+  - 免费
+  transport: 伊香保温泉石段街顶部伊香保神社再步行约10分钟，或乘镇内循环巴士至汤元站步行1分钟
+  hours: 全天开放（红叶点灯通常16:30-22:00左右）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 桥头停车位极少，建议从石段街或伊香保露天风吕步行前往
+  source_name: 自治体官网
+  source_url: https://www.city.shibukawa.lg.jp/kankou-site/kankou/000357/000360/p000308.html
+  verified_at: '2026-12-22'
+  aliases: Kajika Bridge 河鹿桥 伊香保红叶
+- id: PC0258
+  name_cn: 长瀞月之石红叶公园
+  name_ja: 月の石もみじ公園
+  grade: 4
+  cat_id: T04-04-03
+  area_id: R31-01
+  highlight: 坐落荒川上长瀞岸边的红叶名园，约50株大枫树与高浜虚子俳句碑相映，11月中旬夜间点灯映照红枫与溪谷绝美。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 埼玉県秩父郡長瀞町長瀞1417
+  tags:
+  - 红叶
+  - 夜景
+  - 自然
+  - 摄影
+  - 步行
+  transport: 秩父铁道上长瀞站步行约5分钟
+  hours: 全天开放（11月点灯期约16:00-21:00）
+  fee: 白天免费（红叶点灯期间成人约300日元）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 可与岩叠泛舟、埼玉县立自然博物馆串联成秋日长瀞一日游
+  source_name: 当地观光／商店街协会
+  source_url: https://www.nagatoro.gr.jp/kouyo2026/
+  extra_url: https://chocotabi-saitama.jp/spot/19031/
+  verified_at: '2026-12-22'
+  aliases: Tsuki no Ishi Momiji Park 月之石枫叶公园 长瀞红叶
+- id: PC0259
+  name_cn: 龟户天神社紫藤棚
+  name_ja: 亀戸天神社 藤棚
+  grade: 5
+  cat_id: T04-04-04
+  area_id: J08-06
+  highlight: 自江户时代便享誉“东京第一赏藤名所”，心字池上15座花架垂落约50株紫藤，4月下旬可拍紫藤、朱红太鼓桥与晴空塔同框。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区亀戸3-6-1
+  tags:
+  - 紫藤
+  - 赏花
+  - 神社
+  - 摄影
+  - 免费
+  - 步行
+  transport: JR总武线龟户站北口或锦丝町站北口步行约15分钟
+  hours: 境内全天开放（授与所8:30-17:00，藤祭期间夜间亮灯）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 4月中下旬至5月初紫藤祭周末人流密集，建议清早到访
+  source_name: 运营方／机构
+  source_url: https://kameidotenjin-sha.jp/
+  verified_at: '2026-12-22'
+  aliases: Kameido Tenjin Shrine Wisteria 龟户天神 龟户天神社
+- id: PQ019
+  name_cn: 足利花卉公园
+  name_ja: あしかがフラワーパーク
+  grade: 5
+  cat_id: T04-04-04
+  area_id: R48-01
+  highlight: 大型紫藤棚是春季亮点，花季离园车站拥挤，建议提早返程。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 栃木县足利市 · あしかがフラワーパーク
+  map_url: https://www.google.com/maps/search/?api=1&query=%E3%81%82%E3%81%97%E3%81%8B%E3%81%8C%E3%83%95%E3%83%A9%E3%83%AF%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AF%20%E6%A0%83%E6%9C%A8%E5%8E%BF
+  tags:
+  - 散步
+  - 自然
+  - 待核交通
+  - 紫藤
+  transport: 上野站经小山转JR两毛线到足利花卉公园站。
+  notes: 核对常规交通方向。车次、接驳、游玩时长和返程待按出行日核实。
+  source_name: 运营方／机构
+  source_url: https://www.ashikaga.co.jp/access/
+  verified_at: '2026-12-20'
+- id: PC0260
+  name_cn: 国领神社千年之藤
+  name_ja: 國領神社 千年乃藤
+  grade: 3
+  cat_id: T04-04-04
+  area_id: J31-02
+  highlight: 调布市国领神社内树龄约400-500年的巨型御神木紫藤，占地约400平米的花架在4月下旬倾泻紫色花瀑，气势罕见。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都調布市国領町1-7-1
+  tags:
+  - 紫藤
+  - 赏花
+  - 古木
+  - 免费
+  - 步行
+  transport: 京王线布田站步行约5分钟，或国领站步行约6分钟
+  hours: 境内参拜自由（社务所9:00-17:00）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 每年4月下旬举办藤祭，花期较短建议出发前查官网开花速报
+  source_name: 运营方／机构
+  source_url: https://kokuryo-jinja.jp/fuji/
+  extra_url: https://kokuryo-jinja.jp/fuji/kaika/
+  verified_at: '2026-12-22'
+  aliases: Kokuryo Shrine Sennen no Fuji 国领神社 千年乃藤
+- id: PC0261
+  name_cn: 小田原城址公园御感之藤
+  name_ja: 小田原城址公園 御感の藤
+  grade: 3
+  cat_id: T04-04-04
+  area_id: R09-01
+  highlight: 树龄约200年的小田原市指定天然纪念物古藤，花穗可垂长逾1米，4月下旬至5月上旬紫花如帘映衬城濠古石垣。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県小田原市城内7
+  tags:
+  - 紫藤
+  - 赏花
+  - 城址
+  - 免费
+  - 步行
+  transport: JR・小田急小田原站东口步行约10分钟
+  hours: 全天开放
+  fee: 免费
+  reservation: 无需预约
+  related_id: PQ010
+  status: 正常开放
+  notes: 位于小田原城址公园南入口附近，可与天守阁同游
+  source_name: 自治体官网
+  source_url: https://www.city.odawara.kanagawa.jp/kanko/Flower/gyokannofuji.html
+  extra_url: https://www.city.odawara.kanagawa.jp/kanko/corridor/castle/p10003.html
+  verified_at: '2026-12-22'
+  aliases: Gyokan no Fuji Odawara Castle Wisteria 御感之藤 小田原紫藤
+- id: PC0262
+  name_cn: 横须贺菖蒲园紫藤苑
+  name_ja: 横須賀しょうぶ園 ふじ苑
+  grade: 3
+  cat_id: T04-04-04
+  area_id: R07-01
+  highlight: 拥有11品种、约250株紫藤的大型紫藤花架园，4月下旬至5月上旬紫白粉三色花瀑垂坠长廊，6月则接力盛放14万株花菖蒲。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横須賀市阿部倉18-1
+  tags:
+  - 紫藤
+  - 赏花
+  - 植物园
+  - 户外
+  - 摄影
+  transport: JR衣笠站或京急汐入站乘京急巴士至池上中学步行约15分钟（花季有直达巴士）
+  hours: 9:00-17:00（5-6月至19:00左右）；周一休园（4-6月无休）
+  fee: 4-6月花季成人320日元，中小学生100日元（其余月份免费）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 4月下旬紫藤与6月花菖蒲两季最美，花季有衣笠站直达临时巴士
+  source_name: 运营方／机构
+  source_url: https://www.ryokukazouen.jp/iris/
+  extra_url: https://www.pref.kanagawa.jp/osirase/0602/feelshonan/sightseeing/2908/index.html
+  verified_at: '2026-12-22'
+  aliases: Yokosuka Shobuen Wisteria Garden 横须贺菖蒲园紫藤
+- id: PC0263
+  name_cn: 南泽绣球花山
+  name_ja: 南沢あじさい山
+  grade: 4
+  cat_id: T04-04-05
+  area_id: J48-01
+  highlight: 当地人耗时半世纪在山间小道亲手栽下的约1万株绣球花谷，6月中旬至7月初蓝紫花墙夹道绵延，是东京秘境级赏花山径。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都あきる野市深沢368
+  tags:
+  - 绣球花
+  - 赏花
+  - 徒步
+  - 自然
+  - 摄影
+  transport: JR五日市线武藏五日市站步行约40分钟（花季有接驳车或出租车约10分钟）
+  hours: 6月中旬-7月上旬花季8:00-17:00左右（依当年官网公告）
+  fee: 入山协力金成人600日元左右
+  reservation: 无需预约
+  status: 正常开放
+  notes: 林间土路坡度明显，雨后湿滑请穿防滑徒步鞋；非花季无花景
+  source_name: 运营方／机构
+  source_url: https://ajisai-yama.com/
+  extra_url: https://tokyomountain-tours.jp/ajisaimatsuri/ja/
+  verified_at: '2026-12-22'
+  aliases: Minamisawa Ajisai Mountain 南泽紫阳花山 秋川溪谷绣球花
+- id: PC0264
+  name_cn: 松户本土寺绣球花参道
+  name_ja: 長谷山 本土寺
+  grade: 4
+  cat_id: T04-04-05
+  area_id: R19-02
+  highlight: 素有“关东绣球花寺”之称的古刹，6月境内小径与五重塔旁盛放约5万株绣球花及5000株花菖蒲，秋枫同样出众。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 千葉県松戸市平賀63
+  tags:
+  - 绣球花
+  - 赏花
+  - 红叶
+  - 古刹
+  - 摄影
+  transport: JR常磐线北小金站北口步行约10分钟
+  hours: 9:00-16:30（最终受付16:00，季节调整）
+  fee: 付费花季与红叶季参拜料500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 自驾导航建议设山门前“松戸市平賀7”以避免误入窄路
+  source_name: 运营方／机构
+  source_url: https://www.hondoji.net/
+  extra_url: https://maruchiba.jp/spot/detail_10041.html
+  verified_at: '2026-12-22'
+  aliases: Hondoji Temple Hydrangea 本土寺 紫阳花寺 松户绣球花
+- id: PC0265
+  name_cn: 多摩川台公园绣球花园
+  name_ja: 多摩川台公園 あじさい園
+  grade: 3
+  cat_id: T04-04-05
+  area_id: J11-05
+  highlight: 大田区多摩川高台上的自然公园，6月山坡小径绽放约3000株7种绣球花，登高还可远眺多摩川、丹泽群山与晴日富士山。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都大田区田園調布1-63-1
+  tags:
+  - 绣球花
+  - 赏花
+  - 高台观景
+  - 免费
+  - 步行
+  transport: 东急东横线・多摩川线多摩川站步行约2分钟
+  hours: 全天开放（园内古坟展示室9:00-16:30）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 出站即达非常方便，园内还分布着多座古坟遗迹
+  source_name: 运营方／机构
+  source_url: https://www.tokyu.co.jp/area/tamagawa/article/arti-01KJVM80CTGCPY1KD6JV2W82FF/
+  verified_at: '2026-12-22'
+  aliases: Tamagawadai Park Hydrangea 多摩川台公园 紫阳花园
+- id: PC0266
+  name_cn: 栃木太平山绣球花坂
+  name_ja: 太平山あじさい坂
+  grade: 3
+  cat_id: T04-04-05
+  area_id: R49-01
+  highlight: 通往太平山神社的约1000级古朴石阶参道，6月中旬至7月初两旁约2500株蓝紫绣球花在杉木林影中夹道盛放。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 栃木県栃木市平井町659周辺
+  tags:
+  - 绣球花
+  - 赏花
+  - 徒步
+  - 免费
+  - 自然
+  transport: JR・东武栃木站乘巴士至国学院前约15分钟再步行约10分钟
+  hours: 全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 石阶绵长建议穿防滑运动鞋，山顶谦信平视野开阔
+  source_name: 当地观光／商店街协会
+  source_url: https://www.tochigi-kankou.or.jp/spot/ajisaizaka
+  verified_at: '2026-12-22'
+  aliases: Ohirasan Ajisai-zaka 太平山紫阳花坂 栃木绣球花
+- id: PC0267
+  name_cn: 镰仓报国寺竹之庭
+  name_ja: 報国寺 竹の庭
+  grade: 5
+  cat_id: T04-04-06
+  area_id: R03-01
+  highlight: 约2000株高耸孟宗竹构成的镰仓最具代表性禅意竹林，石径尽头休耕庵可面朝翠竹品抹茶，光影斑驳极富静谧美感。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県鎌倉市浄明寺2-7-4
+  tags:
+  - 竹林
+  - 禅意
+  - 抹茶
+  - 摄影
+  - 户外
+  transport: JR镰仓站东口乘京急巴士至净明寺站步行约3分钟
+  hours: 9:00-16:00（休耕庵抹茶受付至15:30）；12/29-1/3休
+  fee: 入园400日元（含休耕庵抹茶干果子共1000日元）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 严禁使用三脚架，早9点开门即入最易拍到无人竹径
+  source_name: 运营方／机构
+  source_url: https://houkokuji.or.jp/
+  extra_url: https://www.trip-kamakura.com/facility/detail.php?id=60
+  verified_at: '2026-12-22'
+  aliases: Hokokuji Bamboo Forest 报国寺 竹寺 镰仓竹林
+- id: PC0268
+  name_cn: 宇都宫若竹之杜若山农场
+  name_ja: 若竹の杜 若山農場
+  grade: 4
+  cat_id: T04-04-06
+  area_id: R47-01
+  highlight: 占地24公顷的壮阔自然循环农法竹林，含罕见金明孟宗竹与龟甲竹，《浪客剑心》等电影曾在此取景，周末还有夜间竹灯。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 栃木県宇都宮市宝木本町2018
+  tags:
+  - 竹林
+  - 影视取景
+  - 夜景
+  - 体验
+  - 摄影
+  transport: JR宇都宫站西口乘关东巴士约30分钟至野沢寺前步行约10分钟
+  hours: 9:00-17:00（周末及节假日夜间点灯至20:00左右，季节调整）
+  fee: 入场成人750日元，中小学生500日元（点灯及竹器抹茶另计）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 可搭配宇都宫大谷资料馆安排一日游，竹林内蚊虫多建议长袖
+  source_name: 运营方／机构
+  source_url: https://www.wakayamafarm.com/
+  extra_url: https://www.utsunomiya-cvb.org/spot/detail_10012.html
+  verified_at: '2026-12-22'
+  aliases: Wakayama Farm Wakatake no Mori 若山农场 若竹之杜 宇都宫竹林
+- id: PC0269
+  name_cn: 东久留米竹林公园
+  name_ja: 東久留米市 竹林公園
+  grade: 3
+  cat_id: T04-04-06
+  area_id: J43-02
+  highlight: 入选新东京百景的涌水竹林公园，约2000株青竹随风摇曳，清冽的落合川源头泉水穿林而过，盛夏纳凉格外舒爽。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都東久留米市南沢1-7
+  tags:
+  - 竹林
+  - 涌泉
+  - 避暑
+  - 自然
+  - 免费
+  - 步行
+  transport: 西武池袋线东久留米站西口步行约10分钟
+  hours: 全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 可沿落合川与南泽涌水群串联成多摩清流散步线
+  source_name: 自治体官网
+  source_url: https://www.city.higashikurume.lg.jp/shisetsu/kouen/1001496/1002180.html
+  verified_at: '2026-12-22'
+  aliases: Higashikurume Chikurin Park 东久留米竹林公园
+- id: PC0270
+  name_cn: 雀之宿绿地公园
+  name_ja: すずめのお宿緑地公園
+  grade: 3
+  cat_id: T04-04-06
+  area_id: J10-04
+  highlight: 保留昔日目黑竹笋产地风貌的都会竹林绿地，幽深孟宗竹林中移建着江户时代茅草古民家栗山家住宅，闹中取静且免费。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都目黒区碑文谷3-11-22
+  tags:
+  - 竹林
+  - 古民家
+  - 自然
+  - 免费
+  - 步行
+  transport: 东急东横线都立大学站步行约13分钟
+  hours: 公园全天开放（古民家9:30-15:30，周二及年末年初休馆）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 夏季竹林蚊虫较多建议做好防蚊措施
+  source_name: 自治体官网
+  source_url: https://www.city.meguro.tokyo.jp/douro/shisetsu/sports/suzume.html
+  verified_at: '2026-12-22'
+  aliases: Suzume no Oyado Park 雀之宿绿地 目黑竹林

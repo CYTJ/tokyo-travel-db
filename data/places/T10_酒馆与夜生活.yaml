@@ -1,0 +1,2684 @@
+- id: PM1194199
+  name_cn: YAMATO · 大众居酒屋
+  name_ja: ヤマト／YAMATO
+  grade: 4
+  cat_id: T10-01-01
+  area_id: J02-06
+  highlight: 中央区的大众居酒屋入选米其林指南，重视菜品与价格平衡时可优先考虑。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 坐标
+  address: 东京都中央区 · 35.688123,139.784335
+  map_url: https://www.google.com/maps/search/?api=1&query=35.688123,139.784335
+  tags:
+  - 夜间
+  fee: 指南相对价位 ¥¥，金额待核实
+  notes: 按指南坐标匹配同区旅行片区，片区仅供参考。门牌待核实。
+  source_name: 米其林指南 · 必比登
+  source_url: https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurants/page/5
+  extra_url: https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurant/yamato-1194199
+  verified_at: '2026-12-20'
+  aliases: 居酒屋
+- id: PM1194261
+  name_cn: 和食や 太いち · 大众居酒屋
+  name_ja: 和食や 太いち／Washokuya Taichi
+  grade: 4
+  cat_id: T10-01-01
+  area_id: J11-06
+  highlight: 大田区的大众居酒屋入选米其林指南，重视菜品与价格平衡时可优先考虑。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 坐标
+  address: 东京都大田区 · 35.604993,139.685082
+  map_url: https://www.google.com/maps/search/?api=1&query=35.604993,139.685082
+  tags:
+  - 夜间
+  fee: 指南相对价位 ¥¥，金额待核实
+  notes: 按指南坐标匹配同区旅行片区，片区仅供参考。门牌待核实。
+  source_name: 米其林指南 · 必比登
+  source_url: https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurants/page/12
+  extra_url: https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurant/washokuya-taichi
+  verified_at: '2026-12-20'
+  aliases: 居酒屋
+- id: PM1217146
+  name_cn: 食堂わた · 大众居酒屋
+  name_ja: 食堂わた／Shokudo Wata
+  grade: 4
+  cat_id: T10-01-01
+  area_id: J04-09
+  highlight: 新宿区的大众居酒屋入选米其林指南，重视菜品与价格平衡时可优先考虑。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 坐标
+  address: 东京都新宿区 · 35.689798,139.713012
+  map_url: https://www.google.com/maps/search/?api=1&query=35.689798,139.713012
+  tags:
+  - 夜间
+  fee: 指南相对价位 ¥¥，金额待核实
+  notes: 按指南坐标匹配同区旅行片区，片区仅供参考。门牌待核实。
+  source_name: 米其林指南 · 必比登
+  source_url: https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurants/page/6
+  extra_url: https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurant/shokudo-wata
+  verified_at: '2026-12-20'
+  aliases: 居酒屋
+- id: PM1193905
+  name_cn: 燗コーヒー 藤々 · 大众居酒屋
+  name_ja: 燗コーヒー 藤々／Kan Coffee Fujifuji
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J04-06
+  highlight: 新宿区的大众居酒屋入选米其林指南，同区用餐可列入比较。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 坐标
+  address: 东京都新宿区 · 35.68952,139.722653
+  map_url: https://www.google.com/maps/search/?api=1&query=35.68952,139.722653
+  tags:
+  - 夜间
+  fee: 指南相对价位 ¥¥¥，金额待核实
+  notes: 按指南坐标匹配同区旅行片区，片区仅供参考。门牌待核实。
+  source_name: 米其林指南 · 入选
+  source_url: https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurants/page/4
+  extra_url: https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurant/kan-coffee-fujifuji
+  verified_at: '2026-12-20'
+  aliases: 居酒屋
+- id: PM1194083
+  name_cn: 时喰み · 大众居酒屋
+  name_ja: 時喰み／Tokihami
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J02-01
+  highlight: 中央区的大众居酒屋入选米其林指南，同区用餐可列入比较。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 坐标
+  address: 东京都中央区 · 35.670853,139.768819
+  map_url: https://www.google.com/maps/search/?api=1&query=35.670853,139.768819
+  tags:
+  - 夜间
+  fee: 指南相对价位 ¥¥，金额待核实
+  notes: 按指南坐标匹配同区旅行片区，片区仅供参考。门牌待核实。
+  source_name: 米其林指南 · 入选
+  source_url: https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurants/page/4
+  extra_url: https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurant/tokihami
+  verified_at: '2026-12-20'
+  aliases: 居酒屋
+- id: PM1196740
+  name_cn: 创和堂 · 大众居酒屋
+  name_ja: 創和堂／SŌWADŌ
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J13-05
+  highlight: 涩谷区的大众居酒屋入选米其林指南，同区用餐可列入比较。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 坐标
+  address: 东京都涩谷区 · 35.647992,139.715191
+  map_url: https://www.google.com/maps/search/?api=1&query=35.647992,139.715191
+  tags:
+  - 夜间
+  fee: 指南相对价位 ¥¥，金额待核实
+  notes: 按指南坐标匹配同区旅行片区，片区仅供参考。门牌待核实。
+  source_name: 米其林指南 · 入选
+  source_url: https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurants/page/9
+  extra_url: https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurant/sowado
+  verified_at: '2026-12-20'
+  aliases: 居酒屋
+- id: PM1200702
+  name_cn: 潮待ち · 大众居酒屋
+  name_ja: 潮待ち／Shiomachi
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J13-09
+  highlight: 涩谷区的大众居酒屋入选米其林指南，同区用餐可列入比较。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 坐标
+  address: 东京都涩谷区 · 35.669414,139.681984
+  map_url: https://www.google.com/maps/search/?api=1&query=35.669414,139.681984
+  tags:
+  - 夜间
+  fee: 指南相对价位 ¥¥¥，金额待核实
+  notes: 按指南坐标匹配同区旅行片区，片区仅供参考。门牌待核实。
+  source_name: 米其林指南 · 入选
+  source_url: https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurants/page/11
+  extra_url: https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurant/shiomachi
+  verified_at: '2026-12-20'
+  aliases: 居酒屋
+- id: PM1201212
+  name_cn: 代官山 いっさい喝采 · 大众居酒屋
+  name_ja: 代官山 いっさい喝采／Daikanyama Issai Kassai
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J13-06
+  highlight: 涩谷区的大众居酒屋入选米其林指南，同区用餐可列入比较。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 门牌＋坐标
+  address: 東京都渋谷区猿楽町 2-5 B1F
+  map_url: https://www.google.com/maps/search/?api=1&query=35.652969,139.704847
+  tags:
+  - 夜间
+  fee: 指南相对价位 ¥¥，金额待核实
+  notes: 按指南坐标匹配同区旅行片区，片区仅供参考。
+  source_name: 米其林指南 · 入选
+  source_url: https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurant/daikanyama-issai-kassai
+  verified_at: '2026-12-20'
+  aliases: 居酒屋
+- id: PM1208618
+  name_cn: 田中田 西麻布店 · 大众居酒屋
+  name_ja: 田中田 西麻布店／Tanakada Nishiazabuten
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J03-07
+  highlight: 港区的大众居酒屋入选米其林指南，同区用餐可列入比较。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 坐标
+  address: 东京都港区 · 35.664171,139.720271
+  map_url: https://www.google.com/maps/search/?api=1&query=35.664171,139.720271
+  tags:
+  - 夜间
+  fee: 指南相对价位 ¥¥¥，金额待核实
+  notes: 按指南坐标匹配同区旅行片区，片区仅供参考。门牌待核实。
+  source_name: 米其林指南 · 入选
+  source_url: https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurants/page/6
+  extra_url: https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurant/tanakada-nishiazabuten
+  verified_at: '2026-12-20'
+  aliases: 居酒屋
+- id: PM1213187
+  name_cn: 银座 呑小路 やま岸 · 大众居酒屋
+  name_ja: 銀座 呑小路 やま岸／Ginza Nominokoji Yamagishi
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J02-01
+  highlight: 中央区的大众居酒屋入选米其林指南，同区用餐可列入比较。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 坐标
+  address: 东京都中央区 · 35.6703,139.760706
+  map_url: https://www.google.com/maps/search/?api=1&query=35.6703,139.760706
+  tags:
+  - 夜间
+  fee: 指南相对价位 ¥¥¥，金额待核实
+  notes: 按指南坐标匹配同区旅行片区，片区仅供参考。门牌待核实。
+  source_name: 米其林指南 · 入选
+  source_url: https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurants/page/2
+  extra_url: https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurant/ginza-nominokoji-yamagishi
+  verified_at: '2026-12-20'
+  aliases: 居酒屋
+- id: PM1219120
+  name_cn: 釉月 · 大众居酒屋
+  name_ja: 釉月／Yugetsu
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J02-06
+  highlight: 中央区的大众居酒屋入选米其林指南，同区用餐可列入比较。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 坐标
+  address: 东京都中央区 · 35.690751,139.782492
+  map_url: https://www.google.com/maps/search/?api=1&query=35.690751,139.782492
+  tags:
+  - 夜间
+  fee: 指南相对价位 ¥¥¥，金额待核实
+  notes: 按指南坐标匹配同区旅行片区，片区仅供参考。门牌待核实。
+  source_name: 米其林指南 · 入选
+  source_url: https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurants/page/5
+  extra_url: https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurant/yugetsu
+  verified_at: '2026-12-20'
+  aliases: 居酒屋
+- id: PT13001650
+  name_cn: 日南 · 大众居酒屋
+  name_ja: 日南
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J09-01
+  highlight: 五反田站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 五反田駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%BA%94%E5%8F%8D%E7%94%B0%E9%A7%85%20%E6%97%A5%E5%8D%97
+  tags:
+  - 夜间
+  transport: 五反田駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1316/A131603/13001650/
+  verified_at: '2026-12-20'
+- id: PT13002247
+  name_cn: 肴や味泉 · 大众居酒屋
+  name_ja: 肴や味泉
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J02-05
+  highlight: 月岛站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 月島駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%9C%88%E5%B3%B6%E9%A7%85%20%E8%82%B4%E3%82%84%E5%91%B3%E6%B3%89
+  tags:
+  - 夜间
+  transport: 月島駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1313/A131302/13002247/
+  verified_at: '2026-12-20'
+- id: PT13003212
+  name_cn: 金田 · 大众居酒屋
+  name_ja: 金田
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J10-02
+  highlight: 自由之丘站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 自由が丘駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E8%87%AA%E7%94%B1%E3%81%8C%E4%B8%98%E9%A7%85%20%E9%87%91%E7%94%B0
+  tags:
+  - 夜间
+  transport: 自由が丘駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1317/A131703/13003212/
+  verified_at: '2026-12-20'
+- id: PT13007634
+  name_cn: 多け乃 · 大众居酒屋
+  name_ja: 多け乃
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J02-04
+  highlight: 筑地站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 築地駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E7%AF%89%E5%9C%B0%E9%A7%85%20%E5%A4%9A%E3%81%91%E4%B9%83
+  tags:
+  - 夜间
+  transport: 築地駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1313/A131301/13007634/
+  verified_at: '2026-12-20'
+- id: PT13008327
+  name_cn: 产直屋 たか · 大众居酒屋
+  name_ja: 産直屋 たか
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J13-01
+  highlight: 神泉站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 神泉駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E7%A5%9E%E6%B3%89%E9%A7%85%20%E7%94%A3%E7%9B%B4%E5%B1%8B%20%E3%81%9F%E3%81%8B
+  tags:
+  - 夜间
+  transport: 神泉駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1303/A130301/13008327/
+  verified_at: '2026-12-20'
+- id: PT13011272
+  name_cn: かんだ光寿 · 大众居酒屋
+  name_ja: かんだ光壽
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J01-06
+  highlight: 神田站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 神田駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E7%A5%9E%E7%94%B0%E9%A7%85%20%E3%81%8B%E3%82%93%E3%81%A0%E5%85%89%E5%A3%BD
+  tags:
+  - 夜间
+  transport: 神田駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1310/A131002/13011272/
+  verified_at: '2026-12-20'
+- id: PT13013868
+  name_cn: 舞滨 · 大众居酒屋
+  name_ja: 舞浜
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J03-05
+  highlight: 新桥站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 新橋駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%96%B0%E6%A9%8B%E9%A7%85%20%E8%88%9E%E6%B5%9C
+  tags:
+  - 夜间
+  transport: 新橋駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1301/A130103/13013868/
+  verified_at: '2026-12-20'
+- id: PT13025617
+  name_cn: 万屋 おかげさん · 大众居酒屋
+  name_ja: 萬屋 おかげさん
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J04-06
+  highlight: 四谷三丁目站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 四谷三丁目駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%9B%9B%E8%B0%B7%E4%B8%89%E4%B8%81%E7%9B%AE%E9%A7%85%20%E8%90%AC%E5%B1%8B%20%E3%81%8A%E3%81%8B%E3%81%92%E3%81%95%E3%82%93
+  tags:
+  - 夜间
+  transport: 四谷三丁目駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1309/A130903/13025617/
+  verified_at: '2026-12-20'
+- id: PT13026389
+  name_cn: 西尾さん · 大众居酒屋
+  name_ja: 西尾さん
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J04-01
+  highlight: 新宿三丁目站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 新宿三丁目駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%96%B0%E5%AE%BF%E4%B8%89%E4%B8%81%E7%9B%AE%E9%A7%85%20%E8%A5%BF%E5%B0%BE%E3%81%95%E3%82%93
+  tags:
+  - 夜间
+  transport: 新宿三丁目駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1304/A130401/13026389/
+  verified_at: '2026-12-20'
+- id: PT13050828
+  name_cn: 丸千叶 · 大众居酒屋
+  name_ja: 丸千葉
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J18-03
+  highlight: 南千住站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 南千住駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%8D%97%E5%8D%83%E4%BD%8F%E9%A7%85%20%E4%B8%B8%E5%8D%83%E8%91%89
+  tags:
+  - 夜间
+  transport: 南千住駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1324/A132401/13050828/
+  verified_at: '2026-12-20'
+- id: PT13103559
+  name_cn: 大冢 みや穂 · 大众居酒屋
+  name_ja: 大塚 みや穂
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J16-03
+  highlight: 大冢站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 大塚駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%A4%A7%E5%A1%9A%E9%A7%85%20%E5%A4%A7%E5%A1%9A%20%E3%81%BF%E3%82%84%E7%A9%82
+  tags:
+  - 夜间
+  transport: 大塚駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1323/A132302/13103559/
+  verified_at: '2026-12-20'
+- id: PT13123997
+  name_cn: 高太郎 · 大众居酒屋
+  name_ja: 高太郎
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J13-01
+  highlight: 涩谷站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 渋谷駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%B8%8B%E8%B0%B7%E9%A7%85%20%E9%AB%98%E5%A4%AA%E9%83%8E
+  tags:
+  - 夜间
+  transport: 渋谷駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1303/A130301/13123997/
+  verified_at: '2026-12-20'
+- id: PT13157124
+  name_cn: あかぎ · 大众居酒屋
+  name_ja: あかぎ
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J06-08
+  highlight: 入谷站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 入谷駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%85%A5%E8%B0%B7%E9%A7%85%20%E3%81%82%E3%81%8B%E3%81%8E
+  tags:
+  - 夜间
+  transport: 入谷駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1311/A131104/13157124/
+  verified_at: '2026-12-20'
+- id: PT13158080
+  name_cn: 菜香饺子房 · 大众居酒屋
+  name_ja: 菜香餃子房
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J21-01
+  highlight: 北千住站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 北千住駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%8C%97%E5%8D%83%E4%BD%8F%E9%A7%85%20%E8%8F%9C%E9%A6%99%E9%A4%83%E5%AD%90%E6%88%BF
+  tags:
+  - 夜间
+  transport: 北千住駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1324/A132402/13158080/
+  verified_at: '2026-12-20'
+- id: PT13159855
+  name_cn: 美味ぇ津 ゙ · 大众居酒屋
+  name_ja: 美味ぇ津゛
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J03-06
+  highlight: 汐留站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 汐留駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%B1%90%E7%95%99%E9%A7%85%20%E7%BE%8E%E5%91%B3%E3%81%87%E6%B4%A5%E3%82%9B
+  tags:
+  - 夜间
+  transport: 汐留駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1301/A130103/13159855/
+  verified_at: '2026-12-20'
+- id: PT13163239
+  name_cn: ごはんや一芯 代官山 · 大众居酒屋
+  name_ja: ごはんや一芯 代官山
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J13-06
+  highlight: 代官山站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 代官山駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%BB%A3%E5%AE%98%E5%B1%B1%E9%A7%85%20%E3%81%94%E3%81%AF%E3%82%93%E3%82%84%E4%B8%80%E8%8A%AF%20%E4%BB%A3%E5%AE%98%E5%B1%B1
+  tags:
+  - 夜间
+  transport: 代官山駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1303/A130303/13163239/
+  verified_at: '2026-12-20'
+- id: PT13171989
+  name_cn: 和食 ごしき · 大众居酒屋
+  name_ja: 和食 ごしき
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J12-02
+  highlight: 三轩茶屋站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 三軒茶屋駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%B8%89%E8%BB%92%E8%8C%B6%E5%B1%8B%E9%A7%85%20%E5%92%8C%E9%A3%9F%20%E3%81%94%E3%81%97%E3%81%8D
+  tags:
+  - 夜间
+  transport: 三軒茶屋駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1317/A131706/13171989/
+  verified_at: '2026-12-20'
+- id: PT13186922
+  name_cn: のどぐろ専门 银座 中俣 · 大众居酒屋
+  name_ja: のどぐろ専門 銀座 中俣
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J02-01
+  highlight: 东银座站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 東銀座駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%9D%B1%E9%8A%80%E5%BA%A7%E9%A7%85%20%E3%81%AE%E3%81%A9%E3%81%90%E3%82%8D%E5%B0%82%E9%96%80%20%E9%8A%80%E5%BA%A7%20%E4%B8%AD%E4%BF%A3
+  tags:
+  - 夜间
+  transport: 東銀座駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1301/A130101/13186922/
+  verified_at: '2026-12-20'
+- id: PT13187669
+  name_cn: 食堂とだか · 大众居酒屋
+  name_ja: 食堂とだか
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J09-01
+  highlight: 五反田站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 五反田駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%BA%94%E5%8F%8D%E7%94%B0%E9%A7%85%20%E9%A3%9F%E5%A0%82%E3%81%A8%E3%81%A0%E3%81%8B
+  tags:
+  - 夜间
+  transport: 五反田駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1316/A131603/13187669/
+  verified_at: '2026-12-20'
+- id: PT13201886
+  name_cn: 立呑み とだか · 大众居酒屋
+  name_ja: 立呑み とだか
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J09-01
+  highlight: 五反田站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 五反田駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%BA%94%E5%8F%8D%E7%94%B0%E9%A7%85%20%E7%AB%8B%E5%91%91%E3%81%BF%20%E3%81%A8%E3%81%A0%E3%81%8B
+  tags:
+  - 夜间
+  transport: 五反田駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1316/A131603/13201886/
+  verified_at: '2026-12-20'
+- id: PT13220723
+  name_cn: 四季の味 ふじ芳 · 大众居酒屋
+  name_ja: 四季の味 ふじ芳
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J07-03
+  highlight: 两国站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 両国駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%B8%A1%E5%9B%BD%E9%A7%85%20%E5%9B%9B%E5%AD%A3%E3%81%AE%E5%91%B3%20%E3%81%B5%E3%81%98%E8%8A%B3
+  tags:
+  - 夜间
+  transport: 両国駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1312/A131201/13220723/
+  verified_at: '2026-12-20'
+- id: PT13220751
+  name_cn: 酒井商会 · 大众居酒屋
+  name_ja: 酒井商会
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J13-01
+  highlight: 涩谷站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 渋谷駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%B8%8B%E8%B0%B7%E9%A7%85%20%E9%85%92%E4%BA%95%E5%95%86%E4%BC%9A
+  tags:
+  - 夜间
+  transport: 渋谷駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1303/A130301/13220751/
+  verified_at: '2026-12-20'
+- id: PT13222854
+  name_cn: 酒 秀治郎 · 大众居酒屋
+  name_ja: 酒 秀治郎
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J13-06
+  highlight: 代官山站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 代官山駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%BB%A3%E5%AE%98%E5%B1%B1%E9%A7%85%20%E9%85%92%20%E7%A7%80%E6%B2%BB%E9%83%8E
+  tags:
+  - 夜间
+  transport: 代官山駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1303/A130302/13222854/
+  verified_at: '2026-12-20'
+- id: PT13246953
+  name_cn: 松涛 烂缶 · 大众居酒屋
+  name_ja: 松濤 爛缶
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J13-01
+  highlight: 神泉站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 神泉駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E7%A5%9E%E6%B3%89%E9%A7%85%20%E6%9D%BE%E6%BF%A4%20%E7%88%9B%E7%BC%B6
+  tags:
+  - 夜间
+  transport: 神泉駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1303/A130301/13246953/
+  verified_at: '2026-12-20'
+- id: PT13259649
+  name_cn: 浅草 ASA虎 · 大众居酒屋
+  name_ja: 浅草 ASA虎
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J06-01
+  highlight: 浅草(东武・都営・メトロ)站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 浅草（東武・都営・メトロ）駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%B5%85%E8%8D%89%EF%BC%88%E6%9D%B1%E6%AD%A6%E3%83%BB%E9%83%BD%E5%96%B6%E3%83%BB%E3%83%A1%E3%83%88%E3%83%AD%EF%BC%89%E9%A7%85%20%E6%B5%85%E8%8D%89%20ASA%E8%99%8E
+  tags:
+  - 夜间
+  transport: 浅草（東武・都営・メトロ）駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1311/A131102/13259649/
+  verified_at: '2026-12-20'
+- id: PT13283639
+  name_cn: 家庭料理 一 · 大众居酒屋
+  name_ja: 家庭料理 一
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J12-08
+  highlight: 樱新町站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 桜新町駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%A1%9C%E6%96%B0%E7%94%BA%E9%A7%85%20%E5%AE%B6%E5%BA%AD%E6%96%99%E7%90%86%20%E4%B8%80
+  tags:
+  - 夜间
+  transport: 桜新町駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1317/A131707/13283639/
+  verified_at: '2026-12-20'
+- id: PT13296612
+  name_cn: ここにもとだか · 大众居酒屋
+  name_ja: ここにもとだか
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J09-01
+  highlight: 大崎广小路站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 大崎広小路駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%A4%A7%E5%B4%8E%E5%BA%83%E5%B0%8F%E8%B7%AF%E9%A7%85%20%E3%81%93%E3%81%93%E3%81%AB%E3%82%82%E3%81%A8%E3%81%A0%E3%81%8B
+  tags:
+  - 夜间
+  transport: 大崎広小路駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1316/A131603/13296612/
+  verified_at: '2026-12-20'
+- id: PT13297928
+  name_cn: 鮨ト酒肴 富かわ · 大众居酒屋
+  name_ja: 鮨ト酒肴 富かわ
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J26-01
+  highlight: 吉祥寺站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 吉祥寺駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%90%89%E7%A5%A5%E5%AF%BA%E9%A7%85%20%E9%AE%A8%E3%83%88%E9%85%92%E8%82%B4%20%E5%AF%8C%E3%81%8B%E3%82%8F
+  tags:
+  - 夜间
+  transport: 吉祥寺駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1320/A132001/13297928/
+  verified_at: '2026-12-20'
+- id: PT13306293
+  name_cn: 土佐みょうじん · 大众居酒屋
+  name_ja: 土佐みょうじん
+  grade: 3
+  cat_id: T10-01-01
+  area_id: J02-02
+  highlight: 新日本桥站周边的大众居酒屋，入选2026年百名店。适合晚间小聚，先核对席费。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 新日本橋駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%96%B0%E6%97%A5%E6%9C%AC%E6%A9%8B%E9%A7%85%20%E5%9C%9F%E4%BD%90%E3%81%BF%E3%82%87%E3%81%86%E3%81%98%E3%82%93
+  tags:
+  - 夜间
+  transport: 新日本橋駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/izakaya_east
+  extra_url: https://tabelog.com/tokyo/A1310/A131002/13306293/
+  verified_at: '2026-12-20'
+- id: PT13007484
+  name_cn: 縄のれん · 立饮店
+  name_ja: 縄のれん
+  grade: 3
+  cat_id: T10-01-02
+  area_id: J13-05
+  highlight: 惠比寿站周边的立饮店，入选2025年百名店。适合晚间短暂停留，需能接受站立用餐。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 恵比寿駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%81%B5%E6%AF%94%E5%AF%BF%E9%A7%85%20%E7%B8%84%E3%81%AE%E3%82%8C%E3%82%93
+  tags:
+  - 夜间
+  transport: 恵比寿駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2025
+  source_url: https://award.tabelog.com/hyakumeiten/tachinomi
+  extra_url: https://tabelog.com/tokyo/A1303/A130302/13007484/
+  verified_at: '2026-12-20'
+- id: PT13037849
+  name_cn: スタンドヒーロー · 立饮店
+  name_ja: スタンドヒーロー
+  grade: 3
+  cat_id: T10-01-02
+  area_id: J05-01
+  highlight: 水道桥站周边的立饮店，入选2025年百名店。适合晚间短暂停留，需能接受站立用餐。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 水道橋駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%B0%B4%E9%81%93%E6%A9%8B%E9%A7%85%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC
+  tags:
+  - 夜间
+  transport: 水道橋駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2025
+  source_url: https://award.tabelog.com/hyakumeiten/tachinomi
+  extra_url: https://tabelog.com/tokyo/A1310/A131003/13037849/
+  verified_at: '2026-12-20'
+- id: PT13067049
+  name_cn: 鱼がし 福ちゃん 2号店 · 立饮店
+  name_ja: 魚がし 福ちゃん 2号店
+  grade: 3
+  cat_id: T10-01-02
+  area_id: J13-01
+  highlight: 涩谷站周边的立饮店，入选2025年百名店。适合晚间短暂停留，需能接受站立用餐。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 渋谷駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%B8%8B%E8%B0%B7%E9%A7%85%20%E9%AD%9A%E3%81%8C%E3%81%97%20%E7%A6%8F%E3%81%A1%E3%82%83%E3%82%93%202%E5%8F%B7%E5%BA%97
+  tags:
+  - 夜间
+  transport: 渋谷駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2025
+  source_url: https://award.tabelog.com/hyakumeiten/tachinomi
+  extra_url: https://tabelog.com/tokyo/A1303/A130301/13067049/
+  verified_at: '2026-12-20'
+- id: PT13122159
+  name_cn: 城喜元 · 立饮店
+  name_ja: 城喜元
+  grade: 3
+  cat_id: T10-01-02
+  area_id: J03-05
+  highlight: 新桥站周边的立饮店，入选2025年百名店。适合晚间短暂停留，需能接受站立用餐。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 新橋駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%96%B0%E6%A9%8B%E9%A7%85%20%E5%9F%8E%E5%96%9C%E5%85%83
+  tags:
+  - 夜间
+  transport: 新橋駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2025
+  source_url: https://award.tabelog.com/hyakumeiten/tachinomi
+  extra_url: https://tabelog.com/tokyo/A1301/A130103/13122159/
+  verified_at: '2026-12-20'
+- id: PT13136359
+  name_cn: 银座 しまだ · 立饮店
+  name_ja: 銀座 しまだ
+  grade: 3
+  cat_id: T10-01-02
+  area_id: J03-05
+  highlight: 新桥站周边的立饮店，入选2025年百名店。适合晚间短暂停留，需能接受站立用餐。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 新橋駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%96%B0%E6%A9%8B%E9%A7%85%20%E9%8A%80%E5%BA%A7%20%E3%81%97%E3%81%BE%E3%81%A0
+  tags:
+  - 夜间
+  transport: 新橋駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2025
+  source_url: https://award.tabelog.com/hyakumeiten/tachinomi
+  extra_url: https://tabelog.com/tokyo/A1301/A130101/13136359/
+  verified_at: '2026-12-20'
+- id: PT13164551
+  name_cn: 鱼草 · 立饮店
+  name_ja: 魚草
+  grade: 3
+  cat_id: T10-01-02
+  area_id: J06-03
+  highlight: 京成上野站周边的立饮店，入选2025年百名店。适合晚间短暂停留，需能接受站立用餐。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 京成上野駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%BA%AC%E6%88%90%E4%B8%8A%E9%87%8E%E9%A7%85%20%E9%AD%9A%E8%8D%89
+  tags:
+  - 夜间
+  transport: 京成上野駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2025
+  source_url: https://award.tabelog.com/hyakumeiten/tachinomi
+  extra_url: https://tabelog.com/tokyo/A1311/A131101/13164551/
+  verified_at: '2026-12-20'
+- id: PT13170367
+  name_cn: サ嘉ダチ · 立饮店
+  name_ja: サ嘉ダチ
+  grade: 3
+  cat_id: T10-01-02
+  area_id: J02-04
+  highlight: 新富町站周边的立饮店，入选2025年百名店。适合晚间短暂停留，需能接受站立用餐。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 新富町駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%96%B0%E5%AF%8C%E7%94%BA%E9%A7%85%20%E3%82%B5%E5%98%89%E3%83%80%E3%83%81
+  tags:
+  - 夜间
+  transport: 新富町駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2025
+  source_url: https://award.tabelog.com/hyakumeiten/tachinomi
+  extra_url: https://tabelog.com/tokyo/A1313/A131301/13170367/
+  verified_at: '2026-12-20'
+- id: PT13193413
+  name_cn: 富士屋总店 日本桥滨町 · 立饮店
+  name_ja: 富士屋本店 日本橋浜町
+  grade: 3
+  cat_id: T10-01-02
+  area_id: J02-09
+  highlight: 优先选总店，滨町站周边的立饮店，入选2025年百名店。适合晚间短暂停留，需能接受站立用餐。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 浜町駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%B5%9C%E7%94%BA%E9%A7%85%20%E5%AF%8C%E5%A3%AB%E5%B1%8B%E6%9C%AC%E5%BA%97%20%E6%97%A5%E6%9C%AC%E6%A9%8B%E6%B5%9C%E7%94%BA
+  tags:
+  - 夜间
+  transport: 浜町駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2025
+  source_url: https://award.tabelog.com/hyakumeiten/tachinomi
+  extra_url: https://tabelog.com/tokyo/A1302/A130204/13193413/
+  verified_at: '2026-12-20'
+- id: PT13205183
+  name_cn: 立呑み 浅草 洒落者 · 立饮店
+  name_ja: 立呑み 浅草 洒落者
+  grade: 3
+  cat_id: T10-01-02
+  area_id: J06-01
+  highlight: 田原町站周边的立饮店，入选2025年百名店。适合晚间短暂停留，需能接受站立用餐。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 田原町駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E7%94%B0%E5%8E%9F%E7%94%BA%E9%A7%85%20%E7%AB%8B%E5%91%91%E3%81%BF%20%E6%B5%85%E8%8D%89%20%E6%B4%92%E8%90%BD%E8%80%85
+  tags:
+  - 夜间
+  transport: 田原町駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2025
+  source_url: https://award.tabelog.com/hyakumeiten/tachinomi
+  extra_url: https://tabelog.com/tokyo/A1311/A131102/13205183/
+  verified_at: '2026-12-20'
+- id: PT13230398
+  name_cn: さか月 · 立饮店
+  name_ja: さか月
+  grade: 3
+  cat_id: T10-01-02
+  area_id: J02-05
+  highlight: 月岛站周边的立饮店，入选2025年百名店。适合晚间短暂停留，需能接受站立用餐。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 月島駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%9C%88%E5%B3%B6%E9%A7%85%20%E3%81%95%E3%81%8B%E6%9C%88
+  tags:
+  - 夜间
+  transport: 月島駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2025
+  source_url: https://award.tabelog.com/hyakumeiten/tachinomi
+  extra_url: https://tabelog.com/tokyo/A1313/A131302/13230398/
+  verified_at: '2026-12-20'
+- id: PT13246471
+  name_cn: タチアタル · 立饮店
+  name_ja: タチアタル
+  grade: 3
+  cat_id: T10-01-02
+  area_id: J21-01
+  highlight: 北千住站周边的立饮店，入选2025年百名店。适合晚间短暂停留，需能接受站立用餐。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 北千住駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%8C%97%E5%8D%83%E4%BD%8F%E9%A7%85%20%E3%82%BF%E3%83%81%E3%82%A2%E3%82%BF%E3%83%AB
+  tags:
+  - 夜间
+  transport: 北千住駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2025
+  source_url: https://award.tabelog.com/hyakumeiten/tachinomi
+  extra_url: https://tabelog.com/tokyo/A1324/A132402/13246471/
+  verified_at: '2026-12-20'
+- id: PT13253879
+  name_cn: ワインショップ 奥神乐坂商店 · 立饮店
+  name_ja: ワインショップ 奥神楽坂商店
+  grade: 3
+  cat_id: T10-01-02
+  area_id: J04-05
+  highlight: 神乐坂站周边的立饮店，入选2025年百名店。适合晚间短暂停留，需能接受站立用餐。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 神楽坂駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E7%A5%9E%E6%A5%BD%E5%9D%82%E9%A7%85%20%E3%83%AF%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E5%A5%A5%E7%A5%9E%E6%A5%BD%E5%9D%82%E5%95%86%E5%BA%97
+  tags:
+  - 夜间
+  transport: 神楽坂駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2025
+  source_url: https://award.tabelog.com/hyakumeiten/tachinomi
+  extra_url: https://tabelog.com/tokyo/A1309/A130905/13253879/
+  verified_at: '2026-12-20'
+- id: PT13262588
+  name_cn: neo · 立饮店
+  name_ja: neo
+  grade: 3
+  cat_id: T10-01-02
+  area_id: J13-01
+  highlight: 神泉站周边的立饮店，入选2025年百名店。适合晚间短暂停留，需能接受站立用餐。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 神泉駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E7%A5%9E%E6%B3%89%E9%A7%85%20neo
+  tags:
+  - 夜间
+  transport: 神泉駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2025
+  source_url: https://award.tabelog.com/hyakumeiten/tachinomi
+  extra_url: https://tabelog.com/tokyo/A1303/A130301/13262588/
+  verified_at: '2026-12-20'
+- id: PT13265484
+  name_cn: 筑地长屋6-7-7 · 立饮店
+  name_ja: 築地長屋6-7-7
+  grade: 3
+  cat_id: T10-01-02
+  area_id: J02-04
+  highlight: 筑地站周边的立饮店，入选2025年百名店。适合晚间短暂停留，需能接受站立用餐。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 築地駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E7%AF%89%E5%9C%B0%E9%A7%85%20%E7%AF%89%E5%9C%B0%E9%95%B7%E5%B1%8B6-7-7
+  tags:
+  - 夜间
+  transport: 築地駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2025
+  source_url: https://award.tabelog.com/hyakumeiten/tachinomi
+  extra_url: https://tabelog.com/tokyo/A1313/A131301/13265484/
+  verified_at: '2026-12-20'
+- id: PT13275125
+  name_cn: なまけ · 立饮店
+  name_ja: なまけ
+  grade: 3
+  cat_id: T10-01-02
+  area_id: J11-02
+  highlight: 蒲田站周边的立饮店，入选2025年百名店。适合晚间短暂停留，需能接受站立用餐。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 蒲田駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E8%92%B2%E7%94%B0%E9%A7%85%20%E3%81%AA%E3%81%BE%E3%81%91
+  tags:
+  - 夜间
+  transport: 蒲田駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2025
+  source_url: https://award.tabelog.com/hyakumeiten/tachinomi
+  extra_url: https://tabelog.com/tokyo/A1315/A131503/13275125/
+  verified_at: '2026-12-20'
+- id: PT13279361
+  name_cn: 立呑 富士屋总店 · 立饮店
+  name_ja: 立呑 富士屋本店
+  grade: 3
+  cat_id: T10-01-02
+  area_id: J13-01
+  highlight: 优先选总店，涩谷站周边的立饮店，入选2025年百名店。适合晚间短暂停留，需能接受站立用餐。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 渋谷駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%B8%8B%E8%B0%B7%E9%A7%85%20%E7%AB%8B%E5%91%91%20%E5%AF%8C%E5%A3%AB%E5%B1%8B%E6%9C%AC%E5%BA%97
+  tags:
+  - 夜间
+  transport: 渋谷駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2025
+  source_url: https://award.tabelog.com/hyakumeiten/tachinomi
+  extra_url: https://tabelog.com/tokyo/A1303/A130301/13279361/
+  verified_at: '2026-12-20'
+- id: PC0575
+  name_cn: 新桥 鱼金总本店
+  name_ja: 魚金 総本店
+  grade: 4
+  cat_id: T10-01-03
+  area_id: J03-05
+  highlight: 新桥上班族无人不知的鲜鱼居酒屋名门，招牌“六点盛”实则常给到十余种厚切时令刺身，搭配日本清酒热闹过瘾。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都港区新橋3-18-3 第二富士ビルB1～3F
+  tags:
+  - 居酒屋
+  - 海鲜
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR／东京Metro新桥站乌森口步行约2分钟
+  hours: 平日15:00–23:00，周末13:00–23:00（无休）
+  fee: 约4000–5500日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 平日晚间极为热门，建议提前预约或避开19点高峰
+  source_name: 美食媒体／指南
+  source_url: https://retty.me/area/PRE13/ARE2/SUB1601/100000455919/
+  extra_url: https://hitosara.com/0006043229/
+  verified_at: '2026-12-22'
+  aliases: Uokin Sohonten Shinbashi 新桥鱼金
+- id: PC0576
+  name_cn: 银座 大众割烹 三州屋
+  name_ja: 大衆割烹 三州屋 銀座店
+  grade: 4
+  cat_id: T10-01-03
+  area_id: J02-01
+  highlight: 隐身银座并木通窄巷内的昭和老牌海鲜大酒场，从上午10点半起便能点鲜鱼刺身、煮鱼与冬季炸牡蛎配清酒，氛围烟火气十足。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都中央区銀座2-3-4
+  tags:
+  - 居酒屋
+  - 海鲜
+  - 老字号
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro银座一丁目站步行约2分钟，JR有乐町站步行约4分钟
+  hours: 周一至周五10:30–22:30，周六及节假日10:30–22:00（周日休）
+  fee: 约2500–4500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 午间兼售定食、下午及晚间适合小酌，周日公休
+  source_name: 美食媒体／指南
+  source_url: https://retty.me/area/PRE13/ARE2/SUB201/100000005753/
+  extra_url: https://r.gnavi.co.jp/j0u4nhg00000/
+  verified_at: '2026-12-22'
+  aliases: Sanshuya Ginza 银座三州屋 银座大众酒场
+- id: PC0577
+  name_cn: 门前仲町 鱼三酒场 富冈店
+  name_ja: 魚三酒場 富岡店
+  grade: 4
+  cat_id: T10-01-03
+  area_id: J08-04
+  highlight: 深川下町极具传奇色彩的平价海鲜大酒场，四层楼满是本地熟客，当日丰洲进货的厚切刺身、金目鲷煮付和清酒高性价比惊人。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都江東区富岡1-5-4 1～4F
+  tags:
+  - 居酒屋
+  - 海鲜
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro东西线／都营大江户线门前仲町站2号出口步行约1分钟
+  hours: 16:00–22:00（周日及节假日休）
+  fee: 约2000–3500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 16点开店前即有排队，节奏明快，适合体验纯正东京下町酒场文化
+  source_name: 美食媒体／指南
+  source_url: https://retty.me/area/PRE13/ARE10/SUB1003/100000020994/
+  extra_url: https://r.gnavi.co.jp/7zs2dv8m0000/
+  verified_at: '2026-12-22'
+  aliases: Uosan Sakaba Monzen-Nakacho 鱼三酒场 门前仲町海鲜酒场
+- id: PC0578
+  name_cn: 下北泽 鱼真
+  name_ja: 魚真 下北沢店
+  grade: 3
+  cat_id: T10-01-03
+  area_id: J12-01
+  highlight: 鲜鱼店起家的人气海鲜居酒屋，招牌“のっけ寿司”铺满海胆、鲑鱼籽与葱花金枪鱼泥，炭烤时令海鱼与地酒选择丰富。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都世田谷区北沢2-1-1 つばさマンション1F
+  tags:
+  - 居酒屋
+  - 海鲜
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 小田急线／京王井之头线下北泽站步行约4分钟
+  hours: 17:00–23:00（以官网公告为准）
+  fee: 约4000–5500日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 人气极高，周末建议提前电话或网上订座
+  source_name: 运营方／机构
+  source_url: https://uoshins.com/shimokitazawa/
+  extra_url: https://retty.me/area/PRE13/ARE664/SUB2201/100000010826/
+  verified_at: '2026-12-22'
+  aliases: Uoshin Shimokitazawa 下北泽鱼真海鲜酒场
+- id: PC0579
+  name_cn: 浅草 Hoppy 通
+  name_ja: 浅草ホッピー通り
+  grade: 4
+  cat_id: T10-01-04
+  area_id: J06-01
+  highlight: 浅草寺西侧热闹非凡的露天大排档酒场街，又称“炖煮通”，白天起便可坐路边摊喝加冰 Hoppy 烧酒配热腾腾牛筋炖煮。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都台東区浅草2丁目
+  tags:
+  - 居酒屋
+  - 夜生活
+  - 步行
+  transport: 筑波快线浅草站步行约3分钟，东京Metro浅草站步行约6分钟
+  hours: 各店不同（多为11:00–23:00前后）
+  fee: 约2000–3500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 露天席位多且氛围热闹，部分店铺仅收现金并有お通し小菜费
+  source_name: 旅游指南
+  source_url: https://4travel.jp/dm_shisetsu/11322262
+  verified_at: '2026-12-22'
+  aliases: Asakusa Hoppy Street 浅草炖煮通 霍皮街
+- id: PC0580
+  name_cn: 涩谷饮兵卫横丁
+  name_ja: 渋谷のんべい横丁
+  grade: 4
+  cat_id: T10-01-04
+  area_id: J13-01
+  highlight: 紧贴山手线铁轨旁保留昭和25年风貌的窄巷酒场街，红灯笼下挤满近40间数坪大的烤鸡串、关东煮与小酒吧，串店体验极佳。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区渋谷1-25
+  tags:
+  - 居酒屋
+  - 夜生活
+  - 打卡
+  - 步行
+  transport: JR／东京Metro涩谷站宫益坂口步行约2分钟
+  hours: 各店不同（多为17:00–24:00前后，周日多数店休）
+  fee: 单店约2000–4000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 单店多仅6–8席适合1–2人同行，部分小店仅收现金或收座位费
+  source_name: 当地观光／商店街协会
+  source_url: http://nonbei.tokyo/
+  extra_url: https://www.gltjp.com/ja/directory/item/10870/
+  verified_at: '2026-12-22'
+  aliases: Shibuya Nonbei Yokocho Drunkard's Alley 涩谷酒鬼横丁
+- id: PC0581
+  name_cn: 虎之门横丁
+  name_ja: 虎ノ門横丁
+  grade: 4
+  cat_id: T10-01-04
+  area_id: J03-05
+  highlight: 位于虎之门之丘商业塔3层的摩登室内酒场横丁，汇聚二十余家东京人气名店分号及角打酒屋，干净整洁、雨天也能轻松串店。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区虎ノ門1-17-1 虎ノ門ヒルズ ビジネスタワー3F
+  tags:
+  - 居酒屋
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro日比谷线虎之门之丘站直通，银座线虎之门站步行约5分钟
+  hours: 11:00–23:00（各店休业日与时段略有不同）
+  fee: 约3000–6000日元
+  reservation: 无需预约
+  related_id: PB009
+  status: 正常开放
+  notes: 横丁内“寄合席”可自由外带多家名店下酒菜同桌品尝
+  source_name: 运营方／机构
+  source_url: https://www.toranomonhills.com/toranomonyokocho/
+  verified_at: '2026-12-22'
+  aliases: Toranomon Yokocho Toranomon Hills 虎之门酒场
+- id: PC0582
+  name_cn: 新宿歌舞伎 hall～歌舞伎横丁
+  name_ja: 新宿カブキhall～歌舞伎横丁
+  grade: 3
+  cat_id: T10-01-04
+  area_id: J04-03
+  highlight: 东急歌舞伎町塔2层霓虹祭典风大型娱乐横丁，集结北海道至冲绳及韩国10家主题酒场并带舞台演出，通宵营业至凌晨5点。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区歌舞伎町1-29-1 東急歌舞伎町タワー2F
+  tags:
+  - 居酒屋
+  - 夜生活
+  - 打卡
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 西武新宿站步行约1分钟，JR新宿站东口步行约7分钟
+  hours: 6:00–次日5:00（部分门店时段不同，无休）
+  fee: 约2500–4500日元
+  reservation: 无需预约
+  related_id: P01855
+  status: 正常开放
+  notes: 霓虹灯牌视觉张力强，夜间常有 DJ 或太鼓演出，适合夜游
+  source_name: 运营方／机构
+  source_url: https://kabukihall.com/?lang=en
+  extra_url: https://www.tokyu-kabukicho-tower.jp/floorguide/
+  verified_at: '2026-12-22'
+  aliases: Shinjuku Kabuki Hall Kabuki Yokocho 歌舞伎横丁
+- id: PC0583
+  name_cn: 越后汤泽 ぽんしゅ馆 唎酒番所
+  name_ja: ぽんしゅ館 越後湯沢驛店 唎酒番所
+  grade: 5
+  cat_id: T10-02-01
+  area_id: R60-01
+  highlight: 设于新干线越后汤泽站内的清酒朝圣地，投入硬币即可在百余台品酒机中任选品尝新潟全县酒造名酒，配各地风味盐极有趣。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 新潟県南魚沼郡湯沢町湯沢2427-3 CoCoLo湯沢内
+  tags:
+  - 品酒
+  - 清酒
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR上越新干线越后汤泽站构内直通
+  hours: 9:30–19:00（冬季可能延长，无休）
+  fee: 500日元换5枚试饮币（含小酒杯）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 东京乘上越新干线约80分钟直达，滑雪或温泉一日游必顺路体验
+  source_name: 当地观光／商店街协会
+  source_url: https://niigata-kankou.or.jp/spot/detail_7110.html
+  verified_at: '2026-12-22'
+  aliases: Ponshukan Echigo-Yuzawa 新潟清酒博物馆 越后汤泽清酒机
+- id: PC0584
+  name_cn: 四谷 铃传
+  name_ja: 地酒専門店 鈴傳
+  grade: 4
+  cat_id: T10-02-01
+  area_id: J04-06
+  highlight: 嘉永3年创业、被誉为“东京清酒角打圣地”的百年酒屋，仅平日傍晚开放3小时半的立饮区供应十四代、而今等顶级名酒。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区四谷1-10
+  tags:
+  - 品酒
+  - 清酒
+  - 老字号
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR／东京Metro四谷站步行约3分钟
+  hours: 立饮区平日17:00–20:30（L.O. 20:00，周末及节假日休）
+  fee: 约1500–3000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 仅平日傍晚开放且20点截单，热门名酒按杯限量供应
+  source_name: 运营方／机构
+  source_url: http://suzuden-sake.com/stand.html
+  extra_url: http://suzuden-sake.com/access.html
+  verified_at: '2026-12-22'
+  aliases: Suzuden Yotsuya 四谷铃传 清酒角打
+- id: PC0585
+  name_cn: 茅场町 日本酒立饮 酛
+  name_ja: 日本酒スタンド酛 茅場町店
+  grade: 4
+  cat_id: T10-02-01
+  area_id: J02-02
+  highlight: 深耕清酒文化十余年的立饮清酒吧，从新宿迁至茅场町后依旧严选小众名酒与当季生酒，可请店员按风味搭配精致下酒小菜。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区日本橋茅場町1-11-7 大成ビル1F
+  tags:
+  - 品酒
+  - 清酒
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro东西线／日比谷线茅场町站步行约2分钟
+  hours: 周一至周五15:00–22:30（周末及节假日休，以官网为准）
+  fee: 约2500–4500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 原新宿名店已搬迁至茅场町，另有东京中城八重洲姐妹店 酛TOKYO
+  source_name: 运营方／机构
+  source_url: https://fsknet.co.jp/impression/nihonshustandmoto/
+  extra_url: https://motonootomo.com/
+  verified_at: '2026-12-22'
+  aliases: Nihonshu Stand Moto Kayabacho 茅场町清酒吧
+- id: PC0586
+  name_cn: 银座 君嶋屋
+  name_ja: 銀座 君嶋屋
+  grade: 4
+  cat_id: T10-02-01
+  area_id: J02-01
+  highlight: 横滨百年名酒商直营的银座酒铺兼立饮角打吧，白天11点起就能以亲民单杯价试饮精选日本清酒、烧酒与自然酒，配芝士小食极佳。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区銀座1-2-1 紺屋ビル1F
+  tags:
+  - 品酒
+  - 清酒
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro有乐町线银座一丁目站3号出口步行约1分钟，京桥站步行约3分钟
+  hours: 11:00–19:30（年末年初休，立饮L.O. 略早）
+  fee: 单杯约500–1000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 全立饮制，喝到心仪酒款可当场在卖场购瓶带走
+  source_name: 运营方／机构
+  source_url: https://kimijimaya.co.jp/shop
+  extra_url: https://retty.me/area/PRE13/ARE2/SUB201/100000826568/
+  verified_at: '2026-12-22'
+  aliases: Ginza Kimijimaya 君嶋屋角打 银座清酒立饮
+- id: PC0587
+  name_cn: 浅草 酒之大桝 雷门店
+  name_ja: 酒の大桝 雷門店
+  grade: 3
+  cat_id: T10-02-01
+  area_id: J06-01
+  highlight: 雷门步行1分钟的老牌酒屋直营清酒吧，周末中午12点即可入店品饮全国数十款精选地酒与少量三杯品鉴套组，游客友好度高。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都台東区浅草1-2-8
+  tags:
+  - 品酒
+  - 清酒
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro银座线浅草站1号出口步行约1分钟
+  hours: 平日16:00–23:30，周末及节假日12:00–23:30（周一、周二休，以官网为准）
+  fee: 约2000–3500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 一楼为清酒零售与立饮，二楼设座位区，下酒菜亦颇丰盛
+  source_name: 运营方／机构
+  source_url: http://www.e-daimasu.com/sakebar/
+  extra_url: https://retty.me/area/PRE13/ARE9/SUB902/100000027521/
+  verified_at: '2026-12-22'
+  aliases: Sake no Daimasu Asakusa 浅草清酒吧 大桝
+- id: PC0588
+  name_cn: 六本木 BAR 莨樽
+  name_ja: BAR 莨樽 ro-taru
+  grade: 4
+  cat_id: T10-02-02
+  area_id: J03-02
+  highlight: 六本木静巷内藏酒极为深厚的单桶威士忌与老酒专门吧，除珍稀苏威与日威外更可按15ml小杯品鉴高年份绝版装瓶。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区六本木7-16-5 六本木戸田ビル1F
+  tags:
+  - 酒吧
+  - 威士忌
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro日比谷线／都营大江户线六本木站步行约4分钟
+  hours: 周一至周六18:00–次日2:00（周日休）
+  fee: 约4000–10000日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 提供15ml品鉴份量，方便体验高价珍稀威士忌
+  source_name: 运营方／机构
+  source_url: https://rotaru.yko.co.jp/
+  verified_at: '2026-12-22'
+  aliases: BAR ro-taru Roppongi 六本木莨樽威士忌吧
+- id: PC0589
+  name_cn: 池袋 Aloha Whisky Bar
+  name_ja: Aloha Whisky
+  grade: 4
+  cat_id: T10-02-02
+  area_id: J16-01
+  highlight: 以热带轻松氛围打破严肃感的威士忌宝库，墙面堆满数百款苏格兰独立装瓶商与稀缺日本威士忌，英语沟通流畅深受酒客喜爱。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区西池袋3-29-11 泉ビル3B
+  tags:
+  - 酒吧
+  - 威士忌
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR／东京Metro池袋站西口步行约4分钟
+  hours: 周二至周六18:00–24:00，周日及周一18:00–23:00（不定休）
+  fee: 约3000–6000日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 吧台席位有限，国际威士忌爱好者口碑极高，建议提前联络确认空位
+  source_name: 美食媒体／指南
+  source_url: https://watashiwhisky.com/partners/%E6%97%A5%E6%9C%AC-%E6%B1%A0%E8%A2%8Baloha-whisky/
+  extra_url: https://retty.me/area/PRE13/ARE662/SUB66201/100001674981/
+  verified_at: '2026-12-22'
+  aliases: Aloha Whisky Bar Ikebukuro 池袋阿罗哈威士忌吧
+- id: PC0590
+  name_cn: 西新宿 Bar Zoetrope
+  name_ja: Bar Zoetrope
+  grade: 4
+  cat_id: T10-02-02
+  area_id: J04-02
+  highlight: 专注日本威士忌的殿堂级藏酒酒吧，吧台后方密布逾300款停产珍稀日威与小众新锐蒸馏厂酒款，背景常放无声老电影。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区西新宿7-10-14 ガイアビル4 3F
+  tags:
+  - 酒吧
+  - 威士忌
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 都营大江户线新宿西口站步行约2分钟，JR新宿站西口步行约5分钟
+  hours: 周一至周六17:00–23:00（周日休）
+  fee: 约3000–7000日元（另收座位费）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 氛围安静克制，适合1–2人小声细品日威，切勿喧哗
+  source_name: 美食媒体／指南
+  source_url: https://retty.me/area/PRE13/ARE1/SUB112/100000012689/
+  verified_at: '2026-12-22'
+  aliases: Bar Zoetrope Shinjuku 西新宿日威酒吧
+- id: PS029
+  name_cn: 东京威士忌图书馆
+  name_ja: TOKYO Whisky Library
+  grade: 4
+  cat_id: T10-02-02
+  area_id: J03-07
+  highlight: 适合在表参道晚餐后按风味挑威士忌，藏酒墙也是空间看点。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区南青山5-5-24 2F
+  tags:
+  - 夜间
+  source_name: 运营方／机构
+  source_url: https://www.tokyo-whisky-library.com/
+  verified_at: '2026-12-20'
+- id: PC0591
+  name_cn: 两国 麦酒俱乐部 Popeye
+  name_ja: 麦酒倶楽部ポパイ
+  grade: 4
+  cat_id: T10-02-03
+  area_id: J07-03
+  highlight: 1996年开业的日本精酿啤酒圣地，吧台常设逾70个生啤酒头，齐聚日本各地与欧美精选精酿并配有招牌精酿下酒料理。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都墨田区両国2-18-7 ハイツ両国駅前102
+  tags:
+  - 酒吧
+  - 精酿啤酒
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR总武线两国站西口步行约2分钟
+  hours: 周二至周五15:00–23:00，周六14:00起（周日休，以现场公告为准）
+  fee: 约3000–5000日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 拥有自有酿酒厂“两国麦酒研究所”，建议早到享早鸟赠小食优惠
+  source_name: 美食媒体／指南
+  source_url: https://www.jbja.jp/archives/43541
+  extra_url: https://japanhop.jp/beerpub/5252/
+  verified_at: '2026-12-22'
+  aliases: Beer Club Popeye Ryogoku 两国大力水手精酿
+- id: PC0592
+  name_cn: 代官山 SPRING VALLEY BREWERY TOKYO
+  name_ja: SPRING VALLEY BREWERY TOKYO
+  grade: 4
+  cat_id: T10-02-03
+  area_id: J13-06
+  highlight: 坐落于 LOG ROAD 代官山内附设透明酿造罐的大型精酿啤酒工坊餐厅，必点六款核心精酿与小食的配对品鉴盘，从上午即可开喝。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区代官山町13-1 ログロード代官山1号棟
+  tags:
+  - 酒吧
+  - 精酿啤酒
+  - 餐饮
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东急东横线代官山站步行约4分钟，JR惠比寿站步行约7分钟
+  hours: 周一至周六11:00–23:00，周日11:00–22:00（不定休）
+  fee: 约2500–5000日元
+  reservation: 建议预约
+  related_id: P00289
+  status: 正常开放
+  notes: 空间开阔带户外露台，既适合白昼轻松饮酒也适合多人聚餐
+  source_name: 运营方／机构
+  source_url: https://www.springvalleybrewery.jp/pub/tokyo/1st_floor/
+  extra_url: https://restaurant.ikyu.com/107118
+  verified_at: '2026-12-22'
+  aliases: SVB Tokyo Daikanyama 麒麟精酿工坊 代官山精酿
+- id: PC0593
+  name_cn: 奥多摩 VERTERE 精酿酒馆
+  name_ja: VERTERE Okutama Taproom
+  grade: 4
+  cat_id: T10-02-03
+  area_id: J53-03
+  highlight: 藏于奥多摩站前百年古民家的独立精酿酿造厂直营酒吧，坐拥山间绿意庭院，徒步溪谷后畅饮新鲜现酿果香 IPA 堪称绝配。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都西多摩郡奥多摩町氷川212
+  tags:
+  - 酒吧
+  - 精酿啤酒
+  - 户外
+  - 徒步顺路
+  - 步行
+  transport: JR青梅线奥多摩站步行约1分钟
+  hours: 周末11:00–19:30（Food L.O. 18:00，平日营业安排以官网为准）
+  fee: 约1500–3000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 本店主打周末开放，附近另有罐装瓶装外带店，出发前请确认官网营业日
+  source_name: 运营方／机构
+  source_url: http://verterebrew.com/shoplist/
+  verified_at: '2026-12-22'
+  aliases: VERTERE Okutama 奥多摩精酿啤酒
+- id: PC0594
+  name_cn: 涩谷 Mikkeller Tokyo
+  name_ja: Mikkeller Tokyo
+  grade: 4
+  cat_id: T10-02-03
+  area_id: J13-01
+  highlight: 丹麦知名精酿品牌在涩谷百轩店打造的木质北欧风直营酒馆，20支酒头高频轮换限定酸啤、IPA与合作款，国际氛围浓厚。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区道玄坂2-19-11 中村ビル1F
+  tags:
+  - 酒吧
+  - 精酿啤酒
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR／东京Metro涩谷站步行约6分钟，京王井之头线神泉站步行约4分钟
+  hours: 周一至周四16:00–24:00，周五至周日15:00起（无休，最新时段以官方SNS为准）
+  fee: 约2000–4000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 全店无座位费且支持半品脱小杯试饮，周边为道玄坂百轩店夜游区
+  source_name: 美食媒体／指南
+  source_url: https://retty.me/area/PRE13/ARE8/SUB806/100001337261/
+  extra_url: https://my-beers.com/bars/1
+  verified_at: '2026-12-22'
+  aliases: Mikkeller Tokyo Shibuya 米凯乐东京 涩谷精酿
+- id: PC0595
+  name_cn: 胜沼葡萄之丘 地下葡萄酒窖
+  name_ja: 勝沼ぶどうの丘 地下ワインカーヴ
+  grade: 5
+  cat_id: T10-02-04
+  area_id: R39-01
+  highlight: 山梨甲州葡萄酒产区核心地标，购买专属试饮碟即可在恒温地下酒窖畅饮对比约200款通过甲州市官方评审的甲州白与贝利A红酒。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 山梨県甲州市勝沼町菱山5093
+  tags:
+  - 品酒
+  - 葡萄酒
+  - 景观
+  - 室内
+  - 雨天可玩
+  transport: JR中央本线胜沼葡萄乡站步行约20分钟或乘出租车约5分钟
+  hours: 9:00–17:30（无休，设施维护日除外）
+  fee: 试饮容器2200日元（含地下酒窖畅饮）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 东京新宿乘特急约90分钟可达，自驾驾驶人严禁饮酒
+  source_name: 运营方／机构
+  source_url: https://budounooka.com/
+  extra_url: https://www.yamanashi-kankou.jp/kankou/specialty/n_6968.html
+  verified_at: '2026-12-22'
+  aliases: Katsunuma Budounooka Wine Cave 胜沼葡萄之丘酒窖 甲州葡萄酒
+- id: PC0596
+  name_cn: 富谷 Ahiru Store 自然酒吧
+  name_ja: アヒルストア
+  grade: 4
+  cat_id: T10-02-04
+  area_id: J13-04
+  highlight: 东京自然葡萄酒热潮的传奇地标小馆，吧台拥挤却气氛绝佳，店烤酵母面包、鹅肝酱与全球小农自然酒令食客甘愿开店前排队。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区富ヶ谷1-19-4
+  tags:
+  - 酒吧
+  - 葡萄酒
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro代代木公园站步行约5分钟，小田急代代木八幡站步行约5分钟
+  hours: 周一至周五18:00–24:00，周六15:00–21:00（周日、节假日及第1个周六休）
+  fee: 约4000–7000日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 立饮区不预约常需开门前排队，座位区预约难度高
+  source_name: 美食媒体／指南
+  source_url: https://retty.me/area/PRE13/ARE664/SUB111/100000005282/
+  extra_url: https://r.gnavi.co.jp/rugdt60h0000/
+  verified_at: '2026-12-22'
+  aliases: Ahiru Store Tomigaya 鸭子商店 自然酒小馆
+- id: PC0597
+  name_cn: 惠比寿 winestand waltz
+  name_ja: winestand waltz
+  grade: 3
+  cat_id: T10-02-04
+  area_id: J13-05
+  highlight: 惠比寿安静街角极受老饕偏爱的极简立饮葡萄酒吧，精选法国自然派与精品小庄杯卖酒，配简洁冷切芝士适合餐前或续摊微醺。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区恵比寿4-24-3 シマダビル1F
+  tags:
+  - 酒吧
+  - 葡萄酒
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR／东京Metro日比谷线惠比寿站东口步行约8分钟
+  hours: 19:00–24:00前后（周日及不定休）
+  fee: 约2000–4000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 空间小巧为立饮形式，适合1–2人轻饮聊天
+  source_name: 美食媒体／指南
+  source_url: https://retty.me/area/PRE13/ARE7/SUB701/100000745870/
+  extra_url: https://gourmet-calendar.com/restaurants/21067824
+  verified_at: '2026-12-22'
+  aliases: winestand waltz Ebisu 惠比寿红酒立饮
+- id: PC0598
+  name_cn: 西麻布 葡呑
+  name_ja: 葡呑
+  grade: 3
+  cat_id: T10-02-04
+  area_id: J03-02
+  highlight: 西麻布小巷中由古民家改建的“和风家常菜×葡萄酒”人气酒场，一楼轻松立饮、二楼可落座，擅长用精选红白葡萄酒搭配日式炖菜。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都港区西麻布4-2-14
+  tags:
+  - 酒吧
+  - 葡萄酒
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro日比谷线广尾站步行约9分钟，六本木站步行约12分钟
+  hours: 周一至周五18:30–24:00（周末休，最新营业日以店铺为准）
+  fee: 约4000–7000日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 二楼餐桌区建议预约，一楼吧台适合临场小酌
+  source_name: 美食媒体／指南
+  source_url: https://retty.me/area/PRE13/ARE14/SUB1402/100000020451/
+  extra_url: https://gourmet.suntory.co.jp/shop/0X00132196/
+  verified_at: '2026-12-22'
+  aliases: Bunon Nishi-Azabu 西麻布葡吞葡萄酒吧
+- id: PC0599
+  name_cn: 涩谷 The SG Club
+  name_ja: The SG Club
+  grade: 5
+  cat_id: T10-02-05
+  area_id: J13-01
+  highlight: 常年位居世界及亚洲五十佳酒吧前列的后闲信吾旗舰店，一楼 Guzzle 轻松明快、地下 Sip 典雅私密，创意和风鸡尾酒极具水准。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区神南1-7-8
+  tags:
+  - 酒吧
+  - 鸡尾酒
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR／东京Metro涩谷站步行约7分钟
+  hours: Guzzle 17:00–次日2:00，Sip 18:00–次日2:00（无休，节假日微调）
+  fee: 约3500–6000日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 一楼适合随性立饮或小坐，地下 Sip 区晚间热门建议提前预约
+  source_name: 运营方／机构
+  source_url: https://sg-management.jp/
+  extra_url: https://r.gnavi.co.jp/8p3zck6k0000/
+  verified_at: '2026-12-22'
+  aliases: The SG Club Shibuya 后闲信吾 亚洲五十佳酒吧
+- id: PC0600
+  name_cn: 西新宿 Bar BenFiddich
+  name_ja: Bar BenFiddich
+  grade: 5
+  cat_id: T10-02-05
+  area_id: J04-02
+  highlight: 世界五十佳酒吧常客，调酒师鹿山博康以自家农场种植香草、香料与药草酒现场研磨现调的“农场到酒杯”体验闻名全球。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区西新宿1-13-7 大和家ビル9F
+  tags:
+  - 酒吧
+  - 鸡尾酒
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR新宿站西口步行约4分钟
+  hours: 18:00–次日1:00（不定休，以官方SNS为准）
+  fee: 约4000–8000日元
+  reservation: 需预约
+  status: 正常开放
+  notes: 座位极少且极度抢手，若订不到位可尝试同栋2楼姐妹店 Bar B&F
+  source_name: 运营方／机构
+  source_url: https://www.benfiddich.tokyo/jp/index.html
+  extra_url: https://san-tatsu.jp/spots/84926/
+  verified_at: '2026-12-22'
+  aliases: Bar BenFiddich Shinjuku 鹿山博康 药草鸡尾酒吧
+- id: PC0601
+  name_cn: 惠比寿 BAR TRENCH
+  name_ja: BAR TRENCH
+  grade: 4
+  cat_id: T10-02-05
+  area_id: J13-05
+  highlight: 多次入选亚洲五十佳酒吧的惠比寿名店，以苦艾酒、药草利口酒与精湛经典鸡尾酒闻名，复古木质吧台与老派调酒手艺极具魅力。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区恵比寿西1-5-8 DISビル102
+  tags:
+  - 酒吧
+  - 鸡尾酒
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR／东京Metro日比谷线惠比寿站西口步行约3分钟
+  hours: 19:00–次日2:00（周日及节假日休，节前日营业）
+  fee: 约3500–6000日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 空间紧凑、英文友好，附近另有姐妹店 Bar TRENCH ANNEX
+  source_name: 美食媒体／指南
+  source_url: https://bar-navi.suntory.co.jp/shop/S000004506/
+  extra_url: https://retty.me/area/PRE13/ARE7/SUB701/100000003636/
+  verified_at: '2026-12-22'
+  aliases: Bar Trench Ebisu 惠比寿经典鸡尾酒吧
+- id: PC0602
+  name_cn: 银座 Bar Lupin
+  name_ja: Bar Lupin
+  grade: 4
+  cat_id: T10-02-05
+  area_id: J02-01
+  highlight: 昭和3年开业、因太宰治与坂口安吾等文豪常客而留名文学史的银座地下老酒吧，经典金菲士与复古无背景音乐氛围宛如穿越时空。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区銀座5-5-11 塚本不動産ビルB1F
+  tags:
+  - 酒吧
+  - 鸡尾酒
+  - 老字号
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro银座站B5出口步行约2分钟
+  hours: 17:00–23:30（L.O. 23:00，周日休，最新营业日以官网为准）
+  fee: 约3000–5000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 不接受预约，店内存有太宰治著名坐姿照片，适合安静体验银座老派酒吧
+  source_name: 运营方／机构
+  source_url: http://www.lupin.co.jp/
+  extra_url: https://retty.me/area/PRE13/ARE2/SUB201/100000008132/
+  verified_at: '2026-12-22'
+  aliases: Bar Lupin Ginza 太宰治酒吧 银座鲁邦酒吧
+- id: PS030
+  name_cn: 银座 High Five 酒吧
+  name_ja: BAR HIGH FIVE
+  grade: 4
+  cat_id: T10-02-05
+  area_id: J02-01
+  highlight: 偏好经典调酒和吧台交流时适合安排在银座晚间行程里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区銀座5-4-15 地下1层
+  tags:
+  - 夜间
+  source_name: 运营方／机构
+  source_url: https://www.barhighfive.com/map
+  verified_at: '2026-12-20'
+- id: PC0603
+  name_cn: 东麻布 Japanese Spirits & SAKE Bar 2102
+  name_ja: Japanese Spirits&SAKE Bar 2102
+  grade: 4
+  cat_id: T10-02-06
+  area_id: J03-03
+  highlight: 紧邻东京塔的无招牌隐藏式和酒专门吧，严选逾500款本格烧酎、泡盛、日本精酿金酒与清酒，全席禁烟且调酒师讲解细致。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区東麻布2-10-2
+  tags:
+  - 酒吧
+  - 烧酒
+  - 品酒
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 都营大江户线赤羽桥站步行约5分钟，麻布十番站6号出口步行约5分钟
+  hours: 20:00–24:00（营业日及结束时间以官网或预约页为准）
+  fee: 约4000–7000日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 完全禁烟，主打日本本土蒸馏烈酒与珍稀烧酎品鉴，建议预约
+  source_name: 运营方／机构
+  source_url: https://bar2102.com/drink-list/welcome-story/
+  extra_url: https://www.tablecheck.com/ja/japanese-spiritssakebar-2102
+  verified_at: '2026-12-22'
+  aliases: Bar 2102 Azabu-Tokyo 东麻布烧酒烈酒吧
+- id: PC0604
+  name_cn: 新宿 烧酒酒吧 路地
+  name_ja: 路地
+  grade: 3
+  cat_id: T10-02-06
+  area_id: J04-01
+  highlight: 新宿三丁目站旁的独栋烧酒专门酒馆，囊括都内顶尖规模的芋烧酎、麦烧酎、黑糖烧酎与稀缺梦幻名酒，搭配炭烤豚肉串极佳。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区新宿3-17-17 B1～3F
+  tags:
+  - 酒吧
+  - 烧酒
+  - 居酒屋
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR新宿站东口步行约3分钟，东京Metro新宿三丁目站步行约1分钟
+  hours: 16:30–23:30（不定休，以官网为准）
+  fee: 约4000–5500日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 提供多款难得一见的九州梦幻本格烧酎单杯点饮
+  source_name: 运营方／机构
+  source_url: https://roji-shinjuku.com/
+  verified_at: '2026-12-22'
+  aliases: Roji Shinjuku Shochu Bar 新宿烧酒吧
+- id: PC0605
+  name_cn: 银座 九州料理与烧酒 芋藏
+  name_ja: 九州うまいもんと焼酎 芋蔵 銀座店
+  grade: 3
+  cat_id: T10-02-06
+  area_id: J02-01
+  highlight: 设有壮观烧酒酒窖的九州本格烧酎专门酒馆，陈列鹿儿岛、宫崎等九州名产芋麦米烧酎并配牛肠锅、马刺等乡土下酒菜。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区銀座8-3 東京高速道路西土橋ビル2F
+  tags:
+  - 酒吧
+  - 烧酒
+  - 居酒屋
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR／东京Metro新桥站银座口步行约3分钟
+  hours: 周一至周四17:00–23:30，周五至次日2:00，周六17:00–23:00（周日休）
+  fee: 约4000–6000日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 可按锁冰、加温水、前割等传统饮法体验不同产区本格烧酎
+  source_name: 运营方／机构
+  source_url: https://imozo.jproject-shop.jp/ginza/
+  verified_at: '2026-12-22'
+  aliases: Imozo Ginza 芋藏银座 九州烧酒
+- id: PC0606
+  name_cn: 东京安达仕酒店 屋顶酒吧
+  name_ja: アンダーズ 東京 ルーフトップ バー
+  grade: 5
+  cat_id: T10-03-01
+  area_id: J03-05
+  highlight: 位于虎之门之丘森大厦52层顶楼的半露天屋顶酒吧，直面东京湾、彩虹大桥与璀璨都心天际线，以茶香与水果创意鸡尾酒闻名。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区虎ノ門1-23-4 虎ノ門ヒルズ 森タワー52F
+  tags:
+  - 酒吧
+  - 屋顶
+  - 夜景
+  - 夜生活
+  - 步行
+  transport: 东京Metro日比谷线虎之门之丘站步行约3分钟，银座线虎之门站步行约5分钟
+  hours: 17:00–24:00（L.O. 饮品23:30，季节时段可能微调）
+  fee: 约4000–8000日元（露台席另收座位费）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 有休闲正装着装要求，20岁以下不可入场，露台极热门建议预约
+  source_name: 运营方／机构
+  source_url: https://www.hyatt.com/andaz/ja-JP/tyoaz-andaz-tokyo-toranomon-hills/dining
+  extra_url: https://www.toranomonhills.com/gourmet_shops/0010.html
+  verified_at: '2026-12-22'
+  aliases: Rooftop Bar Andaz Tokyo 安达仕屋顶酒吧 虎之门高空吧
+- id: PC0607
+  name_cn: 六本木 BALCON TOKYO
+  name_ja: BALCON TOKYO
+  grade: 4
+  cat_id: T10-03-01
+  area_id: J03-02
+  highlight: 三井花园酒店六本木普米尔顶层14楼的高空露台酒吧餐厅，阳台直望东京塔与六本木灯火，夜间鸡尾酒与烤牛肉等餐点俱佳。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区六本木3-15-17 三井ガーデンホテル六本木プレミア14F
+  tags:
+  - 酒吧
+  - 屋顶
+  - 夜景
+  - 夜生活
+  - 步行
+  transport: 东京Metro日比谷线／都营大江户线六本木站5号出口步行约5分钟
+  hours: 晚餐及酒吧17:00–23:00（周末至24:00前后，以官网为准）
+  fee: 约4000–8000日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 露台观东京塔视野极佳，建议提前预订窗边或阳台座位
+  source_name: 运营方／机构
+  source_url: https://balcon-tokyo.zetton.co.jp/
+  extra_url: https://restaurant.ikyu.com/114487
+  verified_at: '2026-12-22'
+  aliases: Balcon Tokyo Roppongi 六本木露台酒吧
+- id: PC0608
+  name_cn: 涩谷 CÉ LA VI TOKYO
+  name_ja: CÉ LA VI TOKYO
+  grade: 4
+  cat_id: T10-03-01
+  area_id: J13-01
+  highlight: 源自新加坡金沙酒店的空中露台酒吧兼酒廊，占据东急广场涩谷17至18层，可一边吹风俯瞰涩谷繁华街景一边听 DJ 音乐小酌。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区道玄坂1-2-3 東急プラザ渋谷17F・18F
+  tags:
+  - 酒吧
+  - 屋顶
+  - 夜景
+  - 夜生活
+  - 步行
+  transport: JR／东京Metro涩谷站西口步行约2分钟
+  hours: 11:00–23:00前后（酒廊与夜间俱乐部时段以官网为准）
+  fee: 约3000–7000日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 夜间酒廊及俱乐部时段有年龄与着装限制，遇雨天露台关闭
+  source_name: 运营方／机构
+  source_url: https://jp.celavi.com/ja-jp
+  verified_at: '2026-12-22'
+  aliases: CE LA VI Tokyo Shibuya 涩谷空中酒吧
+- id: PC0609
+  name_cn: 表参道 TWO ROOMS 露台酒吧
+  name_ja: TWO ROOMS
+  grade: 4
+  cat_id: T10-03-01
+  area_id: J03-07
+  highlight: 青山 Ao 大厦5层的都会露天水景露台酒吧，将酒吧与餐厅以走廊区隔，傍晚至入夜在开阔露台吹风小酌颇受时尚与国际客青睐。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区北青山3-11-7 Aoビル5F
+  tags:
+  - 酒吧
+  - 屋顶
+  - 夜景
+  - 夜生活
+  - 步行
+  transport: 东京Metro表参道站B2出口步行约1分钟
+  hours: 11:30–23:00前后（酒吧区时段以官网为准）
+  fee: 约3500–8000日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 紧邻表参道站出口，露台席在春秋两季非常紧俏
+  source_name: 运营方／机构
+  source_url: https://tworooms.jp/
+  extra_url: https://retty.me/area/PRE13/ARE23/SUB2302/100000437855/
+  verified_at: '2026-12-22'
+  aliases: TWO ROOMS Grill Bar Omotesando 表参道露台酒吧
+- id: PC0610
+  name_cn: 新宿 ZEROTOKYO
+  name_ja: ZEROTOKYO
+  grade: 4
+  cat_id: T10-03-02
+  area_id: J04-03
+  highlight: 横跨东急歌舞伎町塔地下2至4层的日本最大级夜间娱乐俱乐部，多厅联动容纳千余人，声光舞美前沿且汇聚国际电音与嘻哈演出。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区歌舞伎町1-29-1 東急歌舞伎町タワーB1～B4F
+  tags:
+  - 夜生活
+  - 音乐
+  - DJ
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 西武新宿站步行约1分钟，JR新宿站东口步行约7分钟
+  hours: 23:00–次日4:30（依活动排期开放）
+  fee: 入场费约3000–5000日元（视活动而定）
+  reservation: 建议预约
+  related_id: P01855
+  status: 正常开放
+  notes: 满20岁凭护照原件入场，热门国际 DJ 场次建议官网预购门票
+  source_name: 运营方／机构
+  source_url: https://zerotokyo.jp/
+  extra_url: https://www.tokyu-kabukicho-tower.jp/
+  verified_at: '2026-12-22'
+  aliases: ZEROTOKYO Shinjuku Kabukicho 新宿大型夜店
+- id: PC0611
+  name_cn: 涩谷 WOMB
+  name_ja: WOMB
+  grade: 4
+  cat_id: T10-03-02
+  area_id: J13-01
+  highlight: 自2000年屹立涩谷圆山町的亚洲殿堂级电子音乐俱乐部，拥有巨型镜球与世界顶级音响系统，常邀国际 Techno 与 House 名 DJ 驻场。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区円山町2-16
+  tags:
+  - 夜生活
+  - 音乐
+  - DJ
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR／东京Metro涩谷站步行约8分钟，京王井之头线神泉站步行约4分钟
+  hours: 23:00–次日4:30（依当晚演出排期开放）
+  fee: 入场费约2500–4500日元（视演出而定）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 需满20岁并携带带照片有效护照或证件入场，行前查官网活动排期
+  source_name: 运营方／机构
+  source_url: https://www.womb.co.jp/ja
+  extra_url: https://www.asoview.com/base/163534/
+  verified_at: '2026-12-22'
+  aliases: WOMB Tokyo Shibuya 涩谷电音俱乐部
+- id: PC0612
+  name_cn: 表参道 VENT
+  name_ja: VENT
+  grade: 4
+  cat_id: T10-03-02
+  area_id: J03-07
+  highlight: 南青山地下专为资深电音迷打造的发烧级音响俱乐部，主打地下 Techno 与 House，声场纯净细腻且客群专注音乐本身。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区南青山3-18-19 フェスタ表参道ビルB1F
+  tags:
+  - 夜生活
+  - 音乐
+  - DJ
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro表参道站A4出口步行约1分钟
+  hours: 23:00–次日5:00（主要周末及节前日依排期开放）
+  fee: 入场费约2500–4500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 20岁以上凭护照原件入场，0点前早鸟入场常有门票折扣
+  source_name: 运营方／机构
+  source_url: http://vent-tokyo.net/
+  extra_url: https://afterzero.jp/ja/clubs/vent/
+  verified_at: '2026-12-22'
+  aliases: VENT Omotesando Aoyama 青山地下电音俱乐部
+- id: PC0613
+  name_cn: 惠比寿 BAR MARTHA 黑胶酒吧
+  name_ja: BAR MARTHA
+  grade: 4
+  cat_id: T10-03-03
+  area_id: J13-05
+  highlight: 惠比寿人气极高的发烧级黑胶唱片酒吧，巨型复古 TANNOY 音箱播放经典摇滚、灵魂与爵士黑胶，吧台昏暗温暖且洋食下酒菜好吃。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区恵比寿1-22-23 ヴェラハイツ恵比寿109
+  tags:
+  - 酒吧
+  - 音乐
+  - 黑胶
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR／东京Metro日比谷线惠比寿站东口步行约5分钟
+  hours: 19:00–次日3:00（不定休，夏期及年末年初休）
+  fee: 约3000–6000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 店内规矩较严，禁止大声交谈与随意拍照，请遵守店员引导专注听音乐
+  source_name: 美食媒体／指南
+  source_url: https://retty.me/area/PRE13/ARE7/SUB701/100000015020/
+  extra_url: https://www.hotpepper.jp/strJ000952038/
+  verified_at: '2026-12-22'
+  aliases: Bar Martha Ebisu 玛莎黑胶酒吧 惠比寿唱片吧
+- id: PC0614
+  name_cn: 涩谷 JBS 黑胶爵士酒吧
+  name_ja: JBS
+  grade: 4
+  cat_id: T10-03-03
+  area_id: J13-01
+  highlight: 全称 Jazz Blues Soul，涩谷道玄坂二楼四壁塞满逾万张黑胶唱片的传奇小酒吧，点一杯威士忌即可静享店主挑选的灵魂乐与爵士乐。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区道玄坂1-17-10 第二宝ビル2F
+  tags:
+  - 酒吧
+  - 音乐
+  - 黑胶
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR／东京Metro涩谷站步行约5分钟
+  hours: 19:00–23:00（周三至21:00，不定休以现场为准）
+  fee: 约1500–3000日元（免座位费或低消费）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 空间小巧且人气极高，仅适合1–2人轻声听歌，多为现金结账
+  source_name: 美食媒体／指南
+  source_url: https://retty.me/area/PRE13/ARE8/SUB803/100000752602/
+  verified_at: '2026-12-22'
+  aliases: JBS Shibuya Jazz Blues Soul 涩谷黑胶吧
+- id: PC0615
+  name_cn: 涩谷 THE MUSIC BAR -CAVE SHIBUYA-
+  name_ja: THE MUSIC BAR -CAVE SHIBUYA-
+  grade: 4
+  cat_id: T10-03-03
+  area_id: J13-01
+  highlight: 由音乐制作人小林武史与知名音响团队打造的现代地下听音酒吧，3000余张精选黑胶配定制音响及高水准创意鸡尾酒，对新手友好。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区渋谷1-15-12 LAIDOUT SHIBUYA B1F
+  tags:
+  - 酒吧
+  - 音乐
+  - 黑胶
+  - 鸡尾酒
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro涩谷站B1出口步行约2分钟，JR涩谷站步行约4分钟
+  hours: 周一至周四18:00–次日0:30，周五至周六18:00–次日3:00（周日休）
+  fee: 约3500–6000日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 现代时髦氛围，既能认真听黑胶也能轻松与朋友交谈
+  source_name: 美食媒体／指南
+  source_url: https://www.arban-mag.com/article/79275
+  verified_at: '2026-12-22'
+  aliases: THE MUSIC BAR CAVE SHIBUYA 涩谷音乐酒吧
+- id: PC0616
+  name_cn: 高田马场 Jazz Spot INTRO
+  name_ja: Jazz Spot INTRO
+  grade: 4
+  cat_id: T10-03-03
+  area_id: J04-07
+  highlight: 1975年创业的老牌地下爵士音乐酒吧，以高水准即兴 Jam Session 闻名东京乐界，非演出时段亦可伴随发烧音响小酌听黑胶。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区高田馬場2-14-8 NTビルB1F
+  tags:
+  - 酒吧
+  - 音乐
+  - 爵士
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR／西武新宿线／东西线高田马场站早稻田口步行约4分钟
+  hours: 周二至周五及周日18:30–24:00，周六18:30–次日4:30（周一休）
+  fee: 约2000–4000日元（含音乐费参考）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 周六通宵即兴演奏场次氛围极热烈，行前可查当周演出日程
+  source_name: 旅游指南
+  source_url: https://livejapan.com/ja/in-tokyo/in-pref-tokyo/in-tokyo_train_station/article-a0000783/
+  extra_url: https://retty.me/area/PRE13/ARE661/SUB103/100000721872/
+  verified_at: '2026-12-22'
+  aliases: Jazz Spot Intro Takadanobaba 高田马场爵士酒吧
+- id: PC0617
+  name_cn: 新桥 歌谣曲酒吧 Spotlight
+  name_ja: 歌謡曲バー スポットライト 新橋店
+  grade: 4
+  cat_id: T10-03-04
+  area_id: J03-05
+  highlight: 东京最具代表性的70至80年代昭和歌谣曲黑胶酒吧，馆藏数千张黑胶单曲可供客人填单点播，满墙复古偶像唱片氛围拉满。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区新橋3-16-3 烏森ビルB1F
+  tags:
+  - 酒吧
+  - 音乐
+  - 复古
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR／东京Metro新桥站乌森口步行约2分钟
+  hours: 周一至周六20:00–次日3:00（周日及节假日休）
+  fee: 约2500–4500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 可在点歌卡写下松田圣子、中森明菜等昭和金曲请 DJ 现场播黑胶
+  source_name: 运营方／机构
+  source_url: https://www.spot-light.jp/shinbashi/
+  extra_url: https://retty.me/area/PRE13/ARE2/SUB1601/100000060232/
+  verified_at: '2026-12-22'
+  aliases: Kayokyoku Bar Spotlight Shinbashi 昭和歌谣酒吧 新桥复古歌谣吧
+- id: PC0618
+  name_cn: 千驮谷 昭和歌谣居酒屋 UFO
+  name_ja: 昭和歌謡居酒屋UFO
+  grade: 3
+  cat_id: T10-03-04
+  area_id: J13-07
+  highlight: 以70至90年代昭和平成怀旧歌谣为主题的复古酒馆，墙面贴满老海报与怀旧杂货，提供畅饮加复古金曲卡拉OK，一人客也很融洽。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区千駄ヶ谷4-29-12 北参道ダイヤモンドパレス104
+  tags:
+  - 酒吧
+  - 音乐
+  - 复古
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR代代木站步行约4分钟，东京Metro北参道站步行约4分钟
+  hours: 19:00–次日5:00（营业日及套餐详情以官网或预约页为准）
+  fee: 约3000–4500日元（含畅饮参考）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 主打2000年前怀旧金曲欢唱，适合喜欢日本昭和流行文化的旅客
+  source_name: 运营方／机构
+  source_url: https://xn--ndkue445j0zol1f8s7c.com/
+  extra_url: https://www.hotpepper.jp/strJ003389393/
+  verified_at: '2026-12-22'
+  aliases: Showa Kayo Izakaya UFO 昭和歌谣居酒屋
+- id: PC0619
+  name_cn: 西新宿 昭和 Boogie
+  name_ja: 昭和ブギ
+  grade: 3
+  cat_id: T10-03-04
+  area_id: J04-02
+  highlight: 新宿西口地下隐秘的昭和歌谣曲主题酒吧，店内循环播放70至80年代日本经典流行金曲，消费明快平实、怀旧气息扑面而来。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区西新宿7-1-4 ゼンコウビルB1F
+  tags:
+  - 酒吧
+  - 音乐
+  - 复古
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 都营大江户线新宿西口站步行约1分钟，JR新宿站西口步行约5分钟
+  hours: 周一至周五19:30–次日2:00，周六19:30–24:00（周日及节假日休）
+  fee: 约2000–3500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 紧邻新宿西口大马路，适合新宿夜游续摊听昭和怀旧曲
+  source_name: 美食媒体／指南
+  source_url: https://r.gnavi.co.jp/e156800/
+  extra_url: https://retty.me/area/PRE13/ARE1/SUB112/100000027538/
+  verified_at: '2026-12-22'
+  aliases: Showa Boogie Shinjuku 昭和布吉 复古歌谣吧
+- id: PC0620
+  name_cn: 神田万世桥 Low-Non-Bar
+  name_ja: Low-Non-Bar
+  grade: 4
+  cat_id: T10-03-05
+  area_id: J01-06
+  highlight: 藏于旧万世桥站红砖拱门内的日本首家无酒精与低酒精专门正统酒吧，由专业调酒师以无酒精蒸馏液和香料调制层次惊艳的莫克泰。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区神田須田町1-25-4 マーチエキュート神田万世橋1F-S10
+  tags:
+  - 酒吧
+  - 无酒精
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR秋叶原站电气街口步行约4分钟，JR神田站步行约6分钟
+  hours: 周一至周五17:00–23:00，周末14:00–23:00（不定休）
+  fee: 约2000–3500日元
+  reservation: 建议预约
+  related_id: P00275
+  status: 正常开放
+  notes: 不饮酒也能体验地道东京正统酒吧仪式感，亦提供低度数选择
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/jp/new-and-now/new-and-trending/260525/topics.html
+  extra_url: https://hitosara.com/0006136865/
+  verified_at: '2026-12-22'
+  aliases: Low-Non-Bar Kanda Manseibashi 无酒精酒吧 莫克泰吧
+- id: PC0621
+  name_cn: 学艺大学 Low Alcoholic Cafe MARUKU
+  name_ja: Low Alcoholic Cafe MARUKU
+  grade: 3
+  cat_id: T10-03-05
+  area_id: J10-04
+  highlight: 主打原创无酒精精酿啤酒“MARUKU AF”与低酒精度特调的社区风清醒酒吧，周五六营业至凌晨2点，不宿醉也能尽享夜生活。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都目黒区鷹番3-20-2
+  tags:
+  - 酒吧
+  - 无酒精
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东急东横线学艺大学站西口步行约3分钟
+  hours: 周二至周四18:00–23:30，周五至周六18:00–次日2:00，周日12:00–16:00、18:00–23:30（周一休）
+  fee: 约1500–3000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 获东京观光官网推荐的 Sober Curious 代表门店，氛围温馨亲切
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/jp/new-and-now/new-and-trending/260525/topics.html
+  verified_at: '2026-12-22'
+  aliases: Low Alcoholic Cafe MARUKU Gakugei-Daigaku 无酒精精酿吧
+- id: PC0622
+  name_cn: 表参道 SUMADORI Meets
+  name_ja: SUMADORI Meets
+  grade: 3
+  cat_id: T10-03-05
+  area_id: J13-03
+  highlight: 倡导“清醒享乐”智慧饮酒文化的现代无酒精与低酒精体验酒吧，能按个人酒量挑选0%或微醺创意特调，空间明亮时尚。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区神宮前4-11-6 2F
+  tags:
+  - 酒吧
+  - 无酒精
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro表参道站A2出口步行约3分钟
+  hours: 周二至周四12:00–20:00，周五至周日12:00–23:00（周一休）
+  fee: 约1500–3000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 原涩谷 SUMADORI-BAR 已闭店，表参道据点为2026年仍在营业的新空间
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/jp/new-and-now/new-and-trending/260525/topics.html
+  verified_at: '2026-12-22'
+  aliases: SUMADORI Meets Omotesando 智慧饮酒吧 无酒精特调
+- id: PC0623
+  name_cn: 新宿 BAGUS 靖国通店
+  name_ja: バグース 新宿靖国通り店
+  grade: 3
+  cat_id: T10-04-01
+  area_id: J04-01
+  highlight: 新宿东口24小时全年无休的都会派成人复合娱乐空间，配备台球、飞镖、乒乓球、模拟高尔夫与豪华卡拉OK包厢及酒水简餐。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区新宿3-15-11 アドホック新宿ビルB1～B2F
+  tags:
+  - 夜生活
+  - 娱乐
+  - 24小时
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR新宿站东口步行约3分钟，东京Metro新宿三丁目站步行约1分钟
+  hours: 24小时营业（无休）
+  fee: 按半小时计费加饮品，人均约2000–4500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 错过末班电车或朋友聚会续摊的绝佳去处，深夜时段需满18/20岁
+  source_name: 运营方／机构
+  source_url: https://www.bagus-99.com/shops/b_yasukuni/
+  verified_at: '2026-12-22'
+  aliases: BAGUS Shinjuku Yasukuni-dori 新宿台球飞镖 24小时娱乐
+- id: PC0624
+  name_cn: 新宿 珈琲贵族爱丁堡
+  name_ja: 珈琲貴族エジンバラ
+  grade: 4
+  cat_id: T10-04-02
+  area_id: J04-01
+  highlight: 新宿三丁目24小时年中无休的老牌复古纯吃茶，虹吸壶现煮咖啡可免费续杯并带电源 Wi-Fi，是深夜歇脚或等首班电车的名据点。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区新宿3-2-4 新宿M&Eスクエアビル2F
+  tags:
+  - 咖啡
+  - 夜生活
+  - 24小时
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro新宿三丁目站C4出口步行约1分钟，JR新宿站东口步行约7分钟
+  hours: 24小时营业（无休）
+  fee: 约1000–2000日元（深夜时段可能有加收或限时）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 设有分烟区，招牌手冲花式拉花欧蕾与厚吐司都很受欢迎
+  source_name: 运营方／机构
+  source_url: https://edinburgh.jp/
+  extra_url: https://edinburgh.jp/shop/
+  verified_at: '2026-12-22'
+  aliases: Coffee Kizoku Edinburgh Shinjuku 爱丁堡咖啡 新宿24小时咖啡
+- id: PC0625
+  name_cn: 歌舞伎町 珈琲西武本店
+  name_ja: 珈琲西武 本店
+  grade: 4
+  cat_id: T10-04-02
+  area_id: J04-03
+  highlight: 1964年创业的昭和彩绘玻璃天花板纯吃茶，迁至歌舞伎町花道大楼后依旧华丽，周五周六营业至次日5点，巨无霸芭菲与蛋包饭超经典。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区歌舞伎町1-6-12 ハナミチ東京 歌舞伎町2F
+  tags:
+  - 咖啡
+  - 甜点
+  - 老字号
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR新宿站东口步行约5分钟，西武新宿站步行约5分钟
+  hours: 周日至周四11:00–23:30，周五、周六及节前日11:00–次日5:00（以官网为准）
+  fee: 约1200–2500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 原新宿三丁目老店已迁入歌舞伎町新址并完整保留彩绘玻璃装饰
+  source_name: 运营方／机构
+  source_url: https://hanamichi.tokyo/floor/coffee-seibu/
+  extra_url: https://retty.me/area/PRE13/ARE1/SUB101/100001714962/
+  verified_at: '2026-12-22'
+  aliases: Coffee Seibu Kabukicho 咖啡西武 新宿彩绘玻璃咖啡馆
+- id: PC0626
+  name_cn: 涩谷 宇田川咖啡
+  name_ja: 宇田川カフェ
+  grade: 4
+  cat_id: T10-04-02
+  area_id: J13-01
+  highlight: 2001年创立、开创东京“夜咖啡”文化的元祖级名店，营业至清晨5点，在柔和暗灯与沙发座里享用深烘“涩谷咖啡”与芝士蛋糕。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区宇田川町18-4 LD&Kビル1F・2F
+  tags:
+  - 咖啡
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR／东京Metro涩谷站八公口步行约5分钟
+  hours: 11:00–次日5:00（无休）
+  fee: 约1000–2500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 深夜亦供应热腾腾的咖喱饭、甜点与鸡尾酒，极受涩谷夜猫子欢迎
+  source_name: 运营方／机构
+  source_url: https://www.udagawacafe.com/new/
+  verified_at: '2026-12-22'
+  aliases: Udagawa Cafe Shibuya 元祖夜咖啡 涩谷深夜咖啡
+- id: PC0627
+  name_cn: 三轩茶屋 THREE 深夜咖啡吧
+  name_ja: THREE
+  grade: 3
+  cat_id: T10-04-02
+  area_id: J12-02
+  highlight: 三轩茶屋无招牌的绿植隐藏式深夜咖啡吧，营业至清晨5点，深夜也能点到宇治抹茶布丁、巴斯克芝士蛋糕与特调饮品或水烟。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都世田谷区三軒茶屋2-10-14 GREST三軒茶屋2F
+  tags:
+  - 咖啡
+  - 甜点
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东急田园都市线三轩茶屋站步行约3分钟
+  hours: 13:00–次日5:00（不定休，以预约页为准）
+  fee: 约1500–3500日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 含水烟消费区，20岁以下不可入内，适合三茶夜游后吃夜甜品
+  source_name: 美食媒体／指南
+  source_url: https://rurubu.jp/andmore/spot/80133372
+  extra_url: https://www.hotpepper.jp/strJ003599480/
+  verified_at: '2026-12-22'
+  aliases: THREE Sangenjaya 三茶深夜咖啡
+- id: PC0628
+  name_cn: 莺谷 信浓路 24小时食堂
+  name_ja: 信濃路 鶯谷店
+  grade: 4
+  cat_id: T10-04-03
+  area_id: J06-09
+  highlight: 莺谷站北口外24小时营业的昭和风传奇大衆食堂兼酒场，深夜也能花数百日元吃上热荞麦面、姜烧猪肉定食或喝一杯早朝烧酒。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都台東区根岸1-7-4
+  tags:
+  - 夜生活
+  - 24小时
+  - 居酒屋
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR山手线／京滨东北线莺谷站北口步行约1分钟
+  hours: 24小时营业（无休）
+  fee: 约800–1800日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 东京极具代表性的24小时平民食堂酒场，烟火气浓、仅收现金居多
+  source_name: 美食媒体／指南
+  source_url: https://retty.me/area/PRE13/ARE9/SUB903/100000081084/
+  extra_url: https://www.hotpepper.jp/strJ000607716/
+  verified_at: '2026-12-22'
+  aliases: Shinanoji Uguisudani 莺谷信浓路 东京24小时食堂
+- id: PC0629
+  name_cn: 歌舞伎町 杂炊专门店 お通
+  name_ja: ぞうすいの店 お通 歌舞伎町店
+  grade: 3
+  cat_id: T10-04-03
+  area_id: J04-03
+  highlight: 不夜城歌舞伎町深受夜归人偏爱的日式杂炊专门店，深夜喝完酒来一碗滚烫鲜香的鲷鱼、梅干或明太子高汤杂炊格外暖胃舒心。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区歌舞伎町1-11-10 イクザスビル2F
+  tags:
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR新宿站东口步行约5分钟，西武新宿站步行约4分钟
+  hours: 7:00–次日3:00（无休，最新深夜时段以现场为准）
+  fee: 约1000–2000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 主打酒后收尾暖胃杂炊，品种超过二十种且可单人轻松入店
+  source_name: 美食媒体／指南
+  source_url: https://demae-can.com/shopDetail/3119571
+  verified_at: '2026-12-22'
+  aliases: Zosui no Mise Otsu Kabukicho 歌舞伎町深夜杂炊
+- id: PC0630
+  name_cn: 西新宿 小町食堂
+  name_ja: 小町食堂 西新宿店
+  grade: 3
+  cat_id: T10-04-03
+  area_id: J04-02
+  highlight: 西新宿24小时营业的陈列自选式深夜食堂，单人也能自由组合半份小菜、现炸天妇罗、米饭与味噌汤，价格亲民且丰俭由人。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区西新宿6-25-16
+  tags:
+  - 夜生活
+  - 24小时
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro丸之内线西新宿站1号出口步行约5分钟
+  hours: 24小时营业（无休）
+  fee: 约800–1500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 适合入住西新宿酒店的旅客深夜宵夜或清早吃日式家常早餐
+  source_name: 运营方／机构
+  source_url: https://www.arc-komachi.jp/shop.html
+  extra_url: https://yokoso-shinjuku.com/shinjuku-gourmet/komachi-syokudo/
+  verified_at: '2026-12-22'
+  aliases: Komachi Shokudo Nishi-Shinjuku 西新宿24小时食堂
+- id: PC0631
+  name_cn: 门前仲町 我家食堂 深川店
+  name_ja: わが家の食堂 深川店
+  grade: 3
+  cat_id: T10-04-03
+  area_id: J08-04
+  highlight: 24小时年中无休的自选托盘式和风家常菜食堂，陈列柜内数十款玉子烧、烤鱼与招牌豚汁随拿随热，深夜独食无比疗愈。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区深川1-1-2
+  tags:
+  - 夜生活
+  - 24小时
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro东西线／都营大江户线门前仲町站步行约2分钟
+  hours: 24小时营业（无休）
+  fee: 约700–1400日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 类似日式家常菜自助柜台，按碟计价，适合酒后暖胃或清早用餐
+  source_name: 运营方／机构
+  source_url: https://wagayanosyokudou.com/shop/
+  verified_at: '2026-12-22'
+  aliases: Wagaya no Shokudo Fukagawa 我家食堂 深川24小时定食

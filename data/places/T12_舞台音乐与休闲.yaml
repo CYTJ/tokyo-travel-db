@@ -1,0 +1,1980 @@
+- id: P00029
+  name_cn: 歌舞伎座
+  name_ja: 歌舞伎座
+  grade: 5
+  cat_id: T12-01-01
+  area_id: J02-01
+  highlight: 欣赏歌舞伎的代表场馆，先确认演出语言辅助和分幕票再排晚间行程。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都中央区银座4-12-15
+  tags:
+  - 观演
+  - 夜间
+  transport: 东银座站 日比谷线 浅草线
+  hours: ※因上映或展示日程而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/29/index.html
+  extra_url: https://www.kabukiweb.net/
+  verified_at: '2026-12-20'
+- id: PC0791
+  name_cn: 三越剧场
+  name_ja: 三越劇場
+  grade: 4
+  cat_id: T12-01-01
+  area_id: J02-02
+  highlight: 1927年落成于日本桥三越本馆6层的洛可可风古典剧场，彩绘玻璃天花板极华丽，常态举办歌舞伎讲座、新派剧与古典艺能。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区日本橋室町1-4-1 日本橋三越本店本館6F
+  tags:
+  - 传统舞台
+  - 复古建筑
+  - 室内
+  - 雨天可玩
+  - 需预约
+  - 步行
+  transport: 东京Metro银座线／半藏门线三越前站 直通
+  hours: 依公演时间开放（购票窗口通常10:00-18:00）
+  fee: 依公演内容约3000-12000日元
+  reservation: 需预约
+  related_id: P00082
+  status: 正常开放
+  notes: 仅观演时开放入内，建议结合日本桥三越本馆建筑一并游览
+  source_name: 运营方／机构
+  source_url: https://mitsukoshi.mistore.jp/bunka/theater/
+  verified_at: '2026-12-22'
+  aliases: Mitsukoshi Theater 日本桥三越剧场
+- id: PC0792
+  name_cn: 新桥演舞场
+  name_ja: 新橋演舞場
+  grade: 4
+  cat_id: T12-01-01
+  area_id: J02-01
+  highlight: 与歌舞伎座齐名的松竹主力大剧场，定期上演新作歌舞伎、超级歌舞伎及新派话剧，中场还可在座位品尝传统便当。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区銀座6-18-2
+  tags:
+  - 传统舞台
+  - 歌舞伎
+  - 室内
+  - 雨天可玩
+  - 需预约
+  - 步行
+  transport: 东京Metro日比谷线／都营浅草线东银座站 6号口步行约5分钟
+  hours: 依各场公演时间而定（通常昼场11:00/12:00、夜场16:00/17:00开演）
+  fee: 依公演与席位约4000-18000日元
+  reservation: 需预约
+  status: 正常开放
+  notes: 公演排期按月切换，非全部月份均为歌舞伎，订票前请查官网
+  source_name: 运营方／机构
+  source_url: https://www.shinbashi-enbujo.co.jp/
+  verified_at: '2026-12-22'
+  aliases: Shinbashi Enbujo Theatre 新桥演舞场
+- id: PC0793
+  name_cn: 浅草公会堂
+  name_ja: 浅草公会堂
+  grade: 4
+  cat_id: T12-01-01
+  area_id: J06-01
+  highlight: 每年1月举办新春浅草歌舞伎的登龙门剧场，也是浅草传统演艺据点，正门星光广场嵌有300多位名人的手印可免费打卡。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都台東区浅草1-38-6
+  tags:
+  - 传统舞台
+  - 歌舞伎
+  - 打卡
+  - 室内
+  - 步行
+  transport: 东京Metro银座线浅草站 1号或3号口步行约5分钟
+  hours: 9:00-21:30（演出时间依场次而定，每月不定休）
+  fee: 星光广场免费；新春浅草歌舞伎等演出票约4000-10000日元
+  reservation: 需预约
+  status: 正常开放
+  notes: 新春浅草歌舞伎为每年1月限定公演，其余月份上演舞踊、落语及音乐会
+  source_name: 运营方／机构
+  source_url: https://asakusa-koukaidou.net/
+  verified_at: '2026-12-22'
+  aliases: Asakusa Public Hall 浅草公会堂 新春浅草歌舞伎
+- id: P00132
+  name_cn: 国立能乐堂
+  name_ja: 国立能楽堂
+  grade: 4
+  cat_id: T12-01-02
+  area_id: J13-07
+  highlight: 国立能乐堂的看点包括音乐剧、古典音乐，先看当天节目，再决定停留时段。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都涩谷区 千驮谷4-18-1
+  tags:
+  - 观演
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 千驮谷站 JR中央线 JR总武线 步行5分钟
+  hours: '10:00～18:00 周一至周五 周六 周日 节假日 ※因上映或展示日程而异 / 休息日: 年末年初 ※7月1日关闭。售票窗口及自动售票机仅在国立能乐堂主办公演日营业（10:00～18:00）'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/132/index.html
+  extra_url: https://www.ntj.jac.go.jp/en/theatre/noh/
+  verified_at: '2026-12-20'
+- id: PC0794
+  name_cn: 横滨能乐堂
+  name_ja: 横浜能楽堂
+  grade: 4
+  cat_id: T12-01-02
+  area_id: R01-01
+  highlight: 保存着1875年建成的关东最古老现存能舞台，2026年6月刚完成大修重开，每月第二个周日举办附解说的入门狂言公演。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市西区紅葉ヶ丘27-2
+  tags:
+  - 传统舞台
+  - 能乐
+  - 历史建筑
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR／横滨市营地铁樱木町站 步行约15分钟
+  hours: 9:00-22:00（含展厅与参观日；每月第2个周一休）
+  fee: 每月横滨狂言堂约2000日元，特别公演另计；设施见学日免费
+  reservation: 建议预约
+  status: 正常开放
+  notes: 2026年6月完成大规模改修重开，提供英语等外语字幕导览场次
+  source_name: 运营方／机构
+  source_url: https://yokohama-nohgakudou.org/
+  verified_at: '2026-12-22'
+  aliases: Yokohama Noh Theater 横滨能乐堂
+- id: PC0795
+  name_cn: 观世能乐堂
+  name_ja: 観世能楽堂
+  grade: 4
+  cat_id: T12-01-02
+  area_id: J02-01
+  highlight: 观世流能乐大本营，将百年桧木舞台完整移建至GINZA SIX地下三层，传统幽玄之美与现代银座商业空间形成奇妙对比。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区銀座6-10-1 GINZA SIX B3F
+  tags:
+  - 传统舞台
+  - 能乐
+  - 室内
+  - 雨天可玩
+  - 需预约
+  - 步行
+  transport: 东京Metro银座线／丸之内线／日比谷线银座站 A3口步行约2分钟
+  hours: 依公演日程开放（定期能多于周末下午开演）
+  fee: 公演票约4000-15000日元（部分场次配英文字幕机）
+  reservation: 需预约
+  related_id: P00260
+  status: 正常开放
+  notes: 平时无演出不对外开放参观，建议提前查询定期能排期
+  source_name: 运营方／机构
+  source_url: https://kanze.net/
+  verified_at: '2026-12-22'
+  aliases: Kanze Noh Theater GINZA SIX 观世能乐堂
+- id: P00609
+  name_cn: 十四世喜多六平太纪念能乐堂（喜多能乐堂）
+  name_ja: 十四世喜多六平太記念能楽堂（喜多能楽堂）
+  grade: 3
+  cat_id: T12-01-02
+  area_id: J09-02
+  highlight: 目黑站附近可安排十四世喜多六平太纪念能乐堂（喜多能乐堂）（能乐堂），先看当天节目，再决定停留时段。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都品川区上大崎4-6-9
+  tags:
+  - 观演
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 目黑站 JR山手线 南北线 三田线 目黑线 步行7分钟
+  hours: '10:00～18:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 / 休息日: 年末年初 不定期休息'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/609/index.html
+  extra_url: http://kita-noh.com/
+  verified_at: '2026-12-20'
+- id: P00643
+  name_cn: 宝生能乐堂
+  name_ja: 宝生能楽堂
+  grade: 3
+  cat_id: T12-01-02
+  area_id: J05-02
+  highlight: 水道桥站附近可安排宝生能乐堂（能乐堂），先看当天节目，再决定停留时段。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都文京区本乡1-5-9
+  tags:
+  - 观演
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 水道桥站 JR总武线 东出口 步行5分钟
+  hours: '10:00～17:00 周二至周五 周六 周日 ※因季节或时期而有所变动 / 休息日: 周一 年末年初 不定期休息'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/643/index.html
+  extra_url: http://www.hosho.or.jp/
+  verified_at: '2026-12-20'
+- id: P00669
+  name_cn: 蓝塔能乐堂
+  name_ja: セルリアンタワー能楽堂
+  grade: 3
+  cat_id: T12-01-02
+  area_id: J13-01
+  highlight: 蓝塔能乐堂的看点包括能剧、芭蕾、古典音乐，先看当天节目，再决定停留时段。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都涩谷区 樱丘町26-1蓝塔地下2楼
+  tags:
+  - 观演
+  - 步行
+  transport: 涩谷站 JR山手线 JR埼京线 半藏门线 银座线 副都心线 井之头线 田园都市线 东横线 步行5分钟
+  hours: ※因上映或展示日程而异
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/669/index.html
+  extra_url: https://www.ceruleantower-noh.com/language/chinese_sc/
+  verified_at: '2026-12-20'
+- id: P00768
+  name_cn: 矢来能乐堂
+  name_ja: 矢来能楽堂
+  grade: 3
+  cat_id: T12-01-02
+  area_id: J04-05
+  highlight: 神乐坂站附近可安排矢来能乐堂（能乐堂），先看当天节目，再决定停留时段。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新宿区矢来町60
+  tags:
+  - 观演
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 神乐坂站 东西线 矢来出口 步行2分钟
+  hours: '10:00～17:00 周一至周五 ※因上映或展示日程而异 / 休息日: 不定期休息'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/768/index.html
+  extra_url: https://yarai-nohgakudo.com/
+  verified_at: '2026-12-20'
+- id: PC0796
+  name_cn: 新宿末广亭
+  name_ja: 新宿末廣亭
+  grade: 5
+  cat_id: T12-01-03
+  area_id: J04-01
+  highlight: 东京唯一保留战后木造瓦顶与两侧榻榻米栈敷席的传统落语寄席，365天连演落语、纸切与太神乐，买当日票随到随看。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区新宿3-6-12
+  tags:
+  - 传统舞台
+  - 落语
+  - 复古怀旧
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro／都营地铁新宿三丁目站 C3口步行约1分钟
+  hours: 昼场12:00-16:30，夜场17:00-20:30（昼夜不清场可连看）；全年无休
+  fee: 成人3500日元，高中生以上学生2700日元，中小学生2200日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 仅售当日票且原则现金支付，可自带轻食入场，每周六晚设深夜寄席
+  source_name: 运营方／机构
+  source_url: https://suehirotei.com/
+  verified_at: '2026-12-22'
+  aliases: Shinjuku Suehirotei 新宿末广亭 东京寄席
+- id: P00156
+  name_cn: 浅草演艺中心
+  name_ja: 浅草演芸ホール
+  grade: 4
+  cat_id: T12-01-03
+  area_id: J06-01
+  highlight: 浅草站附近可安排浅草演艺中心（落语寄席），先看当天节目，再决定停留时段。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区浅草1-43-12
+  tags:
+  - 观演
+  - 步行
+  - 现金
+  transport: 浅草站 筑波快线 A1出口 步行1分钟
+  hours: '11:30～20:45 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前60分钟 / 休息日: 全年无休'
+  fee: 普通费用:3,500日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/156/index.html
+  extra_url: https://www.asakusaengei.com/
+  verified_at: '2026-12-20'
+- id: PC0797
+  name_cn: 上野铃本演艺场
+  name_ja: 鈴本演芸場
+  grade: 4
+  cat_id: T12-01-03
+  area_id: J06-03
+  highlight: 创业于安政四年（1857年）的东京最老牌落语定席，坐落上野广小路，座椅带小桌板可边喝啤酒吃便当边听名家落语。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都台東区上野2-7-12
+  tags:
+  - 传统舞台
+  - 落语
+  - 老字号
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro银座线上野广小路站步行约1分钟，或JR御徒町站步行约5分钟
+  hours: 昼场约12:00-16:30，夜场约17:00-20:30（昼夜分场清场）
+  fee: 成人约3500日元，学生约3000日元（依场次微调）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 昼场与夜场需分别购票，周末上午偶有年轻艺人早朝寄席票价仅500日元
+  source_name: 运营方／机构
+  source_url: https://rakugo.or.jp/
+  verified_at: '2026-12-22'
+  aliases: Suzumoto Engeijo 上野铃本演艺场 铃本寄席
+- id: PC0798
+  name_cn: 池袋演艺场
+  name_ja: 池袋演芸場
+  grade: 3
+  cat_id: T12-01-03
+  area_id: J16-01
+  highlight: 东京四大落语定席中最紧凑亲切的一座，仅设92个地下小剧场席位，离舞台极近能清晰感受落语家的表情与呼吸节奏。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区西池袋1-23-1 エルクルーセB1F
+  tags:
+  - 传统舞台
+  - 落语
+  - 小众
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR／各线池袋站西口 步行约3分钟
+  hours: 昼场12:30-16:30，夜场17:00-20:30（昼夜不清场）；全年无休
+  fee: 成人3000日元，学生2500日元，儿童1500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 92座小厅易满座，遇人气名家登台建议开场前早到排队
+  source_name: 运营方／机构
+  source_url: https://www.ike-en.com/
+  verified_at: '2026-12-22'
+  aliases: Ikebukuro Engeijo 池袋演艺场 池袋寄席
+- id: PC0799
+  name_cn: 浅草东洋馆
+  name_ja: 浅草東洋館（浅草フランス座演芸場東洋館）
+  grade: 4
+  cat_id: T12-01-04
+  area_id: J06-01
+  highlight: 东京都唯一专演漫才、短剧、魔术与曲艺的色物寄席，与浅草演艺大厅同楼，北野武等喜剧巨匠曾在此出道。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都台東区浅草1-43-12 4F
+  tags:
+  - 传统舞台
+  - 漫才
+  - 复古怀旧
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 筑波快线浅草站步行约1分钟，或东京Metro浅草站步行约8分钟
+  hours: 通常12:30-17:00（开场12:00）；每月1-9日等按排期开演
+  fee: 成人3000日元，学生2500日元，儿童1500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 仅当日窗口购票，即使不懂日语也可欣赏魔术、杂耍与肢体喜剧
+  source_name: 运营方／机构
+  source_url: https://www.asakusatoyokan.com/
+  verified_at: '2026-12-22'
+  aliases: Asakusa Toyokan 浅草东洋馆 浅草法国座
+- id: PC0800
+  name_cn: 涩谷吉本漫才剧场
+  name_ja: 渋谷よしもと漫才劇場
+  grade: 4
+  cat_id: T12-01-04
+  area_id: J13-01
+  highlight: 2025年4月由原吉本无限大厅全面焕新开业的漫才与短剧专属剧场，集结东京吉本中坚与电视人气搞笑艺人，每日多场连演。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区宇田川町31-2 渋谷ビームB1F
+  tags:
+  - 漫才
+  - 喜剧
+  - 室内
+  - 雨天可玩
+  - 夜生活
+  - 步行
+  transport: JR／各线涩谷站八公口 步行约7分钟
+  hours: 每日多场公演（平日多为午后至晚间，周末自上午起开演）
+  fee: 预售约2000-3500日元（依场次而定）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 原ヨシモト∞ホール已于2025年4月升级更名为本剧场；演出为全日语
+  source_name: 运营方／机构
+  source_url: https://shibuya-manzaigekijyo.yoshimoto.co.jp/
+  verified_at: '2026-12-22'
+  aliases: Shibuya Yoshimoto Manzai Theater 涩谷吉本漫才剧场
+- id: P01234
+  name_cn: LUMINE the YOSHIMOTO
+  name_ja: ルミネtheよしもと
+  grade: 3
+  cat_id: T12-01-04
+  area_id: J04-01
+  highlight: 新宿站附近可安排LUMINE the YOSHIMOTO（相声与漫才剧场），先看当天节目，再决定停留时段。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新宿区新宿3-38-2 LUMINE2 7楼
+  tags:
+  - 观演
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 新宿站 JR线 大江户线 都营新宿线 西武新宿线 京王线 小田急线 南出口 步行30秒
+  hours: ※因季节或时期而有所变动
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1234/index.html
+  extra_url: https://lumine.yoshimoto.co.jp/
+  verified_at: '2026-12-20'
+- id: PC0801
+  name_cn: 神保町吉本漫才剧场
+  name_ja: 神保町よしもと漫才劇場
+  grade: 3
+  cat_id: T12-01-04
+  area_id: J01-08
+  highlight: 发掘新生代漫才与短剧组合的吉本青年剧场，365天几乎天天有高频快节奏专场，票价亲民且离观众席很近。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区神田神保町1-23 神保町シアタービル2F
+  tags:
+  - 漫才
+  - 喜剧
+  - 室内
+  - 雨天可玩
+  - 高性价比
+  - 步行
+  transport: 东京Metro／都营地铁神保町站 A7口步行约3分钟
+  hours: 每日按排期开演（通常午后至21:30）
+  fee: 预售约1500-2500日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 演出为全日语，适合有一定日语基础且喜欢日本搞笑综艺的游客
+  source_name: 运营方／机构
+  source_url: https://jimbocho-manzaigekijyo.yoshimoto.co.jp/
+  verified_at: '2026-12-22'
+  aliases: Jimbocho Yoshimoto Manzai Theater 神保町吉本剧场
+- id: PC0802
+  name_cn: 普克人偶剧场
+  name_ja: プーク人形劇場
+  grade: 4
+  cat_id: T12-01-05
+  area_id: J13-04
+  highlight: 1971年落成的日本首座现代专业木偶剧场，由近百年历史的人偶剧团PUK运营，周末常演适合亲子的温馨绘本木偶剧。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区代々木2-12-3
+  tags:
+  - 木偶剧
+  - 亲子
+  - 传统舞台
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR新宿站南口步行约7分钟，或都营大江户线新宿站步行约4分钟
+  hours: 依公演排期开放（主要在周末及节假日白天上演）
+  fee: 约2500-3500日元（3岁以上需购票，视剧目调整）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 并非每日有戏，出发前请先查官网当月剧目日程
+  source_name: 运营方／机构
+  source_url: https://theatre.puk.jp/
+  verified_at: '2026-12-22'
+  aliases: Puk Puppet Theatre 普克木偶剧场 新宿木偶剧场
+- id: P00229
+  name_cn: 指人形笑吉
+  name_ja: 指人形笑吉
+  grade: 3
+  cat_id: T12-01-05
+  area_id: J06-05
+  highlight: 千駄木站附近可安排指人形笑吉（木偶剧场），先看当天节目，再决定停留时段。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区谷中3-2-6
+  tags:
+  - 观演
+  - 步行
+  - 现金
+  transport: 千駄木站 千代田线 1号出口 步行2分钟
+  hours: '10:00～18:00 周三 周四 周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 周二 年末年初 不定期休息'
+  fee: 免费 · 费用因体验内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/229/index.html
+  extra_url: https://shokichi.main.jp/
+  verified_at: '2026-12-20'
+- id: PC0803
+  name_cn: 横滨人偶之家 红鞋剧场
+  name_ja: 横浜人形の家 あかいくつ劇場
+  grade: 3
+  cat_id: T12-01-05
+  area_id: R01-02
+  highlight: 位于横滨人偶之家4层的150座亲密小剧场，除楼下万余件世界各国人偶常设展外，周末定期上演木偶剧与人形芝居。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市中区山下町18 横浜人形の家4F
+  tags:
+  - 木偶剧
+  - 亲子
+  - 博物馆
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 港未来线元町・中华街站 4号口步行约3分钟
+  hours: 博物馆9:30-17:00（周一休，节假日顺延）；剧场依演出日开放
+  fee: 入馆费成人400日元、中小学生200日元（剧场演出另行售票）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 山下公园步行即达，可结合世界人偶常设展一并参观
+  source_name: 运营方／机构
+  source_url: https://www.doll-museum.jp/
+  verified_at: '2026-12-22'
+  aliases: Yokohama Doll Museum Akaikutsu Theater 横滨人偶之家剧场
+- id: PC0804
+  name_cn: 结城座丝操人偶剧场
+  name_ja: 結城座スタジオ
+  grade: 3
+  cat_id: T12-01-05
+  area_id: J33-01
+  highlight: 拥有逾390年历史的江户系提线木偶老剧团据点，传承国家无形民俗文化财技艺，定期举办古典与实验提线木偶公演。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都小金井市貫井北町3-18-2
+  tags:
+  - 木偶剧
+  - 传统舞台
+  - 非遗
+  - 小众
+  - 室内
+  transport: JR中央线武藏小金井站北口转乘京王巴士至中大附属高校 步行约5分钟
+  hours: 仅公演及工作坊日程开放
+  fee: 依公演内容约3000-5000日元
+  reservation: 需预约
+  status: 正常开放
+  notes: 演出档期分散且常于东京都心剧场巡演，务必提前在官网确认场地
+  source_name: 运营方／机构
+  source_url: https://youkiza.jp/
+  verified_at: '2026-12-22'
+  aliases: Youkiza Edo Marionette Theater 结城座 江户提线木偶
+- id: P00645
+  name_cn: 三得利音乐厅
+  name_ja: サントリーホール
+  grade: 4
+  cat_id: T12-02-01
+  area_id: J03-01
+  highlight: 三得利音乐厅的看点包括管弦乐，先看当天节目，再决定停留时段。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区赤坂1-13-1
+  tags:
+  - 观演
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 六本木一丁目站 南北线 3号出口 步行5分钟
+  hours: '※因上映或展示日程而异 / 休息日: 不定期休息'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/645/index.html
+  extra_url: https://www.suntory.co.jp/suntoryhall/
+  verified_at: '2026-12-20'
+- id: PC0805
+  name_cn: 日本制铁纪尾井音乐厅
+  name_ja: 日本製鉄紀尾井ホール
+  grade: 4
+  cat_id: T12-02-01
+  area_id: J01-12
+  highlight: 以极致室内乐声学闻名的鞋盒型古典音乐厅（800座），另设邦乐小厅，2026年12月完成修缮重新启幕，古典乐迷必访。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区紀尾井町6-5
+  tags:
+  - 古典音乐
+  - 音乐厅
+  - 室内
+  - 雨天可玩
+  - 需预约
+  - 步行
+  transport: JR／东京Metro四谷站麹町口步行约6分钟，或麹町站步行约8分钟
+  hours: 依演出日程开放（售票处12:00-18:00，周日及节假日休）
+  fee: 依音乐会曲目与席位约3000-15000日元
+  reservation: 需预约
+  status: 正常开放
+  notes: 2026年12月刚完成设施整修重新开馆，观演建议提前选座
+  source_name: 运营方／机构
+  source_url: https://nipponsteel-kioihall.jp/
+  verified_at: '2026-12-22'
+  aliases: Nippon Steel Kioi Hall 纪尾井音乐厅 东京室内乐厅
+- id: PC0806
+  name_cn: 横滨港未来音乐厅
+  name_ja: 横浜みなとみらいホール
+  grade: 4
+  cat_id: T12-02-01
+  area_id: R01-01
+  highlight: 面朝横滨港的2020座葡萄园式交响音乐厅，标志性白银管风琴“Lucy”极具人气，不定期举办仅1美元的午间管风琴音乐会。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市西区みなとみらい2-3-6
+  tags:
+  - 古典音乐
+  - 管风琴
+  - 海景
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 港未来线港未来站 皇后广场连络口步行约3分钟
+  hours: 依公演日程开放（午间管风琴音乐会通常12:10开演）
+  fee: 一般音乐会约2000-12000日元；1美元音乐会100日元或1美元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 午间1美元管风琴音乐会深受游客欢迎，可关注官网月度排期
+  source_name: 运营方／机构
+  source_url: https://yokohama-minatomiraihall.jp/
+  verified_at: '2026-12-22'
+  aliases: Yokohama Minato Mirai Hall 横滨港未来音乐厅
+- id: P00374
+  name_cn: 东京歌剧城
+  name_ja: 東京オペラシティ
+  grade: 3
+  cat_id: T12-02-01
+  area_id: J04-02
+  highlight: 东京歌剧城的看点包括芭蕾，先看当天节目，再决定停留时段。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新宿区西新宿3-20-2
+  tags:
+  - 观演
+  - 夜间
+  - 步行
+  transport: 初台站 京王新线 东出口 步行1分钟
+  hours: '7:00～23:30 ※因店铺、设施或楼层而异 / 休息日: 不定期休息 ※1月1日～2日、2月第2个周日、8月第1个周日'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/374/index.html
+  extra_url: https://www.tokyooperacity.co.jp/
+  verified_at: '2026-12-20'
+- id: P00544
+  name_cn: 草月厅
+  name_ja: 草月会館
+  grade: 3
+  cat_id: T12-02-01
+  area_id: J03-01
+  highlight: 青山一丁目站附近可安排草月厅（古典音乐厅），先看当天节目，再决定停留时段。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区赤坂7-2-21
+  tags:
+  - 观演
+  - 步行
+  transport: 青山一丁目站 银座线 半藏门线 大江户线 4号出口 步行5分钟
+  hours: '9:30～17:30 周一至周五 ※因店铺、设施或楼层而异 / 休息日: 周六 周日 节假日 年末年初 黄金周 ※暑假闭馆'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/544/index.html
+  extra_url: http://www.sogetsu.or.jp/e/
+  verified_at: '2026-12-20'
+- id: P00580
+  name_cn: 墨田三声音乐厅
+  name_ja: すみだトリフォニーホール
+  grade: 3
+  cat_id: T12-02-01
+  area_id: J07-03
+  highlight: 墨田三声音乐厅的看点包括爵士乐，先看当天节目，再决定停留时段。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都墨田区锦系1-2-3
+  tags:
+  - 观演
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 锦系町站 JR总武线 半藏门线 北出口 3号出口 步行5分钟
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/580/index.html
+  extra_url: https://www.triphony.com/
+  verified_at: '2026-12-20'
+- id: PC0807
+  name_cn: 下北泽 SHELTER
+  name_ja: 下北沢SHELTER
+  grade: 4
+  cat_id: T12-02-02
+  area_id: J12-01
+  highlight: 1991年开业的传奇地下摇滚Livehouse，也是动画《孤独摇滚！》中STARRY的原型圣地，可容约250人，音压极足。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都世田谷区北沢2-6-10 仙田ビルB1F
+  tags:
+  - Livehouse
+  - 摇滚
+  - 动漫圣地
+  - 夜生活
+  - 室内
+  - 步行
+  transport: 小田急线／京王井之头线下北泽站东口 步行约3分钟
+  hours: 依每晚演出排期（多为18:30开场、19:00开演，周末偶有日场）
+  fee: 门票约2500-4500日元 + 入场必点1杯饮品600日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 打卡圣地请勿在入口阶梯聚集喧哗或妨碍观众入场，场内原则禁拍
+  source_name: 运营方／机构
+  source_url: https://www.loft-prj.co.jp/schedule/shelter
+  verified_at: '2026-12-22'
+  aliases: Shimokitazawa SHELTER 孤独摇滚原型 STARRY 下北泽Livehouse
+- id: PC0808
+  name_cn: 惠比寿 LIQUIDROOM
+  name_ja: 恵比寿 LIQUIDROOM
+  grade: 4
+  cat_id: T12-02-02
+  area_id: J13-05
+  highlight: 东京极具影响力的千人级Livehouse与夜间音乐空间，涵盖电子、嘻哈、后摇与海外巡演，二楼还有黑胶酒吧与艺廊。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区東3-16-6
+  tags:
+  - Livehouse
+  - 电子音乐
+  - 摇滚
+  - 夜生活
+  - 室内
+  - 步行
+  transport: JR／东京Metro惠比寿站西口 步行约3分钟
+  hours: 依演出及深夜派对日程开放
+  fee: 门票约3500-9000日元 + 入场1杯饮品600日元
+  reservation: 需预约
+  status: 正常开放
+  notes: 深夜俱乐部场次限20岁以上入场，须携带护照等附照片证件
+  source_name: 运营方／机构
+  source_url: https://www.liquidroom.net/
+  verified_at: '2026-12-22'
+  aliases: Ebisu Liquidroom 惠比寿液体空间
+- id: PC0809
+  name_cn: 涩谷 CLUB QUATTRO
+  name_ja: 渋谷クラブクアトロ
+  grade: 4
+  cat_id: T12-02-02
+  area_id: J13-01
+  highlight: 1988年开业的老牌中大型Livehouse，可容纳约800人，常有国内外独立摇滚、爵士与流行乐队专场，音响与灯光水准出众。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区宇田川町32-13 4・5F
+  tags:
+  - Livehouse
+  - 摇滚
+  - 独立音乐
+  - 夜生活
+  - 室内
+  - 步行
+  transport: JR／各线涩谷站八公口 步行约7分钟
+  hours: 依演出日程（通常18:00开场、19:00开演）
+  fee: 门票约4000-8500日元 + 入场1杯饮品600日元
+  reservation: 需预约
+  status: 正常开放
+  notes: 站席为主且有柱子遮挡视线，早入场选位更佳，备有储物柜
+  source_name: 运营方／机构
+  source_url: https://www.club-quattro.com/shibuya/
+  verified_at: '2026-12-22'
+  aliases: Shibuya Club Quattro 涩谷夸特罗
+- id: PS032
+  name_cn: 东京 Billboard Live
+  name_ja: ビルボードライブ東京
+  grade: 4
+  cat_id: T12-02-02
+  area_id: J03-02
+  highlight: 适合把中城的艺术展览与晚场演出安排在同一天。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区赤坂9-7-4 東京ミッドタウン4F
+  tags:
+  - 观演
+  related_id: P00008
+  source_name: 运营方／机构
+  source_url: https://www.billboard-live.com/page/contact
+  verified_at: '2026-12-20'
+- id: PC0810
+  name_cn: 新宿 PIT INN
+  name_ja: 新宿ピットイン
+  grade: 5
+  cat_id: T12-02-03
+  area_id: J04-01
+  highlight: 1965年创立的日本爵士乐圣地，每日午后与晚间均有高水准即兴演出，连山下洋辅与渡边贞夫都常驻登台，乐迷必朝圣。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区新宿2-12-4 アコード新宿B1F
+  tags:
+  - 爵士
+  - 现场音乐
+  - 老字号
+  - 室内
+  - 夜生活
+  - 步行
+  transport: 东京Metro／都营地铁新宿三丁目站 C8口步行约3分钟
+  hours: 昼场14:00开演，夜场19:30开演；几乎全年无休
+  fee: 昼场约1430日元（含1饮），夜场约3300-4400日元（含1饮）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 昼场性价比极高且无需正装，适合初次体验日本现场爵士
+  source_name: 运营方／机构
+  source_url: https://pit-inn.com/
+  verified_at: '2026-12-22'
+  aliases: Shinjuku Pit Inn 新宿Pit Inn 东京爵士圣地
+- id: PS031
+  name_cn: 东京蓝调爵士俱乐部
+  name_ja: ブルーノート東京
+  grade: 5
+  cat_id: T12-02-03
+  area_id: J03-07
+  highlight: 先按演出阵容定日期，再安排附近的根津美术馆，适合爵士乐迷专程去。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区南青山6-3-16
+  tags:
+  - 观演
+  source_name: 运营方／机构
+  source_url: https://www.bluenote.co.jp/jp/access/
+  verified_at: '2026-12-20'
+- id: PC0811
+  name_cn: 吉祥寺 SOMETIME 爵士俱乐部
+  name_ja: 吉祥寺SOMETIME（サムタイム）
+  grade: 4
+  cat_id: T12-02-03
+  area_id: J26-01
+  highlight: 1975年开业的吉祥寺地标地下爵士吧，砖墙与暖黄灯光复古迷人，围坐式舞台距乐手仅数步之遥，氛围松弛友好。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都武蔵野市吉祥寺本町1-11-31 B1F
+  tags:
+  - 爵士
+  - 现场音乐
+  - 复古怀旧
+  - 夜生活
+  - 室内
+  - 步行
+  transport: JR中央线／京王井之头线吉祥寺站北口 步行约3分钟
+  hours: 通常18:00-23:00（周末增设午后场13:30起）
+  fee: 音乐费约1500-3500日元（另需点饮品或简餐）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 周末晚间热门乐手场次易满座，建议提前官网预约座位
+  source_name: 运营方／机构
+  source_url: https://www.sometime.co.jp/sometime/
+  verified_at: '2026-12-22'
+  aliases: Kichijoji Sometime Jazz Club 吉祥寺Sometime
+- id: PS033
+  name_cn: 丸之内棉花俱乐部
+  name_ja: コットンクラブ
+  grade: 4
+  cat_id: T12-02-03
+  area_id: J01-01
+  highlight: 东京站附近就能安排小型现场演奏，按开演时间倒推晚餐。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区丸の内2-7-3 東京ビルTOKIA 2F
+  tags:
+  - 观演
+  related_id: PB160
+  source_name: 运营方／机构
+  source_url: https://www.cottonclubjapan.co.jp/jp/access/index.html
+  verified_at: '2026-12-20'
+- id: PC0812
+  name_cn: K-Arena 横滨
+  name_ja: Kアリーナ横浜
+  grade: 4
+  cat_id: T12-02-04
+  area_id: R01-01
+  highlight: 2023年启用的世界最大级音乐专用场馆，约2万个全扇形座椅全部正对舞台，声学设计顶级，顶层酒吧可俯瞰横滨夜景。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市西区みなとみらい6-2-14
+  tags:
+  - 演唱会
+  - 音乐场馆
+  - 室内
+  - 雨天可玩
+  - 需预约
+  - 步行
+  transport: JR横滨站东口步行约9分钟，或港未来线新高岛站步行约5分钟
+  hours: 依演唱会日程开放（7层酒吧 Arena Bar 7 另设日常营业时间）
+  fee: 依演唱会门票价格
+  reservation: 需预约
+  status: 正常开放
+  notes: 散场步行至横滨站人流密集，建议预留充足离场时间
+  source_name: 运营方／机构
+  source_url: https://k-arena.com/
+  verified_at: '2026-12-22'
+  aliases: K-Arena Yokohama K竞技场横滨
+- id: PC0813
+  name_cn: 东京花园剧场
+  name_ja: 東京ガーデンシアター
+  grade: 4
+  cat_id: T12-02-04
+  area_id: J08-02
+  highlight: 有明花园内的8000座剧场型大型演唱会馆，无遮挡扇形多层看台距舞台极近，场外直连商场与温泉酒店，看演出吃住一站搞定。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区有明2-1-6
+  tags:
+  - 演唱会
+  - 音乐场馆
+  - 室内
+  - 雨天可玩
+  - 需预约
+  - 步行
+  transport: 百合海鸥号有明站步行约4分钟，或临海线国际展示场站步行约7分钟
+  hours: 依各场演唱会及活动排期开放
+  fee: 依活动门票价格
+  reservation: 需预约
+  related_id: P01853
+  status: 正常开放
+  notes: 散场可在相邻有明花园商场用餐，凭票根常享店铺折扣
+  source_name: 运营方／机构
+  source_url: https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/
+  verified_at: '2026-12-22'
+  aliases: Tokyo Garden Theater 有明花园剧场
+- id: PC0814
+  name_cn: 东京宝冢剧场
+  name_ja: 東京宝塚劇場
+  grade: 5
+  cat_id: T12-03-01
+  area_id: J01-05
+  highlight: 宝冢歌剧团东京常设大剧场，全员女性演出的华丽大阶梯与羽毛秀堪称日本舞台奇观，五个组别轮番上演经典与原创大戏。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区有楽町1-1-3
+  tags:
+  - 音乐剧
+  - 舞台剧
+  - 室内
+  - 雨天可玩
+  - 需预约
+  - 步行
+  transport: JR有乐町站日比谷口步行约5分钟，或东京Metro日比谷站步行约2分钟
+  hours: 通常周二至周日上演（多为13:30/18:30等）；周一休演
+  fee: SS席12500日元，S席9500日元，A席5500日元，B席3500日元
+  reservation: 需预约
+  status: 正常开放
+  notes: 门票极抢手需提前在官网抽选或蹲守一般发售，大厅设有周边商店
+  source_name: 运营方／机构
+  source_url: https://kageki.hankyu.co.jp/theater/tokyo/index.html
+  verified_at: '2026-12-22'
+  aliases: Tokyo Takarazuka Theater 东京宝冢剧场 宝冢歌剧团
+- id: P00135
+  name_cn: 新国立剧场
+  name_ja: 新国立劇場
+  grade: 4
+  cat_id: T12-03-01
+  area_id: J13-04
+  highlight: 新国立剧场的看点包括芭蕾，先看当天节目，再决定停留时段。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都涩谷区 本町1-1-1
+  tags:
+  - 观演
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 初台站 京王新线 中央出口 步行1分钟
+  fee: 费用因展览会或上映内容而异
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/135/index.html
+  extra_url: https://www.nntt.jac.go.jp/english/
+  verified_at: '2026-12-20'
+- id: P00364
+  name_cn: 东京艺术剧场
+  name_ja: 東京芸術劇場
+  grade: 4
+  cat_id: T12-03-01
+  area_id: J16-01
+  highlight: 东京艺术剧场的看点包括管弦乐，先看当天节目，再决定停留时段。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都丰岛区西池袋1-8-1
+  tags:
+  - 观演
+  - 夜间
+  - 地铁
+  transport: 池袋站 JR线 东京Metro地铁 东武线 西武池袋线 2b出口 直通
+  hours: 9:00～22:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/364/index.html
+  extra_url: https://www.geigeki.jp/zh-cn/
+  verified_at: '2026-12-20'
+- id: P00325
+  name_cn: 明治座
+  name_ja: 明治座
+  grade: 3
+  cat_id: T12-03-01
+  area_id: J02-02
+  highlight: 明治座的看点包括歌舞伎，先看当天节目，再决定停留时段。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都中央区日本桥滨町2-31-1 明治座
+  tags:
+  - 观演
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 滨町站 都营新宿线 A2出口 步行1分钟
+  hours: '※因上映或展示日程而异 / 休息日: 不定期休息'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/325/index.html
+  extra_url: https://www.meijiza.co.jp/english/
+  verified_at: '2026-12-20'
+- id: P00513
+  name_cn: 电通四季剧场“海”
+  name_ja: 電通四季劇場[海]
+  grade: 3
+  cat_id: T12-03-01
+  area_id: J03-05
+  highlight: 电通四季剧场“海”（音乐剧场），先看当天节目，再决定停留时段。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区东新桥1-8-2
+  tags:
+  - 观演
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/513/index.html
+  extra_url: https://www.shiki.jp/zh-cn/
+  verified_at: '2026-12-20'
+- id: P00550
+  name_cn: TBS赤坂ACT剧场
+  name_ja: TBS赤坂ACTシアター
+  grade: 3
+  cat_id: T12-03-01
+  area_id: J03-01
+  highlight: 赤坂站附近可安排TBS赤坂ACT剧场（音乐剧场），先看当天节目，再决定停留时段。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区赤坂5-3-2 赤坂Sacas内
+  tags:
+  - 观演
+  - 步行
+  transport: 赤坂站 千代田线 步行1分钟
+  hours: ※因上映或展示日程而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/550/index.html
+  extra_url: https://www.tbs.co.jp/act/
+  verified_at: '2026-12-20'
+- id: P01063
+  name_cn: 府中之森艺术剧场
+  name_ja: 府中の森芸術劇場
+  grade: 3
+  cat_id: T12-03-01
+  area_id: J29-01
+  highlight: 府中之森艺术剧场的看点包括落语、芭蕾、古典音乐，先看当天节目，再决定停留时段。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都府中市浅间町1-2
+  tags:
+  - 观演
+  - 步行
+  transport: 东府中站 京王线 北出口 步行7分钟
+  hours: '9:00～22:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 / 休息日: 年末年初 不定期休息'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1063/index.html
+  extra_url: http://www.fuchu-cpf.or.jp/theater/
+  verified_at: '2026-12-20'
+- id: PC0815
+  name_cn: 下北泽本多剧场
+  name_ja: 本多劇場
+  grade: 5
+  cat_id: T12-03-02
+  area_id: J12-01
+  highlight: 奠定“戏剧之街下北泽”地位的386座核心小剧场，自1982年开业以来汇聚无数名导演与实力派演员，观演距离感极佳。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都世田谷区北沢2-10-15 マルシェ下北沢2F
+  tags:
+  - 话剧
+  - 小剧场
+  - 文化地标
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 小田急线／京王井之头线下北泽站东口 步行约3分钟
+  hours: 依各剧团公演排期开放
+  fee: 依剧目约5000-9500日元
+  reservation: 需预约
+  status: 正常开放
+  notes: 同集团在下北泽还运营ザ・スズナリ等7座小剧场，演出以日语为主
+  source_name: 运营方／机构
+  source_url: https://www.honda-geki.com/
+  verified_at: '2026-12-22'
+  aliases: Honda Theater Shimokitazawa 下北泽本多剧场
+- id: PC0816
+  name_cn: 新宿纪伊国屋大厅
+  name_ja: 紀伊國屋ホール
+  grade: 4
+  cat_id: T12-03-02
+  area_id: J04-01
+  highlight: 1964年诞生于纪伊国屋书店新宿本店4层的418座老牌话剧殿堂，见证战后日本现代戏剧史，楼下书店逛完直接上楼看戏。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区新宿3-17-7 紀伊國屋書店新宿本店4F
+  tags:
+  - 话剧
+  - 小剧场
+  - 文化地标
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR新宿站东口步行约3分钟，或新宿三丁目站B7口直通
+  hours: 依演出及讲座排期开放
+  fee: 依演出约4500-9000日元
+  reservation: 需预约
+  related_id: PB027
+  status: 正常开放
+  notes: 2021年完成改装焕新，除舞台剧外也举办作家对谈与落语会
+  source_name: 运营方／机构
+  source_url: https://store.kinokuniya.co.jp/store/kinokuniya-hall/
+  verified_at: '2026-12-22'
+  aliases: Kinokuniya Hall Shinjuku 纪伊国屋剧场
+- id: PC0817
+  name_cn: 涩谷 PARCO 剧场
+  name_ja: PARCO劇場
+  grade: 4
+  cat_id: T12-03-02
+  area_id: J13-01
+  highlight: 位于涩谷PARCO 8层的636座先锋舞台剧场，主打三谷幸喜喜剧、海外名作翻译剧与明星主演话剧，视野无死角。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区宇田川町15-1 渋谷PARCO 8F
+  tags:
+  - 话剧
+  - 小剧场
+  - 时尚
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR／各线涩谷站八公口 步行约5分钟
+  hours: 依公演排期开放
+  fee: 依剧目约8000-13000日元
+  reservation: 需预约
+  related_id: PB001
+  status: 正常开放
+  notes: 演出以日语为主，开演前可顺路逛6楼任天堂与宝可梦官方店
+  source_name: 运营方／机构
+  source_url: https://stage.parco.jp/
+  verified_at: '2026-12-22'
+  aliases: PARCO Theater Shibuya 涩谷PARCO剧场
+- id: P01035
+  name_cn: 吉祥寺剧场
+  name_ja: 吉祥寺シアター
+  grade: 3
+  cat_id: T12-03-02
+  area_id: J26-01
+  highlight: 吉祥寺站附近可安排吉祥寺剧场（小剧场），先看当天节目，再决定停留时段。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都武蔵野市吉祥寺本町1-33-22
+  tags:
+  - 观演
+  - 步行
+  transport: 吉祥寺站 JR中央线 JR总武线 井之头线 北出口 步行5分钟
+  hours: '9:00～22:00 周一至周五 周六 周日 / 休息日: 年末年初 *每月最后一个周二'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1035/index.html
+  extra_url: https://www.musashino.or.jp/k_theatre/
+  verified_at: '2026-12-20'
+- id: PC0818
+  name_cn: 109 Cinemas Premium 新宿
+  name_ja: 109シネマズプレミアム新宿
+  grade: 4
+  cat_id: T12-03-03
+  area_id: J04-03
+  highlight: 坂本龙一监修全厅音响的高端影院，全员宽大真皮座椅，凭票开场前1小时起享专属景观酒廊无限畅饮软饮与爆米花。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区歌舞伎町1-29-1 東急歌舞伎町タワー9-10F
+  tags:
+  - 电影院
+  - 高端体验
+  - 音响
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 西武新宿站步行约1分钟，或JR新宿站东口步行约7分钟
+  hours: 约8:30-24:00（依放映排期）；全年无休
+  fee: Class A 4500日元，Class S 6500日元（含酒廊软饮爆米花）
+  reservation: 建议预约
+  related_id: P01855
+  status: 正常开放
+  notes: 含35mm胶片放映及ScreenX厅，海外片常为原声日语字幕，适合电影发烧友
+  source_name: 运营方／机构
+  source_url: https://109cinemas.net/premiumshinjuku/
+  verified_at: '2026-12-22'
+  aliases: 109 Cinemas Premium Shinjuku 坂本龙一影院 歌舞伎町高端影院
+- id: PC0819
+  name_cn: Grand Cinema Sunshine 池袋
+  name_ja: グランドシネマサンシャイン 池袋
+  grade: 4
+  cat_id: T12-03-03
+  area_id: J16-01
+  highlight: 拥有日本最大级18.9×25.8米IMAX激光GT巨幕与4DX Screen的旗舰影城，12楼大厅玻璃幕墙可俯瞰池袋街景，动画剧场版圣地。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区東池袋1-30-3 グランドスケープ池袋4-12F
+  tags:
+  - 电影院
+  - IMAX
+  - 动漫
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR／各线池袋站东口 步行约4分钟
+  hours: 约8:30-24:00（依放映排期）；全年无休
+  fee: 成人2000日元（IMAX GT等特殊厅需加700-1500日元）
+  reservation: 建议预约
+  status: 正常开放
+  notes: IMAX 1.43:1 全画幅影片在此观影体验全东京顶尖，热门场次提前抢票
+  source_name: 运营方／机构
+  source_url: https://www.cinemasunshine.co.jp/theater/gdcs/
+  verified_at: '2026-12-22'
+  aliases: Grand Cinema Sunshine Ikebukuro 池袋IMAX GT巨幕
+- id: PC0820
+  name_cn: TOHO Cinemas 日比谷
+  name_ja: TOHOシネマズ 日比谷
+  grade: 4
+  cat_id: T12-03-03
+  area_id: J01-05
+  highlight: 日比谷电影街旗舰影城，拥有IMAX激光与Dolby Atmos厅，大堂景观露台可眺望皇居与日比谷公园，公映日首映氛围极浓。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区有楽町1-1-2 東京ミッドタウン日比谷4F
+  tags:
+  - 电影院
+  - IMAX
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro日比谷站直通，或JR有乐町站步行约5分钟
+  hours: 约8:30-24:00（依首末场放映时间）；全年无休
+  fee: 成人2000日元（每月1日及周三优惠1300日元；IMAX等特殊厅加价）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 部分12、13号厅位于相邻的东京宝冢大楼地下，取票后请看清厅号
+  source_name: 运营方／机构
+  source_url: https://hlo.tohotheater.jp/net/schedule/081/TNPI2000J01.do
+  verified_at: '2026-12-22'
+  aliases: TOHO Cinemas Hibiya 东京中城日比谷影院
+- id: PC0821
+  name_cn: 新宿武藏野馆
+  name_ja: 新宿武蔵野館
+  grade: 4
+  cat_id: T12-03-04
+  area_id: J04-01
+  highlight: 发端于1920年的新宿百年老牌艺术影院，大厅常为当期主推影片布置极富创意的手工装置展，精选海内外高口碑艺术与华语片。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区新宿3-27-10 武蔵野ビル3F
+  tags:
+  - 艺术影院
+  - 老字号
+  - 打卡
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR新宿站中央东口 步行约2分钟
+  hours: 约9:30-23:00（依当日排片）；全年无休
+  fee: 成人2000日元（周三服务日1300日元）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 3楼候场区电影主题装置不买票也可短暂参观，距新宿站极近
+  source_name: 运营方／机构
+  source_url: https://shinjuku.musashino-k.jp/
+  verified_at: '2026-12-22'
+  aliases: Shinjuku Musashinokan 新宿武藏野馆
+- id: PC0822
+  name_cn: 涩谷 Eurospace 艺术影院
+  name_ja: ユーロスペース
+  grade: 4
+  cat_id: T12-03-04
+  area_id: J13-01
+  highlight: 1982年创办的涩谷迷你剧场文化旗帜，常年选映欧洲艺术片、日本独立新作与导演回顾展，影迷氛围浓厚。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区円山町1-5 KINOHAUS 3F
+  tags:
+  - 艺术影院
+  - 独立电影
+  - 文化
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR涩谷站八公口步行约8分钟，或京王井之头线神泉站步行约5分钟
+  hours: 约10:00-22:30（依当日排片）；不定休
+  fee: 成人1900日元，大学・专门学校生1400日元（周二优惠等以官网为准）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 同楼二层为电影美学校，影厅常举办主创映后交流活动
+  source_name: 运营方／机构
+  source_url: https://www.eurospace.co.jp/
+  verified_at: '2026-12-22'
+  aliases: Eurospace Shibuya 涩谷欧洲空间影院
+- id: P00914
+  name_cn: 下北泽TOLLYWOOD
+  name_ja: 下北沢トリウッド
+  grade: 3
+  cat_id: T12-03-04
+  area_id: J12-01
+  highlight: 下北泽站附近可安排下北泽TOLLYWOOD（艺术影院），先看当天节目，再决定停留时段。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都世田谷区代泽5-32-5 CHERVO下北泽2楼
+  tags:
+  - 观演
+  - 步行
+  - 现金
+  transport: 下北泽站 井之头线 小田急线 西南出口（小田急线） 步行5分钟
+  hours: '休息日: 周二 年末年初'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/914/index.html
+  extra_url: https://tollywood.jp/
+  verified_at: '2026-12-20'
+- id: P01232
+  name_cn: polepole东中野
+  name_ja: ポレポレ東中野
+  grade: 3
+  cat_id: T12-03-04
+  area_id: J14-01
+  highlight: 东中野站附近可安排polepole东中野（艺术影院），先看当天节目，再决定停留时段。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都中野区东中野4-4-1 polepole坐大楼
+  tags:
+  - 观演
+  - 步行
+  - 现金
+  transport: 东中野站 JR中央线 JR总武线 大江户线 西出口A1出口 步行1分钟
+  hours: '※因上映或展示日程而异 / 休息日: 全年无休 年末年初'
+  fee: 普通费用:1,900日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1232/index.html
+  extra_url: https://pole2.co.jp/
+  verified_at: '2026-12-20'
+- id: PC0823
+  name_cn: 目黑影院
+  name_ja: 目黒シネマ
+  grade: 4
+  cat_id: T12-03-05
+  area_id: J09-02
+  highlight: 1955年创立的东京代表性双片连映名画座，每周策划风格迥异的经典组合片单，一张票可连看两部佳作，保留传统胶片放映机。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都品川区上大崎2-24-15 目黒西口ビルB1F
+  tags:
+  - 名画座
+  - 复古怀旧
+  - 高性价比
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR／东急目黑线／地铁目黑站西口 步行约3分钟
+  hours: 约10:00-22:30（依每周双片排期）；不定休
+  fee: 成人1600日元（双片连映票价，学生与最后一场有优惠）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 坚持复古手工海报与双片同票制，适合影迷花半天沉浸怀旧观影
+  source_name: 运营方／机构
+  source_url: http://www.okura-movie.co.jp/meguro_cinema/
+  verified_at: '2026-12-22'
+  aliases: Meguro Cinema 目黑名画座 目黑电影院
+- id: P00565
+  name_cn: 新文芸坐
+  name_ja: 新文芸坐
+  grade: 3
+  cat_id: T12-03-05
+  area_id: J16-01
+  highlight: 池袋站附近可安排新文芸坐（名画座），先看当天节目，再决定停留时段。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都丰岛区东池袋1-43-5 MARUHAN池袋大厦3F
+  tags:
+  - 观演
+  - 雨天可玩
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 池袋站 JR山手线 JR埼京线 JR湘南新宿线 有乐町线 丸之内线 副都心线 东武东上线 西武池袋线 东出口 步行5分钟
+  hours: '9:00～22:30 周一至周五 周日 9:00～6:00 周六 ※因上映或展示日程而异 / 休息日: 全年无休'
+  fee: 普通费用:1,500日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/565/index.html
+  extra_url: http://www.shin-bungeiza.com/
+  verified_at: '2026-12-20'
+- id: P00885
+  name_cn: 早稻田松竹
+  name_ja: 早稲田松竹
+  grade: 3
+  cat_id: T12-03-05
+  area_id: J04-07
+  highlight: 高田马场站附近可安排早稻田松竹（名画座），先看当天节目，再决定停留时段。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新宿区高田马场1-5-16
+  tags:
+  - 观演
+  - 雨天可玩
+  - 步行
+  - 现金
+  transport: 高田马场站 东西线 7号出口 步行3分钟
+  hours: '10:00～22:00 周一至周五 周六 周日 节假日 ※因上映或展示日程而异 / 休息日: 全年无休'
+  fee: 普通费用:1,500日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/885/index.html
+  extra_url: http://wasedashochiku.co.jp/english
+  verified_at: '2026-12-20'
+- id: P00950
+  name_cn: 大森影院
+  name_ja: キネカ大森
+  grade: 3
+  cat_id: T12-03-05
+  area_id: J09-03
+  highlight: 大森站附近可安排大森影院（名画座），先看当天节目，再决定停留时段。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都品川区南大井 6-27-25 西友大森店 5楼
+  tags:
+  - 观演
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 大森站 JR京滨东北线 东出口 步行3分钟
+  hours: '10:00～22:00 周一至周五 周六 周日 节假日 ※因上映或展示日程而异 / 休息日: 全年无休 ※因上映及展览日程而异'
+  fee: 普通费用:2,000日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/950/index.html
+  extra_url: https://ttcg.jp/cineka_omori/
+  verified_at: '2026-12-20'
+- id: P00984
+  name_cn: Laputa阿佐谷
+  name_ja: ラピュタ阿佐ヶ谷
+  grade: 3
+  cat_id: T12-03-05
+  area_id: J15-02
+  highlight: 阿佐谷站附近可安排Laputa阿佐谷（名画座），先看当天节目，再决定停留时段。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都杉并区阿佐谷北 2-12-21
+  tags:
+  - 观演
+  - 雨天可玩
+  - 步行
+  - 现金
+  transport: 阿佐谷站 JR中央线 总武线 北出口 步行2分钟
+  hours: '休息日: 年末年初'
+  fee: 普通费用:1,400日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/984/index.html
+  extra_url: https://www.laputa-jp.com/
+  verified_at: '2026-12-20'
+- id: P01125
+  name_cn: 下高井户电影
+  name_ja: 下高井戸シネマ
+  grade: 3
+  cat_id: T12-03-05
+  area_id: J12-01
+  highlight: 下高井户站附近可安排下高井户电影（名画座），先看当天节目，再决定停留时段。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都世田谷区松原3-27-26-2楼
+  tags:
+  - 观演
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 下高井户站 京王线 世田谷线 步行3分钟
+  hours: '9:30～22:30 周一至周五 周六 周日 节假日 ※因上映或展示日程而异 / 休息日: 12/31、1/1'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1125/index.html
+  extra_url: http://www.shimotakaidocinema.com/
+  verified_at: '2026-12-20'
+- id: P01182
+  name_cn: CINEMAVERA涩谷
+  name_ja: シネマヴェーラ渋谷
+  grade: 3
+  cat_id: T12-03-05
+  area_id: J13-01
+  highlight: 涩谷站附近可安排CINEMAVERA涩谷（名画座），先看当天节目，再决定停留时段。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都涩谷区 圆山町1-5 KINOHAUS 4楼
+  tags:
+  - 观演
+  - 现金
+  transport: 涩谷站 JR线 东横线 田园都市线 银座线 半藏门线 副都心线 井之头线
+  hours: '10:30～21:00 周一至周五 周六 周日 节假日 ※因上映或展示日程而异 / 休息日: ※1月1日'
+  fee: 普通费用:1,300日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1182/index.html
+  extra_url: http://www.cinemavera.com/
+  verified_at: '2026-12-20'
+- id: PC0824
+  name_cn: 卡拉OK Pasela 新宿总店
+  name_ja: カラオケパセラ 新宿本店
+  grade: 4
+  cat_id: T12-04-01
+  area_id: J04-03
+  highlight: 以巴厘岛度假装潢和招牌蜂蜜吐司闻名的豪华卡拉OK，24小时营业且常办动漫游戏联名主题房，自带高速网络与大屏投影。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区歌舞伎町1-3-16 パセラリゾーツ新宿本店
+  tags:
+  - 卡拉OK
+  - 夜生活
+  - 24小时
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR新宿站东口步行约5分钟，或新宿三丁目站步行约4分钟
+  hours: 24小时营业；全年无休
+  fee: 30分钟约400-800日元起，提供畅唱套餐与联名套餐
+  reservation: 建议预约
+  status: 正常开放
+  notes: 适合朋友聚会或二次元同好观影打call，部分联名包间需提前预约
+  source_name: 运营方／机构
+  source_url: https://www.pasela.co.jp/shop/shinjuku/
+  verified_at: '2026-12-22'
+  aliases: Karaoke Pasela Shinjuku Honten 新宿Pasela卡拉OK
+- id: PC0825
+  name_cn: 一人卡拉OK 1kara 新宿大护栏店
+  name_ja: ひとりカラオケ専門店 ワンカラ 新宿大ガード店
+  grade: 3
+  cat_id: T12-04-01
+  area_id: J04-02
+  highlight: 主打宇宙飞船录音棚风的单人专用卡拉OK，配专业电容麦克风与监听耳机，独自旅行想过歌瘾也毫无社交压力，设女性专区。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区西新宿7-1-1 新宿カレイドビル4F
+  tags:
+  - 卡拉OK
+  - 独行友好
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR新宿站西口步行约3分钟，或都营大江户线新宿西口站D5口步行约1分钟
+  hours: 10:00-次日6:00；全年无休
+  fee: 30分钟约400-700日元（含免费软饮吧，另加耳机租借费约300日元）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 首次使用需在现场注册会员并出示护照等证件，可自带3.5mm有线耳机
+  source_name: 运营方／机构
+  source_url: https://www.karaokemanekineko.jp/1kara/ship/shinjukuooguard
+  verified_at: '2026-12-22'
+  aliases: 1kara Shinjuku Oguard 一人卡拉OK 新宿单人KTV
+- id: PC0826
+  name_cn: 卡拉OK馆 涩谷总店
+  name_ja: カラオケ館 渋谷本店
+  grade: 3
+  cat_id: T12-04-01
+  area_id: J13-01
+  highlight: 占据涩谷中心街口整栋大楼的旗舰卡拉OK，曾因电影《迷失东京》取景闻名，提供DAM与JOYSOUND全机型，中文曲库也较全。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区宇田川町25-6
+  tags:
+  - 卡拉OK
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR／各线涩谷站八公口 步行约3分钟
+  hours: 11:00-次日5:00（周五、周六及节假日前夜至6:00）；全年无休
+  fee: 按30分钟计费（白天约300日元起、晚间约600日元起，另需点1饮）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 夜间及周末高峰建议线上预约，大窗观景VIP房需指定预约
+  source_name: 运营方／机构
+  source_url: https://karaokekan.jp/shop/detail/35
+  verified_at: '2026-12-22'
+  aliases: Karaoke Kan Shibuya Honten 涩谷卡拉OK馆 迷失东京取景地
+- id: PC0827
+  name_cn: 东京巨蛋保龄球中心
+  name_ja: 東京ドームボウリングセンター
+  grade: 3
+  cat_id: T12-04-02
+  area_id: J05-01
+  highlight: 拥有54条专业球道的都心大型保龄球馆，四楼主打明亮家庭休闲并配儿童防落沟护栏，五楼为霓虹灯光成人音乐楼层。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都文京区後楽1-3-61 黄色いビル4-5F
+  tags:
+  - 保龄球
+  - 亲子
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR水道桥站西口步行约2分钟，或东京Metro后乐园站步行约5分钟
+  hours: 平日10:00-22:30，周六9:00-22:30，周日及节假日9:00-22:00；全年无休
+  fee: 每局成人850-950日元，租鞋400日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 4楼适合亲子家庭，5楼 CuBAR LOUNGE 晚间配鸡尾酒吧与夜店灯光
+  source_name: 运营方／机构
+  source_url: https://www.tokyo-dome.co.jp/bowl
+  verified_at: '2026-12-22'
+  aliases: Tokyo Dome Bowling Center 东京巨蛋保龄球馆
+- id: PC0828
+  name_cn: 品川王子大饭店保龄球中心
+  name_ja: 品川プリンスホテル ボウリングセンター
+  grade: 3
+  cat_id: T12-04-02
+  area_id: J03-10
+  highlight: 品川站步行2分钟的80条球道超大规模保龄球馆，横跨两层空间宽敞整洁，同栋还有水族馆与影院，雨天整日都能逛。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区高輪4-10-30 品川プリンスホテル アネックスタワー1-2F
+  tags:
+  - 保龄球
+  - 亲子
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR／京急品川站高轮口 步行约2分钟
+  hours: 10:00-22:00（周五、周六至23:00，最终受理闭馆前1小时）；全年无休
+  fee: 每局成人900-1100日元，租鞋500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 80道规模极少长时间等位，提供儿童护栏与滑道辅助架
+  source_name: 运营方／机构
+  source_url: https://www.princehotels.co.jp/shinagawa/bowling/
+  verified_at: '2026-12-22'
+  aliases: Shinagawa Prince Hotel Bowling Center 品川王子保龄球馆
+- id: PC0829
+  name_cn: 笹冢保龄球馆
+  name_ja: 笹塚ボウル
+  grade: 3
+  cat_id: T12-04-02
+  area_id: J13-09
+  highlight: 1973年开业却焕发潮酷气息的复古保龄球馆，木质球道配精酿啤酒、手作披萨与DJ音乐之夜，深受东京年轻人和设计师喜爱。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区笹塚1-57-10 3-4F
+  tags:
+  - 保龄球
+  - 复古怀旧
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 京王线笹冢站 步行即达
+  hours: 10:00-23:00（周五、周六至24:00）；全年无休
+  fee: 每局成人约750-850日元，租鞋400日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 常举办音乐活动或包场，前往前建议查看官网公告
+  source_name: 运营方／机构
+  source_url: https://sasazukabowl.com/
+  verified_at: '2026-12-22'
+  aliases: Sasazuka Bowl 笹冢保龄球馆
+- id: PC0830
+  name_cn: 池袋台球馆 Rosa
+  name_ja: ビリヤード・ロサ
+  grade: 4
+  cat_id: T12-04-03
+  area_id: J16-01
+  highlight: 坐落池袋老牌地标Rosa会馆5层的东京都最大级专业台球厅，设有33张竞赛级球台含三颗星法式开伦台，从新手到职业选手齐聚。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区西池袋1-37-12 ロサ会館5F
+  tags:
+  - 台球
+  - 专业球馆
+  - 室内
+  - 雨天可玩
+  - 夜生活
+  - 步行
+  transport: JR／各线池袋站西口 步行约3分钟
+  hours: 10:00-次日4:30；全年无休
+  fee: 每小时约700-880日元（另有3小时与夜间畅打套餐）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 全场禁烟且提供公杆租借，也可单人前往找店员配对切磋
+  source_name: 运营方／机构
+  source_url: http://www.billiards-rosa.com/
+  verified_at: '2026-12-22'
+  aliases: Billiards Rosa Ikebukuro 池袋罗莎台球厅
+- id: PC0831
+  name_cn: 涩谷台球馆 CUE
+  name_ja: ビリヤードCUE
+  grade: 3
+  cat_id: T12-04-03
+  area_id: J13-01
+  highlight: 位于涩谷东口Est会馆6层的明亮无烟台球馆，备有23张Brunswick等专业球台，免费租杆且交通极便，同楼还有保龄球与乒乓。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区渋谷1-14-14 エスト渋谷東口会館6F
+  tags:
+  - 台球
+  - 室内
+  - 雨天可玩
+  - 夜生活
+  - 步行
+  transport: JR／各线涩谷站宫益坂口 步行约1分钟
+  hours: 11:00-23:00（周五、周六至次日5:00）；全年无休
+  fee: 每小时约740-860日元（周末略高，含球杆租借）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 位置紧邻涩谷站，环境整洁无烟，女性和初学游客也容易上手
+  source_name: 运营方／机构
+  source_url: https://www.shibuyaest.co.jp/billiards/
+  verified_at: '2026-12-22'
+  aliases: Billiards CUE Shibuya 涩谷CUE台球厅
+- id: PC0832
+  name_cn: Darts UP 涩谷站前店
+  name_ja: Darts UP 渋谷駅前店
+  grade: 3
+  cat_id: T12-04-04
+  area_id: J13-01
+  highlight: 主打“无座位费、全场免费租镖”的亲民飞镖吧，出涩谷站即达，拥有多台联网电子飞镖机，可按投币或时段畅玩灵活消费。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区道玄坂1-3-1 渋谷駅前会館B2F
+  tags:
+  - 飞镖
+  - 高性价比
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR涩谷站南口／京王井之头线涩谷站 步行约1分钟
+  hours: 13:00-次日5:00；全年无休
+  fee: 无席费（需点1饮），飞镖每局100日元起或畅玩套餐
+  reservation: 无需预约
+  status: 正常开放
+  notes: 计费透明适合游客体验日本飞镖吧文化，周末晚间人较多
+  source_name: 运营方／机构
+  source_url: https://dartsup.co.jp/store/shibuyaekimae-2
+  verified_at: '2026-12-22'
+  aliases: Darts UP Shibuya Ekimae 涩谷站前飞镖吧
+- id: PC0833
+  name_cn: Dining Darts Bar Bee 涩谷店
+  name_ja: ダイニングダーツバーBee 渋谷店
+  grade: 3
+  cat_id: T12-04-04
+  area_id: J13-01
+  highlight: 点燃日本电子飞镖热潮的发源老牌旗舰店，配多台DARTSLIVE最新机台，氛围热络适合新手投币轻松开局，营业至清晨。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区道玄坂2-6-16 井門渋谷ビルB1F
+  tags:
+  - 飞镖
+  - 夜生活
+  - 酒吧
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR／各线涩谷站八公口 步行约2分钟
+  hours: 15:00-次日5:00；全年无休
+  fee: 入场席费约500日元+饮品，飞镖每局100日元起（另有畅玩方案）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 饮酒场所20岁以下不可饮酒，深夜场建议携带护照备查
+  source_name: 运营方／机构
+  source_url: https://www.bee-style.jp/shop/bee/shibuya.html
+  verified_at: '2026-12-22'
+  aliases: Dining Darts Bar Bee Shibuya 涩谷Bee飞镖吧
+- id: PC0834
+  name_cn: REGALO 东京八重洲店
+  name_ja: ダーツ＆パーティー REGALO 東京八重洲店
+  grade: 3
+  cat_id: T12-04-04
+  area_id: J02-03
+  highlight: 东京站八重洲步行5分钟的精致风格飞镖沙龙，灯光时尚且设有独立VIP飞镖包间，适合下班后或搭夜车前轻松打几局。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区日本橋3-2-17 日本橋三丁目ビルB1F
+  tags:
+  - 飞镖
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR东京站八重洲北口步行约5分钟，或东京Metro日本桥站步行约3分钟
+  hours: 17:00-23:30（周末及节假日15:00起）；全年无休
+  fee: 按30分钟畅玩或投币每局100日元起（另需点饮品）
+  reservation: 建议预约
+  status: 正常开放
+  notes: VIP包间适合4人以上小团体提前预订，环境偏时尚餐酒风
+  source_name: 运营方／机构
+  source_url: https://regalo.dkdining.com/yaesu/
+  verified_at: '2026-12-22'
+  aliases: REGALO Tokyo Yaesu 东京站飞镖馆
+- id: PC0835
+  name_cn: DiCE 池袋店
+  name_ja: ネットカフェ＆カラオケ DiCE 池袋店
+  grade: 4
+  cat_id: T12-04-05
+  area_id: J16-01
+  highlight: 横跨9个楼层的超大型漫画网吧旗舰店，馆藏漫画极全，不仅有静音电竞包间与女士专层，招牌限定口味自助软冰淇淋口碑极高。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区東池袋1-11-11 ホワイトシティビル2-10F
+  tags:
+  - 漫画网吧
+  - 24小时
+  - 电竞
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR／各线池袋站东口 步行约2分钟
+  hours: 24小时营业；全年无休
+  fee: 3小时约1400日元起，夜间6-9小时套餐约2300-3200日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 首次使用需带护照登记，内含卡拉OK、飞镖与付费淋浴间
+  source_name: 运营方／机构
+  source_url: https://www.diskcity.co.jp/shop/ikebukuro/
+  verified_at: '2026-12-22'
+  aliases: DiCE Ikebukuro 池袋DiCE漫画网吧
+- id: PC0836
+  name_cn: Hailey'5 Cafe 涩谷1st店
+  name_ja: Hailey'5 Cafe 渋谷1st店
+  grade: 4
+  cat_id: T12-04-05
+  area_id: J13-01
+  highlight: 颠覆传统网吧印象的精品咖啡风全独立隔音包间漫画吧，全自动门禁、可自带外食并配影院级投影房，仅限18岁以上使用。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区宇田川町13-11 KN渋谷1 7F
+  tags:
+  - 漫画网吧
+  - 24小时
+  - 独行友好
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR／各线涩谷站八公口 步行约5分钟
+  hours: 24小时营业；全年无休
+  fee: 1小时约660日元起，3小时套餐约1760日元起（周末略涨）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 限18岁以上入场（需护照等身份证明），支持线上预约全自动入住
+  source_name: 运营方／机构
+  source_url: https://www.hailey5cafe.com/shibuya/
+  verified_at: '2026-12-22'
+  aliases: Hailey 5 Cafe Shibuya 涩谷高颜值漫画网吧
+- id: PC0837
+  name_cn: 快活CLUB 新宿站西口店
+  name_ja: 快活CLUB 新宿駅西口店
+  grade: 3
+  cat_id: T12-04-05
+  area_id: J04-02
+  highlight: 日本最大漫画网吧连锁新宿代表店，24小时营业，提供带锁独立包间、免费软饮霜淇淋吧、高速Wi-Fi与淋浴，赶早班车过夜也很实用。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区西新宿1-8-5 アルファ107ビル4F
+  tags:
+  - 漫画网吧
+  - 24小时
+  - 独行友好
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR新宿站西口 步行约3分钟
+  hours: 24小时营业；全年无休
+  fee: 3小时套餐约1300日元起，夜间8小时套餐约2600日元起（周末略涨）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 须出示护照办理会员登记，带锁完全个室建议提前在官网预约
+  source_name: 运营方／机构
+  source_url: https://www.kaikatsu.jp/shop/detail/20329.html
+  verified_at: '2026-12-22'
+  aliases: Kaikatsu CLUB Shinjuku West 快活俱乐部新宿西口
+- id: PC0838
+  name_cn: Round1 Stadium 台场 Spo-Cha
+  name_ja: ラウンドワンスタジアム ダイバーシティ東京 プラザ店 スポッチャ
+  grade: 4
+  cat_id: T12-04-06
+  area_id: J08-03
+  highlight: 买一张时段券即可畅玩40余种运动与体感游乐的超大型室内体育乐园，含轮滑、棒球打击、射箭、街机与屋顶五人制球场。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区青海1-1-10 ダイバーシティ東京 プラザ6F
+  tags:
+  - 体感游戏
+  - 运动
+  - 亲子
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 临海线东京电讯站步行约3分钟，或百合海鸥号台场站步行约5分钟
+  hours: 通常8:00-次日6:00（周末24小时，依区域时段微调）；全年无休
+  fee: 3小时通票成人约2900-3400日元（含器材与免费街机区）
+  reservation: 无需预约
+  related_id: P00505
+  status: 正常开放
+  notes: 运动区建议穿运动鞋，也可免费租借场馆运动鞋
+  source_name: 运营方／机构
+  source_url: https://www.round1.co.jp/shop/tenpo/tokyo-divercity.html
+  verified_at: '2026-12-22'
+  aliases: Round1 Spo-Cha DiverCity Tokyo 台场圆一运动游乐场
+- id: PC0839
+  name_cn: Tondemi 平和岛 室内体能体感馆
+  name_ja: トンデミ平和島
+  grade: 4
+  cat_id: T12-04-06
+  area_id: J11-03
+  highlight: 万代南梦宫打造的超大型室内体能娱乐馆，拥有日本最大级竞技蹦床区、14种趣味攀岩墙与百米高空绳索挑战，大人小孩都能嗨玩。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都大田区平和島1-1-1 BIGFUN平和島内
+  tags:
+  - 体感游戏
+  - 运动
+  - 蹦床
+  - 亲子
+  - 室内
+  - 雨天可玩
+  transport: JR大森站东口或京急平和岛站搭乘百元直达巴士约5-10分钟
+  hours: 10:00-21:00（最终入场19:30）；不定休
+  fee: 90分钟体验2700-3500日元（首次另购专用防滑袜600日元）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 主体验区限身高110cm以上、体重20-120kg；另设幼儿儿童区
+  source_name: 运营方／机构
+  source_url: https://bandainamco-am.co.jp/others/tondemi/heiwajima/
+  verified_at: '2026-12-22'
+  aliases: TONDEMI Heiwajima BIGFUN 平和岛蹦床体能馆
+- id: PC0840
+  name_cn: 东京神秘马戏团
+  name_ja: 東京ミステリーサーカス
+  grade: 4
+  cat_id: T12-04-06
+  area_id: J04-03
+  highlight: SCRAP打造的全球首座整栋密室逃脱与实景解谜主题馆，提供从10分钟快闪潜入到沉浸大剧场解谜，多款热门项目支持英文游玩。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区歌舞伎町1-27-5 APMビルB1-4F
+  tags:
+  - 密室解谜
+  - 体感游戏
+  - 室内
+  - 雨天可玩
+  - 建议预约
+  - 步行
+  transport: 西武新宿站步行约2分钟，或JR新宿站东口步行约7分钟
+  hours: 平日11:30-22:00，周末及节假日9:30-22:00；不定休
+  fee: 单项体验约1200-4200日元（按解谜时长与场次区分）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 部分常设实景潜入与逃脱游戏提供英文版本，官网可筛选语言
+  source_name: 运营方／机构
+  source_url: https://mysterycircus.jp/tokyo/
+  verified_at: '2026-12-22'
+  aliases: Tokyo Mystery Circus SCRAP 新宿密室逃脱主题馆

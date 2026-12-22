@@ -1,0 +1,5790 @@
+- id: PC0492
+  name_cn: 上野 珈琲王城
+  name_ja: 珈琲 王城
+  grade: 3
+  cat_id: T09-01-01
+  area_id: J06-03
+  highlight: 1975年创业的昭和华丽系纯吃茶，吊灯与丝绒沙发氛围浓厚，厚吐司、拿坡里意面与巧克力芭菲都很经典。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都台東区上野6-8-15
+  tags:
+  - 咖啡
+  - 甜点
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR上野站广小路口步行约4分钟，御徒町站步行约4分钟
+  hours: 8:00–19:00（L.O. 饮品18:30，不定休）
+  fee: 约1000–2000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 周末午后常需排队，早间8点开门适合吃早餐
+  source_name: 当地观光／商店街协会
+  source_url: https://www.gurutto-tokyo.com/gourmet/coffeeoujyou/
+  extra_url: https://retty.me/area/PRE13/ARE9/SUB901/100000064087/
+  verified_at: '2026-12-22'
+  aliases: Coffee Ojo 咖啡王城 上野纯吃茶
+- id: PC0493
+  name_cn: 浅草 珈琲天国
+  name_ja: 珈琲天国
+  grade: 3
+  cat_id: T09-01-01
+  area_id: J06-01
+  highlight: 藏在浅草六区小巷的复古纯吃茶，烙有“天国”字样的铜板厚松饼与热狗是招牌，店内座位不多且常需排队。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都台東区浅草1-41-9
+  tags:
+  - 咖啡
+  - 甜点
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 筑波快线浅草站步行约3分钟，东京Metro浅草站步行约8分钟
+  hours: 12:00–18:00（周二休）
+  fee: 约1000–2000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 热门时段常需候位，仅收现金情况请现场确认
+  source_name: 美食媒体／指南
+  source_url: https://san-tatsu.jp/spots/107063/
+  extra_url: https://retty.me/area/PRE13/ARE9/SUB902/100000002026/
+  verified_at: '2026-12-22'
+  aliases: Coffee Tengoku 咖啡天国 浅草咖啡天国
+- id: PT13000609
+  name_cn: さぼうる · 昭和喫茶店
+  name_ja: さぼうる
+  grade: 3
+  cat_id: T09-01-01
+  area_id: J01-08
+  highlight: 神保町站周边的昭和喫茶店，入选2026年百名店。可与同站周边的散步行程一起安排。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 神保町駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E7%A5%9E%E4%BF%9D%E7%94%BA%E9%A7%85%20%E3%81%95%E3%81%BC%E3%81%86%E3%82%8B
+  tags:
+  - 美食
+  transport: 神保町駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/kissaten
+  extra_url: https://tabelog.com/tokyo/A1310/A131003/13000609/
+  verified_at: '2026-12-20'
+- id: PT13001169
+  name_cn: 茶亭 羽当 · 昭和喫茶店
+  name_ja: 茶亭 羽當
+  grade: 3
+  cat_id: T09-01-01
+  area_id: J13-01
+  highlight: 涩谷站周边的昭和喫茶店，入选2026年百名店。可与同站周边的散步行程一起安排。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 渋谷駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%B8%8B%E8%B0%B7%E9%A7%85%20%E8%8C%B6%E4%BA%AD%20%E7%BE%BD%E7%95%B6
+  tags:
+  - 美食
+  transport: 渋谷駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/kissaten
+  extra_url: https://tabelog.com/tokyo/A1303/A130301/13001169/
+  verified_at: '2026-12-20'
+- id: PT13002564
+  name_cn: カフェ・ド・ランブル · 昭和喫茶店
+  name_ja: カフェ・ド・ランブル
+  grade: 3
+  cat_id: T09-01-01
+  area_id: J03-05
+  highlight: 新桥站周边的昭和喫茶店，入选2026年百名店。可与同站周边的散步行程一起安排。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 新橋駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%96%B0%E6%A9%8B%E9%A7%85%20%E3%82%AB%E3%83%95%E3%82%A7%E3%83%BB%E3%83%89%E3%83%BB%E3%83%A9%E3%83%B3%E3%83%96%E3%83%AB
+  tags:
+  - 美食
+  transport: 新橋駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/kissaten
+  extra_url: https://tabelog.com/tokyo/A1301/A130103/13002564/
+  verified_at: '2026-12-20'
+- id: PT13007761
+  name_cn: トリコロール 总店 · 昭和喫茶店
+  name_ja: トリコロール 本店
+  grade: 3
+  cat_id: T09-01-01
+  area_id: J02-01
+  highlight: 优先选总店，东银座站周边的昭和喫茶店，入选2026年百名店。可与同站周边的散步行程一起安排。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 東銀座駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%9D%B1%E9%8A%80%E5%BA%A7%E9%A7%85%20%E3%83%88%E3%83%AA%E3%82%B3%E3%83%AD%E3%83%BC%E3%83%AB%20%E6%9C%AC%E5%BA%97
+  tags:
+  - 美食
+  transport: 東銀座駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/kissaten
+  extra_url: https://tabelog.com/tokyo/A1301/A130101/13007761/
+  verified_at: '2026-12-20'
+- id: PC0494
+  name_cn: 中目黑 ONIBUS COFFEE
+  name_ja: ONIBUS COFFEE 中目黒駅前店
+  grade: 4
+  cat_id: T09-01-02
+  area_id: J10-01
+  highlight: 紧邻东横线铁轨旁的木质两层精品咖啡馆，二楼窗边可一边喝浅烘手冲或拿铁、一边看电车从窗外呼啸而过。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都目黒区上目黒2-14-1
+  tags:
+  - 咖啡
+  - 打卡
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东急东横线／日比谷线中目黑站步行约2分钟
+  hours: 9:00–18:00（不定休）
+  fee: 约550–1000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 二楼座位较少，建议上午早到或外带在门口小公园享用
+  source_name: 运营方／机构
+  source_url: https://onibuscoffee.com/pages/locations/nakameguro
+  verified_at: '2026-12-22'
+  aliases: Onibus Coffee Nakameguro 中目黑铁道咖啡
+- id: PC0495
+  name_cn: 富谷 FUGLEN TOKYO
+  name_ja: FUGLEN TOKYO
+  grade: 4
+  cat_id: T09-01-02
+  area_id: J13-04
+  highlight: 来自挪威奥斯陆的北欧浅烘精品咖啡馆，白天在复古北欧家具空间喝手冲，入夜摇身一变为鸡尾酒吧。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区富ヶ谷1-16-11
+  tags:
+  - 咖啡
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro代代木公园站步行约4分钟，小田急代代木八幡站步行约5分钟
+  hours: 周一至周二7:00–23:00，周三至周日7:00–次日1:00
+  fee: 约600–1500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 靠近代代木公园西侧，周末上午门口外摆座常满员
+  source_name: 运营方／机构
+  source_url: https://fuglencoffee.jp/pages/shop-location
+  extra_url: https://fuglencoffee.jp/
+  verified_at: '2026-12-22'
+  aliases: Fuglen Tokyo 小红鸟咖啡 奥涩谷咖啡
+- id: PC0496
+  name_cn: 表参道 KOFFEE MAMEYA
+  name_ja: KOFFEE MAMEYA
+  grade: 4
+  cat_id: T09-01-02
+  area_id: J13-03
+  highlight: 以古民家极简空间呈现的精品咖啡豆买手店，咖啡师一对一按风味偏好推荐全球名烘豆并现场冲煮。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区神宮前4-15-3
+  tags:
+  - 咖啡
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro表参道站A2出口步行约5分钟
+  hours: 10:00–18:00（不定休）
+  fee: 手冲约600–2000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 店内为立饮吧台且常需排队，不提供普通拿铁以外花式甜饮
+  source_name: 美食媒体／指南
+  source_url: https://www.and-kalita.com/specials/koffeemameya
+  extra_url: https://retty.me/area/PRE13/ARE23/SUB2302/100001321081/
+  verified_at: '2026-12-22'
+  aliases: Koffee Mameya 咖啡豆屋 表参道精品咖啡
+- id: PS026
+  name_cn: 蓝瓶咖啡清澄白河旗舰店
+  name_ja: ブルーボトルコーヒー 清澄白河フラッグシップカフェ
+  grade: 4
+  cat_id: T09-01-02
+  area_id: J08-05
+  highlight: 适合从清澄庭园步行延伸到仓库街，边喝咖啡边看街区改造。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区平野1-4-8
+  tags:
+  - 美食
+  source_name: 运营方／机构
+  source_url: https://store.bluebottlecoffee.jp/pages/kiyosumi
+  verified_at: '2026-12-20'
+- id: PC0497
+  name_cn: 下北泽 OGAWA COFFEE LABORATORY
+  name_ja: OGAWA COFFEE LABORATORY 下北沢
+  grade: 3
+  cat_id: T09-01-02
+  area_id: J12-01
+  highlight: 京都老牌小川咖啡在下北泽 reload 打造的体验型咖啡实验室，可从20余种咖啡豆与多种器具中定制冲煮体验。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都世田谷区北沢3-19-20 reload 1-1
+  tags:
+  - 咖啡
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 小田急线／京王井之头线下北泽站步行约4分钟
+  hours: 9:00–20:00（L.O. 19:30，无休）
+  fee: 约700–1500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 以咖啡豆选购与体验型冲煮为主，适合顺游下北泽商圈
+  source_name: 运营方／机构
+  source_url: https://oc-shop.co.jp/pages/shoplist
+  extra_url: https://www.oc-ogawa.co.jp/shop/
+  verified_at: '2026-12-22'
+  aliases: Ogawa Coffee Laboratory Shimokitazawa 小川咖啡实验室
+- id: PC0498
+  name_cn: 南千住 Café Bach 巴赫咖啡
+  name_ja: カフェ・バッハ
+  grade: 4
+  cat_id: T09-01-03
+  area_id: J18-03
+  highlight: 日本咖啡大师田口护创立的自家烘焙名店，涵盖浅烘到深烘的严谨拼配与单品豆，搭配德式蛋糕水准极高。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都台東区日本堤1-23-9
+  tags:
+  - 咖啡
+  - 甜点
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR／日比谷线南千住站步行约10分钟，三之轮站步行约10分钟
+  hours: 10:00–19:00（周五休，最新休业日以官网为准）
+  fee: 约700–1500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 全席禁烟，亦可单买自家烘焙咖啡豆作伴手礼
+  source_name: 运营方／机构
+  source_url: https://www.bach-kaffee.co.jp/
+  verified_at: '2026-12-22'
+  aliases: Cafe Bach 巴赫咖啡 田口护
+- id: PS025
+  name_cn: 星巴克臻选东京烘焙工坊
+  name_ja: スターバックス リザーブ ロースタリー 東京
+  grade: 4
+  cat_id: T09-01-03
+  area_id: J10-01
+  highlight: 临近目黑川的大型烘焙空间，建筑与烘焙设备都值得看，繁忙时先核对入店办法。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都目黒区青葉台2-19-23
+  tags:
+  - 美食
+  source_name: 运营方／机构
+  source_url: https://www.starbucks.co.jp/reserve/roastery/entry-guide/
+  verified_at: '2026-12-20'
+- id: PT13000735
+  name_cn: 自家焙煎咖啡 凡 · 自家烘焙店
+  name_ja: 自家焙煎珈琲 凡
+  grade: 3
+  cat_id: T09-01-03
+  area_id: J04-02
+  highlight: 新宿西口站周边的自家烘焙店，入选2026年百名店。可与同站周边的散步行程一起安排。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 新宿西口駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%96%B0%E5%AE%BF%E8%A5%BF%E5%8F%A3%E9%A7%85%20%E8%87%AA%E5%AE%B6%E7%84%99%E7%85%8E%E7%8F%88%E7%90%B2%20%E5%87%A1
+  tags:
+  - 美食
+  transport: 新宿西口駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/kissaten
+  extra_url: https://tabelog.com/tokyo/A1304/A130401/13000735/
+  verified_at: '2026-12-20'
+- id: PT13058418
+  name_cn: 自家焙煎咖啡庵 · 自家烘焙店
+  name_ja: 自家焙煎珈琲庵
+  grade: 3
+  cat_id: T09-01-03
+  area_id: J05-01
+  highlight: 春日站周边的自家烘焙店，入选2026年百名店。可与同站周边的散步行程一起安排。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 春日駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%98%A5%E6%97%A5%E9%A7%85%20%E8%87%AA%E5%AE%B6%E7%84%99%E7%85%8E%E7%8F%88%E7%90%B2%E5%BA%B5
+  tags:
+  - 美食
+  transport: 春日駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/kissaten
+  extra_url: https://tabelog.com/tokyo/A1310/A131004/13058418/
+  verified_at: '2026-12-20'
+- id: PT13126204
+  name_cn: 自家焙煎咖啡みじんこ · 自家烘焙店
+  name_ja: 自家焙煎珈琲みじんこ
+  grade: 3
+  cat_id: T09-01-03
+  area_id: J05-06
+  highlight: 汤岛站周边的自家烘焙店，入选2025年百名店。可与同站周边的散步行程一起安排。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 湯島駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%B9%AF%E5%B3%B6%E9%A7%85%20%E8%87%AA%E5%AE%B6%E7%84%99%E7%85%8E%E7%8F%88%E7%90%B2%E3%81%BF%E3%81%98%E3%82%93%E3%81%93
+  tags:
+  - 美食
+  transport: 湯島駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2025
+  source_url: https://award.tabelog.com/hyakumeiten/cafe_east
+  extra_url: https://tabelog.com/tokyo/A1310/A131002/13126204/
+  verified_at: '2026-12-20'
+- id: PT13161140
+  name_cn: THE ROASTERY BY NOZY COFFEE · 自家烘焙店
+  name_ja: THE ROASTERY BY NOZY COFFEE
+  grade: 3
+  cat_id: T09-01-03
+  area_id: J13-03
+  highlight: 明治神宫前站周边的自家烘焙店，入选2025年百名店。可与同站周边的散步行程一起安排。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 明治神宮前駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%98%8E%E6%B2%BB%E7%A5%9E%E5%AE%AE%E5%89%8D%E9%A7%85%20THE%20ROASTERY%20BY%20NOZY%20COFFEE
+  tags:
+  - 美食
+  transport: 明治神宮前駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2025
+  source_url: https://award.tabelog.com/hyakumeiten/cafe_east
+  extra_url: https://tabelog.com/tokyo/A1303/A130301/13161140/
+  verified_at: '2026-12-20'
+- id: PT13180698
+  name_cn: グリッチコーヒー&ロースターズ · 自家烘焙店
+  name_ja: グリッチコーヒー&ロースターズ
+  grade: 3
+  cat_id: T09-01-03
+  area_id: J01-08
+  highlight: 神保町站周边的自家烘焙店，入选2025年百名店。可与同站周边的散步行程一起安排。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 神保町駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E7%A5%9E%E4%BF%9D%E7%94%BA%E9%A7%85%20%E3%82%B0%E3%83%AA%E3%83%83%E3%83%81%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%26%E3%83%AD%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA
+  tags:
+  - 美食
+  transport: 神保町駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2025
+  source_url: https://award.tabelog.com/hyakumeiten/cafe_east
+  extra_url: https://tabelog.com/tokyo/A1310/A131003/13180698/
+  verified_at: '2026-12-20'
+- id: PC0499
+  name_cn: 三菱一号馆美术馆 Café 1894
+  name_ja: Café 1894
+  grade: 4
+  cat_id: T09-01-04
+  area_id: J01-01
+  highlight: 复原明治27年银行营业厅的挑高红砖古典空间，无需美术馆门票即可入内，常配合特展推出限定甜点与套餐。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区丸の内2-6-2 三菱一号館美術館1F
+  tags:
+  - 咖啡
+  - 建筑
+  - 艺术
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR东京站丸之内南口步行约5分钟，有乐町站步行约6分钟
+  hours: 11:00–23:00（休馆日及营业微调以官网为准）
+  fee: 约1500–3500日元
+  reservation: 建议预约
+  related_id: P00126
+  status: 正常开放
+  notes: 下午茶与晚餐时段热门，午餐时段排队较多
+  source_name: 运营方／机构
+  source_url: https://mimt.jp/cafe1894/
+  extra_url: https://mimt.jp/
+  verified_at: '2026-12-22'
+  aliases: Cafe 1894 三菱一号馆咖啡馆 银行咖啡厅
+- id: PC0500
+  name_cn: 根津美术馆 NEZUCAFÉ
+  name_ja: NEZUCAFÉ
+  grade: 4
+  cat_id: T09-01-04
+  area_id: J03-07
+  highlight: 坐落于根津美术馆日本庭园深处的三面玻璃屋咖啡馆，看展后可在绿荫与四季庭景环绕下享用肉派与抹茶甜点。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区南青山6-5-1 根津美術館庭園内
+  tags:
+  - 咖啡
+  - 艺术
+  - 庭园
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro表参道站A5出口步行约8分钟
+  hours: 10:00–16:30（L.O. 16:00，周一及换展期间随美术馆休馆）
+  fee: 约1000–2000日元（另需根津美术馆入馆门票）
+  reservation: 无需预约
+  related_id: P00001
+  status: 正常开放
+  notes: 仅限购票进入根津美术馆的观众使用，赏枫与燕子花季候位较久
+  source_name: 运营方／机构
+  source_url: https://www.nezu-muse.or.jp/jp/visit/
+  extra_url: https://www.nezu-muse.or.jp/
+  verified_at: '2026-12-22'
+  aliases: NEZUCAFE 根津美术馆咖啡厅
+- id: P00207
+  name_cn: 奥多摩River Terrace
+  name_ja: 奥多摩リバーテラス
+  grade: 3
+  cat_id: T09-01-04
+  area_id: J53-03
+  highlight: 奥多摩River Terrace的看点包括多摩川、露营，可在附近游览时一并安排。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都奥多摩町西多摩郡棚泽16-1
+  tags:
+  - 美食
+  - 步行
+  - 现金
+  transport: 古里站 JR青梅线 步行15分钟
+  hours: '10:00～15:30 周三 周四 周五 周六 周日 / 休息日: 周一 周二 ※有冬季休业'
+  fee: 普通费用:9,500日元 · 费用因店铺或设施而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/207/index.html
+  extra_url: http://riverterrace.cafekuala.jp/
+  verified_at: '2026-12-20'
+- id: PC0501
+  name_cn: Nicolai Bergmann NOMU 青山店
+  name_ja: Nicolai Bergmann NOMU aoyama
+  grade: 3
+  cat_id: T09-01-04
+  area_id: J03-07
+  highlight: 丹麦花艺师尼古莱·伯格曼旗舰店附设的花艺咖啡馆，玻璃桌面下方铺满时令花卉布置，供应北欧风开放式三明治与甜点。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区南青山5-7-21 1F
+  tags:
+  - 咖啡
+  - 打卡
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro表参道站B3出口步行约3分钟
+  hours: 10:00–19:00（L.O. 18:30，奇数月第1个周一休）
+  fee: 约1500–2500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 与花艺旗舰店相连，季节限定花卉桌面布置随季更换
+  source_name: 运营方／机构
+  source_url: https://www.nicolaibergmann.com/locations/nomu-aoyama/
+  verified_at: '2026-12-22'
+  aliases: Nicolai Bergmann NOMU 花艺咖啡馆
+- id: PC0502
+  name_cn: 青山花市茶室 南青山本店
+  name_ja: 青山フラワーマーケット ティーハウス 南青山本店
+  grade: 3
+  cat_id: T09-01-04
+  area_id: J03-07
+  highlight: 以鲜花温室为概念打造的花艺主题茶室，店内绿植与应季鲜花环绕，供应玫瑰花茶、法式吐司与季节芭菲。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区南青山5-4-41 グラッセリア青山1F
+  tags:
+  - 咖啡
+  - 茶饮
+  - 打卡
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro表参道站B1出口步行约4分钟
+  hours: 10:00–21:00（L.O. 20:30，不定休）
+  fee: 约1500–2500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 人气极高，周末午后常需现场排号
+  source_name: 运营方／机构
+  source_url: https://www.aoyamaflowermarket.com/category/SHOP001/
+  verified_at: '2026-12-22'
+  aliases: Aoyama Flower Market Tea House 青山花卉市场茶室
+- id: PC0503
+  name_cn: 涩谷 ABOUT LIFE COFFEE BREWERS
+  name_ja: ABOUT LIFE COFFEE BREWERS 渋谷一丁目店
+  grade: 3
+  cat_id: T09-01-05
+  area_id: J13-01
+  highlight: ONIBUS COFFEE 旗下专注街头外带的精品咖啡档口，早晨8点即开门，适合逛涩谷前随手买一杯浅烘手冲或冰拿铁。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区渋谷1-17-1 allday place shibuya 1F
+  tags:
+  - 咖啡
+  - 外带
+  - 步行
+  transport: 东京Metro涩谷站B1出口步行约1分钟，JR涩谷站步行约5分钟
+  hours: 8:00–18:00（不定休）
+  fee: 约550–900日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 以站立饮用及外带为主
+  source_name: 运营方／机构
+  source_url: https://onibuscoffee.com/pages/locations/shibuya1st
+  verified_at: '2026-12-22'
+  aliases: About Life Coffee Brewers Shibuya 涩谷外带咖啡
+- id: PC0504
+  name_cn: 筑地 Turret Coffee
+  name_ja: Turret COFFEE
+  grade: 3
+  cat_id: T09-01-05
+  area_id: J02-04
+  highlight: 筑地市场旁以搬运车命名的热门浓缩咖啡档，招牌 Turret Latte 奶香浓郁且分量十足，搭配日式铜锣烧很受欢迎。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都中央区築地2-12-6 SK東銀座ビル1F
+  tags:
+  - 咖啡
+  - 外带
+  - 步行
+  transport: 东京Metro日比谷线筑地站2号出口步行约2分钟
+  hours: 周一至周六7:00–18:00，周日及节假日12:00–18:00（以现场公告为准）
+  fee: 约600–1000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 室内座位极少，主打外带或短暂立饮，适合逛筑地场外市场顺路买
+  source_name: 当地观光／商店街协会
+  source_url: https://tsukiji-go.com/shopinfo/turretcoffee/
+  extra_url: https://retty.me/area/PRE13/ARE2/SUB204/100000847823/
+  verified_at: '2026-12-22'
+  aliases: Turret Coffee Tsukiji 筑地特瑞特咖啡
+- id: PC0505
+  name_cn: 银座 BONGEN COFFEE
+  name_ja: BONGEN COFFEE
+  grade: 3
+  cat_id: T09-01-05
+  area_id: J02-01
+  highlight: 以盆栽、灰泥墙与烧杉打造的极简日式咖啡外带档口，浓缩甘甜浓厚，招牌盆源拿铁与抹茶拿铁在银座人气极高。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都中央区銀座2-16-3
+  tags:
+  - 咖啡
+  - 外带
+  - 打卡
+  - 步行
+  transport: 都营浅草线／日比谷线东银座站步行约4分钟，新富町站步行约3分钟
+  hours: 10:00–17:00（无休，营业时间可能随季微调）
+  fee: 约700–1500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 店内仅设极少量长凳，主要以外带为主，常有排队长龙
+  source_name: 美食媒体／指南
+  source_url: https://retty.me/area/PRE13/ARE2/SUB201/100001394234/
+  extra_url: https://coffee-no-kibun.com/stores/11969
+  verified_at: '2026-12-22'
+  aliases: Bongen Coffee Ginza 盆栽咖啡 银座盆源咖啡
+- id: PC0506
+  name_cn: 麻布台之丘 % ARABICA 东京4F店
+  name_ja: '% ARABICA Tokyo Azabudai Hills 4F'
+  grade: 3
+  cat_id: T09-01-05
+  area_id: J03-03
+  highlight: 源自京都的人气咖啡品牌东京首落户据点之一，纯白极简吧台提供现烘浓缩与西班牙拿铁，逛麻布台之丘顺路外带很方便。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都港区麻布台1-3-1 麻布台ヒルズ タワープラザ4F
+  tags:
+  - 咖啡
+  - 外带
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro日比谷线神谷町站直通，南北线六本木一丁目站步行约4分钟
+  hours: 11:00–20:00（不定休，随商场调整）
+  fee: 约550–900日元
+  reservation: 无需预约
+  related_id: PB008
+  status: 正常开放
+  notes: 麻布台之丘另有B1分店，周末午后点单常需排队
+  source_name: 美食媒体／指南
+  source_url: https://retty.me/area/PRE13/ARE14/SUB1405/100001723040/
+  verified_at: '2026-12-22'
+  aliases: Arabica Tokyo Azabudai Hills 百分号咖啡 麻布台咖啡
+- id: PC0507
+  name_cn: 中村藤吉本店 银座店
+  name_ja: 中村藤吉本店 銀座店
+  grade: 4
+  cat_id: T09-02-01
+  area_id: J02-01
+  highlight: 京都宇治安政元年创业的老牌茶商东京唯一咖啡沙龙，必点银座限定浓厚抹茶芭菲与生茶果冻，茶韵极浓。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都中央区銀座6-10-1 GINZA SIX 4F
+  tags:
+  - 茶饮
+  - 抹茶
+  - 甜点
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro银座站A3出口步行约2分钟
+  hours: 10:30–20:30（L.O. 19:45，随GINZA SIX休业）
+  fee: 约1500–2500日元
+  reservation: 无需预约
+  related_id: P00260
+  status: 正常开放
+  notes: 周末与午后需取号候位，外带区可直接购买茶冻和茶叶
+  source_name: 美食媒体／指南
+  source_url: https://retty.me/area/PRE13/ARE2/SUB201/100001334595/
+  extra_url: https://melety.com/cafe/nakamura-tokichi-ginza/
+  verified_at: '2026-12-22'
+  aliases: Nakamura Tokichi Ginza 宇治抹茶 银座中村藤吉
+- id: PC0508
+  name_cn: 八十八浅草
+  name_ja: 八十八浅草
+  grade: 4
+  cat_id: T09-02-01
+  area_id: J06-01
+  highlight: 京都人气抹茶名店八十八良叶舍的东京门店，现点手刷宇治一级抹茶拿铁并可加配抹茶冰淇淋与浅草限定布丁。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都台東区花川戸2-14-3
+  tags:
+  - 茶饮
+  - 抹茶
+  - 甜点
+  - 外带
+  - 步行
+  transport: 东京Metro／东武浅草站步行约5分钟
+  hours: 10:00–18:00（不定休）
+  fee: 约750–1500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 店内座位很少，多为外带至隅田川河畔享用，周末常排长队
+  source_name: 旅游指南
+  source_url: https://rurubu.jp/andmore/spot/80132886
+  extra_url: https://retty.me/area/PRE13/ARE9/SUB902/100001690602/
+  verified_at: '2026-12-22'
+  aliases: Hatoya Asakusa 八十八良叶舍 浅草抹茶
+- id: PC0509
+  name_cn: ATELIER MATCHA 银座
+  name_ja: ATELIER MATCHA
+  grade: 3
+  cat_id: T09-02-01
+  area_id: J02-01
+  highlight: 宇治老字号山政小山园直营的精品抹茶咖啡馆，从人形町迁至银座8丁目后空间更现代，抹茶拿铁与抹茶提拉米苏口感细腻。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区銀座8-18-4 THE FORME GINZA 1F
+  tags:
+  - 茶饮
+  - 抹茶
+  - 甜点
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 都营大江户线筑地市场站步行约4分钟，新桥站步行约7分钟
+  hours: 9:00–18:00（L.O. 17:45，不定休）
+  fee: 约700–1500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 已从日本桥人形町迁址至银座8丁目，请认准新地址
+  source_name: 运营方／机构
+  source_url: https://ateliermatcha.com/
+  extra_url: https://ateliermatcha.com/blogs/news/atelier-matcha%E3%81%AF%E9%8A%80%E5%BA%A7%E3%81%AB%E7%A7%BB%E8%BB%A2%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F
+  verified_at: '2026-12-22'
+  aliases: Atelier Matcha Ginza 山政小山园 银座抹茶工坊
+- id: PC0510
+  name_cn: THE MATCHA TOKYO 表参道
+  name_ja: THE MATCHA TOKYO 表参道
+  grade: 3
+  cat_id: T09-02-01
+  area_id: J13-03
+  highlight: 主打100%日本有机抹茶的摩登抹茶专门店，现刷手打抹茶、抹茶拿铁与抹茶冰淇淋风味清爽纯粹，也售罐装抹茶粉。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区神宮前6-14-17
+  tags:
+  - 茶饮
+  - 抹茶
+  - 外带
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro明治神宫前站步行约4分钟，表参道站步行约7分钟
+  hours: 12:00–17:30（不定休，以官网最新公告为准）
+  fee: 约650–1200日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 店内约10席并支持外带，全席禁烟
+  source_name: 运营方／机构
+  source_url: https://www.the-matcha.tokyo/pages/cafe
+  extra_url: https://www.the-matcha.tokyo/
+  verified_at: '2026-12-22'
+  aliases: The Matcha Tokyo Omotesando 表参道有机抹茶
+- id: PB108
+  name_cn: 筑地寿月堂本店
+  name_ja: 寿月堂 築地本店
+  grade: 4
+  cat_id: T09-02-02
+  area_id: J02-04
+  highlight: 在筑地市场逛完后可坐下来品日本茶，顺便挑选茶叶和海苔。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区築地4-7-5
+  tags:
+  - 美食
+  transport: 筑地站
+  hours: 9:00–18:00，周日及节假日休息。
+  source_name: 当地观光／商店街协会
+  source_url: https://www.tsukiji.or.jp/shoplist/cat-e/cat-17/410/
+  verified_at: '2026-12-20'
+- id: PC0511
+  name_cn: 滨离宫恩赐庭园 中岛御茶屋
+  name_ja: 浜離宮恩賜庭園 中島の御茶屋
+  grade: 4
+  cat_id: T09-02-02
+  area_id: J02-04
+  highlight: 浮于江户大名庭园“潮入之池”中央的木造御茶屋，可面朝池水与汐留摩天楼群，品尝现点抹茶配时令上生菓子。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区浜離宮庭園1-1 浜離宮恩賜庭園内
+  tags:
+  - 茶饮
+  - 庭园
+  - 和菓子
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 都营大江户线汐留站／筑地市场站步行约7分钟，JR新桥站步行约12分钟
+  hours: 9:00–16:30（年末年初休）
+  fee: 抹茶和菓子套餐约850日元（另需庭园门票300日元）
+  reservation: 无需预约
+  related_id: P00020
+  status: 正常开放
+  notes: 位于收费庭园内，需先购票入园
+  source_name: 运营方／机构
+  source_url: https://www.tokyo-park.or.jp/park/hama-rikyu/facility/index.html
+  extra_url: https://www.gotokyo.org/jp/spot/20/index.html
+  verified_at: '2026-12-22'
+  aliases: Nakajima no Ochaya Hamarikyu 滨离宫茶室 中岛茶屋
+- id: PC0512
+  name_cn: 自由之丘 古桑庵
+  name_ja: 古桑庵
+  grade: 4
+  cat_id: T09-02-02
+  area_id: J10-02
+  highlight: 始建于昭和29年的古民家茶房，在榻榻米座席望向翠绿日式庭园，品尝白玉抹茶红豆汤与抹茶白玉圣代格外静谧。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都目黒区自由が丘1-24-23
+  tags:
+  - 茶饮
+  - 和菓子
+  - 庭园
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东急东横线／大井町线自由之丘站正面口步行约5分钟
+  hours: 平日12:00–17:30，周末11:00–17:30（周三休）
+  fee: 约900–1500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 需脱鞋入室，周末午后常有小段候位
+  source_name: 运营方／机构
+  source_url: http://kosoan.co.jp/access.html
+  extra_url: https://www.gltjp.com/ja/directory/item/10593/
+  verified_at: '2026-12-22'
+  aliases: Kosoan Jiyugaoka 自由之丘古民家茶室
+- id: PC0513
+  name_cn: 青山 樱井焙茶研究所
+  name_ja: 櫻井焙茶研究所
+  grade: 4
+  cat_id: T09-02-02
+  area_id: J03-07
+  highlight: 隐藏于青山 Spiral 大楼5层的现代日本茶室，仅设8席铜制吧台，可近距离欣赏茶师现场焙茶、冲泡玉露及特调茶酒。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都港区南青山5-6-23 スパイラル5F
+  tags:
+  - 茶饮
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro表参道站B1出口步行约1分钟
+  hours: 11:00–20:00（无休，最新时段以现场为准）
+  fee: 约1500–4000日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 吧台席位极少，建议提前预约茶品赏味套餐
+  source_name: 美食媒体／指南
+  source_url: https://retty.me/area/PRE13/ARE23/SUB2303/100001296012/
+  verified_at: '2026-12-22'
+  aliases: Sakurai Japanese Tea Experience 樱井焙茶研究所 表参道茶室
+- id: PC0514
+  name_cn: 表参道 茶茶之间
+  name_ja: 表参道 茶茶の間
+  grade: 4
+  cat_id: T09-02-03
+  area_id: J13-08
+  highlight: 由日本茶侍茶师主理的单一品种煎茶专门咖啡馆，细致讲究水温与三泡风味层次，配茶提拉米苏与和风甜品口碑极佳。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区神宮前5-13-14
+  tags:
+  - 茶饮
+  - 甜点
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro明治神宫前站步行约5分钟，表参道站步行约7分钟
+  hours: 周四至周日13:00–17:00（周一至周三休，以官网公告为准）
+  fee: 约1200–2500日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 每周仅周四至周日午后营业，前往前务必确认开放日
+  source_name: 美食媒体／指南
+  source_url: https://coffee-no-kibun.com/stores/17383
+  extra_url: https://san-tatsu.jp/collects/7543/
+  verified_at: '2026-12-22'
+  aliases: Omotesando Chachanoma 表参道茶茶之间
+- id: PC0515
+  name_cn: 银座 煎茶堂东京
+  name_ja: 煎茶堂東京 銀座店
+  grade: 4
+  cat_id: T09-02-03
+  area_id: J02-01
+  highlight: 主打日本单一产地煎茶的现代品茶吧与买手店，用原创透明急须现场冲泡并可品鉴不同产区与焙火度的风味差异。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区銀座5-10-10
+  tags:
+  - 茶饮
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro银座站A3出口步行约3分钟，东银座站步行约3分钟
+  hours: 11:00–19:00（不定休）
+  fee: 品茶约1000–2000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 同时售卖小包装单一产地煎茶与专利透明茶壶，适合挑伴手礼
+  source_name: 运营方／机构
+  source_url: https://shop.senchado.jp/
+  verified_at: '2026-12-22'
+  aliases: Senchado Tokyo Ginza 煎茶堂东京
+- id: PC0516
+  name_cn: 自由之丘 すすむ屋茶店
+  name_ja: すすむ屋茶店 東京自由が丘
+  grade: 3
+  cat_id: T09-02-03
+  area_id: J10-02
+  highlight: 专注鹿儿岛产单一品种煎茶与浅焙焙茶的茶饮吧，店内可即点即泡对比“さえみどり”等鲜爽茶种，亦售高颜值茶器。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都目黒区自由が丘1-25-5
+  tags:
+  - 茶饮
+  - 外带
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东急东横线／大井町线自由之丘站正面口步行约3分钟
+  hours: 10:00–19:00（每月第1、3个周三休）
+  fee: 约600–1200日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 店内堂食座位约4–5席，支持外带，夏季限定煎茶刨冰也很受欢迎
+  source_name: 美食媒体／指南
+  source_url: https://nihonchaseikatsu.com/introduce/susumuyachaten/
+  extra_url: https://jiyugaokatecho.com/articles/2026/11/susumuya-chaten-jiyugaoka-2016-signature/
+  verified_at: '2026-12-22'
+  aliases: Susumuya Tea Co Jiyugaoka 鹿儿岛煎茶店
+- id: PC0517
+  name_cn: 西荻洼 Satén japanese tea
+  name_ja: Satén japanese tea
+  grade: 3
+  cat_id: T09-02-03
+  area_id: J15-04
+  highlight: 由咖啡师与日本茶侍茶师联手创立的现代日本茶吧，供应单一茶园手冲煎茶、浓厚抹茶布丁与特调茶饮，氛围松弛时髦。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都杉並区松庵3-25-9 ロジアール松庵1F
+  tags:
+  - 茶饮
+  - 甜点
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR中央线／总武线西荻洼站南口步行约4分钟
+  hours: 周日至周四10:00–18:00，周五至周六10:00–21:00（不定休）
+  fee: 约600–1500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 适合顺路逛西荻洼古董店与杂货街时小憩
+  source_name: 运营方／机构
+  source_url: https://saten.jp/
+  extra_url: https://retty.me/area/PRE13/ARE663/SUB1205/100001414229/
+  verified_at: '2026-12-22'
+  aliases: Saten Japanese Tea Nishi-Ogikubo 西荻洼日本茶吧
+- id: PC0518
+  name_cn: 银座 玛黑兄弟红茶总店
+  name_ja: マリアージュ フレール 銀座本店
+  grade: 4
+  cat_id: T09-02-04
+  area_id: J02-01
+  highlight: 法国百年红茶名门日本旗舰店，一楼贩售数百款经典薰香茶如“马可波罗”，二三楼法式沙龙供应司康与精致茶点。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都中央区銀座5-6-6 すずらん通り
+  tags:
+  - 茶饮
+  - 甜点
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro银座站B5出口步行约2分钟
+  hours: 茶叶零售11:00–20:00，茶沙龙11:30–20:00（L.O. 19:00，无休）
+  fee: 茶沙龙约2500–4500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 周末下午茶沙龙常需排队，不接受茶沙龙预约
+  source_name: 美食媒体／指南
+  source_url: https://retty.me/area/PRE13/ARE2/SUB201/100000000104/
+  verified_at: '2026-12-22'
+  aliases: Mariage Freres Ginza 玛黑茶 法国红茶沙龙
+- id: PC0519
+  name_cn: TWG Tea 自由之丘沙龙
+  name_ja: TWG Tea 自由が丘
+  grade: 3
+  cat_id: T09-02-04
+  area_id: J10-02
+  highlight: 新加坡奢华茶品牌在日本少有的完整堂食沙龙，紧邻车站南口，可从数百款红茶中配搭马卡龙、司康与简餐套餐。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都目黒区自由が丘1-9-8
+  tags:
+  - 茶饮
+  - 甜点
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东急东横线／大井町线自由之丘站南口步行约1分钟
+  hours: 10:00–21:00（沙龙L.O. 20:00，无休）
+  fee: 约2000–4000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 出站即达，周末午后沙龙常需候位
+  source_name: 运营方／机构
+  source_url: https://www.tokyugf-twg-tea.com/store-infomation
+  extra_url: https://retty.me/area/PRE13/ARE665/SUB2001/100000059728/
+  verified_at: '2026-12-22'
+  aliases: TWG Tea Salon Jiyugaoka 自由之丘红茶沙龙
+- id: PC0520
+  name_cn: 清澄白河 TEAPOND 红茶专门店
+  name_ja: 紅茶専門店TEAPOND 清澄白河店
+  grade: 3
+  cat_id: T09-02-04
+  area_id: J08-05
+  highlight: 藏身清澄白河街巷的高口碑红茶专门店，汇集世界各地当季单一庄园红茶与花果调配茶，设计精美的铁罐极适合当手信。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区白河1-1-11
+  tags:
+  - 茶饮
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 都营大江户线／半藏门线清澄白河站B2出口步行约2分钟
+  hours: 11:00–19:00（周一休，如遇节假日顺延）
+  fee: 茶叶袋装约600日元起
+  reservation: 无需预约
+  status: 正常开放
+  notes: 清澄白河本店主打茶叶与茶器零售，青山店另设外带红茶吧
+  source_name: 运营方／机构
+  source_url: https://teapond.jp/pages/kiyosumishirakawa
+  extra_url: https://teapond.jp/pages/aoyama
+  verified_at: '2026-12-22'
+  aliases: TEAPOND Kiyosumi-Shirakawa 茶塘红茶
+- id: PT13009081
+  name_cn: 和光ティーサロン · 红茶沙龙
+  name_ja: 和光ティーサロン
+  grade: 3
+  cat_id: T09-02-04
+  area_id: J02-01
+  highlight: 银座站周边的红茶沙龙，入选2025年百名店。可与同站周边的散步行程一起安排。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 銀座駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E9%8A%80%E5%BA%A7%E9%A7%85%20%E5%92%8C%E5%85%89%E3%83%86%E3%82%A3%E3%83%BC%E3%82%B5%E3%83%AD%E3%83%B3
+  tags:
+  - 美食
+  transport: 銀座駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2025
+  source_url: https://award.tabelog.com/hyakumeiten/cafe_east
+  extra_url: https://tabelog.com/tokyo/A1301/A130101/13009081/
+  verified_at: '2026-12-20'
+- id: PC0521
+  name_cn: 八丁堀 sonna banana 香蕉汁专门店
+  name_ja: sonna banana
+  grade: 3
+  cat_id: T09-02-05
+  area_id: J02-03
+  highlight: 掀起东京鲜榨香蕉汁风潮的人气专门店，仅以完熟香蕉与牛奶现打且赏味期限仅20分钟，浓稠香甜还可加抹茶或黑芝麻。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都中央区八丁堀2-15-5
+  tags:
+  - 果饮
+  - 外带
+  - 步行
+  transport: 东京Metro日比谷线／JR京叶线八丁堀站A5出口步行约3分钟
+  hours: 平日7:00–9:00、12:00–17:00，周末12:00–17:00
+  fee: 约500–800日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 售完即止，平日上午9:00–12:00间休市，外带为主
+  source_name: 旅游指南
+  source_url: https://rtrp.jp/locations/383/categories/338/
+  verified_at: '2026-12-22'
+  aliases: sonna banana 八丁堀香蕉汁
+- id: PC0522
+  name_cn: 惠比寿 Sunshine Juice
+  name_ja: サンシャインジュース 恵比寿店
+  grade: 3
+  cat_id: T09-02-05
+  area_id: J13-05
+  highlight: 日本冷压蔬果汁先驱品牌旗舰店，严选日本各地农家直送的当季水果与有机蔬菜冷压榨取，不加水不加糖口感纯粹。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区恵比寿1-5-8 初鹿野ビル1F
+  tags:
+  - 果饮
+  - 外带
+  - 步行
+  transport: JR／东京Metro日比谷线惠比寿站东口步行约3分钟
+  hours: 周一、周三、周四、周末9:00–15:00（周二、周五休）
+  fee: 约800–1400日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 营业至午后且周二周五公休，建议上午前往购买
+  source_name: 美食媒体／指南
+  source_url: https://retty.me/area/PRE13/ARE7/SUB701/100000865723/
+  verified_at: '2026-12-22'
+  aliases: Sunshine Juice Ebisu 阳光冷压果汁
+- id: PC0523
+  name_cn: 青山 F&P Smoothie Cafe
+  name_ja: F&P Smoothie Cafe 青山店
+  grade: 3
+  cat_id: T09-02-05
+  area_id: J13-08
+  highlight: 以无添加鲜果与蔬菜现打的青山老牌果昔专门店，招牌芒果、浆果与牛油果果昔浓郁顺滑，逛表参道补维C很方便。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区神宮前5-52-2 青山オーバルビル1F
+  tags:
+  - 果饮
+  - 外带
+  - 室内
+  - 步行
+  transport: 东京Metro表参道站B2出口步行约4分钟
+  hours: 9:00–19:00（无休，以官网公告为准）
+  fee: 约700–1200日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 原名 FICO & POMUM JUICE，可自选豆奶或燕麦奶定制
+  source_name: 运营方／机构
+  source_url: http://ficoandpomum.com/
+  extra_url: https://rurubu.jp/andmore/spot/80113026
+  verified_at: '2026-12-22'
+  aliases: FICO & POMUM F&P Smoothie Cafe 青山果昔
+- id: PC0524
+  name_cn: 柴又 高木屋老铺
+  name_ja: 高木屋老舗
+  grade: 4
+  cat_id: T09-03-01
+  area_id: J22-01
+  highlight: 明治元年创业于柴又帝释天参道的草团子名店，曾为电影《寅次郎的故事》取景地，艾草香气清新且可堂食配茶。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都葛飾区柴又7-7-4
+  tags:
+  - 和菓子
+  - 茶饮
+  - 老字号
+  - 室内
+  - 步行
+  transport: 京成金町线柴又站步行约3分钟
+  hours: 8:00–17:00（无休，堂食时段略早结束）
+  fee: 约500–1200日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 草团子当日现制保质期短，建议现场趁鲜享用
+  source_name: 运营方／机构
+  source_url: https://www.takagiya.co.jp/
+  extra_url: https://www.takagiya.co.jp/access2.html
+  verified_at: '2026-12-22'
+  aliases: Takagiya Roho Shibamata 柴又草团子 寅次郎团子
+- id: PC0525
+  name_cn: 丰洲市场 茂助团子
+  name_ja: 甘味処 茂助だんご
+  grade: 3
+  cat_id: T09-03-01
+  area_id: J08-01
+  highlight: 拥有逾120年历史的鱼河岸老字号团子店，随市场迁入丰洲，手工上新粉团子搭配细腻红豆粒馅或烤酱油汁极受食客喜爱。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都江東区豊洲6-6-1 豊洲市場 管理施設棟3F
+  tags:
+  - 和菓子
+  - 老字号
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 百合海鸥号市场前站步行约3分钟
+  hours: 外带6:00–15:00，堂食8:00–14:30（周三、周日及市场休市日休）
+  fee: 约500–1200日元
+  reservation: 无需预约
+  related_id: P01743
+  status: 正常开放
+  notes: 休业日与丰洲市场同步，出发前请核对市场开市日历
+  source_name: 美食媒体／指南
+  source_url: https://tabiiro.jp/gourmet/s/313856-koto-mosukedango/
+  verified_at: '2026-12-22'
+  aliases: Mosuke Dango Toyosu 茂助团子 丰洲团子
+- id: PT13000836
+  name_cn: 追分だんご本舗 新宿总店 · 团子
+  name_ja: 追分だんご本舗 新宿本店
+  grade: 3
+  cat_id: T09-03-01
+  area_id: J04-01
+  highlight: 优先选总店，新宿三丁目站周边的团子，入选2026年百名店。可与同站周边的散步行程一起安排。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 新宿三丁目駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%96%B0%E5%AE%BF%E4%B8%89%E4%B8%81%E7%9B%AE%E9%A7%85%20%E8%BF%BD%E5%88%86%E3%81%A0%E3%82%93%E3%81%94%E6%9C%AC%E8%88%97%20%E6%96%B0%E5%AE%BF%E6%9C%AC%E5%BA%97
+  tags:
+  - 美食
+  transport: 新宿三丁目駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/wagashi_tokyo
+  extra_url: https://tabelog.com/tokyo/A1304/A130401/13000836/
+  verified_at: '2026-12-20'
+- id: PT13002945
+  name_cn: 言问団子 · 团子
+  name_ja: 言問団子
+  grade: 3
+  cat_id: T09-03-01
+  area_id: J07-06
+  highlight: 曳舟站周边的团子，入选2026年百名店。可与同站周边的散步行程一起安排。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 曳舟駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%9B%B3%E8%88%9F%E9%A7%85%20%E8%A8%80%E5%95%8F%E5%9B%A3%E5%AD%90
+  tags:
+  - 美食
+  transport: 曳舟駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/wagashi_tokyo
+  extra_url: https://tabelog.com/tokyo/A1312/A131203/13002945/
+  verified_at: '2026-12-20'
+- id: PT13003775
+  name_cn: 羽二重団子 总店 · 团子
+  name_ja: 羽二重団子 本店
+  grade: 3
+  cat_id: T09-03-01
+  area_id: J18-01
+  highlight: 优先选总店，日暮里站周边的团子，入选2026年百名店。可与同站周边的散步行程一起安排。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 日暮里駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85%20%E7%BE%BD%E4%BA%8C%E9%87%8D%E5%9B%A3%E5%AD%90%20%E6%9C%AC%E5%BA%97
+  tags:
+  - 美食
+  transport: 日暮里駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/wagashi_tokyo
+  extra_url: https://tabelog.com/tokyo/A1311/A131105/13003775/
+  verified_at: '2026-12-20'
+- id: PC0526
+  name_cn: 高轮 松岛屋
+  name_ja: 松島屋
+  grade: 4
+  cat_id: T09-03-02
+  area_id: J03-10
+  highlight: 与群林堂、瑞穗齐名的“东京三大豆大福”之一，1918年创业至今，微咸红豌豆配劲道年糕皮与绵密红豆馅极具老铺风骨。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都港区高輪1-5-25
+  tags:
+  - 和菓子
+  - 老字号
+  - 外带
+  - 步行
+  transport: 东京Metro南北线／都营三田线白金高轮站步行约8分钟，泉岳寺站步行约8分钟
+  hours: 9:30–15:00（周日及每月两日周一休，售完即止）
+  fee: 豆大福约250日元／个
+  reservation: 无需预约
+  status: 正常开放
+  notes: 豆大福午后常售罄，建议上午前往，仅外带无堂食
+  source_name: 美食媒体／指南
+  source_url: https://retty.me/area/PRE13/ARE14/SUB1404/100000051782/
+  extra_url: https://travel.yahoo.co.jp/kanko/spot-00037909/
+  verified_at: '2026-12-22'
+  aliases: Matsushimaya Takanawa 东京三大豆大福 松岛屋
+- id: PC0527
+  name_cn: 新川 翠江堂本店
+  name_ja: 御菓子司 翠江堂本店
+  grade: 3
+  cat_id: T09-03-02
+  area_id: J02-03
+  highlight: 中央区推荐名产老铺，招牌草莓大福选用大粒酸甜鲜草莓、柔滑细腻红豆馅与薄软求肥皮，冬春草莓季尤为抢手。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区新川2-17-13
+  tags:
+  - 和菓子
+  - 老字号
+  - 外带
+  - 步行
+  transport: 东京Metro日比谷线／JR京叶线八丁堀站B4出口步行约4分钟
+  hours: 周一至周五9:00–19:00，周六9:00–15:00（周日及节假日休）
+  fee: 草莓大福约300–400日元／个
+  reservation: 无需预约
+  status: 正常开放
+  notes: 周日及节假日公休，热门时段草莓大福可能提前售罄
+  source_name: 当地观光／商店街协会
+  source_url: https://www.chuo-kanko.or.jp/blogs/premium_selection/suikoudou-central-tokyo-premium-selection
+  extra_url: https://www.enjoytokyo.jp/spot/l_00061122/
+  verified_at: '2026-12-22'
+  aliases: Suikodo Shinkawa 翠江堂草莓大福 八丁堀大福
+- id: PC0528
+  name_cn: 曙桥 大角玉屋本店
+  name_ja: 大角玉屋 本店
+  grade: 3
+  cat_id: T09-03-02
+  area_id: J04-06
+  highlight: 创业逾百年的下町和菓子名铺，以“元祖草莓豆大福”闻名日本，扎实豆大福皮包裹整颗鲜草莓与红豆馅，甜酸平衡。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区住吉町8-25
+  tags:
+  - 和菓子
+  - 老字号
+  - 外带
+  - 步行
+  transport: 都营新宿线曙桥站A1出口步行约2分钟
+  hours: 平日9:00–19:30，周日及节假日9:00–18:30（不定休）
+  fee: 草莓豆大福约300日元／个
+  reservation: 无需预约
+  status: 正常开放
+  notes: 另有白兰地铜锣烧等特色和菓子，仅外带无堂食
+  source_name: 美食媒体／指南
+  source_url: https://agatajapan.com/shinise/otsunoya-tamaya
+  extra_url: https://www.enjoytokyo.jp/spot/l_20002018/
+  verified_at: '2026-12-22'
+  aliases: Osumi Tamaya 元祖草莓大福 曙桥大福
+- id: PT13001154
+  name_cn: 瑞穂 · 大福
+  name_ja: 瑞穂
+  grade: 3
+  cat_id: T09-03-02
+  area_id: J13-03
+  highlight: 明治神宫前站周边的大福，入选2026年百名店。可与同站周边的散步行程一起安排。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 明治神宮前駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%98%8E%E6%B2%BB%E7%A5%9E%E5%AE%AE%E5%89%8D%E9%A7%85%20%E7%91%9E%E7%A9%82
+  tags:
+  - 美食
+  transport: 明治神宮前駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/wagashi_tokyo
+  extra_url: https://tabelog.com/tokyo/A1306/A130601/13001154/
+  verified_at: '2026-12-20'
+- id: PT13003816
+  name_cn: 群林堂 · 大福
+  name_ja: 群林堂
+  grade: 3
+  cat_id: T09-03-02
+  area_id: J05-07
+  highlight: 护国寺站周边的大福，入选2026年百名店。可与同站周边的散步行程一起安排。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 護国寺駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E8%AD%B7%E5%9B%BD%E5%AF%BA%E9%A7%85%20%E7%BE%A4%E6%9E%97%E5%A0%82
+  tags:
+  - 美食
+  transport: 護国寺駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/wagashi_tokyo
+  extra_url: https://tabelog.com/tokyo/A1323/A132302/13003816/
+  verified_at: '2026-12-20'
+- id: PC0529
+  name_cn: 东十条 黑松本铺 草月
+  name_ja: 黒松本舗 草月
+  grade: 4
+  cat_id: T09-03-03
+  area_id: J17-05
+  highlight: 与上野うさぎや、浅草龟十并称“东京三大铜锣烧”，招牌“黑松”以黑糖蜂蜜烤出松软虎皮饼身，性价比高且常年排长队。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都北区東十条2-15-16
+  tags:
+  - 和菓子
+  - 老字号
+  - 外带
+  - 步行
+  transport: JR京滨东北线东十条站南口步行约2分钟
+  hours: 10:00–18:00（周二休，繁忙期变动）
+  fee: 黑松铜锣烧约160–200日元／个
+  reservation: 无需预约
+  status: 正常开放
+  notes: 常需排队15–30分钟，仅外带无堂食，建议避开午后高峰
+  source_name: 美食媒体／指南
+  source_url: https://san-tatsu.jp/spots/33646/
+  verified_at: '2026-12-22'
+  aliases: Sogetsu Kuromatsu 东京三大铜锣烧 草月黑松
+- id: PT13003599
+  name_cn: うさぎや · 铜锣烧
+  name_ja: うさぎや
+  grade: 4
+  cat_id: T09-03-03
+  area_id: J05-06
+  highlight: 汤岛站周边的铜锣烧，入选2026年百名店。可与同站周边的散步行程一起安排。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 湯島駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%B9%AF%E5%B3%B6%E9%A7%85%20%E3%81%86%E3%81%95%E3%81%8E%E3%82%84
+  tags:
+  - 美食
+  transport: 湯島駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/wagashi_tokyo
+  extra_url: https://tabelog.com/tokyo/A1311/A131101/13003599/
+  verified_at: '2026-12-20'
+- id: PT13003655
+  name_cn: 亀十 · 铜锣烧
+  name_ja: 亀十
+  grade: 4
+  cat_id: T09-03-03
+  area_id: J06-01
+  highlight: 浅草(东武・都営・メトロ)站周边的铜锣烧，入选2026年百名店。可与同站周边的散步行程一起安排。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 浅草（東武・都営・メトロ）駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%B5%85%E8%8D%89%EF%BC%88%E6%9D%B1%E6%AD%A6%E3%83%BB%E9%83%BD%E5%96%B6%E3%83%BB%E3%83%A1%E3%83%88%E3%83%AD%EF%BC%89%E9%A7%85%20%E4%BA%80%E5%8D%81
+  tags:
+  - 美食
+  transport: 浅草（東武・都営・メトロ）駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/wagashi_tokyo
+  extra_url: https://tabelog.com/tokyo/A1311/A131102/13003655/
+  verified_at: '2026-12-20'
+- id: P01780
+  name_cn: 立川伊势屋 本店
+  name_ja: 立川伊勢屋 本店
+  grade: 3
+  cat_id: T09-03-03
+  area_id: J25-01
+  highlight: 立川老字号的联名铜锣烧可兼作动漫巡礼伴手礼，限定商品先查库存。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都立川市高松町3-17-1
+  tags:
+  - 美食
+  - 步行
+  - 现金
+  transport: 立川站 JR中央线 北口 步行10分钟
+  hours: '9:00～18:00 周一至周五 周六 周日 / 休息日: 年末年初'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1780/index.html
+  extra_url: https://tamap.tokyo/tachikawaiseyahonten/
+  verified_at: '2026-12-20'
+- id: PC0530
+  name_cn: 人形町 柳屋鲷鱼烧
+  name_ja: たい焼 柳屋
+  grade: 4
+  cat_id: T09-03-04
+  area_id: J02-06
+  highlight: 位于甘酒横丁入口的“东京三大鲷鱼烧”名铺，坚持传统一丁烧手工烤制，薄皮微脆不腻，满口粒馅热吃香气四溢。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都中央区日本橋人形町2-11-3
+  tags:
+  - 和菓子
+  - 老字号
+  - 外带
+  - 步行
+  transport: 东京Metro日比谷线／都营浅草线人形町站A1出口步行约2分钟
+  hours: 12:30–18:00（周日、周一休）
+  fee: 鲷鱼烧约200–250日元／只
+  reservation: 无需预约
+  status: 正常开放
+  notes: 仅收现金、售完即止，可顺路逛人形町甘酒横丁
+  source_name: 旅游指南
+  source_url: https://www.mapple.net/original/394548/
+  verified_at: '2026-12-22'
+  aliases: Yanagiya Taiyaki Ningyocho 柳屋鲷鱼烧 东京三大鲷鱼烧
+- id: PC0531
+  name_cn: 麻布十番 浪花家总本店
+  name_ja: 浪花家総本店
+  grade: 4
+  cat_id: T09-03-04
+  area_id: J03-03
+  highlight: 1909年创业的鲷鱼烧发祥老铺，“东京三大鲷鱼烧”之首，单模明火烤出薄脆焦香外皮，内馅是慢熬8小时的北海道小豆。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区麻布十番1-8-14
+  tags:
+  - 和菓子
+  - 老字号
+  - 外带
+  - 步行
+  transport: 东京Metro南北线／都营大江户线麻布十番站4号出口步行约2分钟
+  hours: 11:00–19:00（周二、周三休）
+  fee: 鲷鱼烧约220–250日元／只
+  reservation: 无需预约
+  status: 正常开放
+  notes: 外带现烤常需排队或提前电话预订，二楼茶室可配刨冰与炒面
+  source_name: 当地观光／商店街协会
+  source_url: https://www.azabujuban.or.jp/shop/shop_category/eat/219/
+  extra_url: https://rurubu.jp/andmore/spot/80010784
+  verified_at: '2026-12-22'
+  aliases: Naniwaya Sohonten Azabujuban 东京三大鲷鱼烧 浪花家
+- id: PT13000848
+  name_cn: たいやき わかば · 鲷鱼烧
+  name_ja: たいやき わかば
+  grade: 3
+  cat_id: T09-03-04
+  area_id: J04-06
+  highlight: 四ツ谷站周边的鲷鱼烧，入选2026年百名店。可与同站周边的散步行程一起安排。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 四ツ谷駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%9B%9B%E3%83%84%E8%B0%B7%E9%A7%85%20%E3%81%9F%E3%81%84%E3%82%84%E3%81%8D%20%E3%82%8F%E3%81%8B%E3%81%B0
+  tags:
+  - 美食
+  transport: 四ツ谷駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/wagashi_tokyo
+  extra_url: https://tabelog.com/tokyo/A1309/A130902/13000848/
+  verified_at: '2026-12-20'
+- id: PT13003570
+  name_cn: 根津のたいやき · 鲷鱼烧
+  name_ja: 根津のたいやき
+  grade: 3
+  cat_id: T09-03-04
+  area_id: J05-04
+  highlight: 根津站周边的鲷鱼烧，入选2026年百名店。可与同站周边的散步行程一起安排。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 根津駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%A0%B9%E6%B4%A5%E9%A7%85%20%E6%A0%B9%E6%B4%A5%E3%81%AE%E3%81%9F%E3%81%84%E3%82%84%E3%81%8D
+  tags:
+  - 美食
+  transport: 根津駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/wagashi_tokyo
+  extra_url: https://tabelog.com/tokyo/A1311/A131106/13003570/
+  verified_at: '2026-12-20'
+- id: PT13026096
+  name_cn: たいやき ひいらぎ · 鲷鱼烧
+  name_ja: たいやき ひいらぎ
+  grade: 3
+  cat_id: T09-03-04
+  area_id: J13-05
+  highlight: 惠比寿站周边的鲷鱼烧，入选2026年百名店。可与同站周边的散步行程一起安排。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 恵比寿駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%81%B5%E6%AF%94%E5%AF%BF%E9%A7%85%20%E3%81%9F%E3%81%84%E3%82%84%E3%81%8D%20%E3%81%B2%E3%81%84%E3%82%89%E3%81%8E
+  tags:
+  - 美食
+  transport: 恵比寿駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/wagashi_tokyo
+  extra_url: https://tabelog.com/tokyo/A1303/A130302/13026096/
+  verified_at: '2026-12-20'
+- id: PC0532
+  name_cn: 吉祥寺 小ざさ
+  name_ja: 小ざさ
+  grade: 4
+  cat_id: T09-03-05
+  area_id: J26-01
+  highlight: 吉祥寺商店街仅一坪大的传奇和菓子老铺，全店只卖羊羹与最中两样，每日限量150条的手工炼羊羹清晨即领完整理券。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都武蔵野市吉祥寺本町1-1-8
+  tags:
+  - 和菓子
+  - 老字号
+  - 外带
+  - 步行
+  transport: JR中央线／京王井之头线吉祥寺站北口步行约2分钟
+  hours: 10:00–19:30（周二休）
+  fee: 羊羹约1000日元／条，最中约100日元／个
+  reservation: 无需预约
+  status: 正常开放
+  notes: 羊羹通常需清晨8点前排队领券，最中则白天一般可直接买到
+  source_name: 运营方／机构
+  source_url: https://www.ozasa.co.jp/guide.php
+  extra_url: https://retty.me/area/PRE13/ARE663/SUB1202/100000001145/
+  verified_at: '2026-12-22'
+  aliases: Ozasa Kichijoji 小笹羊羹 梦幻羊羹
+- id: PC0533
+  name_cn: 浅草 舟和本店
+  name_ja: 舟和 本店
+  grade: 4
+  cat_id: T09-03-05
+  area_id: J06-01
+  highlight: 明治35年创业的浅草名物芋羊羹老铺，仅用红薯、砂糖与少许盐制成的芋羊羹绵密自然，二三楼茶室还可享用元祖蜜豆。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都台東区浅草1-22-10
+  tags:
+  - 和菓子
+  - 茶饮
+  - 老字号
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro银座线浅草站步行约5分钟
+  hours: 卖店10:00–19:00，喫茶室10:30–19:00（L.O. 18:30，无休）
+  fee: 芋羊羹5条装约800日元，茶室约1000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 芋羊羹无防腐剂且需冷藏保存，保质期仅2–3天
+  source_name: 运营方／机构
+  source_url: https://funawa.jp/fr/129
+  extra_url: https://funawa.jp/
+  verified_at: '2026-12-22'
+  aliases: Funawa Honten Asakusa 舟和芋羊羹 浅草羊羹
+- id: PC0534
+  name_cn: 浅草 满愿堂橘通本店
+  name_ja: 浅草満願堂 オレンジ通り本店
+  grade: 3
+  cat_id: T09-03-05
+  area_id: J06-01
+  highlight: 明治19年创业的红薯点心老铺，现场铁板煎制的“芋きん”温热软糯，另有传统芋羊羹与烤红薯霜淇淋，边走边吃极佳。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都台東区浅草1-21-5
+  tags:
+  - 和菓子
+  - 老字号
+  - 外带
+  - 步行
+  transport: 东京Metro银座线／都营浅草线浅草站步行约5分钟
+  hours: 10:00–20:00（周二休，营业时间以官网为准）
+  fee: 芋きん约180日元／个，羊羹约800日元起
+  reservation: 无需预约
+  status: 正常开放
+  notes: 现烤芋きん赏味期仅24小时，亦可购买盒装羊羹作手信
+  source_name: 运营方／机构
+  source_url: https://mangando.jp/store/
+  extra_url: https://asakusa-navi.jp/shop/10202/access.html
+  verified_at: '2026-12-22'
+  aliases: Asakusa Mangando 满愿堂 浅草芋羊羹
+- id: PT13002591
+  name_cn: 空也 · 最中
+  name_ja: 空也
+  grade: 4
+  cat_id: T09-03-06
+  area_id: J02-01
+  highlight: 银座站周边的最中，入选2026年百名店。可与同站周边的散步行程一起安排。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 銀座駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E9%8A%80%E5%BA%A7%E9%A7%85%20%E7%A9%BA%E4%B9%9F
+  tags:
+  - 美食
+  transport: 銀座駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/wagashi_tokyo
+  extra_url: https://tabelog.com/tokyo/A1301/A130101/13002591/
+  verified_at: '2026-12-20'
+- id: PC0535
+  name_cn: 新桥 新正堂 切腹最中
+  name_ja: 御菓子司 新正堂
+  grade: 3
+  cat_id: T09-03-06
+  area_id: J03-05
+  highlight: 因店址与赤穗浪士浅野内匠头旧邸渊源而创制的“切腹最中”，酥脆糯米壳夹入爆满求肥红豆馅，是东京商界著名的赔礼手信。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区新橋4-27-2
+  tags:
+  - 和菓子
+  - 老字号
+  - 购物
+  - 外带
+  - 步行
+  transport: JR／东京Metro新桥站乌森口步行约5分钟
+  hours: 周一至周五9:00–19:00，周六9:00–17:00（周日及节假日休）
+  fee: 切腹最中约250日元／个
+  reservation: 无需预约
+  status: 正常开放
+  notes: 周日及法定节假日公休，仅外带无堂食
+  source_name: 运营方／机构
+  source_url: https://www.shinshodoh.co.jp/shopinfo
+  extra_url: https://retty.me/area/PRE13/ARE2/SUB1601/100000015455/
+  verified_at: '2026-12-22'
+  aliases: Shinshodo Seppuku Monaka 切腹最中 新桥和菓子
+- id: PC0536
+  name_cn: 赤坂青野 赤坂本店
+  name_ja: 赤坂青野 赤坂本店
+  grade: 3
+  cat_id: T09-03-06
+  area_id: J03-01
+  highlight: 创业120余年的赤坂名铺，招牌“赤坂麻糬”与香脆最中用料考究，店内附设简朴休憩空间可当场品尝新鲜和菓子。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区赤坂7-11-9
+  tags:
+  - 和菓子
+  - 老字号
+  - 购物
+  - 步行
+  transport: 东京Metro千代田线赤坂站7号出口步行约5分钟
+  hours: 周一至周五9:00–18:00，周六9:00–17:00（周日及节假日休）
+  fee: 约250–1500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 周日及节假日公休，赤坂见附分店周日亦营业
+  source_name: 运营方／机构
+  source_url: https://akasaka-aono.com/shops/honte.html
+  verified_at: '2026-12-22'
+  aliases: Akasaka Aono 赤坂青野 赤坂最中
+- id: PC0537
+  name_cn: 人形町 重盛永信堂
+  name_ja: 重盛永信堂
+  grade: 4
+  cat_id: T09-03-07
+  area_id: J02-06
+  highlight: 大正6年创业的人形町地标老铺，隔窗可见匠人手工现烤七福神造型人形烧，超薄蛋糕皮裹满顺滑北海道十胜细腻红豆馅。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区日本橋人形町2-1-1
+  tags:
+  - 和菓子
+  - 老字号
+  - 外带
+  - 步行
+  transport: 东京Metro半藏门线水天宫前站7号出口步行约1分钟，人形町站步行约3分钟
+  hours: 9:00–20:00（周六至18:00，周日休，以官网公告为准）
+  fee: 人形烧约150日元／个
+  reservation: 无需预约
+  status: 正常开放
+  notes: 亦可按个零买现吃，另有经典“登鲇”与瓦片煎饼
+  source_name: 运营方／机构
+  source_url: https://www.shigemori-eishindo.co.jp/
+  extra_url: https://www.chuo-kanko.or.jp/pages/premium-selection/539210
+  verified_at: '2026-12-22'
+  aliases: Shigemori Eishindo Ningyocho 重盛人形烧
+- id: PC0538
+  name_cn: 人形町 板仓屋
+  name_ja: 人形焼本舗 板倉屋
+  grade: 3
+  cat_id: T09-03-07
+  area_id: J02-06
+  highlight: 明治40年创业的百年人形烧专卖店，只卖七福神造型人形烧一种，手工现烤皮软蛋香浓，热腾腾散买现吃格外美味。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区日本橋人形町2-4-2
+  tags:
+  - 和菓子
+  - 老字号
+  - 外带
+  - 步行
+  transport: 东京Metro日比谷线／都营浅草线人形町站A1出口步行约2分钟
+  hours: 10:00–17:30（周三、周日及节假日休，售完即止）
+  fee: 人形烧约130日元／个
+  reservation: 无需预约
+  status: 正常开放
+  notes: 周三、周日及节假日公休，位于甘酒横丁附近
+  source_name: 当地观光／商店街协会
+  source_url: https://www.chuo-kanko.or.jp/pages/premium-selection/539208
+  verified_at: '2026-12-22'
+  aliases: Itakuraya Ningyocho 板仓屋人形烧
+- id: PC0539
+  name_cn: 浅草 木村家本店
+  name_ja: 人形焼 木村家本店
+  grade: 3
+  cat_id: T09-03-07
+  area_id: J06-01
+  highlight: 明治元年创业、浅草历史最悠久的人形烧老铺，紧邻浅草寺宝藏门前，鸽子、灯笼、五重塔与雷神四种造型颇具纪念感。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都台東区浅草2-3-1
+  tags:
+  - 和菓子
+  - 老字号
+  - 外带
+  - 步行
+  transport: 东京Metro银座线／都营浅草线浅草站步行约5分钟
+  hours: 9:00–19:00（不定休）
+  fee: 约500–1200日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 位于仲见世通尽头拐角，可买小袋现烤边逛浅草寺边吃
+  source_name: 当地观光／商店街协会
+  source_url: https://www.asakusa-nakamise.jp/shop-7/kimuraya/index.html
+  extra_url: https://agatajapan.com/tokyo/shop/%E6%9C%A8%E6%9D%91%E5%AE%B6%E6%9C%AC%E5%BA%97/
+  verified_at: '2026-12-22'
+  aliases: Kimuraya Honten Asakusa 浅草人形烧 木村家
+- id: PT13037393
+  name_cn: 人形焼 山田家 总店 · 人形烧
+  name_ja: 人形焼 山田家 本店
+  grade: 3
+  cat_id: T09-03-07
+  area_id: J07-05
+  highlight: 优先选总店，锦糸町站周边的人形烧，入选2026年百名店。可与同站周边的散步行程一起安排。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 錦糸町駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E9%8C%A6%E7%B3%B8%E7%94%BA%E9%A7%85%20%E4%BA%BA%E5%BD%A2%E7%84%BC%20%E5%B1%B1%E7%94%B0%E5%AE%B6%20%E6%9C%AC%E5%BA%97
+  tags:
+  - 美食
+  transport: 錦糸町駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/wagashi_tokyo
+  extra_url: https://tabelog.com/tokyo/A1312/A131201/13037393/
+  verified_at: '2026-12-20'
+- id: PC0540
+  name_cn: 上野 厨 くろぎ
+  name_ja: 廚 くろぎ
+  grade: 4
+  cat_id: T09-04-01
+  area_id: J06-04
+  highlight: 预约困难日本料理名店くろぎ监修的高级和风甘味处，招牌黑蜜黄豆粉与季节限定奢华刨冰体积庞大、层次丰厚。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都台東区上野3-24-6 パルコヤ上野1F
+  tags:
+  - 甜点
+  - 和菓子
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR御徒町站步行约3分钟，东京Metro上野广小路站步行约1分钟
+  hours: 10:00–20:00（随PARCO_ya上野休业）
+  fee: 刨冰约2000–3500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 本乡店已闭店，现以上野PARCO_ya店为主，热门季需取号排队
+  source_name: 旅游指南
+  source_url: https://4travel.jp/dm_shisetsu/11706168
+  verified_at: '2026-12-22'
+  aliases: Kuriya Kurogi Ueno 厨黑木刨冰 上野高级刨冰
+- id: PC0541
+  name_cn: 浅草浪花家
+  name_ja: 浅草浪花家
+  grade: 4
+  cat_id: T09-04-01
+  area_id: J06-01
+  highlight: 麻布十番浪花家暖帘分店，除招牌薄皮鲷鱼烧外更以绵密刨冰闻名，牛奶红豆、黄豆粉与时令鲜果冰款款扎实且全年可吃。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都台東区浅草2-12-4
+  tags:
+  - 甜点
+  - 和菓子
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 筑波快线浅草站步行约1分钟，东京Metro浅草站步行约8分钟
+  hours: 10:00–19:00（不定休）
+  fee: 刨冰约1000–1600日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 盛夏周末午后常需候位，建议平日上午前往
+  source_name: 运营方／机构
+  source_url: https://a-naniwaya.com/
+  extra_url: https://retty.me/area/PRE13/ARE9/SUB902/100000028697/
+  verified_at: '2026-12-22'
+  aliases: Asakusa Naniwaya 浅草浪花家刨冰
+- id: PC0542
+  name_cn: 目白 志むら
+  name_ja: 目白 志むら
+  grade: 4
+  cat_id: T09-04-01
+  area_id: J16-04
+  highlight: 昭和14年创业的和菓子老铺，二楼茶室的“断崖式”鲜草莓刨冰造型极具辨识度，自制果肉糖浆浓郁且全年供应刨冰。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区目白3-13-3
+  tags:
+  - 甜点
+  - 和菓子
+  - 老字号
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR山手线目白站步行约3分钟
+  hours: 9:30–18:00（喫茶L.O. 17:30，周日休）
+  fee: 刨冰约1300–2000日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 可通过官网预订系统预约茶室座位，夏季尤其紧俏
+  source_name: 运营方／机构
+  source_url: https://yoyaku.toreta.in/shimura/
+  extra_url: https://rurubu.jp/andmore/spot/80072008
+  verified_at: '2026-12-22'
+  aliases: Mejiro Shimura 志村刨冰 断崖草莓冰
+- id: PT13126796
+  name_cn: ひみつ堂 · 日式刨冰
+  name_ja: ひみつ堂
+  grade: 4
+  cat_id: T09-04-01
+  area_id: J18-01
+  highlight: 日暮里站周边的日式刨冰，入选2026年百名店。可与同站周边的散步行程一起安排。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 日暮里駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85%20%E3%81%B2%E3%81%BF%E3%81%A4%E5%A0%82
+  tags:
+  - 美食
+  transport: 日暮里駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1311/A131106/13126796/
+  verified_at: '2026-12-20'
+- id: PT13156812
+  name_cn: 和kitchen かんな · 日式刨冰
+  name_ja: 和kitchen かんな
+  grade: 3
+  cat_id: T09-04-01
+  area_id: J12-02
+  highlight: 三轩茶屋站周边的日式刨冰，入选2026年百名店。可与同站周边的散步行程一起安排。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 三軒茶屋駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%B8%89%E8%BB%92%E8%8C%B6%E5%B1%8B%E9%A7%85%20%E5%92%8Ckitchen%20%E3%81%8B%E3%82%93%E3%81%AA
+  tags:
+  - 美食
+  transport: 三軒茶屋駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1317/A131706/13156812/
+  verified_at: '2026-12-20'
+- id: PC0543
+  name_cn: 资生堂帕拉 银座本店甜品沙龙
+  name_ja: 資生堂パーラー 銀座本店サロン・ド・カフェ
+  grade: 4
+  cat_id: T09-04-02
+  area_id: J02-01
+  highlight: 明治时代起代表银座摩登西点文化的地标沙龙，每月以产区限定顶级草莓、蜜瓜与水蜜桃推出华丽应季水果芭菲。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区銀座8-8-3 東京銀座資生堂ビル3F
+  tags:
+  - 甜点
+  - 茶饮
+  - 老字号
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro／JR新桥站步行约5分钟，银座站步行约7分钟
+  hours: 周二至周六11:00–21:00（L.O. 20:30），周日及节假日11:00–20:00（周一休）
+  fee: 约2200–3500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 仅现场取号候位，草莓季与周末午后排队较长
+  source_name: 运营方／机构
+  source_url: https://parlour.shiseido.co.jp/shoplist/salondecafeginza/
+  extra_url: https://parlour.shiseido.co.jp/ginza/
+  verified_at: '2026-12-22'
+  aliases: Shiseido Parlour Salon de Cafe Ginza 资生堂甜品沙龙
+- id: PS005
+  name_cn: 果实园目黑店
+  name_ja: 果実園リーベル 目黒店
+  grade: 4
+  cat_id: T09-04-02
+  area_id: J10-06
+  highlight: 主打可堂食的水果甜品，适合尝多种鲜果而不用买整盒。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 東京都目黒区目黒1-3-16 2F
+  tags:
+  - 美食
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 运营方／机构
+  source_url: https://kajitsuen.jp/shop/
+  verified_at: '2026-12-20'
+- id: PT13095672
+  name_cn: フルーツパーラーゴトー · 水果芭菲
+  name_ja: フルーツパーラーゴトー
+  grade: 4
+  cat_id: T09-04-02
+  area_id: J06-01
+  highlight: 浅草(つくばEXP)站周边的水果芭菲，入选2026年百名店。适合尝当季水果，先确认当日供应。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 浅草（つくばＥＸＰ）駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%B5%85%E8%8D%89%EF%BC%88%E3%81%A4%E3%81%8F%E3%81%B0%EF%BC%A5%EF%BC%B8%EF%BC%B0%EF%BC%89%E9%A7%85%20%E3%83%95%E3%83%AB%E3%83%BC%E3%83%84%E3%83%91%E3%83%BC%E3%83%A9%E3%83%BC%E3%82%B4%E3%83%88%E3%83%BC
+  tags:
+  - 美食
+  transport: 浅草（つくばＥＸＰ）駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1311/A131102/13095672/
+  verified_at: '2026-12-20'
+- id: PT13001901
+  name_cn: 涩谷西村 フルーツパーラー 道玄坂店 · 水果芭菲
+  name_ja: 渋谷西村 フルーツパーラー 道玄坂店
+  grade: 3
+  cat_id: T09-04-02
+  area_id: J13-01
+  highlight: 涩谷站周边的水果芭菲，入选2026年百名店。适合尝当季水果，先确认当日供应。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 渋谷駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%B8%8B%E8%B0%B7%E9%A7%85%20%E6%B8%8B%E8%B0%B7%E8%A5%BF%E6%9D%91%20%E3%83%95%E3%83%AB%E3%83%BC%E3%83%84%E3%83%91%E3%83%BC%E3%83%A9%E3%83%BC%20%E9%81%93%E7%8E%84%E5%9D%82%E5%BA%97
+  tags:
+  - 美食
+  transport: 渋谷駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1303/A130301/13001901/
+  verified_at: '2026-12-20'
+- id: PT13009142
+  name_cn: フルーフ・デゥ・セゾン · 水果芭菲
+  name_ja: フルーフ・デゥ・セゾン
+  grade: 3
+  cat_id: T09-04-02
+  area_id: J01-07
+  highlight: 末广町站周边的水果芭菲，入选2026年百名店。适合尝当季水果，先确认当日供应。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 末広町駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%9C%AB%E5%BA%83%E7%94%BA%E9%A7%85%20%E3%83%95%E3%83%AB%E3%83%BC%E3%83%95%E3%83%BB%E3%83%87%E3%82%A5%E3%83%BB%E3%82%BB%E3%82%BE%E3%83%B3
+  tags:
+  - 美食
+  transport: 末広町駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1311/A131101/13009142/
+  verified_at: '2026-12-20'
+- id: PT13208305
+  name_cn: フルーツすぎ · 水果芭菲
+  name_ja: フルーツすぎ
+  grade: 3
+  cat_id: T09-04-02
+  area_id: J16-03
+  highlight: 大冢站周边的水果芭菲，入选2026年百名店。适合尝当季水果，先确认当日供应。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 大塚駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%A4%A7%E5%A1%9A%E9%A7%85%20%E3%83%95%E3%83%AB%E3%83%BC%E3%83%84%E3%81%99%E3%81%8E
+  tags:
+  - 美食
+  transport: 大塚駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1323/A132302/13208305/
+  verified_at: '2026-12-20'
+- id: PC0544
+  name_cn: 西新桥 Heckeln 巨无霸布丁
+  name_ja: ヘッケルン
+  grade: 4
+  cat_id: T09-04-03
+  area_id: J03-05
+  highlight: 1971年创业的昭和老铺，店主每日手工制作的巨无霸焦糖布丁分量达普通款约2.5倍，蛋香浓郁、微苦焦糖与手冲咖啡绝配。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区西新橋1-20-11 安藤ビル1F
+  tags:
+  - 甜点
+  - 咖啡
+  - 老字号
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro银座线虎之门站步行约4分钟，JR新桥站步行约8分钟
+  hours: 平日8:00–19:00，周六8:00–17:00（周日、节假日及第2个周六休）
+  fee: 布丁配咖啡套餐约750–1000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 布丁售完即止，周日及节假日休息，建议平日上午或午后早些前往
+  source_name: 自治体官网
+  source_url: https://www.city.minato.tokyo.jp/gomigenryou/tabekiri/0159hextukerunn.html
+  extra_url: https://retty.me/area/PRE13/ARE2/SUB1601/100000091219/
+  verified_at: '2026-12-22'
+  aliases: Heckeln Shinbashi 巨无霸布丁 新桥布丁
+- id: PC0545
+  name_cn: MARLOWE 银座SIX店
+  name_ja: マーロウ GINZA SIX店
+  grade: 3
+  cat_id: T09-04-03
+  area_id: J02-01
+  highlight: 神奈川叶山名物手工烧杯布丁的东京都心直营店，采用耐热玻璃刻度烧杯盛装，扎实蛋香的北海道奶油布丁与限定烧杯极具人气。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区銀座6-10-1 GINZA SIX B2F
+  tags:
+  - 甜点
+  - 购物
+  - 外带
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro银座站A3出口步行约2分钟
+  hours: 10:30–20:30（随GINZA SIX休业）
+  fee: 约800–1200日元／杯
+  reservation: 无需预约
+  related_id: P00260
+  status: 正常开放
+  notes: 仅外带，玻璃烧杯吃完可清洗留作量杯纪念
+  source_name: 运营方／机构
+  source_url: https://www.marlowe.co.jp/shop/
+  verified_at: '2026-12-22'
+  aliases: MARLOWE Pudding GINZA SIX 烧杯布丁 马洛布丁
+- id: PC0546
+  name_cn: 代代木八幡 POPOCATE 布丁专门店
+  name_ja: POPOCATE
+  grade: 3
+  cat_id: T09-04-03
+  area_id: J13-04
+  highlight: 藏在代代木八幡安静小巷的手工瓶装布丁专门店，贴心区分扎实“硬布丁”与绵密“软布丁”两大系列，焦糖可自行淋加。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区元代々木町23-4
+  tags:
+  - 甜点
+  - 外带
+  - 步行
+  transport: 小田急线代代木八幡站步行约5分钟，代代木公园站步行约6分钟
+  hours: 12:00–18:00（周一休，售完即止，以官网公告为准）
+  fee: 约500–700日元／瓶
+  reservation: 无需预约
+  status: 正常开放
+  notes: 热门口味午后易售罄，适合奥涩谷散步时顺路打卡
+  source_name: 运营方／机构
+  source_url: https://popocate.com/
+  verified_at: '2026-12-22'
+  aliases: POPOCATE Pudding Yoyogi-Hachiman 波波卡特布丁
+- id: PC0547
+  name_cn: 浅草丝滑布丁
+  name_ja: 浅草シルクプリン
+  grade: 3
+  cat_id: T09-04-03
+  area_id: J06-01
+  highlight: 浅草人气布丁专门店，严选奥久慈鸡蛋与北海道鲜奶低温烘烤，口感如丝绸般入口即化，除原味外还有抹茶、黑芝麻等口味。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都台東区浅草1-4-11
+  tags:
+  - 甜点
+  - 外带
+  - 步行
+  transport: 东京Metro银座线／都营浅草线浅草站步行约2分钟
+  hours: 11:00–21:00（无休，营业时间可能随季调整）
+  fee: 约450–650日元／瓶
+  reservation: 无需预约
+  status: 正常开放
+  notes: 瓶装冷藏甜点，适合逛完雷门后即买即食或带回酒店
+  source_name: 美食媒体／指南
+  source_url: https://retty.me/area/PRE13/ARE9/SUB902/100000780234/
+  extra_url: https://iko-yo.net/facilities/130764
+  verified_at: '2026-12-22'
+  aliases: Asakusa Silk Pudding 浅草绢布丁
+- id: PC0548
+  name_cn: 祖师谷大藏 Creperie Tirol
+  name_ja: クレープリー チロル
+  grade: 4
+  cat_id: T09-04-04
+  area_id: J12-06
+  highlight: 多次入选食べログ百名店的网红精致可丽饼名铺，饼皮柔软弹润、鲜奶油与农家直送鲜果层叠如花束，每月推出季节限定款。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都世田谷区砧8-7-17
+  tags:
+  - 甜点
+  - 打卡
+  - 外带
+  - 步行
+  transport: 小田急线祖师谷大藏站步行约3分钟
+  hours: 12:00–19:00（周一、周四休，以官方SNS为准）
+  fee: 约900–1600日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 外带为主且常需排队，热门限定款可能早早售罄
+  source_name: 美食媒体／指南
+  source_url: https://retty.me/area/PRE13/ARE664/SUB2204/100001325642/
+  verified_at: '2026-12-22'
+  aliases: Creperie Tirol 蒂罗尔可丽饼 祖师谷大藏可丽饼
+- id: PC0549
+  name_cn: 神乐坂 Le Bretagne 法式可丽饼屋
+  name_ja: ル・ブルターニュ 神楽坂店
+  grade: 4
+  cat_id: T09-04-04
+  area_id: J04-05
+  highlight: 1996年开业的日本首家正宗法国布列塔尼风味可丽饼专门店，荞麦咸薄饼、焦糖黄油甜可丽饼配苹果西打酒极富异国风情。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区神楽坂4-2 コンフォート神楽坂1F
+  tags:
+  - 甜点
+  - 餐饮
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR／东京Metro饭田桥站步行约5分钟，神乐坂站步行约6分钟
+  hours: 11:30–22:00 L.O.（周六11:00起，不定休以官网为准）
+  fee: 约2000–3500日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 位于“东京小巴黎”神乐坂，周末午餐及午后建议提前预约
+  source_name: 运营方／机构
+  source_url: https://le-bretagne.com/creperie/kagurazaka/
+  verified_at: '2026-12-22'
+  aliases: Cafe Creperie Le Bretagne Kagurazaka 布列塔尼可丽饼
+- id: PC0550
+  name_cn: 原宿竹下通 Marion Crepes
+  name_ja: マリオンクレープ 原宿竹下通り店
+  grade: 3
+  cat_id: T09-04-04
+  area_id: J13-02
+  highlight: 1976年率先将纸卷边走边吃可丽饼带火的原宿代表门店，70余种甜咸配料现点现摊，是竹下通青春街景的经典符号。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区神宮前1-6-15 ジュネスビル1F
+  tags:
+  - 甜点
+  - 外带
+  - 打卡
+  - 步行
+  transport: JR山手线原宿站竹下口步行约3分钟
+  hours: 10:00–21:00（无休，季节微调）
+  fee: 约500–850日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 竹下通步行街人流密集，请注意遵守街区饮食与垃圾分类礼仪
+  source_name: 旅游指南
+  source_url: https://travel.yahoo.co.jp/kanko/spot-00005863/
+  verified_at: '2026-12-22'
+  aliases: Marion Crepes Harajuku 原宿可丽饼 玛丽安可丽饼
+- id: PT13174527
+  name_cn: PARLA · 可丽饼
+  name_ja: PARLA
+  grade: 3
+  cat_id: T09-04-04
+  area_id: J03-07
+  highlight: 外苑前站周边的可丽饼，入选2026年百名店。可与同站周边的散步行程一起安排。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 外苑前駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%A4%96%E8%8B%91%E5%89%8D%E9%A7%85%20PARLA
+  tags:
+  - 美食
+  transport: 外苑前駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1306/A130603/13174527/
+  verified_at: '2026-12-20'
+- id: PT13001083
+  name_cn: デイリーチコ · 冰淇淋
+  name_ja: デイリーチコ
+  grade: 3
+  cat_id: T09-04-05
+  area_id: J14-01
+  highlight: 中野站周边的冰淇淋，入选2026年百名店。适合午后散步时尝当季口味。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 中野駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%B8%AD%E9%87%8E%E9%A7%85%20%E3%83%87%E3%82%A4%E3%83%AA%E3%83%BC%E3%83%81%E3%82%B3
+  tags:
+  - 美食
+  transport: 中野駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/ice_gelato
+  extra_url: https://tabelog.com/tokyo/A1319/A131902/13001083/
+  verified_at: '2026-12-20'
+- id: PT13005904
+  name_cn: ウッドベリーズ 总店 · 冰淇淋
+  name_ja: ウッドベリーズ 本店
+  grade: 3
+  cat_id: T09-04-05
+  area_id: J26-01
+  highlight: 优先选总店，吉祥寺站周边的冰淇淋，入选2026年百名店。适合午后散步时尝当季口味。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 吉祥寺駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%90%89%E7%A5%A5%E5%AF%BA%E9%A7%85%20%E3%82%A6%E3%83%83%E3%83%89%E3%83%99%E3%83%AA%E3%83%BC%E3%82%BA%20%E6%9C%AC%E5%BA%97
+  tags:
+  - 美食
+  transport: 吉祥寺駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/ice_gelato
+  extra_url: https://tabelog.com/tokyo/A1320/A132001/13005904/
+  verified_at: '2026-12-20'
+- id: PT13008466
+  name_cn: スペールフルッタ · 冰淇淋
+  name_ja: スペールフルッタ
+  grade: 3
+  cat_id: T09-04-05
+  area_id: J05-03
+  highlight: 茗荷谷站周边的冰淇淋，入选2026年百名店。适合午后散步时尝当季口味。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 茗荷谷駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E8%8C%97%E8%8D%B7%E8%B0%B7%E9%A7%85%20%E3%82%B9%E3%83%9A%E3%83%BC%E3%83%AB%E3%83%95%E3%83%AB%E3%83%83%E3%82%BF
+  tags:
+  - 美食
+  transport: 茗荷谷駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/ice_gelato
+  extra_url: https://tabelog.com/tokyo/A1323/A132302/13008466/
+  verified_at: '2026-12-20'
+- id: PT13012042
+  name_cn: プレミアム マリオジェラテリア 新宿伊势丹店 · 冰淇淋
+  name_ja: プレミアム マリオジェラテリア 新宿伊勢丹店
+  grade: 3
+  cat_id: T09-04-05
+  area_id: J04-01
+  highlight: 新宿三丁目站周边的冰淇淋，入选2026年百名店。适合午后散步时尝当季口味。
+  verify: 多源核实
+  loc_basis: 关联场地
+  address: 東京都新宿区新宿3-14-1 伊勢丹新宿店 本館B1F
+  map_url: https://www.google.com/maps/search/?api=1&query=%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%A0%20%E3%83%9E%E3%83%AA%E3%82%AA%E3%82%B8%E3%82%A7%E3%83%A9%E3%83%86%E3%83%AA%E3%82%A2%20%E6%96%B0%E5%AE%BF%E4%BC%8A%E5%8B%A2%E4%B8%B9%E5%BA%97%20%E4%BC%8A%E5%8B%A2%E4%B8%B9%E6%96%B0%E5%AE%BF%E5%BA%97%20%E6%9C%AC%E9%A4%A8B1F
+  tags:
+  - 美食
+  transport: 新宿三丁目站，丸之内线伊势丹方向检票口步行约1分钟
+  related_id: PB000
+  notes: 门店按食品层定位，具体柜位和当日库存请查询百货楼层指南。
+  source_name: 食べログ ＋ 百货或品牌官网
+  source_url: https://award.tabelog.com/hyakumeiten/ice_gelato
+  extra_url: https://www.mistore.jp/store/shinjuku/shops/restaurant/mariogelateria.html
+  verified_at: '2026-12-20'
+- id: PT13038982
+  name_cn: 伊太利亜のじぇらぁとや · 冰淇淋
+  name_ja: 伊太利亜のじぇらぁとや
+  grade: 3
+  cat_id: T09-04-05
+  area_id: J06-01
+  highlight: 浅草(东武・都営・メトロ)站周边的冰淇淋，入选2026年百名店。适合午后散步时尝当季口味。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 浅草（東武・都営・メトロ）駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%B5%85%E8%8D%89%EF%BC%88%E6%9D%B1%E6%AD%A6%E3%83%BB%E9%83%BD%E5%96%B6%E3%83%BB%E3%83%A1%E3%83%88%E3%83%AD%EF%BC%89%E9%A7%85%20%E4%BC%8A%E5%A4%AA%E5%88%A9%E4%BA%9C%E3%81%AE%E3%81%98%E3%81%87%E3%82%89%E3%81%81%E3%81%A8%E3%82%84
+  tags:
+  - 美食
+  transport: 浅草（東武・都営・メトロ）駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/ice_gelato
+  extra_url: https://tabelog.com/tokyo/A1311/A131102/13038982/
+  verified_at: '2026-12-20'
+- id: PT13040777
+  name_cn: ジャパニーズアイス樱花 · 冰淇淋
+  name_ja: ジャパニーズアイス櫻花
+  grade: 3
+  cat_id: T09-04-05
+  area_id: J13-05
+  highlight: 惠比寿站周边的冰淇淋，入选2026年百名店。适合午后散步时尝当季口味。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 恵比寿駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%81%B5%E6%AF%94%E5%AF%BF%E9%A7%85%20%E3%82%B8%E3%83%A3%E3%83%91%E3%83%8B%E3%83%BC%E3%82%BA%E3%82%A2%E3%82%A4%E3%82%B9%E6%AB%BB%E8%8A%B1
+  tags:
+  - 美食
+  - 樱花
+  transport: 恵比寿駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/ice_gelato
+  extra_url: https://tabelog.com/tokyo/A1303/A130302/13040777/
+  verified_at: '2026-12-20'
+- id: PT13041947
+  name_cn: 森乃园 · 冰淇淋
+  name_ja: 森乃園
+  grade: 3
+  cat_id: T09-04-05
+  area_id: J02-06
+  highlight: 人形町站周边的冰淇淋，入选2026年百名店。适合午后散步时尝当季口味。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 人形町駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%BA%BA%E5%BD%A2%E7%94%BA%E9%A7%85%20%E6%A3%AE%E4%B9%83%E5%9C%92
+  tags:
+  - 美食
+  transport: 人形町駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/ice_gelato
+  extra_url: https://tabelog.com/tokyo/A1302/A130204/13041947/
+  verified_at: '2026-12-20'
+- id: PT13049584
+  name_cn: 茶の池田や · 冰淇淋
+  name_ja: 茶の池田や
+  grade: 3
+  cat_id: T09-04-05
+  area_id: J04-01
+  highlight: 新宿站周边的冰淇淋，入选2026年百名店。适合午后散步时尝当季口味。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 新宿駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%96%B0%E5%AE%BF%E9%A7%85%20%E8%8C%B6%E3%81%AE%E6%B1%A0%E7%94%B0%E3%82%84
+  tags:
+  - 美食
+  transport: 新宿駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/ice_gelato
+  extra_url: https://tabelog.com/tokyo/A1304/A130401/13049584/
+  verified_at: '2026-12-20'
+- id: PT13049692
+  name_cn: 白一 涩谷店 · 冰淇淋
+  name_ja: 白一   渋谷店
+  grade: 3
+  cat_id: T09-04-05
+  area_id: J13-01
+  highlight: 涩谷站周边的冰淇淋，入选2026年百名店。适合午后散步时尝当季口味。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 渋谷駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%B8%8B%E8%B0%B7%E9%A7%85%20%E7%99%BD%E4%B8%80%20%20%20%E6%B8%8B%E8%B0%B7%E5%BA%97
+  tags:
+  - 美食
+  transport: 渋谷駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/ice_gelato
+  extra_url: https://tabelog.com/tokyo/A1303/A130301/13049692/
+  verified_at: '2026-12-20'
+- id: PT13108556
+  name_cn: ジェラテリア シンチェリータ · 冰淇淋
+  name_ja: ジェラテリア シンチェリータ
+  grade: 3
+  cat_id: T09-04-05
+  area_id: J15-02
+  highlight: 阿佐ケ谷站周边的冰淇淋，入选2026年百名店。适合午后散步时尝当季口味。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 阿佐ケ谷駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E9%98%BF%E4%BD%90%E3%82%B1%E8%B0%B7%E9%A7%85%20%E3%82%B8%E3%82%A7%E3%83%A9%E3%83%86%E3%83%AA%E3%82%A2%20%E3%82%B7%E3%83%B3%E3%83%81%E3%82%A7%E3%83%AA%E3%83%BC%E3%82%BF
+  tags:
+  - 美食
+  transport: 阿佐ケ谷駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/ice_gelato
+  extra_url: https://tabelog.com/tokyo/A1319/A131905/13108556/
+  verified_at: '2026-12-20'
+- id: PT13141261
+  name_cn: 祇园辻利 东京スカイツリータウン・ソラマチ店 · 冰淇淋
+  name_ja: 祇園辻利 東京スカイツリータウン・ソラマチ店
+  grade: 3
+  cat_id: T09-04-05
+  area_id: J07-01
+  highlight: 押上站周边的冰淇淋，入选2026年百名店。适合午后散步时尝当季口味。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 押上駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%8A%BC%E4%B8%8A%E9%A7%85%20%E7%A5%87%E5%9C%92%E8%BE%BB%E5%88%A9%20%E6%9D%B1%E4%BA%AC%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%84%E3%83%AA%E3%83%BC%E3%82%BF%E3%82%A6%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%A9%E3%83%9E%E3%83%81%E5%BA%97
+  tags:
+  - 美食
+  transport: 押上駅（名录标注）
+  related_id: PB067
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/ice_gelato
+  extra_url: https://tabelog.com/tokyo/A1312/A131203/13141261/
+  verified_at: '2026-12-20'
+- id: PT13141281
+  name_cn: 东毛酪农 63°C · 冰淇淋
+  name_ja: 東毛酪農 63℃
+  grade: 3
+  cat_id: T09-04-05
+  area_id: J07-01
+  highlight: 押上站周边的冰淇淋，入选2026年百名店。适合午后散步时尝当季口味。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 押上駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%8A%BC%E4%B8%8A%E9%A7%85%20%E6%9D%B1%E6%AF%9B%E9%85%AA%E8%BE%B2%2063%E2%84%83
+  tags:
+  - 美食
+  transport: 押上駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/ice_gelato
+  extra_url: https://tabelog.com/tokyo/A1312/A131203/13141281/
+  verified_at: '2026-12-20'
+- id: PT13141364
+  name_cn: ジェラテリア アクオリーナ · 冰淇淋
+  name_ja: ジェラテリア アクオリーナ
+  grade: 3
+  cat_id: T09-04-05
+  area_id: J10-03
+  highlight: 祐天寺站周边的冰淇淋，入选2026年百名店。适合午后散步时尝当季口味。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 祐天寺駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E7%A5%90%E5%A4%A9%E5%AF%BA%E9%A7%85%20%E3%82%B8%E3%82%A7%E3%83%A9%E3%83%86%E3%83%AA%E3%82%A2%20%E3%82%A2%E3%82%AF%E3%82%AA%E3%83%AA%E3%83%BC%E3%83%8A
+  tags:
+  - 美食
+  transport: 祐天寺駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/ice_gelato
+  extra_url: https://tabelog.com/tokyo/A1317/A131701/13141364/
+  verified_at: '2026-12-20'
+- id: PT13153620
+  name_cn: 寿々喜园 浅草总店 · 冰淇淋
+  name_ja: 壽々喜園 浅草本店
+  grade: 3
+  cat_id: T09-04-05
+  area_id: J06-01
+  highlight: 优先选总店，浅草(つくばEXP)站周边的冰淇淋，入选2026年百名店。适合午后散步时尝当季口味。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 浅草（つくばＥＸＰ）駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%B5%85%E8%8D%89%EF%BC%88%E3%81%A4%E3%81%8F%E3%81%B0%EF%BC%A5%EF%BC%B8%EF%BC%B0%EF%BC%89%E9%A7%85%20%E5%A3%BD%E3%80%85%E5%96%9C%E5%9C%92%20%E6%B5%85%E8%8D%89%E6%9C%AC%E5%BA%97
+  tags:
+  - 美食
+  transport: 浅草（つくばＥＸＰ）駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/ice_gelato
+  extra_url: https://tabelog.com/tokyo/A1311/A131102/13153620/
+  verified_at: '2026-12-20'
+- id: PT13161095
+  name_cn: ウッドベリーズ マルシェ · 冰淇淋
+  name_ja: ウッドベリーズ マルシェ
+  grade: 3
+  cat_id: T09-04-05
+  area_id: J26-01
+  highlight: 吉祥寺站周边的冰淇淋，入选2026年百名店。适合午后散步时尝当季口味。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 吉祥寺駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%90%89%E7%A5%A5%E5%AF%BA%E9%A7%85%20%E3%82%A6%E3%83%83%E3%83%89%E3%83%99%E3%83%AA%E3%83%BC%E3%82%BA%20%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7
+  tags:
+  - 美食
+  transport: 吉祥寺駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/ice_gelato
+  extra_url: https://tabelog.com/tokyo/A1320/A132001/13161095/
+  verified_at: '2026-12-20'
+- id: PT13188523
+  name_cn: レティエ · 冰淇淋
+  name_ja: レティエ
+  grade: 3
+  cat_id: T09-04-05
+  area_id: J13-07
+  highlight: 北参道站周边的冰淇淋，入选2026年百名店。适合午后散步时尝当季口味。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 北参道駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%8C%97%E5%8F%82%E9%81%93%E9%A7%85%20%E3%83%AC%E3%83%86%E3%82%A3%E3%82%A8
+  tags:
+  - 美食
+  transport: 北参道駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/ice_gelato
+  extra_url: https://tabelog.com/tokyo/A1309/A130901/13188523/
+  verified_at: '2026-12-20'
+- id: PT13207001
+  name_cn: FLOTO · 冰淇淋
+  name_ja: FLOTO
+  grade: 3
+  cat_id: T09-04-05
+  area_id: J13-04
+  highlight: 参宫桥站周边的冰淇淋，入选2026年百名店。适合午后散步时尝当季口味。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 参宮橋駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%8F%82%E5%AE%AE%E6%A9%8B%E9%A7%85%20FLOTO
+  tags:
+  - 美食
+  transport: 参宮橋駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/ice_gelato
+  extra_url: https://tabelog.com/tokyo/A1318/A131810/13207001/
+  verified_at: '2026-12-20'
+- id: PT13212493
+  name_cn: リビスコ 银座店 · 冰淇淋
+  name_ja: リビスコ 銀座店
+  grade: 3
+  cat_id: T09-04-05
+  area_id: J02-01
+  highlight: 东银座站周边的冰淇淋，入选2026年百名店。适合午后散步时尝当季口味。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 東銀座駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%9D%B1%E9%8A%80%E5%BA%A7%E9%A7%85%20%E3%83%AA%E3%83%93%E3%82%B9%E3%82%B3%20%E9%8A%80%E5%BA%A7%E5%BA%97
+  tags:
+  - 美食
+  transport: 東銀座駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/ice_gelato
+  extra_url: https://tabelog.com/tokyo/A1301/A130101/13212493/
+  verified_at: '2026-12-20'
+- id: PT13223646
+  name_cn: プレマルシェ・ジェラテリア 东京中目黑站前店 · 冰淇淋
+  name_ja: プレマルシェ・ジェラテリア 東京中目黒駅前店
+  grade: 3
+  cat_id: T09-04-05
+  area_id: J10-01
+  highlight: 中目黑站周边的冰淇淋，入选2026年百名店。适合午后散步时尝当季口味。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 中目黒駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%B8%AD%E7%9B%AE%E9%BB%92%E9%A7%85%20%E3%83%97%E3%83%AC%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7%E3%83%BB%E3%82%B8%E3%82%A7%E3%83%A9%E3%83%86%E3%83%AA%E3%82%A2%20%E6%9D%B1%E4%BA%AC%E4%B8%AD%E7%9B%AE%E9%BB%92%E9%A7%85%E5%89%8D%E5%BA%97
+  tags:
+  - 美食
+  transport: 中目黒駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/ice_gelato
+  extra_url: https://tabelog.com/tokyo/A1317/A131701/13223646/
+  verified_at: '2026-12-20'
+- id: PT13262740
+  name_cn: Giolitti Cafe 有乐町店 · 冰淇淋
+  name_ja: Giolitti Cafe 有楽町店
+  grade: 3
+  cat_id: T09-04-05
+  area_id: J01-04
+  highlight: 有乐町站周边的冰淇淋，入选2026年百名店。适合午后散步时尝当季口味。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 有楽町駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%9C%89%E6%A5%BD%E7%94%BA%E9%A7%85%20Giolitti%20Cafe%20%E6%9C%89%E6%A5%BD%E7%94%BA%E5%BA%97
+  tags:
+  - 美食
+  transport: 有楽町駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/ice_gelato
+  extra_url: https://tabelog.com/tokyo/A1301/A130102/13262740/
+  verified_at: '2026-12-20'
+- id: PC0551
+  name_cn: HARBS 六本木新城店
+  name_ja: HARBS 六本木ヒルズ店
+  grade: 4
+  cat_id: T09-04-06
+  area_id: J03-02
+  highlight: 日本高人气现切手工蛋糕代表品牌，招牌水果千层蛋糕以六层薄饼夹满鲜奶油与当季鲜果，单块分量硕大且口感轻盈。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区六本木6-10-2 六本木ヒルズ ヒルサイド1F
+  tags:
+  - 甜点
+  - 咖啡
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro日比谷线六本木站1C出口步行约3分钟
+  hours: 11:00–21:00（L.O. 20:30，不定休）
+  fee: 蛋糕约950–1200日元／块，堂食需另点饮品
+  reservation: 无需预约
+  related_id: P00081
+  status: 正常开放
+  notes: 不接受预约，堂食每人需低消一杯饮品，水果千层午后易售罄
+  source_name: 运营方／机构
+  source_url: https://www.roppongihills.com/gourmet_shops/0160.html
+  extra_url: https://www.harbs.co.jp/shop_kanto/
+  verified_at: '2026-12-22'
+  aliases: HARBS Roppongi Hills 水果千层蛋糕 哈布斯
+- id: PC0552
+  name_cn: Qu'il fait bon 银座旗舰店
+  name_ja: キルフェボン グランメゾン銀座
+  grade: 4
+  cat_id: T09-04-06
+  area_id: J02-01
+  highlight: 日本最知名的应季水果塔专门店旗舰店，一楼玻璃柜陈列二十余款如宝石般绚丽的现烤果塔，地下空间设有舒适堂食咖啡厅。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区銀座2-5-4 ファサード銀座1F・B1F
+  tags:
+  - 甜点
+  - 咖啡
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro有乐町线银座一丁目站6号出口步行约1分钟，银座站步行约5分钟
+  hours: 卖店11:00–21:00，咖啡厅11:00–20:00（无休，以官网为准）
+  fee: 果塔约900–1600日元／块
+  reservation: 无需预约
+  status: 正常开放
+  notes: 地下咖啡厅常需现场取号候位，草莓季与周末排队时间较长
+  source_name: 运营方／机构
+  source_url: https://www.quil-fait-bon.com/pages/grand-maison-ginza
+  extra_url: https://retty.me/area/PRE13/ARE2/SUB201/100000704953/
+  verified_at: '2026-12-22'
+  aliases: Quil Fait Bon Grand Maison Ginza 银座水果塔
+- id: PC0553
+  name_cn: 安吉丽娜 东京原宿 Harakado 店
+  name_ja: アンジェリーナ 東急プラザ原宿「ハラカド」店
+  grade: 3
+  cat_id: T09-04-06
+  area_id: J13-03
+  highlight: 1903年创立于巴黎的蒙布朗名门重返东京的旗舰沙龙，以法式栗子泥、轻盈奶油与酥脆蛋白霜打造招牌蒙布朗，配热巧克力极佳。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区神宮前6-31-21 東急プラザ原宿「ハラカド」2F
+  tags:
+  - 甜点
+  - 茶饮
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro明治神宫前站4号出口步行约1分钟，JR原宿站步行约4分钟
+  hours: 11:00–21:00（L.O. 20:00，随商场休业）
+  fee: 约1500–3000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 外带柜台免排队即可买蒙布朗，沙龙堂食周末常需候位
+  source_name: 运营方／机构
+  source_url: https://www.tokyu-plaza.com/harakado/shop/detail/022800001?tenant_cd=022800001
+  extra_url: https://retty.me/area/PRE13/ARE23/SUB2301/100001739253/
+  verified_at: '2026-12-22'
+  aliases: ANGELINA Harakado 安吉丽娜蒙布朗 巴黎栗子蛋糕
+- id: PC0554
+  name_cn: 中目黑 green bean to bar CHOCOLATE
+  name_ja: green bean to bar CHOCOLATE 中目黒店
+  grade: 4
+  cat_id: T09-04-07
+  area_id: J10-01
+  highlight: 目黑川畔的日本精品 Bean to Bar 巧克力工坊兼咖啡馆，透过玻璃可看可可豆研磨制作全过程，试吃后再挑单一产区排块很过瘾。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都目黒区青葉台2-16-11
+  tags:
+  - 甜点
+  - 巧克力
+  - 咖啡
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东急东横线／日比谷线中目黑站步行约9分钟
+  hours: 10:00–20:00（周三休，以官网公告为准）
+  fee: 甜点及饮品约800–2000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 临近星巴克臻选东京烘焙工坊，适合目黑川散步串游
+  source_name: 运营方／机构
+  source_url: https://greenchocolate.jp/visit-our-cafe/
+  extra_url: https://retty.me/area/PRE13/ARE7/SUB702/100001243923/
+  verified_at: '2026-12-22'
+  aliases: green bean to bar Chocolate Nakameguro 中目黑手作巧克力
+- id: PC0555
+  name_cn: 富谷 Theobroma 巧克力博物馆
+  name_ja: ミュゼ ドゥ ショコラ テオブロマ 渋谷本店
+  grade: 4
+  cat_id: T09-04-07
+  area_id: J13-04
+  highlight: 日本巧克力界泰斗土屋公二创立于1999年的旗舰店，经典鱼子酱巧克力铁罐与法式生巧、热可可及蛋糕品质稳定出众。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区富ヶ谷1-14-9 グリーンコアL渋谷1F
+  tags:
+  - 甜点
+  - 巧克力
+  - 咖啡
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro代代木公园站2号出口步行约4分钟
+  hours: 10:00–19:00（不定休）
+  fee: 约1000–2500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 店内附设温馨咖啡席，距 FUGLEN TOKYO 仅数步之遥
+  source_name: 美食媒体／指南
+  source_url: https://retty.me/area/PRE13/ARE664/SUB111/100000053610/
+  verified_at: '2026-12-22'
+  aliases: Musee du Chocolat Theobroma 土屋公二 富谷巧克力店
+- id: PC0556
+  name_cn: 皮埃尔·马可里尼 银座本店
+  name_ja: ピエール マルコリーニ 銀座本店
+  grade: 4
+  cat_id: T09-04-07
+  area_id: J02-01
+  highlight: 比利时皇室御用巧克力大师日本旗舰店，一楼贩售夹心巧克力礼盒，二楼咖啡沙龙的巧克力芭菲与华夫饼浓郁惊艳。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区銀座5-5-8
+  tags:
+  - 甜点
+  - 巧克力
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro银座站B3出口步行约1分钟
+  hours: 周一至周六11:00–20:00，周日及节假日11:00–19:00（咖啡L.O. 闭店前30分）
+  fee: 沙龙约1800–3000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 二楼咖啡沙龙周末常需候位，外带软冰淇淋也很受欢迎
+  source_name: 运营方／机构
+  source_url: https://pierremarcolini.jp/pages/shop-ginza
+  verified_at: '2026-12-22'
+  aliases: Pierre Marcolini Ginza 比利时巧克力 银座巧克力沙龙
+- id: PS012
+  name_cn: 蒙圣克莱尔自由之丘
+  name_ja: モンサンクレール
+  grade: 5
+  cat_id: T09-04-08
+  area_id: J10-02
+  highlight: 自由之丘甜品散步的主站，适合专程挑选结构细致的法式小蛋糕。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都目黒区自由が丘2-22-4
+  tags:
+  - 美食
+  - 室内
+  source_name: 运营方／机构
+  source_url: https://www.ms-clair.co.jp/company
+  verified_at: '2026-12-20'
+- id: PS013
+  name_cn: 和栗屋谷中本店
+  name_ja: 和栗や 谷中店
+  grade: 5
+  cat_id: T09-04-08
+  area_id: J06-05
+  highlight: 以茨城笠间一带的和栗为核心，偏爱栗香和现制蒙布朗可优先安排。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都台東区谷中3-9-14
+  tags:
+  - 美食
+  - 室内
+  source_name: 运营方／机构
+  source_url: https://www.waguriya.com/%E5%92%8C%E6%A0%97%E3%82%84-%E6%9C%AC%E5%BA%97-%E8%B0%B7%E4%B8%AD%E5%BA%97/
+  verified_at: '2026-12-20'
+- id: PS014
+  name_cn: 虎屋赤坂店
+  name_ja: とらや 赤坂店
+  grade: 5
+  cat_id: T09-04-08
+  area_id: J03-01
+  highlight: 同一处能挑羊羹、看和菓子文化并在茶寮休息，适合初次系统尝日式甜点。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区赤坂4-9-22
+  tags:
+  - 美食
+  - 室内
+  source_name: 运营方／机构
+  source_url: https://www.toraya-group.co.jp/shops/shop-5
+  verified_at: '2026-12-20'
+- id: PS011
+  name_cn: 青木定治丸之内店
+  name_ja: パティスリー・サダハル・アオキ・パリ 丸の内店
+  grade: 4
+  cat_id: T09-04-08
+  area_id: J01-01
+  highlight: 法式甜点与日本茶味相结合，适合在东京站和有乐町之间安排下午茶。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区丸の内3-4-1
+  tags:
+  - 美食
+  - 室内
+  source_name: 运营方／机构
+  source_url: https://www.sadaharuaoki.jp/marunouchi/
+  verified_at: '2026-12-20'
+- id: PS015
+  name_cn: 银座西点屋本店
+  name_ja: 銀座ウエスト 銀座本店
+  grade: 4
+  cat_id: T09-04-08
+  area_id: J02-01
+  highlight: 适合把传统西点与老派喫茶氛围一起体验，购物途中也便于休息。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区銀座7-3-6
+  tags:
+  - 美食
+  - 室内
+  source_name: 运营方／机构
+  source_url: https://www.ginza-west.com/hpgen/HPB/entries/21.html
+  verified_at: '2026-12-20'
+- id: PS016
+  name_cn: 奇峰水果塔青山店
+  name_ja: キル フェ ボン 青山
+  grade: 4
+  cat_id: T09-04-08
+  area_id: J03-07
+  highlight: 围绕应季水果选塔，和表参道、青山的建筑散步很容易串联。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区南青山3-18-5
+  tags:
+  - 美食
+  - 室内
+  source_name: 运营方／机构
+  source_url: https://en.www.quil-fait-bon.com/pages/aoyama
+  verified_at: '2026-12-20'
+- id: PT13002850
+  name_cn: 白妙洋果子 赤坂店
+  name_ja: 西洋菓子 しろたえ
+  grade: 4
+  cat_id: T09-04-08
+  area_id: J03-01
+  highlight: 招牌冷制芝士蛋糕口感浓郁，适合从赤坂见附站散步过来买一小块。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都港区赤坂4-1-4
+  tags:
+  - 美食
+  - 室内
+  transport: 赤坂見附駅（名录标注）
+  notes: 按所在商场或街道检索，楼层和出入口请看补充页面。
+  source_name: 食べログ 百名店 2026 ＋ 店铺资料
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://www.enjoytokyo.jp/spot/l_00016907/
+  verified_at: '2026-12-20'
+  aliases: 西洋果子 しろたえ · 高品质甜品店
+- id: PT13003197
+  name_cn: Matterhorn 学艺大学店
+  name_ja: マッターホーン
+  grade: 4
+  cat_id: T09-04-08
+  area_id: J10-04
+  highlight: 招牌年轮蛋糕适合作伴手礼。店方公告12月20日至25日暂停供应年轮蛋糕，其他日期请查库存。
+  verify: 多源核实
+  loc_basis: 车站线索
+  address: 东京都 · 学芸大学駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%AD%A6%E8%8A%B8%E5%A4%A7%E5%AD%A6%E9%A7%85%20%E3%83%9E%E3%83%83%E3%82%BF%E3%83%BC%E3%83%9B%E3%83%BC%E3%83%B3
+  tags:
+  - 美食
+  - 室内
+  transport: 学芸大学駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026 ＋ 店铺资料
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://matterhorn-tokyo.com/
+  verified_at: '2026-12-20'
+  aliases: マッターホーン · 高品质甜品店
+- id: PT13003450
+  name_cn: 约翰芝士蛋糕 中目黑本店
+  name_ja: ヨハン 本店
+  grade: 4
+  cat_id: T09-04-08
+  area_id: J10-01
+  highlight: 专做芝士蛋糕的老店，适合在目黑川散步时带走几种口味对比。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都目黒区上目黒1-18-15
+  tags:
+  - 美食
+  - 室内
+  transport: 中目黒駅（名录标注）
+  hours: 4—9月 10:00–18:30，10—3月 10:00–18:00。盂兰盆节及新年另查。
+  notes: 按所在商场或街道检索，楼层和出入口请看补充页面。
+  source_name: 食べログ 百名店 2026 ＋ 店铺资料
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://johann-cheesecake.com/
+  verified_at: '2026-12-20'
+  aliases: ヨハン 总店 · 高品质甜品店
+- id: PT13005198
+  name_cn: 西点坊 ・パリセヴェイユ · 高品质甜品店
+  name_ja: パティスリー・パリセヴェイユ
+  grade: 4
+  cat_id: T09-04-08
+  area_id: J10-02
+  highlight: 自由之丘站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 自由が丘駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E8%87%AA%E7%94%B1%E3%81%8C%E4%B8%98%E9%A7%85%20%E3%83%91%E3%83%86%E3%82%A3%E3%82%B9%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%91%E3%83%AA%E3%82%BB%E3%83%B4%E3%82%A7%E3%82%A4%E3%83%A6
+  tags:
+  - 美食
+  - 室内
+  transport: 自由が丘駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1317/A131703/13005198/
+  verified_at: '2026-12-20'
+- id: PT13005641
+  name_cn: エーグルドゥース · 高品质甜品店
+  name_ja: エーグルドゥース
+  grade: 4
+  cat_id: T09-04-08
+  area_id: J16-04
+  highlight: 目白站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 目白駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E7%9B%AE%E7%99%BD%E9%A7%85%20%E3%82%A8%E3%83%BC%E3%82%B0%E3%83%AB%E3%83%89%E3%82%A5%E3%83%BC%E3%82%B9
+  tags:
+  - 美食
+  - 室内
+  transport: 目白駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1305/A130502/13005641/
+  verified_at: '2026-12-20'
+- id: PT13005853
+  name_cn: アテスウェイ · 高品质甜品店
+  name_ja: アテスウェイ
+  grade: 4
+  cat_id: T09-04-08
+  area_id: J15-04
+  highlight: 西荻洼站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 西荻窪駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E8%A5%BF%E8%8D%BB%E7%AA%AA%E9%A7%85%20%E3%82%A2%E3%83%86%E3%82%B9%E3%82%A6%E3%82%A7%E3%82%A4
+  tags:
+  - 美食
+  - 室内
+  transport: 西荻窪駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1320/A132001/13005853/
+  verified_at: '2026-12-20'
+- id: PT13022977
+  name_cn: ザ マンダリン オリエンタル グルメショップ · 高品质甜品店
+  name_ja: ザ マンダリン オリエンタル グルメショップ
+  grade: 4
+  cat_id: T09-04-08
+  area_id: J02-02
+  highlight: 三越前站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 三越前駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%B8%89%E8%B6%8A%E5%89%8D%E9%A7%85%20%E3%82%B6%20%E3%83%9E%E3%83%B3%E3%83%80%E3%83%AA%E3%83%B3%20%E3%82%AA%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%AB%20%E3%82%B0%E3%83%AB%E3%83%A1%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97
+  tags:
+  - 美食
+  - 室内
+  transport: 三越前駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1302/A130202/13022977/
+  verified_at: '2026-12-20'
+- id: PT13024996
+  name_cn: 巴里小川轩 新桥店
+  name_ja: 巴裡 小川軒 新橋店
+  grade: 4
+  cat_id: T09-04-08
+  area_id: J03-05
+  highlight: 招牌是奶油葡萄干夹心饼干。新桥店旁还有自动贩卖机，晚到可先看余货。
+  verify: 多源核实
+  loc_basis: 车站线索
+  address: 东京都 · 新橋駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%96%B0%E6%A9%8B%E9%A7%85%20%E5%B7%B4%E8%A3%A1%20%E5%B0%8F%E5%B7%9D%E8%BB%92%20%E6%96%B0%E6%A9%8B%E5%BA%97
+  tags:
+  - 美食
+  - 室内
+  transport: 新橋駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026 ＋ 店铺资料
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://ogawaken.co.jp/shop/
+  verified_at: '2026-12-20'
+  aliases: 巴里 小川轩 新桥店 · 高品质甜品店
+- id: PT13038342
+  name_cn: VoiVoi 三轩茶屋松饼店
+  name_ja: パンケーキママカフェ VoiVoi
+  grade: 4
+  cat_id: T09-04-08
+  area_id: J12-02
+  highlight: 现点现烤的酪乳松饼适合坐下来慢慢吃，建议在三轩茶屋留一段下午茶时间。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都世田谷区三軒茶屋1-35-15
+  tags:
+  - 美食
+  - 室内
+  transport: 三軒茶屋駅（名录标注）
+  notes: 按所在商场或街道检索，楼层和出入口请看补充页面。
+  source_name: 食べログ 百名店 2026 ＋ 店铺资料
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://voivoi.tokyo/
+  verified_at: '2026-12-20'
+  aliases: パンケーキママカフェ VoiVoi · 高品质甜品店
+- id: PT13096439
+  name_cn: Échiré 黄油专门店 丸之内
+  name_ja: エシレ・メゾン デュ ブール
+  grade: 4
+  cat_id: T09-04-08
+  area_id: J01-01
+  highlight: 品牌首家黄油专门店，适合从东京站步行过来比较黄油与不同烘焙点心。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 丸の内ブリックスクエア
+  tags:
+  - 美食
+  - 室内
+  transport: 二重橋前駅（名录标注）
+  related_id: P00371
+  notes: 按所在商场或街道检索，楼层和出入口请看补充页面。
+  source_name: 食べログ 百名店 2026 ＋ 店铺资料
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://www.kataoka.com/echire/maisondubeurre/
+  verified_at: '2026-12-20'
+  aliases: エシレ・メゾン デュ ブール · 高品质甜品店
+- id: PT13113676
+  name_cn: Bien-Être 上原西点店
+  name_ja: ビヤンネートル
+  grade: 4
+  cat_id: T09-04-08
+  area_id: J13-04
+  highlight: 代代木上原住宅街里的小型西点店。买甜点与预约芭菲要先区分门店。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区上原1-10-21-1F
+  tags:
+  - 美食
+  - 室内
+  transport: 代々木上原駅（名录标注）
+  hours: 11:00–19:00，休息日另核。
+  notes: 按所在商场或街道检索，楼层和出入口请看补充页面。
+  source_name: 食べログ 百名店 2026 ＋ 店铺资料
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://bien-etre.jp/pages/shop-info
+  verified_at: '2026-12-20'
+  aliases: ビヤンネートル · 高品质甜品店
+- id: PT13124571
+  name_cn: Noix de Beurre 伊势丹新宿店
+  name_ja: ノワ・ドゥ・ブール 新宿伊勢丹店
+  grade: 4
+  cat_id: T09-04-08
+  area_id: J04-01
+  highlight: 到新宿伊势丹食品层找现烤费南雪，适合想趁热品尝焦香黄油边的人。
+  verify: 多源核实
+  loc_basis: 关联场地
+  address: 東京都新宿区新宿3-14-1 伊勢丹新宿店 本館B1F
+  map_url: https://www.google.com/maps/search/?api=1&query=%E3%83%8E%E3%83%AF%E3%83%BB%E3%83%89%E3%82%A5%E3%83%BB%E3%83%96%E3%83%BC%E3%83%AB%20%E6%96%B0%E5%AE%BF%E4%BC%8A%E5%8B%A2%E4%B8%B9%E5%BA%97%20%E4%BC%8A%E5%8B%A2%E4%B8%B9%E6%96%B0%E5%AE%BF%E5%BA%97%20%E6%9C%AC%E9%A4%A8B1F
+  tags:
+  - 美食
+  - 室内
+  transport: 新宿三丁目站，丸之内线伊势丹方向检票口步行约1分钟
+  related_id: PB000
+  notes: 门店按食品层定位，具体柜位和当日库存请查询百货楼层指南。
+  source_name: 食べログ ＋ 百货或品牌官网
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://noix-de-beurre.com/
+  verified_at: '2026-12-20'
+  aliases: ノワ・ドゥ・ブール 新宿伊势丹店 · 高品质甜品店
+- id: PT13136823
+  name_cn: Atelier Kohta 神乐坂店
+  name_ja: アトリエコータ 神楽坂店
+  grade: 4
+  cat_id: T09-04-08
+  area_id: J04-05
+  highlight: 适合看柜台现制的盘式甜点。想坐在制作区前，先确认柜台席的接待时段。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 神楽坂駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E7%A5%9E%E6%A5%BD%E5%9D%82%E9%A7%85%20%E3%82%A2%E3%83%88%E3%83%AA%E3%82%A8%E3%82%B3%E3%83%BC%E3%82%BF%20%E7%A5%9E%E6%A5%BD%E5%9D%82%E5%BA%97
+  tags:
+  - 美食
+  - 室内
+  transport: 神楽坂駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1309/A130905/13136823/
+  verified_at: '2026-12-20'
+  aliases: アトリエコータ 神乐坂店 · 高品质甜品店
+- id: PT13140735
+  name_cn: アステリスク · 高品质甜品店
+  name_ja: アステリスク
+  grade: 4
+  cat_id: T09-04-08
+  area_id: J13-04
+  highlight: 代代木上原站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 代々木上原駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%BB%A3%E3%80%85%E6%9C%A8%E4%B8%8A%E5%8E%9F%E9%A7%85%20%E3%82%A2%E3%82%B9%E3%83%86%E3%83%AA%E3%82%B9%E3%82%AF
+  tags:
+  - 美食
+  - 室内
+  transport: 代々木上原駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1318/A131811/13140735/
+  verified_at: '2026-12-20'
+- id: PT13183428
+  name_cn: Maison d’Ahni 白金店
+  name_ja: メゾン・ダーニ
+  grade: 4
+  cat_id: T09-04-08
+  area_id: J03-09
+  highlight: 以巴斯克蛋糕和当地风格的马卡龙为特色，适合比较两种传统烘焙工艺。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都港区白金1丁目11−15
+  tags:
+  - 美食
+  - 室内
+  transport: 白金高輪駅（名录标注）
+  hours: 9:00–19:00，休息日另核。
+  notes: 按所在商场或街道检索，楼层和出入口请看补充页面。
+  source_name: 食べログ 百名店 2026 ＋ 店铺资料
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://valuet.co.jp/brands/maisondahni/
+  verified_at: '2026-12-20'
+  aliases: メゾン・ダーニ · 高品质甜品店
+- id: PT13202758
+  name_cn: 铠塚俊彦东京店
+  name_ja: トシ・ヨロイヅカ 東京
+  grade: 4
+  cat_id: T09-04-08
+  area_id: J02-03
+  highlight: 京桥站旁可挑西点，想看现制甜点先核对楼上甜点沙龙的单独营业日。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都中央区京橋2-2-1 京橋エドグラン
+  tags:
+  - 美食
+  - 室内
+  transport: 京橋駅（名录标注）
+  notes: 按所在商场或街道检索，楼层和出入口请看补充页面。
+  source_name: 食べログ 百名店 2026 ＋ 店铺资料
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://www.tablecheck.com/ja/toshiyoroizuka-tokyo
+  verified_at: '2026-12-20'
+  aliases: トシ・ヨロイヅカ 东京 · 高品质甜品店
+- id: PT13223261
+  name_cn: GAZTA 白金店
+  name_ja: GAZTA
+  grade: 4
+  cat_id: T09-04-08
+  area_id: J03-09
+  highlight: 以巴斯克芝士蛋糕为主，想尝小份可先查白金店限定迷你装是否有货。
+  verify: 多源核实
+  loc_basis: 车站线索
+  address: 东京都 · 白金高輪駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E7%99%BD%E9%87%91%E9%AB%98%E8%BC%AA%E9%A7%85%20GAZTA
+  tags:
+  - 美食
+  - 室内
+  transport: 白金高輪駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026 ＋ 店铺资料
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://valuet.co.jp/brands/wp-content/uploads/2025/08/menu_gazta20250901.pdf#page=1
+  verified_at: '2026-12-20'
+  aliases: GAZTA · 高品质甜品店
+- id: PT13240780
+  name_cn: Échiré 涩谷店
+  name_ja: エシレ パティスリー オ ブール 東急フードショー エッジ店
+  grade: 4
+  cat_id: T09-04-08
+  area_id: J13-01
+  highlight: 想在涩谷买现烤黄油甜点时可优先选这家，先查当日限定品与出炉安排。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 渋谷スクランブルスクエア 東急フードショー エッジ
+  tags:
+  - 美食
+  - 室内
+  transport: 渋谷駅（名录标注）
+  related_id: PB166
+  notes: 按所在商场或街道检索，楼层和出入口请看补充页面。
+  source_name: 食べログ 百名店 2026 ＋ 店铺资料
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://www.kataoka.com/echire/patisserieaubeurre/shibuya/
+  verified_at: '2026-12-20'
+  aliases: エシレ 西点坊 オ ブール 东急フードショー エッジ店 · 高品质甜品店
+- id: PT13000178
+  name_cn: 西点坊 SATSUKI · 高品质甜品店
+  name_ja: パティスリー SATSUKI
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J03-01
+  highlight: 赤坂见附站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 赤坂見附駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E8%B5%A4%E5%9D%82%E8%A6%8B%E9%99%84%E9%A7%85%20%E3%83%91%E3%83%86%E3%82%A3%E3%82%B9%E3%83%AA%E3%83%BC%20SATSUKI
+  tags:
+  - 美食
+  - 室内
+  transport: 赤坂見附駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1308/A130803/13000178/
+  verified_at: '2026-12-20'
+- id: PT13000337
+  name_cn: 近江屋洋果子店 · 高品质甜品店
+  name_ja: 近江屋洋菓子店
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J01-06
+  highlight: 淡路町站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 淡路町駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%B7%A1%E8%B7%AF%E7%94%BA%E9%A7%85%20%E8%BF%91%E6%B1%9F%E5%B1%8B%E6%B4%8B%E8%8F%93%E5%AD%90%E5%BA%97
+  tags:
+  - 美食
+  - 室内
+  transport: 淡路町駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1310/A131002/13000337/
+  verified_at: '2026-12-20'
+- id: PT13001912
+  name_cn: 西点坊 イル・プルー・シュル・ラ・セーヌ · 高品质甜品店
+  name_ja: パティスリー イル・プルー・シュル・ラ・セーヌ
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J13-06
+  highlight: 代官山站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 代官山駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%BB%A3%E5%AE%98%E5%B1%B1%E9%A7%85%20%E3%83%91%E3%83%86%E3%82%A3%E3%82%B9%E3%83%AA%E3%83%BC%20%E3%82%A4%E3%83%AB%E3%83%BB%E3%83%97%E3%83%AB%E3%83%BC%E3%83%BB%E3%82%B7%E3%83%A5%E3%83%AB%E3%83%BB%E3%83%A9%E3%83%BB%E3%82%BB%E3%83%BC%E3%83%8C
+  tags:
+  - 美食
+  - 室内
+  transport: 代官山駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1303/A130303/13001912/
+  verified_at: '2026-12-20'
+- id: PT13002002
+  name_cn: 成城アルプス · 高品质甜品店
+  name_ja: 成城アルプス
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J12-06
+  highlight: 成城学园前站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 成城学園前駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%88%90%E5%9F%8E%E5%AD%A6%E5%9C%92%E5%89%8D%E9%A7%85%20%E6%88%90%E5%9F%8E%E3%82%A2%E3%83%AB%E3%83%97%E3%82%B9
+  tags:
+  - 美食
+  - 室内
+  transport: 成城学園前駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1318/A131814/13002002/
+  verified_at: '2026-12-20'
+- id: PT13002756
+  name_cn: ツッカベッカライ カヤヌマ · 高品质甜品店
+  name_ja: ツッカベッカライ カヤヌマ
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J03-01
+  highlight: 溜池山王站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 溜池山王駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%BA%9C%E6%B1%A0%E5%B1%B1%E7%8E%8B%E9%A7%85%20%E3%83%84%E3%83%83%E3%82%AB%E3%83%99%E3%83%83%E3%82%AB%E3%83%A9%E3%82%A4%20%E3%82%AB%E3%83%A4%E3%83%8C%E3%83%9E
+  tags:
+  - 美食
+  - 室内
+  transport: 溜池山王駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1308/A130802/13002756/
+  verified_at: '2026-12-20'
+- id: PT13005179
+  name_cn: 松之助 N.Y. 东京・代官山店 · 高品质甜品店
+  name_ja: 松之助 N.Y. 東京・代官山店
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J13-06
+  highlight: 代官山站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 代官山駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%BB%A3%E5%AE%98%E5%B1%B1%E9%A7%85%20%E6%9D%BE%E4%B9%8B%E5%8A%A9%20N.Y.%20%E6%9D%B1%E4%BA%AC%E3%83%BB%E4%BB%A3%E5%AE%98%E5%B1%B1%E5%BA%97
+  tags:
+  - 美食
+  - 室内
+  transport: 代官山駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1303/A130303/13005179/
+  verified_at: '2026-12-20'
+- id: PT13006009
+  name_cn: フジウ · 高品质甜品店
+  name_ja: フジウ
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J35-01
+  highlight: 高幡不动站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 高幡不動駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E9%AB%98%E5%B9%A1%E4%B8%8D%E5%8B%95%E9%A7%85%20%E3%83%95%E3%82%B8%E3%82%A6
+  tags:
+  - 美食
+  - 室内
+  transport: 高幡不動駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1329/A132903/13006009/
+  verified_at: '2026-12-20'
+- id: PT13018799
+  name_cn: 西点坊 ・スリール · 高品质甜品店
+  name_ja: パティスリー・スリール
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J10-03
+  highlight: 祐天寺站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 祐天寺駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E7%A5%90%E5%A4%A9%E5%AF%BA%E9%A7%85%20%E3%83%91%E3%83%86%E3%82%A3%E3%82%B9%E3%83%AA%E3%83%BC%E3%83%BB%E3%82%B9%E3%83%AA%E3%83%BC%E3%83%AB
+  tags:
+  - 美食
+  - 室内
+  transport: 祐天寺駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1317/A131701/13018799/
+  verified_at: '2026-12-20'
+- id: PT13023168
+  name_cn: アルカション 总店 · 高品质甜品店
+  name_ja: アルカション 本店
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J49-02
+  highlight: 优先选总店，保谷站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 保谷駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%BF%9D%E8%B0%B7%E9%A7%85%20%E3%82%A2%E3%83%AB%E3%82%AB%E3%82%B7%E3%83%A7%E3%83%B3%20%E6%9C%AC%E5%BA%97
+  tags:
+  - 美食
+  - 室内
+  transport: 保谷駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1321/A132103/13023168/
+  verified_at: '2026-12-20'
+- id: PT13032289
+  name_cn: パティスリィ ドゥ・ボン・クーフゥ 武藏小山总店 · 高品质甜品店
+  name_ja: パティスリィ ドゥ・ボン・クーフゥ 武蔵小山本店
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J09-07
+  highlight: 优先选总店，武藏小山站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 武蔵小山駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%AD%A6%E8%94%B5%E5%B0%8F%E5%B1%B1%E9%A7%85%20%E3%83%91%E3%83%86%E3%82%A3%E3%82%B9%E3%83%AA%E3%82%A3%20%E3%83%89%E3%82%A5%E3%83%BB%E3%83%9C%E3%83%B3%E3%83%BB%E3%82%AF%E3%83%BC%E3%83%95%E3%82%A5%20%E6%AD%A6%E8%94%B5%E5%B0%8F%E5%B1%B1%E6%9C%AC%E5%BA%97
+  tags:
+  - 美食
+  - 室内
+  transport: 武蔵小山駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1317/A131710/13032289/
+  verified_at: '2026-12-20'
+- id: PT13035194
+  name_cn: 西点坊 カーヴァンソン · 高品质甜品店
+  name_ja: パティスリー カーヴァンソン
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J01-11
+  highlight: 饭田桥站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 飯田橋駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E9%A3%AF%E7%94%B0%E6%A9%8B%E9%A7%85%20%E3%83%91%E3%83%86%E3%82%A3%E3%82%B9%E3%83%AA%E3%83%BC%20%E3%82%AB%E3%83%BC%E3%83%B4%E3%82%A1%E3%83%B3%E3%82%BD%E3%83%B3
+  tags:
+  - 美食
+  - 室内
+  transport: 飯田橋駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1309/A130905/13035194/
+  verified_at: '2026-12-20'
+- id: PT13039063
+  name_cn: パティシェリア · 高品质甜品店
+  name_ja: パティシェリア
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J04-01
+  highlight: 新宿站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 新宿駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%96%B0%E5%AE%BF%E9%A7%85%20%E3%83%91%E3%83%86%E3%82%A3%E3%82%B7%E3%82%A7%E3%83%AA%E3%82%A2
+  tags:
+  - 美食
+  - 室内
+  transport: 新宿駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1304/A130401/13039063/
+  verified_at: '2026-12-20'
+- id: PT13039525
+  name_cn: 西点坊 カカオエット・パリ · 高品质甜品店
+  name_ja: パティスリー カカオエット・パリ
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J10-01
+  highlight: 中目黑站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 中目黒駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%B8%AD%E7%9B%AE%E9%BB%92%E9%A7%85%20%E3%83%91%E3%83%86%E3%82%A3%E3%82%B9%E3%83%AA%E3%83%BC%20%E3%82%AB%E3%82%AB%E3%82%AA%E3%82%A8%E3%83%83%E3%83%88%E3%83%BB%E3%83%91%E3%83%AA
+  tags:
+  - 美食
+  - 室内
+  transport: 中目黒駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1317/A131701/13039525/
+  verified_at: '2026-12-20'
+- id: PT13043019
+  name_cn: ザ・ペニンシュラ ブティック&カフェ · 高品质甜品店
+  name_ja: ザ・ペニンシュラ ブティック＆カフェ
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J01-05
+  highlight: 日比谷站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 日比谷駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%97%A5%E6%AF%94%E8%B0%B7%E9%A7%85%20%E3%82%B6%E3%83%BB%E3%83%9A%E3%83%8B%E3%83%B3%E3%82%B7%E3%83%A5%E3%83%A9%20%E3%83%96%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%EF%BC%86%E3%82%AB%E3%83%95%E3%82%A7
+  tags:
+  - 美食
+  - 室内
+  transport: 日比谷駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1301/A130102/13043019/
+  verified_at: '2026-12-20'
+- id: PT13045491
+  name_cn: 西点坊 プレジール · 高品质甜品店
+  name_ja: パティスリー プレジール
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J12-02
+  highlight: 西太子堂站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 西太子堂駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E8%A5%BF%E5%A4%AA%E5%AD%90%E5%A0%82%E9%A7%85%20%E3%83%91%E3%83%86%E3%82%A3%E3%82%B9%E3%83%AA%E3%83%BC%20%E3%83%97%E3%83%AC%E3%82%B8%E3%83%BC%E3%83%AB
+  tags:
+  - 美食
+  - 室内
+  transport: 西太子堂駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1317/A131706/13045491/
+  verified_at: '2026-12-20'
+- id: PT13047005
+  name_cn: 西点坊 サロン・ドゥ・テ アミティエ · 高品质甜品店
+  name_ja: パティスリーサロン・ドゥ・テ アミティエ
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J04-05
+  highlight: 神乐坂站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 神楽坂駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E7%A5%9E%E6%A5%BD%E5%9D%82%E9%A7%85%20%E3%83%91%E3%83%86%E3%82%A3%E3%82%B9%E3%83%AA%E3%83%BC%E3%82%B5%E3%83%AD%E3%83%B3%E3%83%BB%E3%83%89%E3%82%A5%E3%83%BB%E3%83%86%20%E3%82%A2%E3%83%9F%E3%83%86%E3%82%A3%E3%82%A8
+  tags:
+  - 美食
+  - 室内
+  transport: 神楽坂駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1309/A130905/13047005/
+  verified_at: '2026-12-20'
+- id: PT13050996
+  name_cn: シュークリー · 高品质甜品店
+  name_ja: シュークリー
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J02-06
+  highlight: 人形町站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 人形町駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%BA%BA%E5%BD%A2%E7%94%BA%E9%A7%85%20%E3%82%B7%E3%83%A5%E3%83%BC%E3%82%AF%E3%83%AA%E3%83%BC
+  tags:
+  - 美食
+  - 室内
+  transport: 人形町駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1302/A130204/13050996/
+  verified_at: '2026-12-20'
+- id: PT13051424
+  name_cn: ア コテ 西点坊 · 高品质甜品店
+  name_ja: ア コテ パティスリー
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J03-09
+  highlight: 白金台站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 白金台駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E7%99%BD%E9%87%91%E5%8F%B0%E9%A7%85%20%E3%82%A2%20%E3%82%B3%E3%83%86%20%E3%83%91%E3%83%86%E3%82%A3%E3%82%B9%E3%83%AA%E3%83%BC
+  tags:
+  - 美食
+  - 室内
+  transport: 白金台駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1316/A131602/13051424/
+  verified_at: '2026-12-20'
+- id: PT13077927
+  name_cn: クリオロ 中目黑店 · 高品质甜品店
+  name_ja: クリオロ 中目黒店
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J10-01
+  highlight: 中目黑站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 中目黒駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%B8%AD%E7%9B%AE%E9%BB%92%E9%A7%85%20%E3%82%AF%E3%83%AA%E3%82%AA%E3%83%AD%20%E4%B8%AD%E7%9B%AE%E9%BB%92%E5%BA%97
+  tags:
+  - 美食
+  - 室内
+  transport: 中目黒駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1317/A131701/13077927/
+  verified_at: '2026-12-20'
+- id: PT13100828
+  name_cn: 西点坊 ラブリコチエ · 高品质甜品店
+  name_ja: パティスリー ラブリコチエ
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J15-01
+  highlight: 高圆寺站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 高円寺駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E9%AB%98%E5%86%86%E5%AF%BA%E9%A7%85%20%E3%83%91%E3%83%86%E3%82%A3%E3%82%B9%E3%83%AA%E3%83%BC%20%E3%83%A9%E3%83%96%E3%83%AA%E3%82%B3%E3%83%81%E3%82%A8
+  tags:
+  - 美食
+  - 室内
+  transport: 高円寺駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1319/A131904/13100828/
+  verified_at: '2026-12-20'
+- id: PT13110008
+  name_cn: マテリエル · 高品质甜品店
+  name_ja: マテリエル
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J19-01
+  highlight: 大山站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 大山駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%A4%A7%E5%B1%B1%E9%A7%85%20%E3%83%9E%E3%83%86%E3%83%AA%E3%82%A8%E3%83%AB
+  tags:
+  - 美食
+  - 室内
+  transport: 大山駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1322/A132203/13110008/
+  verified_at: '2026-12-20'
+- id: PT13116839
+  name_cn: フレデリック カッセル 银座三越店 · 高品质甜品店
+  name_ja: フレデリック カッセル 銀座三越店
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J02-01
+  highlight: 银座站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 銀座駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E9%8A%80%E5%BA%A7%E9%A7%85%20%E3%83%95%E3%83%AC%E3%83%87%E3%83%AA%E3%83%83%E3%82%AF%20%E3%82%AB%E3%83%83%E3%82%BB%E3%83%AB%20%E9%8A%80%E5%BA%A7%E4%B8%89%E8%B6%8A%E5%BA%97
+  tags:
+  - 美食
+  - 室内
+  transport: 銀座駅（名录标注）
+  related_id: P00678
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1301/A130101/13116839/
+  verified_at: '2026-12-20'
+- id: PT13125138
+  name_cn: スタイルズケイクス&カンパニー · 高品质甜品店
+  name_ja: スタイルズケイクス＆カンパニー
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J01-08
+  highlight: 神保町站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 神保町駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E7%A5%9E%E4%BF%9D%E7%94%BA%E9%A7%85%20%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB%E3%82%BA%E3%82%B1%E3%82%A4%E3%82%AF%E3%82%B9%EF%BC%86%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC
+  tags:
+  - 美食
+  - 室内
+  transport: 神保町駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1310/A131003/13125138/
+  verified_at: '2026-12-20'
+- id: PT13141136
+  name_cn: スイーツ&デリ · 高品质甜品店
+  name_ja: スイーツ＆デリ
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J01-02
+  highlight: 大手町站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 大手町駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%A4%A7%E6%89%8B%E7%94%BA%E9%A7%85%20%E3%82%B9%E3%82%A4%E3%83%BC%E3%83%84%EF%BC%86%E3%83%87%E3%83%AA
+  tags:
+  - 美食
+  - 室内
+  transport: 大手町駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1302/A130201/13141136/
+  verified_at: '2026-12-20'
+- id: PT13144811
+  name_cn: ハドソンマーケットベーカーズ · 高品质甜品店
+  name_ja: ハドソンマーケットベーカーズ
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J03-03
+  highlight: 麻布十番站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 麻布十番駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E9%BA%BB%E5%B8%83%E5%8D%81%E7%95%AA%E9%A7%85%20%E3%83%8F%E3%83%89%E3%82%BD%E3%83%B3%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88%E3%83%99%E3%83%BC%E3%82%AB%E3%83%BC%E3%82%BA
+  tags:
+  - 美食
+  - 室内
+  transport: 麻布十番駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1307/A130702/13144811/
+  verified_at: '2026-12-20'
+- id: PT13149501
+  name_cn: 西点坊 レザネフォール 惠比寿总店 · 高品质甜品店
+  name_ja: パティスリー レザネフォール 恵比寿本店
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J13-06
+  highlight: 优先选总店，代官山站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 代官山駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%BB%A3%E5%AE%98%E5%B1%B1%E9%A7%85%20%E3%83%91%E3%83%86%E3%82%A3%E3%82%B9%E3%83%AA%E3%83%BC%20%E3%83%AC%E3%82%B6%E3%83%8D%E3%83%95%E3%82%A9%E3%83%BC%E3%83%AB%20%E6%81%B5%E6%AF%94%E5%AF%BF%E6%9C%AC%E5%BA%97
+  tags:
+  - 美食
+  - 室内
+  transport: 代官山駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1303/A130302/13149501/
+  verified_at: '2026-12-20'
+- id: PT13155288
+  name_cn: ホットケーキパーラー フルフル 赤坂店 · 高品质甜品店
+  name_ja: ホットケーキパーラー フルフル 赤坂店
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J03-01
+  highlight: 赤坂站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 赤坂駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E8%B5%A4%E5%9D%82%E9%A7%85%20%E3%83%9B%E3%83%83%E3%83%88%E3%82%B1%E3%83%BC%E3%82%AD%E3%83%91%E3%83%BC%E3%83%A9%E3%83%BC%20%E3%83%95%E3%83%AB%E3%83%95%E3%83%AB%20%E8%B5%A4%E5%9D%82%E5%BA%97
+  tags:
+  - 美食
+  - 室内
+  transport: 赤坂駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1308/A130801/13155288/
+  verified_at: '2026-12-20'
+- id: PT13184127
+  name_cn: ブロンディール · 高品质甜品店
+  name_ja: ブロンディール
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J20-04
+  highlight: 石神井公园站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 石神井公園駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E7%9F%B3%E7%A5%9E%E4%BA%95%E5%85%AC%E5%9C%92%E9%A7%85%20%E3%83%96%E3%83%AD%E3%83%B3%E3%83%87%E3%82%A3%E3%83%BC%E3%83%AB
+  tags:
+  - 美食
+  - 室内
+  transport: 石神井公園駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1321/A132103/13184127/
+  verified_at: '2026-12-20'
+- id: PT13186450
+  name_cn: アヴランシュ・ゲネー · 高品质甜品店
+  name_ja: アヴランシュ・ゲネー
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J05-01
+  highlight: 春日站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 春日駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%98%A5%E6%97%A5%E9%A7%85%20%E3%82%A2%E3%83%B4%E3%83%A9%E3%83%B3%E3%82%B7%E3%83%A5%E3%83%BB%E3%82%B2%E3%83%8D%E3%83%BC
+  tags:
+  - 美食
+  - 室内
+  transport: 春日駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1310/A131004/13186450/
+  verified_at: '2026-12-20'
+- id: PT13198490
+  name_cn: ラ・プレシューズ 纪尾井町店 · 高品质甜品店
+  name_ja: ラ・プレシューズ 紀尾井町店
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J01-12
+  highlight: 永田町站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 永田町駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%B0%B8%E7%94%B0%E7%94%BA%E9%A7%85%20%E3%83%A9%E3%83%BB%E3%83%97%E3%83%AC%E3%82%B7%E3%83%A5%E3%83%BC%E3%82%BA%20%E7%B4%80%E5%B0%BE%E4%BA%95%E7%94%BA%E5%BA%97
+  tags:
+  - 美食
+  - 室内
+  transport: 永田町駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1308/A130801/13198490/
+  verified_at: '2026-12-20'
+- id: PT13200705
+  name_cn: 西点坊 フォブス · 高品质甜品店
+  name_ja: パティスリー フォブス
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J06-06
+  highlight: 藏前站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 蔵前駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E8%94%B5%E5%89%8D%E9%A7%85%20%E3%83%91%E3%83%86%E3%82%A3%E3%82%B9%E3%83%AA%E3%83%BC%20%E3%83%95%E3%82%A9%E3%83%96%E3%82%B9
+  tags:
+  - 美食
+  - 室内
+  transport: 蔵前駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1311/A131103/13200705/
+  verified_at: '2026-12-20'
+- id: PT13211554
+  name_cn: ドース イスピーガ · 高品质甜品店
+  name_ja: ドース イスピーガ
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J01-06
+  highlight: 小川町站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 小川町駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%B0%8F%E5%B7%9D%E7%94%BA%E9%A7%85%20%E3%83%89%E3%83%BC%E3%82%B9%20%E3%82%A4%E3%82%B9%E3%83%94%E3%83%BC%E3%82%AC
+  tags:
+  - 美食
+  - 室内
+  transport: 小川町駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1310/A131002/13211554/
+  verified_at: '2026-12-20'
+- id: PT13238644
+  name_cn: おかしやうっちー · 高品质甜品店
+  name_ja: おかしやうっちー
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J13-07
+  highlight: 北参道站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 北参道駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%8C%97%E5%8F%82%E9%81%93%E9%A7%85%20%E3%81%8A%E3%81%8B%E3%81%97%E3%82%84%E3%81%86%E3%81%A3%E3%81%A1%E3%83%BC
+  tags:
+  - 美食
+  - 室内
+  transport: 北参道駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1309/A130901/13238644/
+  verified_at: '2026-12-20'
+- id: PT13246269
+  name_cn: 西点坊 イーズ · 高品质甜品店
+  name_ja: パティスリー イーズ
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J02-02
+  highlight: 茅场町站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 茅場町駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E8%8C%85%E5%A0%B4%E7%94%BA%E9%A7%85%20%E3%83%91%E3%83%86%E3%82%A3%E3%82%B9%E3%83%AA%E3%83%BC%20%E3%82%A4%E3%83%BC%E3%82%BA
+  tags:
+  - 美食
+  - 室内
+  transport: 茅場町駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1302/A130202/13246269/
+  verified_at: '2026-12-20'
+- id: PT13246571
+  name_cn: オー・メルベイユ・ドゥ・フレッド · 高品质甜品店
+  name_ja: オー・メルベイユ・ドゥ・フレッド
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J04-05
+  highlight: 神乐坂站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 神楽坂駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E7%A5%9E%E6%A5%BD%E5%9D%82%E9%A7%85%20%E3%82%AA%E3%83%BC%E3%83%BB%E3%83%A1%E3%83%AB%E3%83%99%E3%82%A4%E3%83%A6%E3%83%BB%E3%83%89%E3%82%A5%E3%83%BB%E3%83%95%E3%83%AC%E3%83%83%E3%83%89
+  tags:
+  - 美食
+  - 室内
+  transport: 神楽坂駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1309/A130905/13246571/
+  verified_at: '2026-12-20'
+- id: PT13270326
+  name_cn: シヅカ洋果子店 自然果子研究所 银座5丁目店 · 高品质甜品店
+  name_ja: シヅカ洋菓子店 自然菓子研究所 銀座5丁目店
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J02-01
+  highlight: 银座站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 銀座駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E9%8A%80%E5%BA%A7%E9%A7%85%20%E3%82%B7%E3%83%85%E3%82%AB%E6%B4%8B%E8%8F%93%E5%AD%90%E5%BA%97%20%E8%87%AA%E7%84%B6%E8%8F%93%E5%AD%90%E7%A0%94%E7%A9%B6%E6%89%80%20%E9%8A%80%E5%BA%A75%E4%B8%81%E7%9B%AE%E5%BA%97
+  tags:
+  - 美食
+  - 室内
+  transport: 銀座駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1301/A130101/13270326/
+  verified_at: '2026-12-20'
+- id: PT13274859
+  name_cn: LESS by Gabriele Riva & Kanako Sakakura · 高品质甜品店
+  name_ja: LESS by Gabriele Riva & Kanako Sakakura
+  grade: 3
+  cat_id: T09-04-08
+  area_id: J13-05
+  highlight: 惠比寿站周边的高品质甜品店，入选2026年百名店。适合挑选精制点心，先核实堂食或外带。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 恵比寿駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%81%B5%E6%AF%94%E5%AF%BF%E9%A7%85%20LESS%20by%20Gabriele%20Riva%20%26%20Kanako%20Sakakura
+  tags:
+  - 美食
+  - 室内
+  transport: 恵比寿駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1303/A130302/13274859/
+  verified_at: '2026-12-20'
+- id: PS006
+  name_cn: 阿兰杜卡斯东京工房
+  name_ja: ル・ショコラ・アラン・デュカス 東京工房
+  grade: 5
+  cat_id: T09-04-09
+  area_id: J02-02
+  highlight: 把制巧工房与精品巧克力放在一起，喜欢比较可可风味的人可以专程来。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区日本橋本町1-1-1
+  tags:
+  - 美食
+  - 室内
+  source_name: 运营方／机构
+  source_url: https://lechocolat-alainducasse.jp/manufacture/tokyo
+  verified_at: '2026-12-20'
+- id: PS009
+  name_cn: 蒲公英巧克力藏前工房
+  name_ja: ダンデライオン・チョコレート ファクトリー＆カフェ蔵前
+  grade: 5
+  cat_id: T09-04-09
+  area_id: J06-06
+  highlight: 藏前的制巧工房兼咖啡馆，适合比较单一产地可可与巧克力饮品。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都台東区蔵前4-14-6
+  tags:
+  - 美食
+  - 室内
+  source_name: 运营方／机构
+  source_url: https://dandelionchocolate.jp/pages/factory-cafe-kuramae
+  verified_at: '2026-12-20'
+- id: PS010
+  name_cn: Minimal 富谷本店
+  name_ja: Minimal 富ヶ谷本店
+  grade: 5
+  cat_id: T09-04-09
+  area_id: J13-04
+  highlight: 主打从可可豆到成品的制作路线，适合对比不同豆种的酸香和口感。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 東京都渋谷区富ヶ谷2-1-9
+  tags:
+  - 美食
+  - 室内
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 运营方／机构
+  source_url: https://mini-mal.tokyo/blogs/information?page=4
+  verified_at: '2026-12-20'
+- id: PS007
+  name_cn: 巧克力金盘东京店
+  name_ja: ショコラティエ パレ ド オール 東京
+  grade: 4
+  cat_id: T09-04-09
+  area_id: J01-01
+  highlight: 适合把手工夹心巧克力与丸之内下午茶排在一起，离东京站近。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区丸の内1-5-1
+  tags:
+  - 美食
+  - 室内
+  source_name: 运营方／机构
+  source_url: https://palet-dor.com/about/index.html
+  verified_at: '2026-12-20'
+- id: PS008
+  name_cn: 巧克力之家丸之内店
+  name_ja: ラ・メゾン・デュ・ショコラ 丸の内店
+  grade: 4
+  cat_id: T09-04-09
+  area_id: J01-01
+  highlight: 适合挑法式甘纳许与礼盒，隔壁就是其他甜点名店，可顺路比较。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区丸の内3-4-1 新国際ビル1F
+  tags:
+  - 美食
+  - 室内
+  source_name: 运营方／机构
+  source_url: https://www.lamaisonduchocolat.com/ja_jp/stores/japan/tokyo/marunouchi
+  verified_at: '2026-12-20'
+- id: PT13001841
+  name_cn: ルヴァン 富之谷店 · 面包房
+  name_ja: ルヴァン 富ヶ谷店
+  grade: 4
+  cat_id: T09-05-01
+  area_id: J13-04
+  highlight: 代代木八幡站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 代々木八幡駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%BB%A3%E3%80%85%E6%9C%A8%E5%85%AB%E5%B9%A1%E9%A7%85%20%E3%83%AB%E3%83%B4%E3%82%A1%E3%83%B3%20%E5%AF%8C%E3%83%B6%E8%B0%B7%E5%BA%97
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 代々木八幡駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1318/A131810/13001841/
+  verified_at: '2026-12-20'
+- id: PT13004626
+  name_cn: VIRON 涩谷店 · 面包房
+  name_ja: VIRON 渋谷店
+  grade: 4
+  cat_id: T09-05-01
+  area_id: J13-01
+  highlight: 涩谷站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 渋谷駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%B8%8B%E8%B0%B7%E9%A7%85%20VIRON%20%E6%B8%8B%E8%B0%B7%E5%BA%97
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 渋谷駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1303/A130301/13004626/
+  verified_at: '2026-12-20'
+- id: PT13157424
+  name_cn: セントル ザ・面包坊 · 面包房
+  name_ja: セントル ザ・ベーカリー
+  grade: 4
+  cat_id: T09-05-01
+  area_id: J02-01
+  highlight: 银座一丁目站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 銀座一丁目駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E9%8A%80%E5%BA%A7%E4%B8%80%E4%B8%81%E7%9B%AE%E9%A7%85%20%E3%82%BB%E3%83%B3%E3%83%88%E3%83%AB%20%E3%82%B6%E3%83%BB%E3%83%99%E3%83%BC%E3%82%AB%E3%83%AA%E3%83%BC
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 銀座一丁目駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1301/A130101/13157424/
+  verified_at: '2026-12-20'
+- id: PT13001529
+  name_cn: ベッカライ・ブロートハイム · 面包房
+  name_ja: ベッカライ・ブロートハイム
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J12-08
+  highlight: 樱新町站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 桜新町駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%A1%9C%E6%96%B0%E7%94%BA%E9%A7%85%20%E3%83%99%E3%83%83%E3%82%AB%E3%83%A9%E3%82%A4%E3%83%BB%E3%83%96%E3%83%AD%E3%83%BC%E3%83%88%E3%83%8F%E3%82%A4%E3%83%A0
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 桜新町駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1317/A131707/13001529/
+  verified_at: '2026-12-20'
+- id: PT13002071
+  name_cn: ヒルサイドパントリー 代官山 · 面包房
+  name_ja: ヒルサイドパントリー 代官山
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J13-06
+  highlight: 代官山站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 代官山駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%BB%A3%E5%AE%98%E5%B1%B1%E9%A7%85%20%E3%83%92%E3%83%AB%E3%82%B5%E3%82%A4%E3%83%89%E3%83%91%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%20%E4%BB%A3%E5%AE%98%E5%B1%B1
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 代官山駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1303/A130303/13002071/
+  verified_at: '2026-12-20'
+- id: PT13003662
+  name_cn: パンのペリカン · 面包房
+  name_ja: パンのペリカン
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J06-01
+  highlight: 田原町站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 田原町駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E7%94%B0%E5%8E%9F%E7%94%BA%E9%A7%85%20%E3%83%91%E3%83%B3%E3%81%AE%E3%83%9A%E3%83%AA%E3%82%AB%E3%83%B3
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 田原町駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1311/A131102/13003662/
+  verified_at: '2026-12-20'
+- id: PT13004566
+  name_cn: ポワンタージュ · 面包房
+  name_ja: ポワンタージュ
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J03-03
+  highlight: 麻布十番站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 麻布十番駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E9%BA%BB%E5%B8%83%E5%8D%81%E7%95%AA%E9%A7%85%20%E3%83%9D%E3%83%AF%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%B8%E3%83%A5
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 麻布十番駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1307/A130702/13004566/
+  verified_at: '2026-12-20'
+- id: PT13005398
+  name_cn: 小麦と酵母 滨田家 三轩茶屋总店 · 面包房
+  name_ja: 小麦と酵母 濱田家 三軒茶屋本店
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J12-02
+  highlight: 优先选总店，西太子堂站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 西太子堂駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E8%A5%BF%E5%A4%AA%E5%AD%90%E5%A0%82%E9%A7%85%20%E5%B0%8F%E9%BA%A6%E3%81%A8%E9%85%B5%E6%AF%8D%20%E6%BF%B1%E7%94%B0%E5%AE%B6%20%E4%B8%89%E8%BB%92%E8%8C%B6%E5%B1%8B%E6%9C%AC%E5%BA%97
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 西太子堂駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1317/A131706/13005398/
+  verified_at: '2026-12-20'
+- id: PT13005831
+  name_cn: リンデ 吉祥寺总店 · 面包房
+  name_ja: リンデ 吉祥寺本店
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J26-01
+  highlight: 优先选总店，吉祥寺站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 吉祥寺駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%90%89%E7%A5%A5%E5%AF%BA%E9%A7%85%20%E3%83%AA%E3%83%B3%E3%83%87%20%E5%90%89%E7%A5%A5%E5%AF%BA%E6%9C%AC%E5%BA%97
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 吉祥寺駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1320/A132001/13005831/
+  verified_at: '2026-12-20'
+- id: PT13007309
+  name_cn: イエンセン · 面包房
+  name_ja: イエンセン
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J13-04
+  highlight: 代代木八幡站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 代々木八幡駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%BB%A3%E3%80%85%E6%9C%A8%E5%85%AB%E5%B9%A1%E9%A7%85%20%E3%82%A4%E3%82%A8%E3%83%B3%E3%82%BB%E3%83%B3
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 代々木八幡駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1318/A131810/13007309/
+  verified_at: '2026-12-20'
+- id: PT13009237
+  name_cn: ポム・ド・テール · 面包房
+  name_ja: ポム・ド・テール
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J15-04
+  highlight: 西荻洼站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 西荻窪駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E8%A5%BF%E8%8D%BB%E7%AA%AA%E9%A7%85%20%E3%83%9D%E3%83%A0%E3%83%BB%E3%83%89%E3%83%BB%E3%83%86%E3%83%BC%E3%83%AB
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 西荻窪駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1319/A131907/13009237/
+  verified_at: '2026-12-20'
+- id: PT13011374
+  name_cn: ル・グルニエ・ア・パン 麹町店 · 面包房
+  name_ja: ル・グルニエ・ア・パン 麹町店
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J01-12
+  highlight: 半藏门站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 半蔵門駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%8D%8A%E8%94%B5%E9%96%80%E9%A7%85%20%E3%83%AB%E3%83%BB%E3%82%B0%E3%83%AB%E3%83%8B%E3%82%A8%E3%83%BB%E3%82%A2%E3%83%BB%E3%83%91%E3%83%B3%20%E9%BA%B9%E7%94%BA%E5%BA%97
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 半蔵門駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1308/A130803/13011374/
+  verified_at: '2026-12-20'
+- id: PT13020179
+  name_cn: DONSUKE BAKERY · 面包房
+  name_ja: DONSUKE BAKERY
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J04-03
+  highlight: 东新宿站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 東新宿駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%9D%B1%E6%96%B0%E5%AE%BF%E9%A7%85%20DONSUKE%20BAKERY
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 東新宿駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1304/A130401/13020179/
+  verified_at: '2026-12-20'
+- id: PT13020387
+  name_cn: みんなのぱんや · 面包房
+  name_ja: みんなのぱんや
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J01-01
+  highlight: 东京站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 東京駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%9D%B1%E4%BA%AC%E9%A7%85%20%E3%81%BF%E3%82%93%E3%81%AA%E3%81%AE%E3%81%B1%E3%82%93%E3%82%84
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 東京駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1302/A130201/13020387/
+  verified_at: '2026-12-20'
+- id: PT13020931
+  name_cn: カタネ面包坊 · 面包房
+  name_ja: カタネベーカリー
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J13-04
+  highlight: 代代木上原站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 代々木上原駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%BB%A3%E3%80%85%E6%9C%A8%E4%B8%8A%E5%8E%9F%E9%A7%85%20%E3%82%AB%E3%82%BF%E3%83%8D%E3%83%99%E3%83%BC%E3%82%AB%E3%83%AA%E3%83%BC
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 代々木上原駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1318/A131811/13020931/
+  verified_at: '2026-12-20'
+- id: PT13024601
+  name_cn: エムサイズ · 面包房
+  name_ja: エムサイズ
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J10-04
+  highlight: 学芸大学站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 学芸大学駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%AD%A6%E8%8A%B8%E5%A4%A7%E5%AD%A6%E9%A7%85%20%E3%82%A8%E3%83%A0%E3%82%B5%E3%82%A4%E3%82%BA
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 学芸大学駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1317/A131702/13024601/
+  verified_at: '2026-12-20'
+- id: PT13036943
+  name_cn: BAKERY SASA · 面包房
+  name_ja: BAKERY SASA
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J13-09
+  highlight: 笹冢站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 笹塚駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E7%AC%B9%E5%A1%9A%E9%A7%85%20BAKERY%20SASA
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 笹塚駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1318/A131808/13036943/
+  verified_at: '2026-12-20'
+- id: PT13038468
+  name_cn: ポワンエリーニュ · 面包房
+  name_ja: ポワンエリーニュ
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J01-01
+  highlight: 二重桥前站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 二重橋前駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%BA%8C%E9%87%8D%E6%A9%8B%E5%89%8D%E9%A7%85%20%E3%83%9D%E3%83%AF%E3%83%B3%E3%82%A8%E3%83%AA%E3%83%BC%E3%83%8B%E3%83%A5
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 二重橋前駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1302/A130201/13038468/
+  verified_at: '2026-12-20'
+- id: PT13044260
+  name_cn: BURDIGALA TOKYO · 面包房
+  name_ja: BURDIGALA TOKYO
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J01-01
+  highlight: 东京站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 東京駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%9D%B1%E4%BA%AC%E9%A7%85%20BURDIGALA%20TOKYO
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 東京駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1302/A130201/13044260/
+  verified_at: '2026-12-20'
+- id: PT13047751
+  name_cn: AOSAN 仙川店 · 面包房
+  name_ja: AOSAN 仙川店
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J31-03
+  highlight: 仙川站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 仙川駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%BB%99%E5%B7%9D%E9%A7%85%20AOSAN%20%E4%BB%99%E5%B7%9D%E5%BA%97
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 仙川駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1326/A132601/13047751/
+  verified_at: '2026-12-20'
+- id: PT13048516
+  name_cn: 面包坊 ・イアナック · 面包房
+  name_ja: ブーランジェリー・イアナック
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J18-02
+  highlight: 西日暮里站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 西日暮里駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E8%A5%BF%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85%20%E3%83%96%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B8%E3%82%A7%E3%83%AA%E3%83%BC%E3%83%BB%E3%82%A4%E3%82%A2%E3%83%8A%E3%83%83%E3%82%AF
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 西日暮里駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1311/A131105/13048516/
+  verified_at: '2026-12-20'
+- id: PT13048885
+  name_cn: ぶーる・ぶーる・ぶらんじぇり · 面包房
+  name_ja: ぶーる・ぶーる・ぶらんじぇり
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J24-01
+  highlight: 八王子站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 八王子駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%85%AB%E7%8E%8B%E5%AD%90%E9%A7%85%20%E3%81%B6%E3%83%BC%E3%82%8B%E3%83%BB%E3%81%B6%E3%83%BC%E3%82%8B%E3%83%BB%E3%81%B6%E3%82%89%E3%82%93%E3%81%98%E3%81%87%E3%82%8A
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 八王子駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1329/A132904/13048885/
+  verified_at: '2026-12-20'
+- id: PT13056438
+  name_cn: パサージュ ア ニヴォ · 面包房
+  name_ja: パサージュ ア ニヴォ
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J26-02
+  highlight: 武藏境站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 武蔵境駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%AD%A6%E8%94%B5%E5%A2%83%E9%A7%85%20%E3%83%91%E3%82%B5%E3%83%BC%E3%82%B8%E3%83%A5%20%E3%82%A2%20%E3%83%8B%E3%83%B4%E3%82%A9
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 武蔵境駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1320/A132003/13056438/
+  verified_at: '2026-12-20'
+- id: PT13057726
+  name_cn: 粉花 · 面包房
+  name_ja: 粉花
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J06-01
+  highlight: 浅草(つくばEXP)站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 浅草（つくばＥＸＰ）駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%B5%85%E8%8D%89%EF%BC%88%E3%81%A4%E3%81%8F%E3%81%B0%EF%BC%A5%EF%BC%B8%EF%BC%B0%EF%BC%89%E9%A7%85%20%E7%B2%89%E8%8A%B1
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 浅草（つくばＥＸＰ）駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1311/A131102/13057726/
+  verified_at: '2026-12-20'
+- id: PT13059381
+  name_cn: フォートナム・アンド・メイソン・コンセプトショップ 日本桥三越店 · 面包房
+  name_ja: フォートナム・アンド・メイソン・コンセプトショップ 日本橋三越店
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J02-02
+  highlight: 三越前站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 三越前駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%B8%89%E8%B6%8A%E5%89%8D%E9%A7%85%20%E3%83%95%E3%82%A9%E3%83%BC%E3%83%88%E3%83%8A%E3%83%A0%E3%83%BB%E3%82%A2%E3%83%B3%E3%83%89%E3%83%BB%E3%83%A1%E3%82%A4%E3%82%BD%E3%83%B3%E3%83%BB%E3%82%B3%E3%83%B3%E3%82%BB%E3%83%97%E3%83%88%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E6%97%A5%E6%9C%AC%E6%A9%8B%E4%B8%89%E8%B6%8A%E5%BA%97
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 三越前駅（名录标注）
+  related_id: P00082
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1302/A130202/13059381/
+  verified_at: '2026-12-20'
+- id: PT13060088
+  name_cn: えんツコ堂 制パン · 面包房
+  name_ja: えんツコ堂 製パン
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J15-04
+  highlight: 西荻洼站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 西荻窪駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E8%A5%BF%E8%8D%BB%E7%AA%AA%E9%A7%85%20%E3%81%88%E3%82%93%E3%83%84%E3%82%B3%E5%A0%82%20%E8%A3%BD%E3%83%91%E3%83%B3
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 西荻窪駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1319/A131907/13060088/
+  verified_at: '2026-12-20'
+- id: PT13118819
+  name_cn: トロ コーヒーアンド面包坊 · 面包房
+  name_ja: トロ コーヒーアンドベーカリー
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J12-01
+  highlight: 世田谷代田站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 世田谷代田駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%B8%96%E7%94%B0%E8%B0%B7%E4%BB%A3%E7%94%B0%E9%A7%85%20%E3%83%88%E3%83%AD%20%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%82%A2%E3%83%B3%E3%83%89%E3%83%99%E3%83%BC%E3%82%AB%E3%83%AA%E3%83%BC
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 世田谷代田駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1318/A131812/13118819/
+  verified_at: '2026-12-20'
+- id: PT13147689
+  name_cn: ラトリエ・デュ・パン · 面包房
+  name_ja: ラトリエ･デュ･パン
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J03-02
+  highlight: 六本木站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 六本木駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%85%AD%E6%9C%AC%E6%9C%A8%E9%A7%85%20%E3%83%A9%E3%83%88%E3%83%AA%E3%82%A8%EF%BD%A5%E3%83%87%E3%83%A5%EF%BD%A5%E3%83%91%E3%83%B3
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 六本木駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1307/A130701/13147689/
+  verified_at: '2026-12-20'
+- id: PT13148002
+  name_cn: breadworks 表参道 · 面包房
+  name_ja: breadworks 表参道
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J13-08
+  highlight: 表参道站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 表参道駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E8%A1%A8%E5%8F%82%E9%81%93%E9%A7%85%20breadworks%20%E8%A1%A8%E5%8F%82%E9%81%93
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 表参道駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1306/A130602/13148002/
+  verified_at: '2026-12-20'
+- id: PT13149820
+  name_cn: グリオット · 面包房
+  name_ja: グリオット
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J12-07
+  highlight: 驹泽大学站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 駒沢大学駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E9%A7%92%E6%B2%A2%E5%A4%A7%E5%AD%A6%E9%A7%85%20%E3%82%B0%E3%83%AA%E3%82%AA%E3%83%83%E3%83%88
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 駒沢大学駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1317/A131707/13149820/
+  verified_at: '2026-12-20'
+- id: PT13153557
+  name_cn: チクテ面包坊 · 面包房
+  name_ja: チクテベーカリー
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J24-04
+  highlight: 南大泽站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 南大沢駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%8D%97%E5%A4%A7%E6%B2%A2%E9%A7%85%20%E3%83%81%E3%82%AF%E3%83%86%E3%83%99%E3%83%BC%E3%82%AB%E3%83%AA%E3%83%BC
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 南大沢駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1329/A132904/13153557/
+  verified_at: '2026-12-20'
+- id: PT13158722
+  name_cn: 面包坊 ボネダンヌ · 面包房
+  name_ja: ブーランジェリー ボネダンヌ
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J12-02
+  highlight: 三轩茶屋站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 三軒茶屋駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%B8%89%E8%BB%92%E8%8C%B6%E5%B1%8B%E9%A7%85%20%E3%83%96%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B8%E3%82%A7%E3%83%AA%E3%83%BC%20%E3%83%9C%E3%83%8D%E3%83%80%E3%83%B3%E3%83%8C
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 三軒茶屋駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1317/A131705/13158722/
+  verified_at: '2026-12-20'
+- id: PT13172510
+  name_cn: しげくに屋55面包坊 · 面包房
+  name_ja: しげくに屋55ベーカリー
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J15-01
+  highlight: 高圆寺站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 高円寺駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E9%AB%98%E5%86%86%E5%AF%BA%E9%A7%85%20%E3%81%97%E3%81%92%E3%81%8F%E3%81%AB%E5%B1%8B55%E3%83%99%E3%83%BC%E3%82%AB%E3%83%AA%E3%83%BC
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 高円寺駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1319/A131904/13172510/
+  verified_at: '2026-12-20'
+- id: PT13180316
+  name_cn: メゾン ランドゥメンヌ 麻布台 · 面包房
+  name_ja: メゾン ランドゥメンヌ 麻布台
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J03-02
+  highlight: 六本木一丁目站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 六本木一丁目駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%85%AD%E6%9C%AC%E6%9C%A8%E4%B8%80%E4%B8%81%E7%9B%AE%E9%A7%85%20%E3%83%A1%E3%82%BE%E3%83%B3%20%E3%83%A9%E3%83%B3%E3%83%89%E3%82%A5%E3%83%A1%E3%83%B3%E3%83%8C%20%E9%BA%BB%E5%B8%83%E5%8F%B0
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 六本木一丁目駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1307/A130701/13180316/
+  verified_at: '2026-12-20'
+- id: PT13180700
+  name_cn: マニュファクチュア · 面包房
+  name_ja: マニュファクチュア
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J06-01
+  highlight: 浅草(东武・都営・メトロ)站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 浅草（東武・都営・メトロ）駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%B5%85%E8%8D%89%EF%BC%88%E6%9D%B1%E6%AD%A6%E3%83%BB%E9%83%BD%E5%96%B6%E3%83%BB%E3%83%A1%E3%83%88%E3%83%AD%EF%BC%89%E9%A7%85%20%E3%83%9E%E3%83%8B%E3%83%A5%E3%83%95%E3%82%A1%E3%82%AF%E3%83%81%E3%83%A5%E3%82%A2
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 浅草（東武・都営・メトロ）駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1311/A131102/13180700/
+  verified_at: '2026-12-20'
+- id: PT13197762
+  name_cn: ミカヅキ堂 · 面包房
+  name_ja: ミカヅキ堂
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J12-02
+  highlight: 三轩茶屋站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 三軒茶屋駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%B8%89%E8%BB%92%E8%8C%B6%E5%B1%8B%E9%A7%85%20%E3%83%9F%E3%82%AB%E3%83%85%E3%82%AD%E5%A0%82
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 三軒茶屋駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1317/A131706/13197762/
+  verified_at: '2026-12-20'
+- id: PT13201307
+  name_cn: 俺のBakery 惠比寿 · 面包房
+  name_ja: 俺のBakery 恵比寿
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J13-05
+  highlight: 惠比寿站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 恵比寿駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%81%B5%E6%AF%94%E5%AF%BF%E9%A7%85%20%E4%BF%BA%E3%81%AEBakery%20%E6%81%B5%E6%AF%94%E5%AF%BF
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 恵比寿駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1303/A130302/13201307/
+  verified_at: '2026-12-20'
+- id: PT13212053
+  name_cn: RITUEL LE GRAIN DE BLE 伊势丹新宿店 · 面包房
+  name_ja: RITUEL LE GRAIN DE BLE 伊勢丹新宿店
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J04-01
+  highlight: 新宿三丁目站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 多源核实
+  loc_basis: 关联场地
+  address: 東京都新宿区新宿3-14-1 伊勢丹新宿店 本館B1F
+  map_url: https://www.google.com/maps/search/?api=1&query=RITUEL%20LE%20GRAIN%20DE%20BLE%20%E4%BC%8A%E5%8B%A2%E4%B8%B9%E6%96%B0%E5%AE%BF%E5%BA%97%20%E4%BC%8A%E5%8B%A2%E4%B8%B9%E6%96%B0%E5%AE%BF%E5%BA%97%20%E6%9C%AC%E9%A4%A8B1F
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 新宿三丁目站，丸之内线伊势丹方向检票口步行约1分钟
+  related_id: PB000
+  notes: 门店按食品层定位，具体柜位和当日库存请查询百货楼层指南。
+  source_name: 食べログ ＋ 百货或品牌官网
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://www.rituel-flavorworks.com/rituel-isetan-shinjuku
+  verified_at: '2026-12-20'
+- id: PT13213156
+  name_cn: パン・デ・フィロゾフ · 面包房
+  name_ja: パン・デ・フィロゾフ
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J04-05
+  highlight: 神乐坂站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 神楽坂駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E7%A5%9E%E6%A5%BD%E5%9D%82%E9%A7%85%20%E3%83%91%E3%83%B3%E3%83%BB%E3%83%87%E3%83%BB%E3%83%95%E3%82%A3%E3%83%AD%E3%82%BE%E3%83%95
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 神楽坂駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1309/A130905/13213156/
+  verified_at: '2026-12-20'
+- id: PT13217782
+  name_cn: バゲットラビット 自由之丘店 · 面包房
+  name_ja: バゲットラビット 自由が丘店
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J10-02
+  highlight: 自由之丘站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 自由が丘駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E8%87%AA%E7%94%B1%E3%81%8C%E4%B8%98%E9%A7%85%20%E3%83%90%E3%82%B2%E3%83%83%E3%83%88%E3%83%A9%E3%83%93%E3%83%83%E3%83%88%20%E8%87%AA%E7%94%B1%E3%81%8C%E4%B8%98%E5%BA%97
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 自由が丘駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1317/A131703/13217782/
+  verified_at: '2026-12-20'
+- id: PT13219670
+  name_cn: ル・プチメック 日比谷店 · 面包房
+  name_ja: ル・プチメック 日比谷店
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J01-05
+  highlight: 日比谷站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 日比谷駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%97%A5%E6%AF%94%E8%B0%B7%E9%A7%85%20%E3%83%AB%E3%83%BB%E3%83%97%E3%83%81%E3%83%A1%E3%83%83%E3%82%AF%20%E6%97%A5%E6%AF%94%E8%B0%B7%E5%BA%97
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 日比谷駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1301/A130102/13219670/
+  verified_at: '2026-12-20'
+- id: PT13220673
+  name_cn: ジュウニブン面包坊 新宿店 · 面包房
+  name_ja: ジュウニブンベーカリー 新宿店
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J04-01
+  highlight: 新宿站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 新宿駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%96%B0%E5%AE%BF%E9%A7%85%20%E3%82%B8%E3%83%A5%E3%82%A6%E3%83%8B%E3%83%96%E3%83%B3%E3%83%99%E3%83%BC%E3%82%AB%E3%83%AA%E3%83%BC%20%E6%96%B0%E5%AE%BF%E5%BA%97
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 新宿駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1304/A130401/13220673/
+  verified_at: '2026-12-20'
+- id: PT13222794
+  name_cn: ブリコラージュ ブレッド アンド カンパニー 面包坊 · 面包房
+  name_ja: ブリコラージュ ブレッド アンド カンパニー ベーカリー
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J03-02
+  highlight: 六本木站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 六本木駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%85%AD%E6%9C%AC%E6%9C%A8%E9%A7%85%20%E3%83%96%E3%83%AA%E3%82%B3%E3%83%A9%E3%83%BC%E3%82%B8%E3%83%A5%20%E3%83%96%E3%83%AC%E3%83%83%E3%83%89%20%E3%82%A2%E3%83%B3%E3%83%89%20%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC%20%E3%83%99%E3%83%BC%E3%82%AB%E3%83%AA%E3%83%BC
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 六本木駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1307/A130701/13222794/
+  verified_at: '2026-12-20'
+- id: PT13225208
+  name_cn: 根津のパン · 面包房
+  name_ja: 根津のパン
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J05-04
+  highlight: 根津站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 根津駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%A0%B9%E6%B4%A5%E9%A7%85%20%E6%A0%B9%E6%B4%A5%E3%81%AE%E3%83%91%E3%83%B3
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 根津駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1311/A131106/13225208/
+  verified_at: '2026-12-20'
+- id: PT13226439
+  name_cn: 365日と日本桥 · 面包房
+  name_ja: 365日と日本橋
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J02-02
+  highlight: 日本桥站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 日本橋駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%97%A5%E6%9C%AC%E6%A9%8B%E9%A7%85%20365%E6%97%A5%E3%81%A8%E6%97%A5%E6%9C%AC%E6%A9%8B
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 日本橋駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1302/A130202/13226439/
+  verified_at: '2026-12-20'
+- id: PT13234707
+  name_cn: 面包坊 ・ジャンゴ · 面包房
+  name_ja: ブーランジェリー・ジャンゴ
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J02-06
+  highlight: 水天宫前站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 水天宮前駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%B0%B4%E5%A4%A9%E5%AE%AE%E5%89%8D%E9%A7%85%20%E3%83%96%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B8%E3%82%A7%E3%83%AA%E3%83%BC%E3%83%BB%E3%82%B8%E3%83%A3%E3%83%B3%E3%82%B4
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 水天宮前駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1302/A130204/13234707/
+  verified_at: '2026-12-20'
+- id: PT13236598
+  name_cn: Zopf咖喱パン専门店 グランスタ店 · 面包房
+  name_ja: Zopfカレーパン専門店 グランスタ店
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J01-01
+  highlight: 东京站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 東京駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%9D%B1%E4%BA%AC%E9%A7%85%20Zopf%E3%82%AB%E3%83%AC%E3%83%BC%E3%83%91%E3%83%B3%E5%B0%82%E9%96%80%E5%BA%97%20%E3%82%B0%E3%83%A9%E3%83%B3%E3%82%B9%E3%82%BF%E5%BA%97
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 東京駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1302/A130201/13236598/
+  verified_at: '2026-12-20'
+- id: PT13240670
+  name_cn: レジニシエ · 面包房
+  name_ja: レジニシエ
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J05-04
+  highlight: 根津站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 根津駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%A0%B9%E6%B4%A5%E9%A7%85%20%E3%83%AC%E3%82%B8%E3%83%8B%E3%82%B7%E3%82%A8
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 根津駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1311/A131106/13240670/
+  verified_at: '2026-12-20'
+- id: PT13253527
+  name_cn: パン屋 塩见 · 面包房
+  name_ja: パン屋 塩見
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J13-04
+  highlight: 南新宿站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 南新宿駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E5%8D%97%E6%96%B0%E5%AE%BF%E9%A7%85%20%E3%83%91%E3%83%B3%E5%B1%8B%20%E5%A1%A9%E8%A6%8B
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 南新宿駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1304/A130401/13253527/
+  verified_at: '2026-12-20'
+- id: PT13260920
+  name_cn: ゴントラン シェリエ 东京青山店 · 面包房
+  name_ja: ゴントラン シェリエ 東京青山店
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J13-08
+  highlight: 表参道站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 表参道駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E8%A1%A8%E5%8F%82%E9%81%93%E9%A7%85%20%E3%82%B4%E3%83%B3%E3%83%88%E3%83%A9%E3%83%B3%20%E3%82%B7%E3%82%A7%E3%83%AA%E3%82%A8%20%E6%9D%B1%E4%BA%AC%E9%9D%92%E5%B1%B1%E5%BA%97
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 表参道駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1306/A130602/13260920/
+  verified_at: '2026-12-20'
+- id: PT13261267
+  name_cn: bricolage bread & co. · 面包房
+  name_ja: bricolage bread & co.
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J13-01
+  highlight: 涩谷站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 渋谷駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%B8%8B%E8%B0%B7%E9%A7%85%20bricolage%20bread%20%26%20co.
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 渋谷駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1303/A130301/13261267/
+  verified_at: '2026-12-20'
+- id: PT13263836
+  name_cn: 365日 · 面包房
+  name_ja: 365日
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J13-04
+  highlight: 代代木八幡站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 代々木八幡駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%BB%A3%E3%80%85%E6%9C%A8%E5%85%AB%E5%B9%A1%E9%A7%85%20365%E6%97%A5
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 代々木八幡駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1318/A131810/13263836/
+  verified_at: '2026-12-20'
+- id: PT13263952
+  name_cn: amam dacotan 表参道店 · 面包房
+  name_ja: amam dacotan 表参道店
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J13-08
+  highlight: 表参道站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 表参道駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E8%A1%A8%E5%8F%82%E9%81%93%E9%A7%85%20amam%20dacotan%20%E8%A1%A8%E5%8F%82%E9%81%93%E5%BA%97
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 表参道駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1306/A130602/13263952/
+  verified_at: '2026-12-20'
+- id: PT13266003
+  name_cn: クニャーネの店 有乐町店 · 面包房
+  name_ja: クニャーネの店 有楽町店
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J01-04
+  highlight: 有乐町站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 有楽町駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%9C%89%E6%A5%BD%E7%94%BA%E9%A7%85%20%E3%82%AF%E3%83%8B%E3%83%A3%E3%83%BC%E3%83%8D%E3%81%AE%E5%BA%97%20%E6%9C%89%E6%A5%BD%E7%94%BA%E5%BA%97
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 有楽町駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1301/A130102/13266003/
+  verified_at: '2026-12-20'
+- id: PT13266760
+  name_cn: Boulangerie S.Igarashi · 面包房
+  name_ja: Boulangerie S.Igarashi
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J08-08
+  highlight: 木场站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 木場駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E6%9C%A8%E5%A0%B4%E9%A7%85%20Boulangerie%20S.Igarashi
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 木場駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1313/A131303/13266760/
+  verified_at: '2026-12-20'
+- id: PT13279852
+  name_cn: 面包坊 バンク · 面包房
+  name_ja: ベーカリー バンク
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J02-02
+  highlight: 茅场町站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 茅場町駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E8%8C%85%E5%A0%B4%E7%94%BA%E9%A7%85%20%E3%83%99%E3%83%BC%E3%82%AB%E3%83%AA%E3%83%BC%20%E3%83%90%E3%83%B3%E3%82%AF
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 茅場町駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1302/A130203/13279852/
+  verified_at: '2026-12-20'
+- id: PT13283557
+  name_cn: Think · 面包房
+  name_ja: Think
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J06-09
+  highlight: 莺谷站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 鶯谷駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E9%B6%AF%E8%B0%B7%E9%A7%85%20Think
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 鶯谷駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1311/A131105/13283557/
+  verified_at: '2026-12-20'
+- id: PT13287514
+  name_cn: しかたらむかな · 面包房
+  name_ja: しかたらむかな
+  grade: 3
+  cat_id: T09-05-01
+  area_id: J04-05
+  highlight: 牛込神乐坂站周边的面包房，入选2026年百名店。可早些去挑当日出炉的面包。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 牛込神楽坂駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E7%89%9B%E8%BE%BC%E7%A5%9E%E6%A5%BD%E5%9D%82%E9%A7%85%20%E3%81%97%E3%81%8B%E3%81%9F%E3%82%89%E3%82%80%E3%81%8B%E3%81%AA
+  tags:
+  - 美食
+  - 日出
+  - 室内
+  transport: 牛込神楽坂駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1309/A130905/13287514/
+  verified_at: '2026-12-20'
+- id: PC0557
+  name_cn: 中目黑 I'm donut ? 生甜甜圈首店
+  name_ja: I'm donut ? 中目黒店
+  grade: 4
+  cat_id: T09-05-02
+  area_id: J10-01
+  highlight: 由人气面包坊 amam dacotan 主厨掀起的“生甜甜圈”热潮发源首店，布里欧修面团油炸后松软湿润如融化云朵。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都目黒区上目黒1-22-10
+  tags:
+  - 甜点
+  - 烘焙
+  - 外带
+  - 打卡
+  - 步行
+  transport: 东急东横线／日比谷线中目黑站正面改札步行约1分钟
+  hours: 11:00–20:00（不定休，售完即止）
+  fee: 约250–500日元／个
+  reservation: 无需预约
+  status: 正常开放
+  notes: 仅外带，常需排队15–40分钟，涩谷与原宿另有分店
+  source_name: 美食媒体／指南
+  source_url: https://retty.me/area/PRE13/ARE7/SUB703/100001628279/
+  verified_at: '2026-12-22'
+  aliases: I'm donut Nakameguro 东京生甜甜圈
+- id: PC0558
+  name_cn: 学艺大学 HIGUMA Doughnuts
+  name_ja: HIGUMA Doughnuts 学芸大学店
+  grade: 3
+  cat_id: T09-05-02
+  area_id: J10-04
+  highlight: 严选北海道春恋小麦、牛乳与黄油现炸的手工甜甜圈专门店，温热蓬松不油腻，黑糖黄豆粉与蜂蜜马斯卡彭口味都很受欢迎。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都目黒区鷹番2-8-21
+  tags:
+  - 甜点
+  - 烘焙
+  - 外带
+  - 步行
+  transport: 东急东横线学艺大学站东口步行约3分钟
+  hours: 10:00–21:00（周三休，售完提前闭店）
+  fee: 约300–800日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 表参道另有与咖啡馆联营分店，学艺大学本店更具社区氛围
+  source_name: 运营方／机构
+  source_url: https://www.higuma.co/
+  extra_url: https://retty.me/area/PRE13/ARE665/SUB2002/100001425404/
+  verified_at: '2026-12-22'
+  aliases: Higuma Doughnuts Gakugei-Daigaku 棕熊甜甜圈
+- id: PC0559
+  name_cn: 永田町 HOCUS POCUS
+  name_ja: HOCUS POCUS
+  grade: 3
+  cat_id: T09-05-02
+  area_id: J01-12
+  highlight: 主打实验精神的创意甜甜圈专门店，采用油炸、烘焙、蒸制三种工法搭配开心果与洋酒等大人味食材，露台与设计空间极美。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区平河町2-5-3 Nagatacho GRID 1F
+  tags:
+  - 甜点
+  - 咖啡
+  - 烘焙
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro永田町站4号出口步行约2分钟
+  hours: 周一至周五11:00–18:00，周末及节假日12:00–18:00
+  fee: 约500–1200日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 可堂食配咖啡或买礼盒外带，周末部分人气款较早售完
+  source_name: 运营方／机构
+  source_url: https://hocuspocus.jp/
+  extra_url: https://retty.me/area/PRE13/ARE18/SUB1802/100001334131/
+  verified_at: '2026-12-22'
+  aliases: Hocus Pocus Nagatacho 永田町甜甜圈
+- id: PT13023466
+  name_cn: ハリッツ 上原店 · 甜甜圈
+  name_ja: ハリッツ 上原店
+  grade: 3
+  cat_id: T09-05-02
+  area_id: J13-04
+  highlight: 代代木上原站周边的甜甜圈，入选2026年百名店。可与同站周边的散步行程一起安排。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 代々木上原駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%BB%A3%E3%80%85%E6%9C%A8%E4%B8%8A%E5%8E%9F%E9%A7%85%20%E3%83%8F%E3%83%AA%E3%83%83%E3%83%84%20%E4%B8%8A%E5%8E%9F%E5%BA%97
+  tags:
+  - 美食
+  transport: 代々木上原駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/sweets_tokyo
+  extra_url: https://tabelog.com/tokyo/A1318/A131811/13023466/
+  verified_at: '2026-12-20'
+- id: PC0560
+  name_cn: 白金高轮 Maruichi Bagel
+  name_ja: マルイチベーグル
+  grade: 4
+  cat_id: T09-05-03
+  area_id: J03-09
+  highlight: 传承纽约 Ess-a-Bagel 技法的东京顶级贝果专门店，扎实耐嚼的厚重麦香贝果可现场自由搭配奶油奶酪、熏三文鱼与蔬菜。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都港区白金1-15-22
+  tags:
+  - 烘焙
+  - 轻食
+  - 外带
+  - 步行
+  transport: 东京Metro南北线／都营三田线白金高轮站4号出口步行约3分钟
+  hours: 7:00–18:00（三明治9:00起售，周一、周二休，以官方公告为准）
+  fee: 约400–1200日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 单枚贝果分量扎实，周末上午常有排队
+  source_name: 美食媒体／指南
+  source_url: https://retty.me/area/PRE13/ARE14/SUB1404/100000005874/
+  extra_url: https://cafesnap.me/store/9433/menu
+  verified_at: '2026-12-22'
+  aliases: Maruichi Bagel Shirokane-Takanawa 丸一贝果 纽约贝果
+- id: PC0561
+  name_cn: 上北泽 Kepobagels
+  name_ja: ケポベーグルズ
+  grade: 3
+  cat_id: T09-05-03
+  area_id: J12-04
+  highlight: 以米麹酵母烘烤日式 Q 弹贝果与纽约式硬嚼贝果双线闻名的人气专门店，黑豆、柚子胡椒与无花果口味富有和风巧思。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都世田谷区上北沢4-16-13
+  tags:
+  - 烘焙
+  - 轻食
+  - 外带
+  - 步行
+  transport: 京王线上北泽站北口步行约3分钟
+  hours: 周一、周四至周日9:30–17:00（周二、周三休）
+  fee: 约350–1000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 周二周三定休，入选百名店，适合与世田谷线散步组合
+  source_name: 美食媒体／指南
+  source_url: https://retty.me/area/PRE13/ARE22/SUB2207/100001451320/
+  verified_at: '2026-12-22'
+  aliases: Kepo Bagels Kamikitazawa 和风贝果
+- id: PC0562
+  name_cn: 胜哄 Tanuki Appetizing
+  name_ja: タヌキアペタイジング
+  grade: 3
+  cat_id: T09-05-03
+  area_id: J02-05
+  highlight: 胜哄住宅区无招牌却清晨大排长龙的贝果名店，饱满水果奶油奶酪夹心与咸味三明治贝果断面诱人，早起买当早餐很满足。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都中央区勝どき4-10-5 としの荘1F
+  tags:
+  - 烘焙
+  - 轻食
+  - 外带
+  - 步行
+  transport: 都营大江户线胜哄站A3出口步行约3分钟
+  hours: 7:00起售完即止（营业日不固定，以官方公告为准）
+  fee: 约400–900日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 营业日与排队规则易调整，前往前务必确认官方最新通知
+  source_name: 美食媒体／指南
+  source_url: https://harumi.land/2020/03/01/kachidoki-cafe-tanuki/
+  verified_at: '2026-12-22'
+  aliases: Tanuki Appetizing Kachidoki 狸猫贝果 胜哄贝果
+- id: PT13061492
+  name_cn: テコナ ベーグルワークス · 贝果
+  name_ja: テコナ　ベーグルワークス
+  grade: 3
+  cat_id: T09-05-03
+  area_id: J13-04
+  highlight: 代代木八幡站周边的贝果，入选2026年百名店。可与同站周边的散步行程一起安排。
+  verify: 单一线索
+  loc_basis: 车站线索
+  address: 东京都 · 代々木八幡駅附近
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%20%E4%BB%A3%E3%80%85%E6%9C%A8%E5%85%AB%E5%B9%A1%E9%A7%85%20%E3%83%86%E3%82%B3%E3%83%8A%E3%80%80%E3%83%99%E3%83%BC%E3%82%B0%E3%83%AB%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B9
+  tags:
+  - 美食
+  transport: 代々木八幡駅（名录标注）
+  notes: 仅核到名录车站，片区按车站归索引。门牌、营业状态及迁址需再查门店。
+  source_name: 食べログ 百名店 2026
+  source_url: https://award.tabelog.com/hyakumeiten/bread_tokyo
+  extra_url: https://tabelog.com/tokyo/A1318/A131810/13061492/
+  verified_at: '2026-12-20'
+- id: PC0563
+  name_cn: 浅草 Pelican Cafe
+  name_ja: ペリカンカフェ 浅草店
+  grade: 4
+  cat_id: T09-05-04
+  area_id: J06-06
+  highlight: 昭和17年创业的吐司名铺“面包Pelican”直营咖啡馆，炭火厚烤吐司、火腿炸猪排三明治与水果奶油三明治外脆内软麦香十足。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都台東区寿3-9-11
+  tags:
+  - 轻食
+  - 烘焙
+  - 咖啡
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 都营浅草线藏前站步行约4分钟，银座线田原町站步行约3分钟
+  hours: 9:00–17:00（周日及节假日休）
+  fee: 约1000–2000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 周日及节假日公休，早午餐时段常需排队候位
+  source_name: 运营方／机构
+  source_url: https://pelicancafe.jp/
+  extra_url: https://www.bakerpelican.com/shop.html
+  verified_at: '2026-12-22'
+  aliases: Pelican Cafe Asakusa 鹈鹕咖啡 浅草炭烤吐司
+- id: PC0564
+  name_cn: 神山町 CAMELBACK 三明治与浓缩咖啡
+  name_ja: CAMELBACK sandwich&espresso
+  grade: 4
+  cat_id: T09-05-04
+  area_id: J13-04
+  highlight: 奥涩谷超人气外带三明治咖啡档，前寿司职人监修的“寿司屋玉子烧三明治”与法棍帕尔马火腿三明治外酥内嫩、风味惊艳。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区神山町42-2
+  tags:
+  - 轻食
+  - 咖啡
+  - 外带
+  - 步行
+  transport: 东京Metro代代木公园站步行约7分钟，JR涩谷站步行约12分钟
+  hours: 8:00–18:00（不定休）
+  fee: 约800–1600日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 仅提供外带，玉子烧三明治人气极高建议上午早去
+  source_name: 美食媒体／指南
+  source_url: https://coffere.com/coffeeshop/camelback-sandwichespresso/
+  verified_at: '2026-12-22'
+  aliases: Camelback Sandwich & Espresso 奥涩谷玉子三明治
+- id: PC0565
+  name_cn: 东银座 喫茶美国 厚切三明治
+  name_ja: 喫茶 アメリカン
+  grade: 3
+  cat_id: T09-05-04
+  area_id: J02-01
+  highlight: 歌舞伎座背后以半条巨厚松软吐司夹满溢鸡蛋沙拉闻名的老牌吃茶店，分量惊人且提供打包盒，平日清晨即大排长龙。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都中央区銀座4-11-7
+  tags:
+  - 轻食
+  - 咖啡
+  - 老字号
+  - 室内
+  - 步行
+  transport: 东京Metro日比谷线／都营浅草线东银座站3号出口步行约2分钟
+  hours: 周一至周五8:30–10:30、11:30–14:00（周末及节假日休，面包售完即止）
+  fee: 约1000–1500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 仅平日分两时段营业，周末公休，外带窗口亦可直接购买
+  source_name: 美食媒体／指南
+  source_url: https://san-tatsu.jp/articles/294497/
+  extra_url: https://retty.me/area/PRE13/ARE2/SUB201/100000003150/
+  verified_at: '2026-12-22'
+  aliases: Kissa American Higashi-Ginza 东银座厚鸡蛋三明治
+- id: PC0566
+  name_cn: 涩谷 BUY ME STAND
+  name_ja: BUY ME STAND 渋谷店
+  grade: 3
+  cat_id: T09-05-04
+  area_id: J13-01
+  highlight: 薄荷绿墙面充满美式复古电影感的铁板烤三明治专门店，蓝纹芝士苹果烤猪肉三明治咸甜焦香，早上8点起即供应早餐。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区東1-31-19 マンション並木橋202
+  tags:
+  - 轻食
+  - 咖啡
+  - 打卡
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR涩谷站新南口步行约6分钟
+  hours: 8:00–22:00（无休，早餐8:00–11:00）
+  fee: 约1200–2000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 位于并木桥公寓二楼，周末早午餐时段常需候位
+  source_name: 美食媒体／指南
+  source_url: https://san-tatsu.jp/articles/297574/
+  extra_url: https://retty.me/area/PRE13/ARE8/SUB805/100001246977/
+  verified_at: '2026-12-22'
+  aliases: Buy Me Stand Shibuya 涩谷热压三明治
+- id: PC0567
+  name_cn: bills 表参道
+  name_ja: bills 表参道
+  grade: 4
+  cat_id: T09-05-05
+  area_id: J13-03
+  highlight: 来自悉尼的人气全天候早午餐餐厅，招牌瑞可塔芝士松饼松软湿润、澳式炒蛋绵滑，宽敞采光大厅紧邻屋顶绿意露台。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区神宮前4-30-3 東急プラザ表参道「オモカド」7F
+  tags:
+  - 早午餐
+  - 甜点
+  - 咖啡
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro明治神宫前站5号出口步行约1分钟，JR原宿站步行约4分钟
+  hours: 8:30–22:00（餐L.O. 21:00，不定休）
+  fee: 约2500–4000日元
+  reservation: 建议预约
+  related_id: P00695
+  status: 正常开放
+  notes: 周末早午餐未预约常需久候，建议官网提前订座
+  source_name: 运营方／机构
+  source_url: https://www.billsjapan.com/jp/locations/omotesando
+  verified_at: '2026-12-22'
+  aliases: bills Omotesando 悉尼早午餐 瑞可塔松饼
+- id: PC0568
+  name_cn: 东京中城日比谷 Buvette
+  name_ja: Buvette
+  grade: 4
+  cat_id: T09-05-05
+  area_id: J01-05
+  highlight: 纽约西村与巴黎同步运营的复古法式小酒馆，全天候供应华夫三明治、法式烤吐司与浓郁巧克力慕斯，露台正对日比谷广场。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区有楽町1-1-2 東京ミッドタウン日比谷1F
+  tags:
+  - 早午餐
+  - 甜点
+  - 咖啡
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro日比谷站直通，JR有乐町站步行约5分钟
+  hours: 11:00–22:00（周末9:00起，随商场休业）
+  fee: 约2500–4500日元
+  reservation: 建议预约
+  related_id: PB010
+  status: 正常开放
+  notes: 复古木质吧台与大理石桌质感极佳，周末早午餐建议预约
+  source_name: 运营方／机构
+  source_url: https://www.hibiya.tokyo-midtown.com/jp/restaurants/
+  extra_url: https://rurubu.jp/andmore/spot/80117052
+  verified_at: '2026-12-22'
+  aliases: Buvette Tokyo Midtown Hibiya 日比谷法式早午餐
+- id: PC0569
+  name_cn: 代官山 IVY PLACE
+  name_ja: IVY PLACE
+  grade: 4
+  cat_id: T09-05-05
+  area_id: J13-06
+  highlight: 坐落于代官山 T-SITE 树荫庭院间的独栋森林系早午餐餐厅，早晨8点即供应经典酪乳松饼与班尼迪克蛋，露台氛围极佳。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区猿楽町16-15 代官山T-SITE GARDEN
+  tags:
+  - 早午餐
+  - 咖啡
+  - 室内
+  - 步行
+  transport: 东急东横线代官山站步行约6分钟
+  hours: 早餐8:00–11:30（L.O. 10:45），午晚餐延续至22:00
+  fee: 早午餐约2000–3500日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 紧邻代官山茑屋书店，周末早餐人气很高建议早到或预订
+  source_name: 运营方／机构
+  source_url: https://www.tysons.jp/ivyplace/
+  extra_url: https://www.tysons.jp/ivyplace/access/
+  verified_at: '2026-12-22'
+  aliases: IVY PLACE Daikanyama 代官山早午餐
+- id: PC0570
+  name_cn: 外苑前 TASTE THE WORLD 世界早餐
+  name_ja: TASTE THE WORLD 外苑前店
+  grade: 3
+  cat_id: T09-05-05
+  area_id: J13-03
+  highlight: 原名 WORLD BREAKFAST ALLDAY，以“通过早餐环游世界”为主题，除常驻英美台湾早餐外每两月轮换一国特色早午餐。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区神宮前3-1-23 1F
+  tags:
+  - 早午餐
+  - 咖啡
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro银座线外苑前站3号出口步行约5分钟
+  hours: 7:30–20:00（不定休）
+  fee: 约1800–2500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 店铺已更名为 TASTE THE WORLD，座位紧凑周末常需排队
+  source_name: 美食媒体／指南
+  source_url: https://retty.me/area/PRE13/ARE23/SUB2301/100000883007/
+  verified_at: '2026-12-22'
+  aliases: TASTE THE WORLD WORLD BREAKFAST ALLDAY 世界早餐
+- id: PC0571
+  name_cn: 东京安缦 The Lounge by Aman
+  name_ja: ザ・ラウンジ by アマン
+  grade: 5
+  cat_id: T09-05-06
+  area_id: J01-02
+  highlight: 坐落于大手町塔33层挑高障子纸大厅的云端茶廊，以标志性黑色竹制三层架“Black Afternoon Tea”与皇居远景闻名东京。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区大手町1-5-6 大手町タワー アマン東京33F
+  tags:
+  - 下午茶
+  - 茶饮
+  - 景观
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro大手町站直通，JR东京站丸之内北口步行约5分钟
+  hours: 11:00–22:00（下午茶分时段供应，无休）
+  fee: 下午茶约10000–13000日元
+  reservation: 需预约
+  status: 正常开放
+  notes: 极度热门，务必提前数周通过官网或TableCheck预订
+  source_name: 运营方／机构
+  source_url: https://www.tablecheck.com/ja/shops/amantokyo-thelounge/reserve
+  verified_at: '2026-12-22'
+  aliases: The Lounge by Aman Tokyo 东京安缦下午茶 黑色下午茶
+- id: PC0572
+  name_cn: 东京文华东方酒店 Oriental Lounge
+  name_ja: オリエンタルラウンジ
+  grade: 4
+  cat_id: T09-05-06
+  area_id: J02-02
+  highlight: 日本桥高空38层全景云端酒廊，晴日可远眺东京晴空塔与富士山，招牌温热司康配多款独家调配花果茶水准一流。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区日本橋室町2-1-1 マンダリン オリエンタル 東京38F
+  tags:
+  - 下午茶
+  - 茶饮
+  - 景观
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro三越前站A7／A8出口直通，JR新日本桥站直通
+  hours: 10:00–22:00（下午茶11:30–17:30，无休）
+  fee: 下午茶约8500–11000日元
+  reservation: 需预约
+  status: 正常开放
+  notes: 需提前预约，着装要求优雅休闲
+  source_name: 运营方／机构
+  source_url: https://www.mandarinoriental.com/ja/tokyo/nihonbashi/dine/oriental-lounge
+  verified_at: '2026-12-22'
+  aliases: Oriental Lounge Mandarin Oriental Tokyo 文华东方下午茶
+- id: PC0573
+  name_cn: 东京椿山庄酒店 Le Jardin
+  name_ja: ル・ジャルダン
+  grade: 4
+  cat_id: T09-05-06
+  area_id: J05-07
+  highlight: 日本正统英式下午茶的发祥地之一，在欧式大厅透过大落地窗欣赏椿山庄广袤日本庭园与“东京云海”，仪式感十足。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都文京区関口2-10-8 ホテル椿山荘東京3F
+  tags:
+  - 下午茶
+  - 茶饮
+  - 庭园
+  - 室内
+  - 雨天可玩
+  transport: 东京Metro有乐町线江户川桥站1a出口步行约10分钟
+  hours: 10:00–21:00（下午茶12:00–17:30分场次）
+  fee: 下午茶约7500–9500日元
+  reservation: 需预约
+  status: 正常开放
+  notes: 下午茶实行完全预约制，茶后可顺道散步酒店日式庭园
+  source_name: 运营方／机构
+  source_url: https://hotel-chinzanso-tokyo.jp/restaurant/jardin/
+  verified_at: '2026-12-22'
+  aliases: Le Jardin Hotel Chinzanso Tokyo 椿山庄下午茶
+- id: PC0574
+  name_cn: 帝国饭店东京 皇家酒廊 Aqua
+  name_ja: インペリアルラウンジ アクア
+  grade: 4
+  cat_id: T09-05-06
+  area_id: J01-05
+  highlight: 老牌名门帝国饭店17层的经典英式下午茶酒廊，可俯瞰日比谷公园绿海，以扎实咸点、温热司康与近三十种茗茶著称。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区内幸町1-1-1 帝国ホテル 東京 本館17F
+  tags:
+  - 下午茶
+  - 茶饮
+  - 甜点
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro日比谷站A13出口步行约3分钟，内幸町站步行约3分钟
+  hours: 11:30–22:00（下午茶11:30–17:00，无休）
+  fee: 下午茶约9000–11000日元（含税及服务费参考）
+  reservation: 需预约
+  status: 正常开放
+  notes: 下午茶需提前于官网预约，建议着整洁休闲装入场
+  source_name: 运营方／机构
+  source_url: https://www.imperialhotel.co.jp/tokyo/restaurant/imperial-aqua
+  extra_url: https://www.imperialhotel.co.jp/tokyo/restaurant/scene/afternoon-tea
+  verified_at: '2026-12-22'
+  aliases: The Imperial Lounge Aqua Imperial Hotel Tokyo 帝国酒店下午茶

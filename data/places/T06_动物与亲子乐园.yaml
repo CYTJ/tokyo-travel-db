@@ -1,0 +1,2077 @@
+- id: P00041
+  name_cn: 东京都恩赐上野动物园
+  name_ja: 東京都恩賜上野動物園
+  grade: 5
+  cat_id: T06-01-01
+  area_id: J06-03
+  highlight: 动物展区和上野文化区相邻，亲子行程可把半天留给动物园。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区上野公园9-83
+  tags:
+  - 亲子
+  - 步行
+  transport: 上野站 JR线 公园出口 步行5分钟
+  hours: '9:30～17:00 周二至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前60分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 普通费用:600日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/41/index.html
+  extra_url: https://www.tokyo-zoo.net/zh-CHS/ueno/index.html
+  verified_at: '2026-12-20'
+- id: P00283
+  name_cn: 东京都多摩动物公园
+  name_ja: 東京都多摩動物公園
+  grade: 4
+  cat_id: T06-01-01
+  area_id: J35-02
+  highlight: 东京都多摩动物公园的看点包括昆虫，适合亲子出游，先查当日开放项目。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都日野市程久保7-1-1
+  tags:
+  - 亲子
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 多摩动物公园站 京王线 多摩单轨电车 步行1分钟
+  hours: '9:30～17:00 周一 周二 周四 周五 周六 周日 节假日 ※入场截止时间为营业结束前60分钟 / 休息日: 周三 年末年初 休息日逢节假日则次日休息 年末年初（12月29日～1月1日）'
+  fee: 普通费用:600日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/283/index.html
+  extra_url: https://www.tokyo-zoo.net/zh-CHS/tama/index.html
+  verified_at: '2026-12-20'
+- id: P00351
+  name_cn: 东京都井之头自然文化园
+  name_ja: 東京都井の頭自然文化園
+  grade: 4
+  cat_id: T06-01-01
+  area_id: J26-01
+  highlight: 东京都井之头自然文化园的看点包括雕塑，适合亲子出游，先查当日开放项目。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都武蔵野市御殿山1-17-6
+  tags:
+  - 亲子
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 吉祥寺站 JR中央线 JR总武线 井之头线 公园出口 步行10分钟
+  hours: '9:30～17:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前60分钟 / 休息日: 周一 休息日逢节假日则次日休息'
+  fee: 普通费用:400日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/351/index.html
+  extra_url: https://www.tokyo-zoo.net/zh-CHS/inokashira/index.html
+  verified_at: '2026-12-20'
+- id: P00376
+  name_cn: 町田松鼠园
+  name_ja: 町田リス園
+  grade: 4
+  cat_id: T06-01-01
+  area_id: J32-01
+  highlight: 町田站附近可安排町田松鼠园（动物园），适合亲子出游，先查当日开放项目。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都町田市药师台1-733-1
+  tags:
+  - 亲子
+  - 巴士
+  - 现金
+  transport: 町田站 JR线 小田急线 町田站北出口 神奈中巴士 20分钟
+  hours: '10:00～16:00 周一 周三 周四 周五 周六 周日 节假日 ※入场截止时间为营业结束前20分钟 / 休息日: 周二 年末年初 休息日逢节假日则次日休息'
+  fee: 普通费用:500日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/376/index.html
+  extra_url: https://www.machida-risuen.com/
+  verified_at: '2026-12-20'
+- id: PC0360
+  name_cn: 伊豆仙人掌动物公园
+  name_ja: 伊豆シャボテン動物公園
+  grade: 4
+  cat_id: T06-01-01
+  area_id: R44-02
+  highlight: 大室山脚下的互动动物园，冬季水豚露天温泉最出名，还能乘船看松鼠猴并逛五大仙人掌温室。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 静岡県伊東市富戸1317-13
+  tags:
+  - 亲子
+  - 动物
+  - 植物
+  - 户外
+  - 巴士
+  transport: 伊豆急行线伊豆高原站转乘东海巴士约20分钟
+  hours: 9:30-17:00（冬季至16:00）；全年无休
+  fee: 成人2700-2800日元，小学生1300-1400日元（按日期浮动）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 水豚露天温泉通常11月下旬至4月上旬限定举办
+  source_name: 运营方／机构
+  source_url: https://izushaboten.com/
+  verified_at: '2026-12-22'
+  aliases: Izu Shaboten Zoo 伊豆仙人掌公园 水豚温泉
+- id: PC0361
+  name_cn: 横滨动物园 Zoorasia
+  name_ja: よこはま動物園ズーラシア
+  grade: 4
+  cat_id: T06-01-01
+  area_id: R01-04
+  highlight: 以生态分区还原亚洲热带林、非洲草原等生境，可近距离看霍加狓与苏门答腊虎，园区很大建议预留半天。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市旭区上白根町1175-1
+  tags:
+  - 亲子
+  - 动物
+  - 户外
+  - 半日游
+  - 巴士
+  transport: 相铁线鹤峰站或三境站、JR中山站转乘路线巴士约15分钟
+  hours: 9:30-16:30（最终入园16:00）；周二休（遇节假日顺延）
+  fee: 成人800日元，高中生300日元，中小学生200日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 园区南北跨度大，可搭乘园内接驳巴士
+  source_name: 运营方／机构
+  source_url: https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/
+  verified_at: '2026-12-22'
+  aliases: Yokohama Zoo Zoorasia Zoorasia 横滨Zoorasia动物园
+- id: P00595
+  name_cn: Hinotonton Zoo（羽村市动物公园）
+  name_ja: ヒノトントンZOO（羽村市動物公園）
+  grade: 3
+  cat_id: T06-01-01
+  area_id: J47-03
+  highlight: Hinotonton Zoo（羽村市动物公园）的看点包括樱花、野餐，适合亲子出游，先查当日开放项目。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都羽村市羽4122
+  tags:
+  - 亲子
+  - 樱花
+  - 步行
+  - 现金
+  transport: 羽村站 JR青梅线 东出口 步行20分钟
+  hours: '9:00～16:30 周二至周五 周六 周日 节假日 9:00～16:00 周二至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 ※元旦及工作日的周一固定休息（节假日及宗教传统节日则营业）'
+  fee: 普通费用:500日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/595/index.html
+  extra_url: https://hamurazoo.jp/
+  verified_at: '2026-12-20'
+- id: P00706
+  name_cn: 江户川区自然动物园
+  name_ja: 江戸川区自然動物園
+  grade: 3
+  cat_id: T06-01-01
+  area_id: J23-02
+  highlight: 江户川区自然动物园的看点包括企鹅，适合亲子出游，先查当日开放项目。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江户川区北葛西3-2-1
+  tags:
+  - 亲子
+  - 步行
+  transport: 西葛西站 东西线 步行15分钟
+  hours: '10:00～16:30 周二至周五 9:30～16:30 周六 周日 节假日 ※因季节或时期而有所变动 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/706/index.html
+  extra_url: https://www.edogawa-kankyozaidan.jp/zoo/?locale=zh_cn
+  verified_at: '2026-12-20'
+- id: P00032
+  name_cn: 阳光水族馆
+  name_ja: サンシャイン水族館
+  grade: 4
+  cat_id: T06-01-02
+  area_id: J16-01
+  highlight: 阳光水族馆的看点包括企鹅、水母，适合亲子出游，先查当日开放项目。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都丰岛区东池袋3-1 太阳城世界进口商品市场大楼屋顶
+  tags:
+  - 亲子
+  - 夜间
+  - 雨天可玩
+  - 步行
+  - 地铁
+  - 信用卡
+  - 现金
+  transport: 东池袋站 东京Metro地铁有乐町线 6、7号出口 步行5分钟
+  hours: '周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前60分钟 / 休息日: 全年无休'
+  fee: 3,200日元
+  related_id: P00031
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/32/index.html
+  extra_url: https://sunshinecity.jp/zh-cn/aquarium/
+  verified_at: '2026-12-20'
+- id: P00052
+  name_cn: 葛西临海水族园
+  name_ja: 葛西臨海水族園
+  grade: 4
+  cat_id: T06-01-02
+  area_id: J23-01
+  highlight: 葛西临海水族园的看点包括东京湾、企鹅，适合亲子出游，先查当日开放项目。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江户川区临海町6-2-3
+  tags:
+  - 亲子
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 葛西临海公园站 JR京叶线 步行5分钟
+  hours: '9:30～17:00 周一 周二 周四 周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前60分钟 / 休息日: 周三 年末年初 休息日逢节假日则次日休息 ※部分周三可能会开园'
+  fee: 普通费用:700日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/52/index.html
+  extra_url: https://www.tokyo-zoo.net/zh-CHS/kasai/index.html
+  verified_at: '2026-12-20'
+- id: P00067
+  name_cn: 墨田水族馆
+  name_ja: すみだ水族館
+  grade: 4
+  cat_id: T06-01-02
+  area_id: J07-02
+  highlight: 墨田水族馆的看点包括企鹅、水母，适合亲子出游，先查当日开放项目。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都墨田区押上1-1-2 东京晴空塔城5楼、6楼
+  tags:
+  - 亲子
+  - 夜间
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 东京晴空塔站 东武晴空塔线 步行5分钟
+  hours: '10:00～20:00 周一至周五 9:00～21:00 周六 周日 节假日 ※入场截止时间为营业结束前60分钟 / 休息日: 全年无休 ※会因维修施工等闭馆'
+  fee: 普通费用:2500日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/67/index.html
+  extra_url: https://www.sumida-aquarium.com/cn_kan/index.html
+  verified_at: '2026-12-20'
+- id: P00294
+  name_cn: Maxell Aqua Park 品川
+  name_ja: マクセル アクアパーク品川
+  grade: 4
+  cat_id: T06-01-02
+  area_id: J03-11
+  highlight: Maxell Aqua Park 品川的看点包括海豚、水母、珊瑚，适合亲子出游，先查当日开放项目。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区高轮4-10-30品川王子大饭店内
+  tags:
+  - 亲子
+  - 夜间
+  - 雨天可玩
+  - 步行
+  - 新干线
+  - 信用卡
+  - 现金
+  transport: 品川站 JR新干线 JR山手线 JR京滨东北线 京急线 高轮出口 步行约2分钟
+  hours: '10:00～20:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前60分钟 / 休息日: 全年无休'
+  fee: 普通费用:2,500日元 · 费用因体验内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/294/index.html
+  extra_url: https://www.aqua-park.jp/zh-CHS/aqua/
+  verified_at: '2026-12-20'
+- id: P00512
+  name_cn: 品川水族馆
+  name_ja: しながわ水族館
+  grade: 4
+  cat_id: T06-01-02
+  area_id: J09-03
+  highlight: 品川水族馆的看点包括海豚、海龟，适合亲子出游，先查当日开放项目。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都品川区胜岛3-2-1
+  tags:
+  - 亲子
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 大森海岸站 京急线 步行8分钟
+  hours: '10:00～17:00 周一 周三 周四 周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 周二 ※1月1日'
+  fee: 普通费用:1,350日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/512/index.html
+  extra_url: https://www.aquarium.gr.jp/
+  verified_at: '2026-12-20'
+- id: PC0362
+  name_cn: 新江之岛水族馆
+  name_ja: 新江ノ島水族館
+  grade: 4
+  cat_id: T06-01-02
+  area_id: R04-02
+  highlight: 正对相模湾与富士山的海岸水族馆，招牌是相模湾大水槽与水母梦幻大厅，逛江之岛时很适合顺路安排。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県藤沢市片瀬海岸2-19-1
+  tags:
+  - 亲子
+  - 海洋生物
+  - 室内
+  - 雨天可玩
+  - 海景
+  - 步行
+  transport: 小田急江之岛线片濑江之岛站 步行约3分钟
+  hours: 9:00-17:00（季节略有调整）；全年无休
+  fee: 成人2800日元，高中生1800日元，中小学生1300日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 海豚表演场次视季节调整，建议入馆先查时间表
+  source_name: 运营方／机构
+  source_url: https://www.enosui.com/
+  verified_at: '2026-12-22'
+  aliases: Enoshima Aquarium Enosui 新江之岛水族馆
+- id: PC0363
+  name_cn: 茨城县大洗水族馆
+  name_ja: アクアワールド茨城県大洗水族館
+  grade: 4
+  cat_id: T06-01-02
+  area_id: R53-01
+  highlight: 以鲨鱼饲养种类日本第一和巨型翻车鱼水槽闻名，配室内海豚海狮剧场，适合与那珂凑鱼市场排同一天。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 茨城県東茨城郡大洗町磯浜町8252-3
+  tags:
+  - 亲子
+  - 海洋生物
+  - 室内
+  - 雨天可玩
+  - 巴士
+  transport: 鹿岛临海铁道大洗站转乘海游号循环巴士约15分钟
+  hours: 9:00-17:00（最终入馆16:00）；6月及12月设检修休馆日
+  fee: 成人2300日元，中小学生1100日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 节假日海豚表演需提前占位
+  source_name: 运营方／机构
+  source_url: https://www.aquaworld-oarai.com/
+  verified_at: '2026-12-22'
+  aliases: Aqua World Ibaraki Oarai Aquarium 大洗水族馆
+- id: PC0364
+  name_cn: 多摩动物公园 昆虫园
+  name_ja: 多摩動物公園 昆虫園本館・昆虫生態園
+  grade: 4
+  cat_id: T06-01-03
+  area_id: J35-02
+  highlight: 东京都规模最大的室内蝴蝶温室与昆虫展示设施，全年有上千只亚热带蝴蝶在身边飞舞，冬天也很温暖。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都日野市程久保7-1-1 多摩動物公園内
+  tags:
+  - 亲子
+  - 科普
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 京王线／多摩单轨电车多摩动物公园站 步行约5分钟（入园内）
+  hours: 9:30-16:30；周三休（遇节假日顺延）
+  fee: 含在多摩动物公园门票内（成人600日元，初中生200日元）
+  reservation: 无需预约
+  related_id: P00283
+  status: 正常开放
+  notes: 位于多摩动物公园园内，需购买动物园门票入场
+  source_name: 运营方／机构
+  source_url: https://www.tokyo-zoo.net/tama/exhibits/insectarium/index.html
+  verified_at: '2026-12-22'
+  aliases: Tama Zoological Park Insectarium 多摩昆虫生态园
+- id: P00380
+  name_cn: 足立区生物园
+  name_ja: 足立区生物園
+  grade: 3
+  cat_id: T06-01-03
+  area_id: J21-01
+  highlight: 竹之冢站附近可安排足立区生物园（昆虫馆），适合亲子出游，先查当日开放项目。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都足立区保木间2-17-1
+  tags:
+  - 亲子
+  - 步行
+  - 现金
+  transport: 竹之冢站 东武晴空塔线 东出口 步行约20分钟
+  hours: '9:30～17:00 周二至周五 周六 周日 节假日 9:30～16:30 周二至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※足立区公立小学暑假期间不休息'
+  fee: 普通费用:300日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/380/index.html
+  extra_url: https://seibutuen.jp/
+  verified_at: '2026-12-20'
+- id: PC0365
+  name_cn: 法布尔昆虫馆
+  name_ja: ファーブル昆虫館（虫の詩人の館）
+  grade: 3
+  cat_id: T06-01-03
+  area_id: J05-05
+  highlight: 由奥本大三郎创办的社区昆虫馆，还原法布尔南法故居书房并陈列世界各地甲虫与蝴蝶标本，免费参观。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都文京区千駄木5-46-6
+  tags:
+  - 亲子
+  - 科普
+  - 室内
+  - 免费
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro南北线本驹込站 步行约6分钟
+  hours: 仅周六、周日 13:00-17:00 开放（平日及年末年初休）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 仅周末下午开放，谷根千散步时顺路造访最佳
+  source_name: 运营方／机构
+  source_url: https://fabre.jp/
+  verified_at: '2026-12-22'
+  aliases: Fabre Insect Museum 虫之诗人馆 千驮木昆虫馆
+- id: PC0366
+  name_cn: 群马县立群马昆虫之森
+  name_ja: 群馬県立ぐんま昆虫の森
+  grade: 3
+  cat_id: T06-01-03
+  area_id: R58-01
+  highlight: 占地约45公顷的里山生态昆虫公园，玻璃生态温室由安藤忠雄设计，可观察冲绳蝴蝶、甲虫及里山草地昆虫。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 群馬県桐生市新里町鶴ヶ谷460-1
+  tags:
+  - 亲子
+  - 科普
+  - 自然
+  - 室内外
+  - 建筑
+  transport: 上毛电铁新里站转乘出租车或预约巴士约10分钟
+  hours: 9:30-16:30（最终入园16:00）；周一休（遇节假日顺延）
+  fee: 成人410日元，高中・大学生200日元，初中生以下免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 公共交通班次较少，自驾前往更方便
+  source_name: 自治体官网
+  source_url: https://www.pref.gunma.jp/site/giw/612072.html
+  verified_at: '2026-12-22'
+  aliases: Gunma Insect World 群马昆虫之森
+- id: PC0367
+  name_cn: 千叶母亲牧场
+  name_ja: マザー牧場
+  grade: 4
+  cat_id: T06-01-04
+  area_id: R22-01
+  highlight: 坐落于房总半岛鹿野山上的大型观光牧场，可看绵羊大游行与剪羊毛秀，春夏有大片花海，自产软冰淇淋必吃。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 千葉県富津市田倉940-3
+  tags:
+  - 亲子
+  - 动物
+  - 牧场
+  - 花海
+  - 户外
+  - 巴士
+  transport: JR内房线君津站转乘直达路线巴士约35分钟
+  hours: 9:30-16:30（周末及2-11月多为9:00-17:00）；冬季设休园日
+  fee: 成人1500日元，儿童（4岁-小学生）800日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 山顶风大温差明显，建议多备一件外套
+  source_name: 运营方／机构
+  source_url: https://www.motherfarm.co.jp/
+  verified_at: '2026-12-22'
+  aliases: Mother Farm 千叶母亲牧场 富津牧场
+- id: P01265
+  name_cn: Buratto House（町营牧场）
+  name_ja: 農産物直売所ぶらっとハウス
+  grade: 3
+  cat_id: T06-01-04
+  area_id: J54-01
+  highlight: Buratto House（町营牧场）的看点包括富士山，适合亲子出游，先查当日开放项目。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都大岛町冈田字新开87-1
+  tags:
+  - 亲子
+  - 富士山
+  - 待核交通
+  - 现金
+  transport: 港口|车|15〜20分钟
+  hours: '9:00～16:00 周一至周五 周六 周日 ※因季节或时期而有所变动 / 休息日: 全年无休'
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1265/index.html
+  extra_url: https://burattohouse.com/
+  verified_at: '2026-12-20'
+- id: PC0368
+  name_cn: 八王子矶沼牛奶牧场
+  name_ja: 磯沼ミルクファーム
+  grade: 3
+  cat_id: T06-01-04
+  area_id: J24-01
+  highlight: 离东京都心最近的都市型牧场，饲养娟姗牛等六种乳牛，免费开放参观，旁有牧场咖啡厅可喝鲜奶和酸奶。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都八王子市小比企町1625
+  tags:
+  - 亲子
+  - 动物
+  - 牧场
+  - 免费
+  - 户外
+  - 步行
+  transport: 京王高尾线山田站 步行约7分钟
+  hours: 9:00-17:00；全年无休（年末年初除外）
+  fee: 入场免费（挤奶与手作黄油体验另收费）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 挤奶、做黄油等互动教室需提前官网预约
+  source_name: 运营方／机构
+  source_url: https://www.isonuma-milk.com/
+  verified_at: '2026-12-22'
+  aliases: Isonuma Milk Farm 矶沼牧场 八王子牧场
+- id: PC0369
+  name_cn: 成田梦幻牧场
+  name_ja: 成田ゆめ牧場
+  grade: 3
+  cat_id: T06-01-04
+  area_id: R17-01
+  highlight: 以自家乳制品闻名关东的观光牧场，可体验挤牛奶、喂山羊、滑草与乘坐蒸汽小火车，也能顺路尝浓郁布丁。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 千葉県成田市名木730-3
+  tags:
+  - 亲子
+  - 动物
+  - 牧场
+  - 户外
+  - 体验
+  transport: JR成田线滑河站搭乘免费接驳巴士约10分钟
+  hours: 平日9:30-16:30，周末及节假日9:30-17:00（冬季略早闭园）
+  fee: 成人1600日元起，儿童800日元起（周末及旺季略高）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 滑河站免费接驳巴士发车间隔约1小时，建议先看时刻表
+  source_name: 运营方／机构
+  source_url: https://www.yumebokujo.com/
+  verified_at: '2026-12-22'
+  aliases: Narita Dream Dairy Farm Narita Yume Bokujo 成田梦牧场
+- id: P00455
+  name_cn: 葛饰区金鱼展览馆
+  name_ja: 葛飾区金魚展示場
+  grade: 3
+  cat_id: T06-01-05
+  area_id: J22-04
+  highlight: 金町站附近可安排葛饰区金鱼展览馆（海洋动物展示区），适合亲子出游，先查当日开放项目。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都葛饰区水元公园1-1
+  tags:
+  - 亲子
+  - 免费
+  transport: 金町站 JR常磐线 金町线
+  hours: '9:00～16:30 周二至周五 周六 周日 节假日 9:00～16:30 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 年末年初'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/455/index.html
+  extra_url: https://www.city.katsushika.lg.jp/institution/1000096/1006909.html
+  verified_at: '2026-12-20'
+- id: PC0370
+  name_cn: 横滨开运水族馆
+  name_ja: 横浜開運水族館 フォーチュンアクアリウム
+  grade: 3
+  cat_id: T06-01-05
+  area_id: R01-02
+  highlight: 横滨中华街内结合占卜主题的都市小型水生展示空间，入场抽取运势签再对应观赏热带鱼与珊瑚，雨天好去处。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市中区山下町144 チャイナスクエア3F
+  tags:
+  - 室内
+  - 雨天可玩
+  - 海洋生物
+  - 打卡
+  - 步行
+  transport: 港未来线元町・中华街站 2号口步行约5分钟
+  hours: 平日10:00-17:00，周末及节假日10:00-18:00；全年无休
+  fee: 成人1400日元，中小学生1000日元，幼儿600日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 规模偏精致，约30-45分钟逛完，适合逛中华街顺路去
+  source_name: 运营方／机构
+  source_url: https://fortune-aquarium.com/
+  verified_at: '2026-12-22'
+  aliases: Yokohama Fortune Aquarium 横滨开运水族馆 中华街水族馆
+- id: PC0371
+  name_cn: 相模川亲水科学馆
+  name_ja: 相模川ふれあい科学館 アクアリウムさがみはら
+  grade: 3
+  cat_id: T06-01-05
+  area_id: R13-01
+  highlight: 专注相模川流域淡水与河口生物的亲水展示馆，设有可体验喂鱼的室外亲水池和40米长河流生态水槽，票价亲民。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県相模原市中央区水郷田名1-5-1
+  tags:
+  - 亲子
+  - 科普
+  - 水生生物
+  - 室内
+  - 雨天可玩
+  transport: JR横滨线渊野边站或相模原站转乘神奈川中央交通巴士至ふれあい科学館前
+  hours: 9:30-16:30；周一休（遇节假日顺延）
+  fee: 成人450日元，中小学生150日元，幼儿免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 适合带低龄儿童观察日本本土淡水鱼与两栖动物
+  source_name: 运营方／机构
+  source_url: https://sagamigawa-fureai.com/
+  verified_at: '2026-12-22'
+  aliases: Sagamigawa Fureai Science Museum Aquarium Sagamihara 相模原水族馆
+- id: PC0372
+  name_cn: 箱根园水族馆
+  name_ja: 箱根園水族館
+  grade: 3
+  cat_id: T06-01-05
+  area_id: R10-04
+  highlight: 海拔723米的全日本最高海水水族馆，贝加尔海豹温泉表演人气很高，搭驹岳缆车或芦之湖游船可一并逛。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県足柄下郡箱根町元箱根139
+  tags:
+  - 亲子
+  - 海洋生物
+  - 室内
+  - 雨天可玩
+  - 湖景
+  transport: 箱根汤本站乘伊豆箱根巴士至箱根园约65分钟，或乘芦之湖游览船直达
+  hours: 9:00-16:30（最终入馆16:00）；全年无休
+  fee: 成人1600日元，儿童（4岁-小学生）800日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 贝加尔海豹表演每日场次固定，建议入场前核对时间
+  source_name: 运营方／机构
+  source_url: https://www.princehotels.co.jp/amuse/hakone-en/suizokukan/
+  verified_at: '2026-12-22'
+  aliases: Hakone-en Aquarium 箱根园水族馆 贝加尔海豹
+- id: PC0373
+  name_cn: 横滨八景岛海岛乐园
+  name_ja: 横浜・八景島シーパラダイス
+  grade: 5
+  cat_id: T06-02-01
+  area_id: R01-06
+  highlight: 集四座主题水族馆与海上过山车游乐园于一体的海岛度假区，免入岛费，既能摸海豚又能玩机动设施，适合一整天。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市金沢区八景島
+  tags:
+  - 亲子
+  - 主题乐园
+  - 水族馆
+  - 海景
+  - 全日游
+  - 电车
+  transport: 横滨海岸线八景岛站 步行即达
+  hours: 约10:00-17:00（周末及旺季延长至19:00或20:00）；全年无休
+  fee: 入岛免费；水族馆+游乐通票成人5700日元起
+  reservation: 建议预约
+  status: 正常开放
+  notes: 动物亲密互动项目（如喂海豚）名额有限，建议提前线上预订
+  source_name: 运营方／机构
+  source_url: https://www.seaparadise.co.jp/
+  verified_at: '2026-12-22'
+  aliases: Yokohama Hakkeijima Sea Paradise 八景岛海岛乐园
+- id: PR025
+  name_cn: 富士急乐园
+  name_ja: 富士急ハイランド
+  grade: 5
+  cat_id: T06-02-01
+  area_id: R35-02
+  highlight: 过山车是专程来的理由，实际在富士急乐园站下车，建议独立留一天。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 山梨县富士吉田市 · 富士急ハイランド
+  map_url: https://www.google.com/maps/search/?api=1&query=%E5%AF%8C%E5%A3%AB%E6%80%A5%E3%83%8F%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89%20%E5%B1%B1%E6%A2%A8%E5%8E%BF
+  tags:
+  - 亲子
+  - 待核交通
+  transport: 新宿经大月换富士急行线至河口湖约两小时以上。各站另核接驳。
+  notes: 已核常规去程，返程班次与末段接驳待按出行日确认。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/destinations/beyond-tokyo/fuji.html
+  verified_at: '2026-12-20'
+- id: PR039
+  name_cn: 东京迪士尼乐园
+  name_ja: 東京ディズニーランド
+  grade: 5
+  cat_id: T06-02-01
+  area_id: R14-01
+  highlight: 偏好经典游乐设施和巡游时可优先选择，安排完整一天更从容。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 千叶县浦安市 · 東京ディズニーランド
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E3%83%87%E3%82%A3%E3%82%BA%E3%83%8B%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%89%20%E5%8D%83%E5%8F%B6%E5%8E%BF
+  tags:
+  - 亲子
+  - 待核交通
+  transport: 东京站乘JR京叶线约20分钟至舞滨，海洋园区另转度假区线。
+  notes: 已核常规去程，返程班次与末段接驳待按出行日确认。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/destinations/beyond-tokyo/tokyo-disney.html
+  verified_at: '2026-12-20'
+- id: PR040
+  name_cn: 东京迪士尼海洋
+  name_ja: 東京ディズニーシー
+  grade: 5
+  cat_id: T06-02-01
+  area_id: R14-01
+  highlight: 围绕各式海港展开的主题园区，适合看沉浸式布景与水上表演。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 千叶县浦安市 · 東京ディズニーシー
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E3%83%87%E3%82%A3%E3%82%BA%E3%83%8B%E3%83%BC%E3%82%B7%E3%83%BC%20%E5%8D%83%E5%8F%B6%E5%8E%BF
+  tags:
+  - 亲子
+  - 待核交通
+  transport: 东京站乘JR京叶线约20分钟至舞滨，海洋园区另转度假区线。
+  notes: 已核常规去程，返程班次与末段接驳待按出行日确认。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/destinations/beyond-tokyo/tokyo-disney.html
+  verified_at: '2026-12-20'
+- id: P00009
+  name_cn: 东京巨蛋城游乐园
+  name_ja: 東京ドームシティ アトラクションズ
+  grade: 4
+  cat_id: T06-02-02
+  area_id: J05-01
+  highlight: 东京巨蛋城游乐园的看点包括摩天轮、游乐设施，适合亲子出游，先查当日开放项目。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都文京区后乐1-3-61
+  tags:
+  - 亲子
+  - 夜间
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 后乐园站 丸之内线 南北线 步行1分钟
+  hours: '10:00～20:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 / 休息日: 全年无休'
+  fee: 5,800日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/9/index.html
+  extra_url: https://zh-chs.www.at-raku.com/
+  verified_at: '2026-12-20'
+- id: P00243
+  name_cn: 东京JOYPOLIS
+  name_ja: 東京ジョイポリス
+  grade: 4
+  cat_id: T06-02-02
+  area_id: J03-08
+  highlight: 东京JOYPOLIS的看点包括摩天轮，适合亲子出游，先查当日开放项目。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区台场1-6-1 DECKS Tokyo Beach 3F-5F
+  tags:
+  - 亲子
+  - 夜间
+  - 雨天可玩
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 台场海滨公园站 百合海鸥号 步行2分钟
+  hours: '11:00～19:00 周一至周五 10:00～20:00 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前45分钟 / 休息日: 不定期休息 ※不定期关闭（约1年1次）'
+  fee: 普通费用:1,700日元 · 费用因体验内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/243/index.html
+  extra_url: https://tokyo-joypolis.com/language/ck/index.html
+  verified_at: '2026-12-20'
+- id: P00245
+  name_cn: 浅草花屋敷
+  name_ja: 浅草花やしき
+  grade: 4
+  cat_id: T06-02-02
+  area_id: J06-01
+  highlight: 浅草花屋敷的看点包括牡丹、游乐设施、江户时代，适合亲子出游，先查当日开放项目。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区浅草2-28-1
+  tags:
+  - 亲子
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 浅草站 筑波快线 A1出口 步行3分钟
+  hours: '10:00～18:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: ※会有维修闭园 请确认官网。'
+  fee: 普通费用:1,600日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/245/index.html
+  extra_url: https://cn.hanayashiki.net/
+  verified_at: '2026-12-20'
+- id: P00286
+  name_cn: 读卖乐园
+  name_ja: よみうりランド
+  grade: 4
+  cat_id: T06-02-02
+  area_id: J46-01
+  highlight: 读卖乐园的看点包括富士山、东京晴空塔、东京塔，适合亲子出游，先查当日开放项目。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都稻城市矢野口4015-1
+  tags:
+  - 亲子
+  - 樱花
+  - 富士山
+  - 夜间
+  - 晴空塔
+  - 信用卡
+  - 现金
+  transport: 京王读卖乐园站 京王线 缆车 5～10分钟
+  hours: '※因季节或时期而有所变动 / 休息日: 不定期休息'
+  fee: 普通费用:1,800日元 · 费用因店铺或设施而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/286/index.html
+  extra_url: https://www.yomiuriland.com/cn/
+  verified_at: '2026-12-20'
+- id: P00574
+  name_cn: 荒川游乐园
+  name_ja: あらかわ遊園
+  grade: 4
+  cat_id: T06-02-02
+  area_id: J18-01
+  highlight: 荒川游乐园的看点包括摩天轮、游乐设施，适合亲子出游，先查当日开放项目。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都荒川区西尾久六丁目35番11号
+  tags:
+  - 亲子
+  - 步行
+  transport: 荒川游乐园前站 都电荒川线 步行5分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/574/index.html
+  extra_url: https://www.city.arakawa.tokyo.jp/yuuen/index.html
+  verified_at: '2026-12-20'
+- id: PC0374
+  name_cn: 横滨太空世界
+  name_ja: よこはまコスモワールド
+  grade: 4
+  cat_id: T06-02-02
+  area_id: R01-01
+  highlight: 免费入园、按项目计费的城市立体游乐园，标志性的时钟大摩天轮与潜入水中的过山车极具人气，傍晚看港湾夜景极佳。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市中区新港2-8-1
+  tags:
+  - 游乐园
+  - 夜景
+  - 亲子
+  - 情侣
+  - 免费入园
+  - 步行
+  transport: 港未来线港未来站 步行约2分钟，或JR樱木町站步行约10分钟
+  hours: 平日11:00-21:00，周末及节假日11:00-22:00；周四休（节假日除外）
+  fee: 入园免费，单项游乐设施约300-1000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 夜间摩天轮排队较长，建议提前线上购买时段券
+  source_name: 运营方／机构
+  source_url: https://cosmoworld.jp/
+  verified_at: '2026-12-22'
+  aliases: Yokohama Cosmo World 横滨太空世界 宇宙时钟21
+- id: PC0375
+  name_cn: 西武园游乐园
+  name_ja: 西武園ゆうえんち
+  grade: 4
+  cat_id: T06-02-02
+  area_id: R28-02
+  highlight: 以1960年代昭和怀旧商店街为核心的游乐园，街区随时上演即兴互动演出，还有哥斯拉巨幕体感骑乘与经典旋转塔。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 埼玉県所沢市山口2964
+  tags:
+  - 游乐园
+  - 亲子
+  - 复古昭和
+  - 打卡
+  - 电车
+  transport: 西武山口线西武园游乐园站 步行即达
+  hours: 10:00-17:00（周末及旺季延长，不定期休园，以官网日历为准）
+  fee: 一日通票 成人4900日元，儿童3600日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 哥斯拉骑乘有身高限制，园内多以怀旧布景与互动剧为亮点
+  source_name: 运营方／机构
+  source_url: https://www.seibu-leisure.co.jp/amusementpark/
+  verified_at: '2026-12-22'
+  aliases: Seibuen Amusement Park 西武园游乐园 昭和商店街
+- id: P00626
+  name_cn: Namja Town
+  name_ja: ナンジャタウン
+  grade: 3
+  cat_id: T06-02-02
+  area_id: J16-01
+  highlight: Namja Town的看点包括游乐设施，适合亲子出游，先查当日开放项目。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都丰岛区东池袋3 太阳城世界进口商品市场大厦2楼
+  tags:
+  - 亲子
+  - 雨天可玩
+  - 步行
+  - 地铁
+  transport: 东池袋站 东京Metro地铁有乐町线 步行3分钟
+  hours: 10:00～21:00 周一至周五 周六 周日 节假日 ※入场截止时间为营业结束前60分钟
+  fee: 普通费用:1,200日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/626/index.html
+  extra_url: https://bandainamco-am.co.jp/zh-CHS/tp/namja/
+  verified_at: '2026-12-20'
+- id: P00280
+  name_cn: 东京Summer Land
+  name_ja: 東京サマーランド
+  grade: 4
+  cat_id: T06-02-03
+  area_id: J48-03
+  highlight: 东京Summer Land的看点包括摩天轮、儿童游乐、游乐设施，适合亲子出游，先查当日开放项目。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都秋溜野市上代继600
+  tags:
+  - 亲子
+  - 巴士
+  - 信用卡
+  - 现金
+  transport: 八王子站 JR中央线 京王线 乘坐巴士约30分钟
+  hours: '10:00～17:00 周一至周五 9:00～18:00 周六 周日 节假日 ※因季节或时期而有所变动 / 休息日: 不定期休息 ※各时期不同，请确认官网。'
+  fee: 普通费用:2,600日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/280/index.html
+  extra_url: https://www.summerland.co.jp/simplified-chinese/
+  verified_at: '2026-12-20'
+- id: PC0376
+  name_cn: 箱根小涌园 Yunessun 水上温泉乐园
+  name_ja: 箱根小涌園ユネッサン
+  grade: 4
+  cat_id: T06-02-03
+  area_id: R10-02
+  highlight: 全年可穿泳衣畅玩的温泉主题水上乐园，有红酒浴、咖啡浴、室外滑水道与漂流河，也能无缝切换至传统裸汤森之汤。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県足柄下郡箱根町二ノ平1297
+  tags:
+  - 水上乐园
+  - 亲子
+  - 温泉
+  - 室内外
+  - 雨天可玩
+  - 巴士
+  transport: 箱根登山电车小涌谷站转乘路线巴士约5分钟（或箱根汤本站乘巴士约20分钟）
+  hours: 泳衣区平日10:00-18:00，周末9:00-19:00；不定休
+  fee: 泳衣区成人2500日元起，通票（含森之汤）成人3500日元起
+  reservation: 建议预约
+  status: 正常开放
+  notes: 需自备或现场租借泳衣，允许在泳衣区携带防水手机拍照
+  source_name: 运营方／机构
+  source_url: https://www.yunessun.com/
+  verified_at: '2026-12-22'
+  aliases: Hakone Kowakien Yunessun 箱根小涌园尤内森
+- id: PC0377
+  name_cn: 龙宫城三日月水疗水上乐园
+  name_ja: 龍宮城スパ・ホテル三日月
+  grade: 4
+  cat_id: T06-02-03
+  area_id: R21-01
+  highlight: 面向东京湾的大型全天候水疗水上乐园，室内泳池配有70米水滑梯与激光水幕秀，室外恒温泳池可远眺富士山。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 千葉県木更津市北浜1（金田海岸）
+  tags:
+  - 水上乐园
+  - 亲子
+  - 室内外
+  - 海景
+  - 温泉
+  transport: JR木更津站东口搭乘免费接驳巴士约15分钟，或东京站乘高速巴士直达
+  hours: 日归利用10:00-22:00（室外泳池及激光秀按时段开放）
+  fee: 日归成人约2200-3200日元（平日与周末不同）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 适合与木更津三井奥特莱斯安排同日行程
+  source_name: 运营方／机构
+  source_url: https://www.mikazuki.co.jp/ryugujo/
+  verified_at: '2026-12-22'
+  aliases: Ryugujo Spa Hotel Mikazuki 木更津龙宫城三日月
+- id: PC0378
+  name_cn: 大矶长滩水上乐园
+  name_ja: 大磯ロングビーチ
+  grade: 3
+  cat_id: T06-02-03
+  area_id: R09-01
+  highlight: 相模湾海滨绵延约1公里的夏季大型室外水上乐园，拥有造浪池、500米漂流河、高台跳水池与多条滑水道。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県中郡大磯町国府本郷546
+  tags:
+  - 水上乐园
+  - 夏季限定
+  - 亲子
+  - 海景
+  - 户外
+  transport: JR东海道线大矶站转乘路线巴士约13分钟
+  hours: 仅7月上旬至9月中旬开放，9:00-17:00
+  fee: 成人约4300-4900日元，小学生约2200-2500日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 仅夏季营业，禁止显露纹身入场
+  source_name: 运营方／机构
+  source_url: https://www.princehotels.co.jp/pool/oiso/
+  verified_at: '2026-12-22'
+  aliases: Oiso Long Beach 大矶长滩 大矶王子水上乐园
+- id: P00030
+  name_cn: 三丽鸥彩虹乐园
+  name_ja: サンリオピューロランド
+  grade: 5
+  cat_id: T06-02-04
+  area_id: J45-01
+  highlight: 角色演出和室内游乐集中，适合三丽鸥爱好者专程到多摩。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都多摩市落合1-31
+  tags:
+  - 亲子
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 多摩中心站 京王线 小田急线 多摩单轨电车 步行5分钟
+  hours: '10:00～17:00 ※因季节或时期而有所变动 / 休息日: 不定期休息'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/30/index.html
+  extra_url: https://cn.puroland.jp/language/
+  verified_at: '2026-12-20'
+- id: PC0379
+  name_cn: 宝可梦公园 关都
+  name_ja: ポケパーク カントー
+  grade: 5
+  cat_id: T06-02-04
+  area_id: J46-01
+  highlight: 2026年2月开业的全球首座户外常设宝可梦主题园区，分为森林探险道与草纱镇两大区域，可邂逅600只以上宝可梦。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都稲城市矢野口4015-1 よみうりランド遊園地内
+  tags:
+  - 角色主题
+  - 亲子
+  - 动漫
+  - 户外
+  - 需预约
+  transport: 京王相模原线京王读卖乐园站搭乘空中缆车约5-10分钟至读卖乐园内
+  hours: 随读卖乐园营业时间调整（约10:00-17:00或更晚）；以官网为准
+  fee: 需购专属入园券（含读卖乐园入园，价格按票种浮动，以官网为准）
+  reservation: 需预约
+  related_id: P00286
+  status: 正常开放
+  notes: 2026年2月5日新开业，人气极高，务必提前在官网抽选或预约购票
+  source_name: 运营方／机构
+  source_url: https://www.pokepark-kanto.co.jp/
+  verified_at: '2026-12-22'
+  aliases: PokePark KANTO Pokemon Park Kanto 宝可梦关都乐园
+- id: PC0380
+  name_cn: 姆明主题公园
+  name_ja: ムーミンバレーパーク
+  grade: 4
+  cat_id: T06-02-04
+  area_id: R29-01
+  highlight: 日本唯一的芬兰姆明故事主题园，沿宫泽湖重现姆明之家、灯塔与水边剧场，周边森林湖景非常适合散步拍照。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 埼玉県飯能市宮沢327-6 メッツァ内
+  tags:
+  - 角色主题
+  - 亲子
+  - 北欧风
+  - 湖景
+  - 户外
+  - 巴士
+  transport: 西武池袋线饭能站北口搭乘直达巴士约13分钟
+  hours: 平日10:00-17:00，周末及节假日10:00-18:00（季节略有调整）
+  fee: 一日通票预售成人3900日元，儿童1000日元（当日略高）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 相邻的北欧湖畔市集 Metsa Village 可免费散步与用餐
+  source_name: 运营方／机构
+  source_url: https://metsa-hanno.com/
+  verified_at: '2026-12-22'
+  aliases: Moominvalley Park Metsa Hanno 姆明山谷公园 饭能姆明公园
+- id: PC0381
+  name_cn: 横滨面包超人儿童博物馆
+  name_ja: 横浜アンパンマンこどもミュージアム
+  grade: 4
+  cat_id: T06-02-04
+  area_id: R01-01
+  highlight: 专为学龄前幼儿设计的室内面包超人主题馆，二三楼为互动游乐与角色舞台秀，一楼商业街和面包房可免费逛买。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市西区みなとみらい6-2-9
+  tags:
+  - 角色主题
+  - 亲子
+  - 低龄友好
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 港未来线新高岛站 3号口步行约3分钟，或JR横滨站步行约10分钟
+  hours: 博物馆10:00-17:00，一楼商业街10:00-18:00；元旦及检修日休
+  fee: 博物馆门票2200-2600日元（1岁以上均一价，按日期浮动）；一楼免费
+  reservation: 需预约
+  status: 正常开放
+  notes: 博物馆区域实行日期时间指定电子票制度，建议提前线上购买
+  source_name: 运营方／机构
+  source_url: https://www.yokohama-anpanman.jp/
+  verified_at: '2026-12-22'
+  aliases: Yokohama Anpanman Children's Museum 横滨面包超人博物馆
+- id: P01852
+  name_cn: 迷你世界TOKYO
+  name_ja: スモールワールズTOKYO
+  grade: 4
+  cat_id: T06-02-05
+  area_id: J08-02
+  highlight: 迷你世界TOKYO的看点包括东京湾、彩虹大桥、动漫，适合亲子出游，先查当日开放项目。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区有明1丁目3-33 有明物流中心
+  tags:
+  - 亲子
+  - 雨天可玩
+  - 步行
+  - 信用卡
+  - 现金
+  transport: “有明网球之森”站 百合鸥线 步行3分钟
+  hours: '9:00～19:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前60分钟 / 休息日: 不定期休息 每年约1次'
+  fee: 普通费用:3,200日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1852/index.html
+  extra_url: https://smallworlds.jp/zh/
+  verified_at: '2026-12-20'
+- id: PC0382
+  name_cn: 东武世界广场
+  name_ja: 東武ワールドスクウェア
+  grade: 4
+  cat_id: T06-02-05
+  area_id: R46-03
+  highlight: 按1/25比例精工微缩全球102处著名建筑与世界遗产，连人物与植被都极度考究，冬季傍晚还有夜间点灯。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 栃木県日光市鬼怒川温泉大原209-1
+  tags:
+  - 微缩景观
+  - 亲子
+  - 摄影
+  - 户外
+  - 电车
+  transport: 东武鬼怒川线东武世界广场站 步行约1分钟
+  hours: 夏季9:00-17:00，冬季9:30-16:00（最终入园闭园前1小时）；全年无休
+  fee: 成人2800日元，儿童（4岁-小学生）1400日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 距鬼怒川温泉站仅一站电车，适合搭配温泉一日游
+  source_name: 运营方／机构
+  source_url: https://www.tobuws.co.jp/
+  verified_at: '2026-12-22'
+  aliases: Tobu World Square 东武世界广场 鬼怒川微缩公园
+- id: PC0383
+  name_cn: 原铁道模型博物馆
+  name_ja: 原鉄道模型博物館
+  grade: 4
+  cat_id: T06-02-05
+  area_id: R01-04
+  highlight: 收藏世界级模型制作家原信太郎约6000辆珍贵铁道模型，核心展区一番铁道模型沙盘重现欧洲街景与真实轨道音效。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市西区高島1-1-2 横浜三井ビルディング2F
+  tags:
+  - 微缩景观
+  - 铁道模型
+  - 室内
+  - 亲子
+  - 雨天可玩
+  - 步行
+  transport: JR横滨站东口步行约5分钟，或港未来线新高岛站步行约2分钟
+  hours: 10:00-17:00（最终入馆16:30）；周二、周三休（节假日顺延）
+  fee: 成人1200日元，初高中生900日元，儿童（4岁以上）600日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 馆内一番铁道沙盘有定时动态演示，建议配合场次观看
+  source_name: 运营方／机构
+  source_url: https://www.hara-mrm.com/
+  verified_at: '2026-12-22'
+  aliases: Hara Model Railway Museum 原铁道模型博物馆 横滨铁道模型馆
+- id: PC0384
+  name_cn: 小田急浪漫特快博物馆 微缩景观公园
+  name_ja: ロマンスカーミュージアム ジオラマパーク
+  grade: 4
+  cat_id: T06-02-05
+  area_id: R12-01
+  highlight: 以巨幅精细微缩模型还原新宿至箱根、江之岛沿线街景与四季风光，定时上演声光投影微缩秀，同馆还能登车参观历代浪漫特快列车。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県海老名市めぐみ町1-3 ロマンスカーミュージアム2F
+  tags:
+  - 微缩景观
+  - 铁道模型
+  - 亲子
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 小田急线／相铁线／JR海老名站 步行约1分钟（小田急邻接直达）
+  hours: 10:00-17:00（最终入馆16:30）；周二休（节假日及旺季除外）
+  fee: 成人900日元，小学生400日元，3岁以上幼儿100日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 馆内另设模拟驾驶与木质儿童乐园区，雨天亲子铁道游极佳
+  source_name: 运营方／机构
+  source_url: https://www.odakyu.jp/romancecarmuseum/floor/diorama-park/
+  extra_url: https://www.odakyu.jp/romancecarmuseum/
+  verified_at: '2026-12-22'
+  aliases: Romancecar Museum Diorama Park Ebina 小田急浪漫特快博物馆
+- id: P00057
+  name_cn: 东京KidZania
+  name_ja: キッザニア東京
+  grade: 4
+  cat_id: T06-03-01
+  area_id: J08-01
+  highlight: 丰洲站附近可安排东京KidZania（儿童职业体验馆），适合亲子出游，先查当日开放项目。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区丰洲2-4-9 丰州1拉拉港城市港Northport3楼
+  tags:
+  - 亲子
+  - 步行
+  - 地铁
+  - 信用卡
+  - 现金
+  transport: 丰洲站 东京Metro地铁有乐町线 百合海鸥号 步行8分钟
+  hours: '9:00～15:00 周一至周五 周六 周日 节假日 16:00～21:00 周一至周五 周六 周日 节假日 / 休息日: 不定期休息'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/57/index.html
+  extra_url: https://www.kidzania.jp/en/tokyo/top
+  verified_at: '2026-12-20'
+- id: PC0385
+  name_cn: 幕张 Kandu 儿童职业体验馆
+  name_ja: カンドゥー幕張
+  grade: 4
+  cat_id: T06-03-01
+  area_id: R15-01
+  highlight: 关东除KidZania外另一座大型亲子职业体验馆，设飞行员、警官、魔术师等30余种职业，最大亮点是家长可同桌用餐观摩。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 千葉県千葉市美浜区豊砂1-5 イオンモール幕張新都心 エキマエ3F
+  tags:
+  - 亲子
+  - 职业体验
+  - 室内
+  - 雨天可玩
+  - 需预约
+  transport: JR京叶线幕张丰砂站 步行约3分钟
+  hours: 分两场：第1部10:00-14:30，第2部15:30-20:00；全年无休
+  fee: 3-15岁儿童3250-4500日元，成人2000-2500日元（含餐券）
+  reservation: 需预约
+  status: 正常开放
+  notes: 面向3-15岁儿童，场内多以日语引导但体验直观易懂
+  source_name: 运营方／机构
+  source_url: https://www.kandu.co.jp/
+  verified_at: '2026-12-22'
+  aliases: Kandu Makuhari 幕张Kandu 永旺梦乐城幕张职业体验
+- id: P00651
+  name_cn: 东京玩具美术馆
+  name_ja: 東京おもちゃ美術館
+  grade: 4
+  cat_id: T06-03-02
+  area_id: J04-06
+  highlight: 东京玩具美术馆的看点包括游乐设施，适合亲子出游，先查当日开放项目。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新宿区四谷4-20 四谷广场内
+  tags:
+  - 亲子
+  - 步行
+  transport: 四谷三丁目站 丸之内线 2号出口 步行7分钟
+  hours: '10:00～16:00 周一 周二 周三 周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周四 年末年初 ※定休日若逢法定节假日则开馆，并于日后串休闭馆，也有特殊休馆日'
+  fee: 普通费用:1100日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/651/index.html
+  extra_url: https://art-play.or.jp/ttm/en/
+  verified_at: '2026-12-20'
+- id: PC0386
+  name_cn: 桧原森林玩具美术馆
+  name_ja: 檜原 森のおもちゃ美術館
+  grade: 4
+  cat_id: T06-03-02
+  area_id: J52-01
+  highlight: 东京唯一村落桧原村用当地杉木打造的木育玩具馆，整馆散发木香，提供上百种手工木质玩具与滑梯，低龄亲子极佳。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都西多摩郡檜原村小沢3783
+  tags:
+  - 亲子
+  - 木质玩具
+  - 室内
+  - 雨天可玩
+  - 自然
+  transport: JR武藏五日市站转乘西东京巴士约30分钟至おもちゃ美術館前
+  hours: 10:00-16:00（最终入馆15:30）；周四休（遇节假日顺延）
+  fee: 成人1000日元，儿童（6个月-小学生）700日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 周末建议提前预约时段，可与払泽瀑布安排同日行程
+  source_name: 运营方／机构
+  source_url: https://www.hinohara-toymuseum.com/
+  verified_at: '2026-12-22'
+  aliases: Hinohara Forest Toy Museum 桧原森林玩具美术馆
+- id: PC0387
+  name_cn: 横滨玩具博物馆 TOY MUSEUM
+  name_ja: TOY MUSEUM（旧 ブリキのおもちゃ博物館）
+  grade: 3
+  cat_id: T06-03-02
+  area_id: R01-01
+  highlight: 原山手铁皮玩具博物馆于2025年10月迁至港未来新馆重开，展出北原照久珍藏的明治至昭和复古铁皮玩具与圣诞屋。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市西区みなとみらい4-3-1 PLOT48
+  tags:
+  - 玩具
+  - 复古怀旧
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 港未来线新高岛站步行约7分钟，或港未来站步行约10分钟
+  hours: 11:00-18:00；周二休
+  fee: 成人200日元，中小学生100日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 2025年10月已由山手旧址迁至港未来 PLOT48，门票平价
+  source_name: 运营方／机构
+  source_url: http://www.toysclub.co.jp/museum/157/
+  extra_url: https://www.welcome.city.yokohama.jp/spot/details.php?bbid=143
+  verified_at: '2026-12-22'
+  aliases: Yokohama Tin Toy Museum Toy Museum Kitahara 横滨铁皮玩具博物馆
+- id: PC0388
+  name_cn: 轻井泽厄尔茨玩具博物馆
+  name_ja: エルツおもちゃ博物館・軽井沢
+  grade: 3
+  cat_id: T06-03-02
+  area_id: R59-02
+  highlight: 坐落于盐泽森林中的欧洲木质玩具专馆，集中展示德国厄尔茨山区传统胡桃夹子、熏香木偶与北欧手工玩具，附设玩具店。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 長野県北佐久郡軽井沢町長倉193-3
+  tags:
+  - 玩具
+  - 木雕
+  - 亲子
+  - 室内
+  - 雨天可玩
+  transport: 北陆新干线轻井泽站转乘镇内循环巴士至风越公园或盐泽湖约15分钟
+  hours: 9:30-17:00（冬季10:00-16:00）；周二休，1月中下旬至2月末冬季休馆
+  fee: 成人800日元，初高中生500日元，小学生350日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 与相邻的轻井泽绘本之森美术馆可买联票一并参观
+  source_name: 运营方／机构
+  source_url: https://museen.org/erz/
+  verified_at: '2026-12-22'
+  aliases: Erz Toy Museum Karuizawa 轻井泽玩具博物馆
+- id: P00468
+  name_cn: 东京乐高探索中心
+  name_ja: レゴランド・ディスカバリー・センター東京
+  grade: 4
+  cat_id: T06-03-03
+  area_id: J03-08
+  highlight: 东京乐高探索中心的看点包括游乐设施、玩具，适合亲子出游，先查当日开放项目。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区台场1-6-1甲板城东京海滩3楼
+  tags:
+  - 亲子
+  - 雨天可玩
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 台场海滨公园站 百合海鸥号 步行2分钟
+  hours: '10:00～18:00 周一至周五 10:00～19:00 周六 周日 节假日 ※入场截止时间为营业结束前120分钟 / 休息日: 不定期休息 以DECKS东京Beach的闭馆日为准'
+  fee: 普通费用:2,900日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/468/index.html
+  extra_url: https://www.legolanddiscoverycenter.com/tokyo/en/
+  verified_at: '2026-12-20'
+- id: PC0389
+  name_cn: Little Planet 台场 DiverCity 店
+  name_ja: リトルプラネット ダイバーシティ東京 プラザ
+  grade: 4
+  cat_id: T06-03-03
+  area_id: J08-03
+  highlight: 结合AR投影与传感技术的次世代数字儿童乐园，可体验投影寻宝沙池、手绘赛车投影竞速和体感波波池，雨天极佳。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区青海1-1-10 ダイバーシティ東京 プラザ5F
+  tags:
+  - 亲子
+  - 科技互动
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 临海线东京电讯站步行约3分钟，或百合海鸥号台场站步行约5分钟
+  hours: 平日11:00-20:00，周末及节假日10:00-21:00；随商场休
+  fee: 儿童60分钟约1400日元起，1日通票约2700-3500日元（家长另计）
+  reservation: 建议预约
+  related_id: P00505
+  status: 正常开放
+  notes: 与独角兽高达立像同在 DiverCity 商场内，逛街遛娃两不误
+  source_name: 运营方／机构
+  source_url: https://litpla.com/space/litpla_divercity_tokyo/
+  verified_at: '2026-12-22'
+  aliases: Little Planet DiverCity Tokyo Plaza 台场小星球
+- id: PC0390
+  name_cn: 东京巨蛋城 ASOBono!
+  name_ja: 東京ドームシティ ASOBono!
+  grade: 4
+  cat_id: T06-03-03
+  area_id: J05-01
+  highlight: 东京都心规模最大的全天候亲子室内游乐馆，分海洋球池、铁道积木、过家家小镇和婴幼儿专区，雨天放电首选。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都文京区後楽1-3-61 東京ドームシティ内
+  tags:
+  - 亲子
+  - 低龄友好
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR水道桥站东口步行约4分钟，或东京Metro后乐园站步行约5分钟
+  hours: 平日10:00-18:00，周末及节假日9:30-19:00；全年无休
+  fee: 儿童首小时1100日元（平日提供1日通票2100日元），成人入馆1100日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 需由18岁以上监护人陪同儿童入场，周末上午建议早到避免限流
+  source_name: 运营方／机构
+  source_url: https://www.tokyo-dome.co.jp/asobono
+  verified_at: '2026-12-22'
+  aliases: ASOBono Tokyo Dome City 东京巨蛋城室内游乐场
+- id: PC0391
+  name_cn: 立川 PLAY! PARK
+  name_ja: PLAY! PARK 立川
+  grade: 4
+  cat_id: T06-03-03
+  area_id: J25-01
+  highlight: 由建筑师手冢贵晴夫妇设计的创意室内儿童乐园，标志性的巨型白色碗状弹跳盘和自由手作工坊鼓励孩子自主探索。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都立川市緑町3-1 GREEN SPRINGS W3棟 3F
+  tags:
+  - 亲子
+  - 艺术创意
+  - 建筑设计
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR立川站北口步行约10分钟
+  hours: 平日10:00-17:00，周末及节假日10:00-18:00；不定休
+  fee: 儿童（1-12岁）平日1800日元、周末2200日元；成人平日1100日元、周末1300日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 楼下即为 PLAY! MUSEUM 绘本艺术馆，可与昭和纪念公园串联
+  source_name: 运营方／机构
+  source_url: https://play2020.jp/park/
+  verified_at: '2026-12-22'
+  aliases: PLAY PARK Tachikawa Green Springs 立川创意儿童乐园
+- id: PC0392
+  name_cn: 箱根森林探险乐园
+  name_ja: フォレストアドベンチャー・箱根
+  grade: 4
+  cat_id: T06-03-04
+  area_id: R10-01
+  highlight: 箱根汤本站步行可达的树冠空中绳索探险园，含多条树间滑索与高空吊桥，也提供适合小学生和幼儿的初级线路。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県足柄下郡箱根町湯本字茶の花749-1
+  tags:
+  - 户外冒险
+  - 树冠探险
+  - 亲子
+  - 运动
+  - 需预约
+  transport: 箱根登山电车箱根汤本站 步行约10分钟（或乘免费接驳车约3分钟）
+  hours: 9:00-15:00（最终受理，随季节微调）；不定休
+  fee: 探险路线4000日元起，树冠初级路线3000日元起
+  reservation: 需预约
+  status: 正常开放
+  notes: 须穿包脚运动鞋和耐脏服装，探险路线限小学四年级或身高140cm以上
+  source_name: 运营方／机构
+  source_url: https://foret-aventure.jp/park/fa-hakone/
+  verified_at: '2026-12-22'
+  aliases: Forest Adventure Hakone 箱根森林探险
+- id: PC0393
+  name_cn: 船桥安徒生公园
+  name_ja: ふなばしアンデルセン公園
+  grade: 4
+  cat_id: T06-03-04
+  area_id: R16-01
+  highlight: 屡获日本家庭口碑榜前列的超大型户外公园，拥有100个关卡的森林体能冒险区、超长滚轮滑梯与丹麦风车花田。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 千葉県船橋市金堀町525
+  tags:
+  - 亲子
+  - 户外冒险
+  - 花海
+  - 高性价比
+  - 全日游
+  transport: 新京成线三咲站或JR船桥站转乘新京成巴士约15-40分钟
+  hours: 9:30-16:00（4-10月周末及暑假至17:00）；周一休（节假日及旺季除外）
+  fee: 成人900日元，高中生600日元，中小学生200日元，4岁以上100日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 园区面积极大，建议带野餐垫和运动鞋安排半天至一整天
+  source_name: 运营方／机构
+  source_url: https://www.park-funabashi.or.jp/and/
+  verified_at: '2026-12-22'
+  aliases: Funabashi Andersen Park 船桥安徒生公园
+- id: PC0394
+  name_cn: 平和之森公园野外体能场
+  name_ja: 平和の森公園フィールドアスレチック
+  grade: 3
+  cat_id: T06-03-04
+  area_id: J11-01
+  highlight: 东京都23区内难得的大型户外木制障碍乐园，共设40个与大田区历史相关的关卡，包含池上绳索与滑道，性价比极高。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都大田区平和の森公園2-1
+  tags:
+  - 亲子
+  - 户外冒险
+  - 运动
+  - 高性价比
+  - 步行
+  transport: 京急本线平和岛站 步行约10分钟
+  hours: 9:30-15:00（最终入场，16:30闭园）；周一及年末年初休（雨天停开）
+  fee: 高中生以上360日元，中小学生100日元（学龄前幼儿仅限幼儿区）
+  reservation: 无需预约
+  related_id: P01260
+  status: 正常开放
+  notes: 须穿运动鞋，有水上关卡建议自备替换衣物，小学生以上可全关挑战
+  source_name: 自治体官网
+  source_url: https://www.city.ota.tokyo.jp/shisetsu/sports/fieldathletics.html
+  verified_at: '2026-12-22'
+  aliases: Heiwa no Mori Park Field Athletics 平和之森野外障碍场
+- id: P00607
+  name_cn: 篠崎小型马乐园
+  name_ja: 篠崎ポニーランド
+  grade: 3
+  cat_id: T06-03-05
+  area_id: J23-05
+  highlight: 筱崎站附近可安排篠崎小型马乐园（交通公园），适合亲子出游，先查当日开放项目。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江户川区篠崎町3-12-17
+  tags:
+  - 亲子
+  - 免费
+  - 步行
+  transport: 筱崎站 都营新宿线 南出口 步行15分钟
+  hours: '10:00～11:30 周二至周五 周六 周日 节假日 13:30～15:00 周二至周五 周六 周日 节假日 ※因季节或时期而有所变动 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※开园日15：15～16：00（小型马之家）可参观马匹'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/607/index.html
+  extra_url: https://www.edogawa-kankyozaidan.jp/?locale=zh_cn
+  verified_at: '2026-12-20'
+- id: PC0395
+  name_cn: 府中乡土之森交通游园
+  name_ja: 府中市郷土の森公園 交通遊園
+  grade: 3
+  cat_id: T06-03-05
+  area_id: J29-03
+  highlight: 位于府中乡土之森公园内的模拟交通街区，可花100日元开绕园电动卡丁车，还能近距离登上退役东京都电与蒸汽机车。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都府中市矢崎町5-5
+  tags:
+  - 亲子
+  - 交通公园
+  - 高性价比
+  - 户外
+  - 铁道
+  transport: JR南武线／武藏野线府中本町站 步行约15分钟，或分倍河原站乘巴士
+  hours: 10:00-16:30；周二休（遇节假日顺延）
+  fee: 入园免费，卡丁车每次100日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 周边有府中乡土之森博物馆与水池广场，很适合周末半日遛娃
+  source_name: 自治体官网
+  source_url: https://www.city.fuchu.tokyo.jp/shisetu/kankyo/koen/kotuyuen.html
+  verified_at: '2026-12-22'
+  aliases: Fuchu Kyodo no Mori Traffic Park 府中交通游园
+- id: PC0396
+  name_cn: 杉并儿童交通公园
+  name_ja: 杉並児童交通公園
+  grade: 3
+  cat_id: T06-03-05
+  area_id: J15-02
+  highlight: 善福寺川绿地旁的免费儿童交通公园，配真实红绿灯模拟街道、免费租借脚踏卡丁车和自行车，园内还展示D51蒸汽机车。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都杉並区成田西1-22-13
+  tags:
+  - 亲子
+  - 交通公园
+  - 免费
+  - 户外
+  - 低龄友好
+  transport: 京王井之头线滨田山站 步行约15分钟，或南阿佐谷站转乘巴士
+  hours: 8:30-17:00（车辆借用至16:30）；年末年初休
+  fee: 免费（脚踏卡丁车与儿童自行车均免费租借）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 春季可顺路赏善福寺川沿岸樱花，雨天暂停车辆外借
+  source_name: 自治体官网
+  source_url: https://www.city.suginami.tokyo.jp/s100/shisetsu/14797.html
+  verified_at: '2026-12-22'
+  aliases: Suginami Children's Traffic Park 杉并儿童交通公园
+- id: PC0397
+  name_cn: 葛饰新宿交通公园
+  name_ja: 新宿交通公園
+  grade: 3
+  cat_id: T06-03-05
+  area_id: J22-02
+  highlight: 葛饰区极具人气的交通学习公园，不仅可免费借用脚踏车与三轮车、参观实车消防车和巴士，周末还能搭迷你蒸汽小火车。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都葛飾区新宿3-23-19
+  tags:
+  - 亲子
+  - 交通公园
+  - 免费
+  - 户外
+  - 铁道
+  transport: JR常磐线龟有站或金町站转乘巴士至龟有警察署前 步行约5分钟
+  hours: 9:00-17:00（交通游具9:00-16:30）；年末年初休
+  fee: 入园及车辆租借免费（周末迷你SL高中生以上100日元、中小学生30日元）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 日文读作にいじゅく，位于葛饰区而非新宿区，注意勿跑错
+  source_name: 自治体官网
+  source_url: https://www.city.katsushika.lg.jp/institution/1000096/1006892.html
+  verified_at: '2026-12-22'
+  aliases: Niijuku Traffic Park 葛饰新宿交通公园
+- id: PC0398
+  name_cn: 三鹰市星与森与绘本之家
+  name_ja: 三鷹市星と森と絵本の家
+  grade: 4
+  cat_id: T06-03-06
+  area_id: J27-03
+  highlight: 藏身国立天文台三鹰园区内的大正古民居绘本馆，可在榻榻米上免费阅读约两千册宇宙与自然主题绘本，院内还能玩传统童玩。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都三鷹市大沢2-21-3 国立天文台内
+  tags:
+  - 亲子
+  - 绘本
+  - 古民居
+  - 免费
+  - 室内外
+  - 雨天可玩
+  transport: JR武藏境站南口或三鹰站南口转乘小田急巴士至天文台前 步行约5分钟
+  hours: 10:00-17:00；周二及年末年初休
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 顺路可一并免费参观国立天文台三鹰校园的历史望远镜设施
+  source_name: 自治体官网
+  source_url: https://www.city.mitaka.lg.jp/ehon/
+  verified_at: '2026-12-22'
+  aliases: Mitaka Picture Book House in the Astronomical Observatory Forest 三鹰绘本之家
+- id: PC0399
+  name_cn: 板桥博洛尼亚绘本馆
+  name_ja: いたばしボローニャ絵本館
+  grade: 4
+  cat_id: T06-03-06
+  area_id: J19-04
+  highlight: 坐落在板桥区立中央图书馆内的国际绘本宝库，典藏来自约100个国家和地区的逾3万册原版绘本，免费自由翻阅。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都板橋区常盤台4-3-1 板橋区立中央図書館1F
+  tags:
+  - 亲子
+  - 绘本
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东武东上线神板桥站北口 步行约7分钟
+  hours: 9:00-20:00；每月第2个周一及月末最后一天休
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 馆内设脱鞋阅读区与咖啡角，窗外就是平和公园绿地
+  source_name: 自治体官网
+  source_url: https://www.city.itabashi.tokyo.jp/library/bologna/
+  verified_at: '2026-12-22'
+  aliases: Itabashi Bologna Picture Book Library 板桥博洛尼亚绘本馆
+- id: PC0400
+  name_cn: 魔法文学馆（角野荣子儿童文学馆）
+  name_ja: 魔法の文学館（江戸川区角野栄子児童文学館）
+  grade: 4
+  cat_id: T06-03-06
+  area_id: J23-01
+  highlight: 隈研吾为《魔女宅急便》作者角野荣子打造的纯白童话建筑，馆内以草莓红为主色调，收藏约一万册儿童文学与绘本。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江戸川区南葛西7-3-1 なぎさ公園内
+  tags:
+  - 亲子
+  - 绘本
+  - 建筑设计
+  - 室内
+  - 雨天可玩
+  - 需预约
+  transport: 东京Metro东西线葛西站转乘都营巴士约10分钟至魔法の文学館入口
+  hours: 9:30-17:30；周二及年末年初休
+  fee: 成人700日元，4岁-中学生300日元（江户川区居民优惠）
+  reservation: 需预约
+  status: 正常开放
+  notes: 原则上实行日期时段事前预约制，建议提前在官网订票
+  source_name: 运营方／机构
+  source_url: https://kikismuseum.jp/
+  verified_at: '2026-12-22'
+  aliases: Eiko Kadono Children's Literature Museum 魔法文学馆 魔女宅急便文学馆
+- id: PC0401
+  name_cn: 东京巨蛋城 Big-O 无轴摩天轮
+  name_ja: ビッグ・オー
+  grade: 4
+  cat_id: T06-04-01
+  area_id: J05-01
+  highlight: 世界首座无中心轴摩天轮，过山车轨道直接从巨环中央穿过极具视觉冲击，部分座舱还内置卡拉OK设备可边唱边赏夜景。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都文京区春日1-1-1 東京ドームシティ アトラクションズ内
+  tags:
+  - 摩天轮
+  - 夜景
+  - 情侣
+  - 打卡
+  - 步行
+  transport: 东京Metro后乐园站或JR水道桥站 步行约3-5分钟
+  hours: 10:00-21:00（随季节微调）；全年无休
+  fee: 单次1000日元（亦含在游乐园通票内）
+  reservation: 无需预约
+  related_id: P00009
+  status: 正常开放
+  notes: 卡拉OK座舱数量有限，周末晚间排队时间较长
+  source_name: 运营方／机构
+  source_url: https://www.tokyo-dome.co.jp/at-raku/attractions/laqua/big-o
+  verified_at: '2026-12-22'
+  aliases: Big O Ferris Wheel Tokyo Dome City 东京巨蛋摩天轮
+- id: PC0402
+  name_cn: 葛西临海公园钻石与花摩天轮
+  name_ja: ダイヤと花の大観覧車
+  grade: 4
+  cat_id: T06-04-01
+  area_id: J23-01
+  highlight: 高达117米的东京都最高摩天轮，一圈约17分钟，晴日可远眺富士山、东京晴空塔、彩虹大桥与东京湾海景。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江戸川区臨海町6-2 葛西臨海公園内
+  tags:
+  - 摩天轮
+  - 观景
+  - 亲子
+  - 情侣
+  - 海景
+  - 步行
+  transport: JR京叶线葛西临海公园站 步行约6分钟
+  hours: 平日10:00-20:00，周末及节假日10:00-21:00（冬季略早）；1-2月部分周三休
+  fee: 3岁以上800日元
+  reservation: 无需预约
+  related_id: P00277
+  status: 正常开放
+  notes: 傍晚夕阳时段视野最美，大风天气可能暂停运行
+  source_name: 运营方／机构
+  source_url: https://www.senyo.co.jp/kasai/
+  verified_at: '2026-12-22'
+  aliases: Diamond and Flower Ferris Wheel 葛西临海公园摩天轮
+- id: PR006
+  name_cn: 宇宙时钟21摩天轮
+  name_ja: コスモクロック21
+  grade: 4
+  cat_id: T06-04-01
+  area_id: R01-01
+  highlight: 在移动的车厢内看港区水面和夜景，日落前后尤其合适。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 神奈川县横滨市 · コスモクロック21
+  map_url: https://www.google.com/maps/search/?api=1&query=%E3%82%B3%E3%82%B9%E3%83%A2%E3%82%AF%E3%83%AD%E3%83%83%E3%82%AF21%20%E7%A5%9E%E5%A5%88%E5%B7%9D%E5%8E%BF
+  tags:
+  - 亲子
+  - 待核交通
+  transport: 涩谷乘东横线约25分钟到横滨，再转市内交通。
+  notes: 已核常规去程，返程班次与末段接驳待按出行日确认。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/destinations/beyond-tokyo/yokohama.html
+  verified_at: '2026-12-20'
+- id: PC0403
+  name_cn: 读卖乐园 Sky-Go-LAND 摩天轮
+  name_ja: Sky-Go-LAND
+  grade: 3
+  cat_id: T06-04-01
+  area_id: J46-01
+  highlight: 2024年10月新启用的高约60米观景摩天轮，位于多摩丘陵高处，冬季宝珠灯饰期间俯瞰整片灯光秀极其震撼。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都稲城市矢野口4015-1 よみうりランド内
+  tags:
+  - 摩天轮
+  - 夜景
+  - 灯光秀
+  - 亲子
+  - 情侣
+  transport: 京王读卖乐园站搭乘空中缆车约5-10分钟至园内
+  hours: 随读卖乐园营业时间（冬季灯光秀期间延长至20:30）
+  fee: 单次800日元（需另购读卖乐园入园券，或使用一日通票）
+  reservation: 无需预约
+  related_id: P00286
+  status: 正常开放
+  notes: 座舱配备冷暖空调，全天候舒适乘坐
+  source_name: 运营方／机构
+  source_url: https://www.yomiuriland.com/attraction/sky-go-land/
+  verified_at: '2026-12-22'
+  aliases: Yomiuriland Sky-Go-LAND 读卖乐园新摩天轮
+- id: PC0404
+  name_cn: 东京迪士尼海洋 沙漠商队旋转木马
+  name_ja: キャラバンカルーセル
+  grade: 4
+  cat_id: T06-04-02
+  area_id: R14-01
+  highlight: 位于阿拉伯海岸宫殿穹顶下的大型双层旋转木马，可骑乘骆驼、神灯精灵与飞狮，二层视野开阔且全天候不受雨天影响。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 千葉県浦安市舞浜1-13 東京ディズニーシー アラビアンコースト内
+  tags:
+  - 旋转木马
+  - 亲子
+  - 拍照
+  - 室内
+  - 雨天可玩
+  transport: 迪士尼度假区线东京迪士尼海洋站 步行入园至阿拉伯海岸
+  hours: 随东京迪士尼海洋营业时间（通常9:00-21:00）
+  fee: 含在东京迪士尼海洋入园门票内
+  reservation: 无需预约
+  related_id: PR040
+  status: 正常开放
+  notes: 需持有东京迪士尼海洋门票入园，夜间宫殿灯光气氛极佳
+  source_name: 运营方／机构
+  source_url: https://www.tokyodisneyresort.jp/tds/attraction/detail/236/
+  verified_at: '2026-12-22'
+  aliases: Caravan Carousel Tokyo DisneySea 沙漠商队旋转木马
+- id: PC0405
+  name_cn: 东京巨蛋城维纳斯礁湖水上旋转木马
+  name_ja: ヴィーナスラグーン
+  grade: 3
+  cat_id: T06-04-02
+  area_id: J05-01
+  highlight: 建于水池之上的海洋生物主题旋转木马，坐骑不是常见白马而是海豚、海龟、白鲸与海狮，入夜亮灯倒映水面非常梦幻。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都文京区春日1-1-1 東京ドームシティ アトラクションズ内
+  tags:
+  - 旋转木马
+  - 亲子
+  - 夜景
+  - 打卡
+  - 步行
+  transport: 东京Metro后乐园站 步行约3分钟
+  hours: 10:00-21:00（随游乐园营业时间调整）
+  fee: 单次600日元（入园免费，单项购票或通票皆可）
+  reservation: 无需预约
+  related_id: P00009
+  status: 正常开放
+  notes: 无身高限制，幼儿由家长陪同可乘坐，适合带低龄孩子
+  source_name: 运营方／机构
+  source_url: https://www.tokyo-dome.co.jp/at-raku/attractions/laqua/venus-lagoon
+  verified_at: '2026-12-22'
+  aliases: Venus Lagoon Tokyo Dome City 东京巨蛋城旋转木马
+- id: PC0406
+  name_cn: 浅草花屋敷旋转木马
+  name_ja: 浅草花やしき メリーゴーランド
+  grade: 3
+  cat_id: T06-04-02
+  area_id: J06-01
+  highlight: 藏身日本最古老游乐园内的经典复古旋转木马，白色木马与暖色小灯泡极具昭和下町气息，很适合浅草和服打卡。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都台東区浅草2-28-1 浅草花やしき内
+  tags:
+  - 旋转木马
+  - 复古怀旧
+  - 亲子
+  - 拍照
+  - 步行
+  transport: 筑波快线浅草站步行约3分钟，或东京Metro浅草站步行约5分钟
+  hours: 10:00-18:00（随季节及天气调整）；不定期休园
+  fee: 需另购花屋敷入园券（成人1200日元）+ 乘车券5枚（500日元）或通票
+  reservation: 无需预约
+  related_id: P00245
+  status: 正常开放
+  notes: 无年龄与身高限制，4岁以下需中学生以上监护人陪同
+  source_name: 运营方／机构
+  source_url: https://www.hanayashiki.net/archives/238/
+  verified_at: '2026-12-22'
+  aliases: Asakusa Hanayashiki Merry-go-round 浅草花屋敷旋转木马
+- id: PC0407
+  name_cn: 东武铁道 SL大树 蒸汽观光列车
+  name_ja: 東武鉄道 SL大樹（鬼怒川温泉駅転車台）
+  grade: 4
+  cat_id: T06-04-03
+  area_id: R46-03
+  highlight: 往返下今市与鬼怒川温泉的真实燃煤蒸汽观光列车，抵达鬼怒川温泉站后可在站前广场免费观看蒸汽机车转车台调头秀。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 栃木県日光市鬼怒川温泉大原1390（鬼怒川温泉駅前転車台広場）
+  tags:
+  - 观光小火车
+  - 铁道
+  - 亲子
+  - 复古怀旧
+  - 需预约
+  transport: 东武鬼怒川线鬼怒川温泉站 出站即达转车台广场
+  hours: 主要于周末、节假日及旺季运行（每日约3-4往返，转车台演示约10:35起）
+  fee: SL指定席成人1000日元、儿童500日元（需另付基础车资）；转车台观摩免费
+  reservation: 建议预约
+  status: 正常开放
+  notes: 非每日开行，出发前务必在东武SL官网确认当月运行日历
+  source_name: 运营方／机构
+  source_url: https://www.tobu.co.jp/sl/
+  extra_url: https://www.tobu.co.jp/sl/guide/
+  verified_at: '2026-12-22'
+  aliases: Tobu Railway SL Taiju 东武SL大树 鬼怒川蒸汽火车
+- id: PC0408
+  name_cn: 世田谷公园迷你蒸汽火车
+  name_ja: 世田谷公園 ミニSL（ちびくろ号）
+  grade: 3
+  cat_id: T06-04-03
+  area_id: J12-02
+  highlight: 由真实蒸汽机车牵引的公园迷你小火车，绕行约300米绿荫轨道并鸣笛吐白烟，票价仅100日元，深受当地亲子喜爱。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都世田谷区池尻1-5-27 世田谷公園内
+  tags:
+  - 观光小火车
+  - 亲子
+  - 高性价比
+  - 户外
+  - 铁道
+  transport: 东急田园都市线三轩茶屋站或池尻大桥站 步行约18分钟
+  hours: 仅周三、周六、周日及节假日 10:00-12:00、13:00-16:00（12-2月至15:00）
+  fee: 中学生以上100日元，小学生50日元，学龄前儿童免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 仅限周三及周末节假日运行，雨天或恶劣天气停驶
+  source_name: 自治体官网
+  source_url: https://www.city.setagaya.lg.jp/02075/9097.html
+  verified_at: '2026-12-22'
+  aliases: Setagaya Park Mini SL 世田谷公园迷你SL
+- id: PC0409
+  name_cn: 国营常陆海滨公园海滨小火车
+  name_ja: 国営ひたち海浜公園 シーサイドトレイン
+  grade: 3
+  cat_id: T06-04-03
+  area_id: R51-01
+  highlight: 环绕超大型海滨公园约40分钟的观光小火车，当日可无限次上下车，春赏粉蝶花丘、秋赏红扫帚草时最省脚力。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 茨城県ひたちなか市馬渡字大沼605-4 国営ひたち海浜公園内
+  tags:
+  - 观光小火车
+  - 亲子
+  - 花海
+  - 户外
+  - 省力游
+  transport: JR常磐线胜田站东口转乘茨城交通巴士约15分钟至西口
+  hours: 9:30-16:00左右（随公园开闭园时间调整）；周二休（旺季除外）
+  fee: 1日周游券600日元（3岁以上均一，另需公园入园费）
+  reservation: 无需预约
+  related_id: PQ014
+  status: 正常开放
+  notes: 粉蝶花与扫帚草盛放旺季乘车点排队较多，建议早到
+  source_name: 运营方／机构
+  source_url: https://www.hitachikaihin.jp/spot-guide/seaside-train.html
+  verified_at: '2026-12-22'
+  aliases: Hitachi Seaside Park Seaside Train 常陆海滨公园观光小火车
+- id: PC0410
+  name_cn: 三岛天空步道长距离高空滑索
+  name_ja: 三島スカイウォーク ロングジップスライド
+  grade: 4
+  cat_id: T06-04-04
+  area_id: R42-02
+  highlight: 往返全长560米的高空双人滑索，直接飞跃日本最长人行吊桥旁的山谷，晴天时正对富士山滑行极其爽快。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 静岡県三島市笹原新田313 三島スカイウォーク内
+  tags:
+  - 高空滑道
+  - 刺激体验
+  - 富士山景
+  - 户外
+  - 巴士
+  transport: JR三岛站南口5号站台乘东海巴士约25分钟至三島スカイウォーク
+  hours: 9:00-17:00（最终受理视排队情况提前）；全年无休
+  fee: 滑索体验2200日元起（另需吊桥入场费成人1100日元起）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 限小学四年级以上或身高140cm以上、体重100kg以下；穿裙子或凉鞋不可
+  source_name: 运营方／机构
+  source_url: https://mishima-skywalk.jp/activities/
+  verified_at: '2026-12-22'
+  aliases: Mishima Skywalk Long Zip Slide 三岛天空步道滑索
+- id: PC0411
+  name_cn: 秩父重力公园峡谷高空滑索
+  name_ja: 秩父ジオグラビティパーク キャニオンフライ
+  grade: 4
+  cat_id: T06-04-04
+  area_id: R30-01
+  highlight: 依托荒川溪谷旧桥墩建成的极限重力乐园，可沿高空钢索横跨深达50米的溪谷，还能叠加体验峡谷吊桥与蹦极。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 埼玉県秩父市荒川贄川730-4
+  tags:
+  - 高空滑道
+  - 刺激体验
+  - 溪谷
+  - 户外
+  - 建议预约
+  transport: 秩父铁道三峰口站 步行约10分钟
+  hours: 9:00-17:00（冬季或恶劣天气休业，以官网日历为准）
+  fee: 峡谷步桥+滑索套票约3500日元起
+  reservation: 建议预约
+  status: 正常开放
+  notes: 需年满15岁或身高140cm以上（依项目规定），须穿运动鞋
+  source_name: 运营方／机构
+  source_url: https://gravitypark.jp/
+  verified_at: '2026-12-22'
+  aliases: Geo Gravity Park Chichibu Canyon Fly 秩父高空滑索
+- id: PC0412
+  name_cn: 伊豆格兰帕尔公园高空滑索风KAZE
+  name_ja: 伊豆ぐらんぱる公園 ジップライン〜風KAZE〜
+  grade: 3
+  cat_id: T06-04-04
+  area_id: R44-02
+  highlight: 往返400米的高空滑索横跨公园中央广场，白天俯瞰伊豆海景，夜间还能滑行在荣获大奖的灯光秀彩海正上方。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 静岡県伊東市富戸1090 伊豆ぐらんぱる公園内
+  tags:
+  - 高空滑道
+  - 亲子
+  - 灯光秀
+  - 户外
+  - 巴士
+  transport: 伊豆急行线伊豆高原站转乘东海巴士约20分钟至ぐらんぱる公園
+  hours: 昼场9:30-17:00（冬季至16:00）；夜场灯光秀另行售票开放
+  fee: 滑索1400日元（另需公园昼场入园费成人1600-1700日元）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 限身高120cm以上、体重30-100kg；昼夜两场需分别购票
+  source_name: 运营方／机构
+  source_url: https://www.granpal.com/attraction/zipline/
+  verified_at: '2026-12-22'
+  aliases: Izu Granpal Park Zipline Kaze 伊豆格兰帕尔高空滑索

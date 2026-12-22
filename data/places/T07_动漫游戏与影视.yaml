@@ -1,0 +1,3136 @@
+- id: P00060
+  name_cn: 三鹰之森吉卜力美术馆
+  name_ja: 三鷹の森ジブリ美術館
+  grade: 5
+  cat_id: T07-01-01
+  area_id: J27-02
+  highlight: 动画创作过程与建筑空间相互呼应，建议拿到预约票后再安排三鹰行程。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都三鹰市下连雀1-1-83
+  tags:
+  - 巡礼
+  - 步行
+  transport: 三鹰站 JR线 步行15分钟
+  hours: '10:00～18:00 周一 周三 周四 周五 周六 周日 节假日 ※因季节或时期而有所变动 / 休息日: 周二 年末年初 不定期休息 ※有长期闭馆期，详情请确认官网。'
+  fee: 普通费用:1,000日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/60/index.html
+  extra_url: https://www.ghibli-museum.jp/en/
+  verified_at: '2026-12-20'
+  aliases: 三鹰の森ジブリ美术馆 三鹰之森吉卜力美术馆 三鷹の森ジブリ美術館
+- id: P00173
+  name_cn: 东京工艺大学杉并动画博物馆
+  name_ja: 東京工芸大学 杉並アニメーションミュージアム
+  grade: 4
+  cat_id: T07-01-01
+  area_id: J15-03
+  highlight: 荻洼站附近可安排东京工艺大学杉并动画博物馆（动画博物馆），作品爱好者可把这里加入巡礼路线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都杉并区上荻3-29-5杉并会馆3层
+  tags:
+  - 巡礼
+  - 免费
+  - 步行
+  - 巴士
+  - 地铁
+  transport: 荻洼站 JR中央线 东京Metro地铁丸之内线 荻洼警署前巴士站 步行2分钟
+  hours: '10:00～18:00 周二至周五 周六 周日 节假日 ※因上映或展示日程而异 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/173/index.html
+  extra_url: http://sam.or.jp/chinese_home
+  verified_at: '2026-12-20'
+  aliases: 东京工芸大学 杉并アニメーションミュージアム 东京工艺大学杉并动画博物馆 東京工芸大学杉並アニメーションミュージアム
+- id: P01697
+  name_cn: 东映动画博物馆
+  name_ja: 東映アニメーションミュージアム
+  grade: 4
+  cat_id: T07-01-01
+  area_id: J20-01
+  highlight: 东映动画博物馆（动画博物馆），作品爱好者可把这里加入巡礼路线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都练马区东大泉2-10-5
+  tags:
+  - 巡礼
+  - 免费
+  hours: '11:00～16:00 ※入场截止时间为营业结束前30分钟 / 休息日: 周三 不定期休息 请查看东映动画博物馆的官网。'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1697/index.html
+  extra_url: https://museum.toei-anim.co.jp/
+  verified_at: '2026-12-20'
+  aliases: 东映アニメーションミュージアム 东映动画博物馆 東映アニメーションミュージアム
+- id: P01856
+  name_cn: 动漫东京站
+  name_ja: アニメ東京ステーション
+  grade: 3
+  cat_id: T07-01-01
+  area_id: J16-01
+  highlight: 池袋车站附近可安排动漫东京站（动画博物馆），作品爱好者可把这里加入巡礼路线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都丰岛区南池袋2丁目25-5 藤久大厦东5号馆 B１F～２F
+  tags:
+  - 巡礼
+  - 免费
+  - 步行
+  - 地铁
+  transport: 池袋车站 JR山手线 JR埼京线 JR湘南新宿线 西武池袋线 东京地铁丸之内线 东京地铁有乐町线 步行4分钟
+  hours: '11:00～19:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前15分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※休息日与节假日重合时当天照常营业，第二天改为临时休息日'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1856/index.html
+  extra_url: https://animetokyo.jp/
+  verified_at: '2026-12-20'
+  aliases: アニメ东京ステーション 动漫东京站 アニメ東京ステーション
+- id: PC0413
+  name_cn: 川崎市 藤子·F·不二雄博物馆
+  name_ja: 川崎市 藤子・F・不二雄ミュージアム
+  grade: 5
+  cat_id: T07-01-02
+  area_id: R02-03
+  highlight: 哆啦A梦之父官方纪念美术馆，珍藏大量手绘原画、复原大师书房、限定短片影院与屋顶任意门空地，附设人气主题咖啡厅。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県川崎市多摩区長尾2-8-1
+  tags:
+  - 动漫
+  - 漫画
+  - 亲子
+  - 室内
+  - 预约
+  - 一日游
+  transport: JR/小田急 登户站 乘直达角色接驳巴士约9分钟
+  hours: 10:00–18:00；周二及年末年初休馆
+  fee: 一般1,000日元（完全日期时间指定预约制）
+  reservation: 需预约
+  status: 正常开放
+  notes: 现场不售票，必须提前在线购买指定入馆时段的电子票或罗森取票
+  source_name: 运营方／机构
+  source_url: https://fujiko-museum.com/
+  verified_at: '2026-12-22'
+  aliases: Fujiko F. Fujio Museum Doraemon Museum 哆啦A梦博物馆
+- id: P00994
+  name_cn: 长谷川町子美术馆
+  name_ja: 長谷川町子美術館
+  grade: 4
+  cat_id: T07-01-02
+  area_id: J12-08
+  highlight: 长谷川町子美术馆的看点包括日本画、西洋画，作品爱好者可把这里加入巡礼路线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都世田谷区樱新町 1-30-6
+  tags:
+  - 巡礼
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 樱新町站 东急田园都市线 西出口 步行7分钟
+  hours: '10:00～17:30 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前60分钟 / 休息日: 周一 年末年初 不定期休息 休息日逢节假日则次日休息 ※换展期间'
+  fee: 普通费用:900日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/994/index.html
+  extra_url: https://www.hasegawamachiko.jp/
+  verified_at: '2026-12-20'
+- id: P01777
+  name_cn: 丰岛区立 常盘庄漫画博物馆
+  name_ja: 豊島区立 トキワ荘マンガミュージアム
+  grade: 4
+  cat_id: T07-01-02
+  area_id: J16-01
+  highlight: 丰岛区立 常盘庄漫画博物馆的看点包括拉面，作品爱好者可把这里加入巡礼路线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都丰岛区南长崎3-9-22 南长崎花咲公园内
+  tags:
+  - 巡礼
+  - 步行
+  - 现金
+  transport: 落合南长崎站 都营大江户线 A2出口 步行5分钟
+  hours: '10:00～18:00 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 ※周一如果是节假日则顺延至第二天 ※展品更换期间'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1777/index.html
+  extra_url: https://tokiwasomm.jp/cn/
+  verified_at: '2026-12-20'
+  aliases: 丰岛区立 トキワ荘マンガミュージアム 丰岛区立常盘庄漫画博物馆 豊島区立トキワ荘マンガミュージアム
+- id: PB105
+  name_cn: 东京史努比博物馆
+  name_ja: スヌーピーミュージアム
+  grade: 4
+  cat_id: T07-01-02
+  area_id: J32-01
+  highlight: 以《花生漫画》及史努比为主题，适合与南町田购物和公园行程放在一起。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 東京都町田市鶴間3-1-4
+  tags:
+  - 巡礼
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 亲子
+  transport: 南町田Grandberry Park站，勿在町田站下车
+  notes: 片区仅供索引，实际位置请按地址和交通栏查找。
+  source_name: 运营方／机构
+  source_url: https://snoopymuseum.tokyo/s/smt/page/access
+  verified_at: '2026-12-20'
+  aliases: Snoopy Museum Tokyo 史努比美术馆 スヌーピーミュージアム 东京史努比博物馆
+- id: PC0414
+  name_cn: 乌龙派出所纪念馆
+  name_ja: こち亀記念館
+  grade: 4
+  cat_id: T07-01-02
+  area_id: J22-02
+  highlight: 2025年3月在龟有盛大开馆的官方常设漫画馆，设定为两津勘吉偷偷在派出所楼上建起的五层纪念馆，充满互动机关与原画展示。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都葛飾区亀有3-32-17
+  tags:
+  - 动漫
+  - 漫画
+  - 亲子
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR常磐线 龟有站 南口 步行约3分钟
+  hours: 10:00–18:00；每月第3个周二及年末年初休馆
+  fee: 一般700日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 建议提前官网购票，逛完可顺路打卡龟有街头十余座乌龙派出所铜像
+  source_name: 运营方／机构
+  source_url: https://kochikame-kinenkan-official.jp/
+  verified_at: '2026-12-22'
+  aliases: Kochikame Memorial Museum 两津勘吉纪念馆 龟有乌龙派出所馆
+- id: P00973
+  name_cn: 田河水泡·野良黑馆
+  name_ja: 田河水泡・のらくろ館
+  grade: 3
+  cat_id: T07-01-02
+  area_id: J08-05
+  highlight: 森下站附近可安排田河水泡·野良黑馆（漫画馆），作品爱好者可把这里加入巡礼路线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区森下 3-12-17
+  tags:
+  - 巡礼
+  - 免费
+  - 步行
+  transport: 森下站 都营新宿线 大江户线 A6号出口 步行8分钟
+  hours: '9:00～21:00 周一至周五 周六 周日 节假日 / 休息日: 周一 年末年初 ※第1、3个周一（逢法定假节日则开馆）'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/973/index.html
+  extra_url: https://www.kcf.or.jp/morishita/josetsu/norakuro/
+  verified_at: '2026-12-20'
+  aliases: 田河水泡・のらくろ馆 田河水泡·野良黑馆 田河水泡・のらくろ館
+- id: P01851
+  name_cn: 立川漫画公园 (A Certain Scientific Railgun)
+  name_ja: 立川まんがぱーく（とあるシリーズ自動販売機）
+  grade: 3
+  cat_id: T07-01-02
+  area_id: J25-01
+  highlight: 立川漫画公园 (A Certain Scien的看点包括动漫，作品爱好者可把这里加入巡礼路线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都立川市锦町3-2-26 利川市儿童未来中心2楼
+  tags:
+  - 巡礼
+  - 步行
+  - 现金
+  transport: 立川站 中央线 南武线 青梅线 五日市线 步行13分钟
+  hours: '10:00～18:00 周一至周五 周六 10:00～18:00 周日 节假日 ※因季节或时期而有所变动 / 休息日: 全年无休'
+  fee: 普通费用:400日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1851/index.html
+  extra_url: https://mangapark.jp
+  verified_at: '2026-12-20'
+  aliases: 立川まんがぱーく(とあるシリーズ自动贩売机) 立川漫画公园(ACertainScientificRailgun) 立川まんがぱーく（とあるシリーズ自動販売機）
+- id: P01854
+  name_cn: 东京华纳兄弟哈利波特影城
+  name_ja: ワーナー ブラザース スタジオツアー東京 – メイキング・オブ・ハリー・ポッター
+  grade: 5
+  cat_id: T07-01-03
+  area_id: J20-02
+  highlight: 按摄影棚布景、服装与幕后制作细看，影迷可单独留半天并提前约票。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都练马区春日町1-1-7
+  tags:
+  - 巡礼
+  - 亲子
+  - 信用卡
+  transport: 丰岛园站 西武池袋线 都营大江户线
+  hours: '※因季节或时期而有所变动 / 休息日: 不定期休息'
+  fee: '普通费用: 7,000日元'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1854/index.html
+  extra_url: https://www.wbstudiotour.jp/en/tickets/
+  verified_at: '2026-12-20'
+  aliases: ワーナー ブラザース スタジオツアー东京 – メイキング・オブ・ハリー・ポッター 东京华纳兄弟哈利波特影城 ワーナーブラザーススタジオツアー東京–メイキング・オブ・ハリー・ポッター
+- id: PC0415
+  name_cn: 日光江户村
+  name_ja: EDO WONDERLAND 日光江戸村
+  grade: 4
+  cat_id: T07-01-03
+  area_id: R46-03
+  highlight: 高度还原江户街镇、宿场与武家屋敷的时代剧外景影城兼文化主题村，可看忍者动作剧、花魁游行并租借古装变身互动。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 栃木県日光市柄倉470-2
+  tags:
+  - 影视
+  - 文化
+  - 亲子
+  - 户外
+  - 演出
+  - 一日游
+  transport: 东武鬼怒川线 鬼怒川温泉站 乘路线巴士约15分钟即达
+  hours: 夏期 9:00–17:00；冬期 9:30–16:00；周三休村（节假日除外）
+  fee: 成人一日通行证5,800日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 12月上旬有约两周冬季维护休村，出行前请查营业日历
+  source_name: 运营方／机构
+  source_url: https://edowonderland.net/
+  verified_at: '2026-12-22'
+  aliases: EDO WONDERLAND Nikko Edomura 日光江户村
+- id: PC0416
+  name_cn: 东宝摄影棚（正门哥斯拉像与壁画）
+  name_ja: 東宝スタジオ
+  grade: 3
+  cat_id: T07-01-03
+  area_id: J12-06
+  highlight: 孕育《哥斯拉》与黑泽明《七武士》的日本电影殿堂摄影棚，平日外部正门矗立铜制哥斯拉像与巨幅七武士壁画可供影迷免费朝圣。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都世田谷区成城1-4-1
+  tags:
+  - 影视
+  - 特摄
+  - 打卡
+  - 免费
+  - 户外
+  - 步行
+  transport: 小田急线 成城学园前站 南口 步行约10分钟
+  hours: 外部正门雕像与壁画全天可参观（摄影棚内部仅限不定期公式见学团）
+  fee: 免费（仅外部参观）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 摄影棚内部平日不对一般公众开放，请勿越界进入拍摄区
+  source_name: 运营方／机构
+  source_url: https://www.tohostudio.jp/general/access.html
+  verified_at: '2026-12-22'
+  aliases: TOHO STUDIOS 东宝工作室 东宝影城
+- id: PC0417
+  name_cn: 富士电视台本社大楼（球体展望室）
+  name_ja: フジテレビ本社ビル（球体展望室はちたま）
+  grade: 3
+  cat_id: T07-01-03
+  area_id: J03-08
+  highlight: 丹下健三设计的台场标志性银色球体电视台建筑，可登25楼球体展望室俯瞰彩虹大桥与东京湾，并逛剧集动漫展示与周边商店。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区台場2-4-8
+  tags:
+  - 影视
+  - 建筑
+  - 观景
+  - 亲子
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 百合海鸥线 台场站 步行约3分钟；临海线 东京电讯站 步行约5分钟
+  hours: 10:00–18:00（最终入场17:30）；周一休馆（遇节假日顺延）
+  fee: 1–7楼免费 / 球体展望室一般800日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 常配合热播剧集和海贼王等动画举办专题展示，适合与台场商圈同游
+  source_name: 运营方／机构
+  source_url: https://www.fujitv.com/ja/visit_fujitv/
+  verified_at: '2026-12-22'
+  aliases: Fuji TV Building Hachitama Observation Room 富士电视台
+- id: P01834
+  name_cn: 常盘庄漫画站台
+  name_ja: トキワ荘マンガステーション
+  grade: 3
+  cat_id: T07-01-05
+  area_id: J16-01
+  highlight: 椎名町站附近可安排常盘庄漫画站台（角色常设展馆），作品爱好者可把这里加入巡礼路线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都丰岛区南长崎2-3-2
+  tags:
+  - 巡礼
+  - 免费
+  - 步行
+  transport: 椎名町站 西武池袋线 南出口 步行12分钟
+  hours: '10:00～18:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前10分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1834/index.html
+  verified_at: '2026-12-20'
+  aliases: トキワ荘マンガステーション 常盘庄漫画站台
+- id: PC0418
+  name_cn: 丰岛区 常盘庄通休息处
+  name_ja: 豊島区 トキワ荘通りお休み処
+  grade: 3
+  cat_id: T07-01-05
+  area_id: J16-01
+  highlight: 南长崎常盘庄通上的免费漫画文化常设展示室，二楼等比复原漫画家寺田博雄昔日居室，一楼提供经典漫画阅览与圣地地图。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区南長崎2-3-2
+  tags:
+  - 动漫
+  - 漫画
+  - 历史
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 西武池袋线 椎名町站 步行约13分钟；大江户线 落合南长崎站 步行约10分钟
+  hours: 10:00–18:00；周一及年末年初休馆
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 可与常盘庄漫画博物馆、昭和复古馆串联为南长崎漫画圣地半日线
+  source_name: 自治体官网
+  source_url: https://www.toshima-mirai.jp/tokiwaso/
+  verified_at: '2026-12-22'
+  aliases: Tokiwaso Street Rest Area 常盘庄通休憩处
+- id: PC0419
+  name_cn: 大洗少女与战车画廊
+  name_ja: 大洗ガルパンギャラリー
+  grade: 3
+  cat_id: T07-01-05
+  area_id: R53-01
+  highlight: 位于大洗海滨市场内的《少女与战车》官方常设展示与周边空间，陈列声优签名、剧照设定、战车模型与大洗限定商品。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 茨城県東茨城郡大洗町港中央11-2 大洗シーサイドステーション2F
+  tags:
+  - 动漫
+  - 巡礼
+  - 购物
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 一日游
+  transport: 鹿岛临海铁道 大洗站 步行约12分钟或乘循环巴士
+  hours: 10:00–18:00；不定休
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 大洗动漫圣地巡礼的核心补给站，可与周边商店街和矶前神社同日安排
+  source_name: 运营方／机构
+  source_url: https://www.oarai-info.jp/essay/postid_4868/
+  extra_url: https://oaraigpg.stores.jp/
+  verified_at: '2026-12-22'
+  aliases: Oarai Garupan Gallery Girls und Panzer Gallery 少女与战车展馆
+- id: PC0420
+  name_cn: 旧秩父桥（《未闻花名》取景地）
+  name_ja: 旧秩父橋
+  grade: 4
+  cat_id: T07-02-01
+  area_id: R30-01
+  highlight: 人气动画《我们仍未知道那天所看见的花的名字。》标志性片头与主视觉取景桥，1931年建成的复古混凝土拱桥现作人行观景桥。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 埼玉県秩父市中村町4丁目・寺尾（荒川架橋）
+  tags:
+  - 动漫
+  - 巡礼
+  - 拍照
+  - 历史
+  - 免费
+  - 户外
+  - 一日游
+  transport: 西武秩父站或秩父铁道秩父站 乘西武观光巴士至秩父桥下车步行约2分钟
+  hours: 全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 可与秩父神社、定林寺等其他《未闻花名》取景地组成秩父圣地巡礼一日游
+  source_name: 自治体官网
+  source_url: https://www.pref.saitama.lg.jp/b0112/kanko-tiiki-info/bus2.html
+  verified_at: '2026-12-22'
+  aliases: Old Chichibu Bridge Anohana 旧秩父桥 未闻花名
+- id: PC0421
+  name_cn: 圣迹樱丘伊吕波坂（《侧耳倾听》取景地）
+  name_ja: いろは坂（聖蹟桜ヶ丘）
+  grade: 3
+  cat_id: T07-02-01
+  area_id: J45-02
+  highlight: 吉卜力经典《侧耳倾听》中月岛雫奔跑追猫的蜿蜒坡道与阶梯原型，登顶樱丘环岛可眺望多摩川谷地，车站发车铃也是主题曲。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都多摩市桜ヶ丘1丁目・4丁目周辺
+  tags:
+  - 动漫
+  - 巡礼
+  - 散步
+  - 拍照
+  - 免费
+  - 户外
+  - 步行
+  transport: 京王线 圣迹樱丘站 西口 步行约10分钟至坂道入口
+  hours: 全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 沿线为普通居民住宅区，建议在车站领取多摩市官方巡礼地图并文明游览
+  source_name: 自治体官网
+  source_url: https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/016/157/202504seisekimapomote.pdf
+  verified_at: '2026-12-22'
+  aliases: Seiseki-Sakuragaoka Irohazaka Whisper of the Heart 侧耳倾听圣地
+- id: PC0422
+  name_cn: 田端站南口坡道（《天气之子》取景地）
+  name_ja: JR田端駅南口 坂道
+  grade: 3
+  cat_id: T07-02-01
+  area_id: J17-04
+  highlight: 新海诚动画电影《天气之子》中帆高与阳菜重逢的关键场景原型，简朴小站与高台坡道、电车轨道交织出浓厚的东京日常感。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都北区東田端1-17-1付近（JR田端駅南口）
+  tags:
+  - 动漫
+  - 巡礼
+  - 拍照
+  - 免费
+  - 户外
+  - 步行
+  transport: JR山手线/京滨东北线 田端站 南口 出站即达
+  hours: 全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 属普通通勤小站，出站无电梯，拍照请避开早晚高峰并注意礼让居民
+  source_name: 巡礼资料／媒体报道
+  source_url: https://www.tenkinokoseichi.link/kita/tabataeki-minamiguchi.html
+  verified_at: '2026-12-22'
+  aliases: Tabata Station South Exit Weathering with You 天气之子
+- id: PC0423
+  name_cn: 江之电极乐寺站
+  name_ja: 江ノ電 極楽寺駅
+  grade: 4
+  cat_id: T07-02-02
+  area_id: R03-03
+  highlight: 入选关东车站百选的木造古朴小站，因《倒数第二次恋爱》《海街日记》等多部镰仓日剧电影频繁在此取景而成为影迷朝圣地。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 神奈川県鎌倉市極楽寺3-7-4
+  tags:
+  - 影视
+  - 巡礼
+  - 铁道
+  - 拍照
+  - 免费
+  - 户外
+  - 一日游
+  transport: 江之岛电铁 极乐寺站 出站即达
+  hours: 全天开放（车站运营时间同江之电）
+  fee: 免费（仅外观与周边）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 邻近红色复古邮筒与极乐洞隧道樱桥，拍照时切勿进入轨道区
+  source_name: 当地观光／媒体资料
+  source_url: https://www.bam-kamakura.com/event/3018
+  verified_at: '2026-12-22'
+  aliases: Gokurakuji Station Enoden 极乐寺站 倒数第二次恋爱 海街日记
+- id: PC0424
+  name_cn: 惠比寿花园广场 时钟广场
+  name_ja: 恵比寿ガーデンプレイス 時計広場
+  grade: 3
+  cat_id: T07-02-02
+  area_id: J13-05
+  highlight: 经典日剧《花样男子》道明寺与杉菜初约会“时钟广场一点见”的取景地，红砖欧风建筑与冬季巴卡拉水晶吊灯皆极具仪式感。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区恵比寿4-20 恵比寿ガーデンプレイス内
+  tags:
+  - 影视
+  - 巡礼
+  - 拍照
+  - 夜景
+  - 免费
+  - 户外
+  - 步行
+  transport: JR惠比寿站 东口经空中走廊步行约5分钟
+  hours: 广场区域全天开放
+  fee: 免费
+  reservation: 无需预约
+  related_id: P00049
+  status: 正常开放
+  notes: 11月至次年1月冬季点灯季人流较旺，可顺路逛惠比寿啤酒纪念馆与写真美术馆
+  source_name: 自治体官网
+  source_url: https://www.locationbox.metro.tokyo.lg.jp/location/list/320/
+  verified_at: '2026-12-22'
+  aliases: Yebisu Garden Place Clock Square 花样男子取景地
+- id: PC0425
+  name_cn: 南长崎 常盘庄通
+  name_ja: トキワ荘通り
+  grade: 3
+  cat_id: T07-02-03
+  area_id: J16-01
+  highlight: 手冢治虫、藤子不二雄、石之森章太郎等巨匠青春起步的日本漫画圣地街区，串联漫画博物馆、休憩处、松叶拉面与昭和复古街景。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区南長崎2丁目〜3丁目周辺
+  tags:
+  - 动漫
+  - 漫画
+  - 历史
+  - 街区
+  - 免费
+  - 户外
+  - 步行
+  transport: 都营大江户线 落合南长崎站 A2出口 步行约5分钟
+  hours: 街区全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 周一多数相关场馆休馆，推荐周二至周日前来完整体验漫画街区
+  source_name: 自治体官网
+  source_url: https://www.city.toshima.lg.jp/132/miryoku/meguru/sanpo/tokiwaso-map.html
+  verified_at: '2026-12-22'
+  aliases: Tokiwaso Street Minami-Nagasaki 常盘庄漫画街
+- id: PC0426
+  name_cn: 大洗 曲松商店街
+  name_ja: 大洗 曲がり松商店街
+  grade: 3
+  cat_id: T07-02-03
+  area_id: R53-01
+  highlight: 动画《少女与战车》完整取景的老牌港口商店街，数十家老店门前摆放不同角色等身看板，剧内名场景与特色联名小吃遍布街头。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 茨城県東茨城郡大洗町磯浜町周辺
+  tags:
+  - 动漫
+  - 巡礼
+  - 街区
+  - 拍照
+  - 免费
+  - 户外
+  - 一日游
+  transport: 鹿岛临海铁道 大洗站 步行约15分钟或租自行车游览
+  hours: 街区全天开放（沿街店铺多为10:00–17:00，周三休店较多）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 推荐在大洗站租借自行车串联曲松商店街、大洗画廊与大洗矶前神社
+  source_name: 当地观光／商店街协会
+  source_url: https://www.magarimatu.com/gpp/
+  extra_url: https://www.oarai-info.jp/essay/postid_4868/
+  verified_at: '2026-12-22'
+  aliases: Oarai Magarimatsu Shopping Street Girls und Panzer 大洗曲松商店街
+- id: PC0427
+  name_cn: 樱新町 海螺小姐通
+  name_ja: サザエさん通り
+  grade: 3
+  cat_id: T07-02-03
+  area_id: J12-08
+  highlight: 连接樱新町站与长谷川町子美术馆约500米的国民漫画原型街区，街灯旗帜、店铺橱窗与街头铜像满是海螺小姐一家温馨氛围。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都世田谷区桜新町1-8周辺
+  tags:
+  - 动漫
+  - 漫画
+  - 街区
+  - 散步
+  - 免费
+  - 户外
+  - 步行
+  transport: 东急田园都市线 樱新町站 西口 出站即达
+  hours: 街区全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 适合与长谷川町子美术馆及纪念馆打包游览，春季沿街八重樱极美
+  source_name: 当地观光／商店街协会
+  source_url: https://www.sakurashinmachi.net/sakurashinmachi/
+  verified_at: '2026-12-22'
+  aliases: Sazae-san Street Sakurashinmachi 海螺小姐街
+- id: PC0428
+  name_cn: 调布 天神通商店街
+  name_ja: 天神通り商店街
+  grade: 3
+  cat_id: T07-02-03
+  area_id: J31-02
+  highlight: 漫画大师水木茂生活五十年的“妖怪之街”核心商店街，沿街立有鬼太郎、眼珠老爹、猫娘等雕塑，2024年末鬼太郎茶屋亦迁入此街。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都調布市布田1-34周辺
+  tags:
+  - 动漫
+  - 巡礼
+  - 街区
+  - 拍照
+  - 免费
+  - 户外
+  - 步行
+  transport: 京王线 调布站 中央口 步行约3分钟
+  hours: 街区全天开放（沿街店铺多为10:00–19:00）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 可串联鬼太郎广场、咯咯咯画廊与深大寺组成调布水木茂主题一日线
+  source_name: 自治体官网
+  source_url: https://www.city.chofu.lg.jp/040040/p023079.html
+  verified_at: '2026-12-22'
+  aliases: Tenjin-dori Shopping Street Chofu Kitaro 调布鬼太郎商店街
+- id: P01717
+  name_cn: 机动战士高达雕像
+  name_ja: 「機動戦士ガンダム」モニュメント
+  grade: 4
+  cat_id: T07-02-04
+  area_id: J15-03
+  highlight: 机动战士高达雕像（角色雕像），作品爱好者可把这里加入巡礼路线。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都杉并区上井草3-32-1
+  tags:
+  - 巡礼
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1717/index.html
+  verified_at: '2026-12-20'
+  aliases: 「机动戦士ガンダム」モニュメント 机动战士高达雕像 「機動戦士ガンダム」モニュメント
+- id: P01864
+  name_cn: 哥斯拉等比头雕
+  name_ja: ゴジラヘッド
+  grade: 4
+  cat_id: T07-02-04
+  area_id: J04-03
+  highlight: 哥斯拉等比头雕的看点包括歌舞伎，作品爱好者可把这里加入巡礼路线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新宿区东京都新宿区歌舞伎町1-19-1（新宿KOMA剧场旧址）
+  tags:
+  - 巡礼
+  - 步行
+  transport: 新宿站 JR山手线 步行5分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1864/index.html
+  extra_url: https://shinjuku-toho-bldg.toho.co.jp/index.html
+  verified_at: '2026-12-20'
+  aliases: ゴジラヘッド 哥斯拉等比头雕
+- id: P00937
+  name_cn: 《鬼太郎》角色雕像
+  name_ja: 「ゲゲゲの鬼太郎」キャラクターモニュメント
+  grade: 2
+  cat_id: T07-02-04
+  area_id: J31-02
+  highlight: 《鬼太郎》角色雕像的看点包括雕塑、动漫，作品爱好者可把这里加入巡礼路线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都调布市天神通商店街
+  tags:
+  - 巡礼
+  - 步行
+  transport: 调布站 京王线 北出口 步行2分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/937/index.html
+  extra_url: https://www.city.chofu.lg.jp/040040/p023079.html
+  verified_at: '2026-12-20'
+  aliases: 「ゲゲゲの鬼太郎」キャラクターモニュメント 《鬼太郎》角色雕像
+- id: P01183
+  name_cn: 海螺小姐铜像
+  name_ja: サザエさん銅像
+  grade: 2
+  cat_id: T07-02-04
+  area_id: J12-08
+  highlight: 海螺小姐铜像（角色雕像），作品爱好者可把这里加入巡礼路线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都世田谷区“樱新町站”附近及“海螺小姐大街”的岗亭前
+  tags:
+  - 巡礼
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1183/index.html
+  verified_at: '2026-12-20'
+  aliases: サザエさん铜像 海螺小姐铜像 サザエさん銅像
+- id: P01228
+  name_cn: 乌龙派出所铜像
+  name_ja: こち亀銅像
+  grade: 2
+  cat_id: T07-02-04
+  area_id: J22-02
+  highlight: 龟有站附近可安排乌龙派出所铜像（角色雕像），作品爱好者可把这里加入巡礼路线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都葛饰区龟有
+  tags:
+  - 巡礼
+  - 免费
+  transport: 龟有站 JR常磐线
+  hours: ※无营业时间限制（公园等设施）
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1228/index.html
+  extra_url: http://yydotto.com/kameshoukyou/index.html
+  verified_at: '2026-12-20'
+  aliases: こち亀铜像 乌龙派出所铜像 こち亀銅像
+- id: P01696
+  name_cn: 大泉ANIME GATE
+  name_ja: 大泉アニメゲート
+  grade: 2
+  cat_id: T07-02-04
+  area_id: J20-01
+  highlight: 大泉ANIME GATE（角色雕像），作品爱好者可把这里加入巡礼路线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都练马区东大泉1-28
+  tags:
+  - 巡礼
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1696/index.html
+  extra_url: https://animation-nerima.jp/map/animegate/
+  verified_at: '2026-12-20'
+  aliases: 大泉アニメゲート 大泉ANIMEGATE
+- id: P01718
+  name_cn: 常盘庄旧址南长崎的雕像等
+  name_ja: 南長崎・トキワ荘ゆかりの地のモニュメント等
+  grade: 2
+  cat_id: T07-02-04
+  area_id: J16-01
+  highlight: 常盘庄旧址南长崎的雕像等（角色雕像），作品爱好者可把这里加入巡礼路线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都丰岛区南长崎周边
+  tags:
+  - 巡礼
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1718/index.html
+  verified_at: '2026-12-20'
+  aliases: 南长崎・トキワ荘ゆかりの地のモニュメント等 常盘庄旧址南长崎的雕像等 南長崎・トキワ荘ゆかりの地のモニュメント等
+- id: P01723
+  name_cn: 《Captain Tsubasa》铜像
+  name_ja: 『キャプテン翼』銅像
+  grade: 2
+  cat_id: T07-02-04
+  area_id: J22-03
+  highlight: 《Captain Tsubasa》铜像（角色雕像），作品爱好者可把这里加入巡礼路线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都葛饰区四木、立石
+  tags:
+  - 巡礼
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1723/index.html
+  verified_at: '2026-12-20'
+  aliases: 『キャプテン翼』铜像 《CaptainTsubasa》铜像 『キャプテン翼』銅像
+- id: P01733
+  name_cn: 鬼太郎广场
+  name_ja: 鬼太郎ひろば
+  grade: 2
+  cat_id: T07-02-04
+  area_id: J31-02
+  highlight: 鬼太郎广场（角色雕像），作品爱好者可把这里加入巡礼路线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都调布市下石原1丁目58番地5
+  tags:
+  - 巡礼
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1733/index.html
+  verified_at: '2026-12-20'
+  aliases: 鬼太郎ひろば 鬼太郎广场
+- id: P01736
+  name_cn: 凯蒂猫与巧虎雕像
+  name_ja: ハローキティとしまじろうのモニュメント
+  grade: 2
+  cat_id: T07-02-04
+  area_id: J45-01
+  highlight: 凯蒂猫与巧虎雕像（角色雕像），作品爱好者可把这里加入巡礼路线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都多摩市多摩中心 巧虎广场
+  tags:
+  - 巡礼
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1736/index.html
+  verified_at: '2026-12-20'
+  aliases: ハローキティとしまじろうのモニュメント 凯蒂猫与巧虎雕像
+- id: P01740
+  name_cn: 高达与扎古（机动战士高达）雕像
+  name_ja: 『機動戦士ガンダム』に登場する「ガンダム」及び「ザク」のモニュメント
+  grade: 2
+  cat_id: T07-02-04
+  area_id: J46-01
+  highlight: 高达与扎古（机动战士高达）雕像（角色雕像），作品爱好者可把这里加入巡礼路线。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都稻城市东长沼516-2
+  tags:
+  - 巡礼
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1740/index.html
+  verified_at: '2026-12-20'
+  aliases: 『机动戦士ガンダム』に登场する「ガンダム」及び「ザク」のモニュメント 高达与扎古（机动战士高达）雕像 『機動戦士ガンダム』に登場する「ガンダム」及び「ザク」のモニュメント
+- id: P01772
+  name_cn: 哥斯拉像（日比谷哥斯拉广场）
+  name_ja: ゴジラ像（日比谷ゴジラスクエア）
+  grade: 2
+  cat_id: T07-02-04
+  area_id: J01-04
+  highlight: 哥斯拉像（日比谷哥斯拉广场）（角色雕像），作品爱好者可把这里加入巡礼路线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都千代田区 有乐町1丁目2-2
+  tags:
+  - 巡礼
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1772/index.html
+  verified_at: '2026-12-20'
+  aliases: ゴジラ像(日比谷ゴジラスクエア) 哥斯拉像（日比谷哥斯拉广场） ゴジラ像（日比谷ゴジラスクエア）
+- id: P01788
+  name_cn: 动漫“装甲骑兵装甲骑兵波特姆斯”出场角色眼镜狗的纪念像（稻城长沼车站）
+  name_ja: アニメ「装甲騎兵ボトムズ」に登場するスコープドッグのモニュメント（稲城長沼駅）
+  grade: 2
+  cat_id: T07-02-04
+  area_id: J46-03
+  highlight: 动漫“装甲骑兵装甲骑兵波特姆斯”出场角色眼镜狗的纪念像（稻城长沼车站）（角色雕像），作品爱好者可把这里加入巡礼路线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都稻城市550-1（稻城Pea公园内）
+  tags:
+  - 巡礼
+  hours: ※无营业时间限制（公园等设施）
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1788/index.html
+  extra_url: https://www.city.inagi.tokyo.jp/cn/kanko/miryoku/1010492/1013755/1013752/1010498.html
+  verified_at: '2026-12-20'
+  aliases: アニメ「装甲骑兵ボトムズ」に登场するスコープドッグのモニュメント(稲城长沼站) 动漫“装甲骑兵装甲骑兵波特姆斯”出场角色眼镜狗的纪念像（稻城长沼车站） アニメ「装甲騎兵ボトムズ」に登場するスコープドッグのモニュメント（稲城長沼駅）
+- id: P01824
+  name_cn: 怪医黑杰克&皮诺可像
+  name_ja: ブラック・ジャック＆ピノコ像
+  grade: 2
+  cat_id: T07-02-04
+  area_id: J43-01
+  highlight: 怪医黑杰克&皮诺可像（角色雕像），作品爱好者可把这里加入巡礼路线。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都东久留米市本町1-4（东久留米站西口十字路口附近）
+  tags:
+  - 巡礼
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1824/index.html
+  verified_at: '2026-12-20'
+  aliases: ブラック・ジャック&ピノコ像 怪医黑杰克&皮诺可像 ブラック・ジャック＆ピノコ像
+- id: P01827
+  name_cn: “KOBO酱”铜像
+  name_ja: 「コボちゃん」ブロンズ像
+  grade: 2
+  cat_id: T07-02-04
+  area_id: J04-05
+  highlight: “KOBO酱”铜像的看点包括动漫，作品爱好者可把这里加入巡礼路线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新宿区神乐坂6丁目
+  tags:
+  - 巡礼
+  - 步行
+  - 地铁
+  transport: 神乐坂站 东京地铁 东西线 神乐坂出口 步行2分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1827/index.html
+  verified_at: '2026-12-20'
+  aliases: 「コボちゃん」ブロンズ像 “KOBO酱”铜像
+- id: P01735
+  name_cn: 东京Dorompa与Burube雕像
+  name_ja: 東京ドロンパ・ぶるべーモニュメント
+  grade: 1
+  cat_id: T07-02-04
+  area_id: J34-02
+  highlight: 主要适合寻找东京Dorompa与Burube雕像的爱好者。已在附近时可以短暂停留拍照。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都小平市美园町1-34
+  tags:
+  - 巡礼
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1735/index.html
+  verified_at: '2026-12-20'
+  aliases: 东京ドロンパ・ぶるべーモニュメント 东京Dorompa与Burube雕像 東京ドロンパ・ぶるべーモニュメント
+- id: P01741
+  name_cn: 小狗侠汪汪（小双侠）雕像
+  name_ja: 『ヤッターマン』に登場する「ヤッターワン」のモニュメント
+  grade: 1
+  cat_id: T07-02-04
+  area_id: J46-01
+  highlight: 主要适合寻找小狗侠汪汪的爱好者。已在附近时可以短暂停留拍照。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都稻城市南多摩站北口站前广场
+  tags:
+  - 巡礼
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1741/index.html
+  verified_at: '2026-12-20'
+  aliases: 『ヤッターマン』に登场する「ヤッターワン」のモニュメント 小狗侠汪汪（小双侠）雕像 『ヤッターマン』に登場する「ヤッターワン」のモニュメント
+- id: P01842
+  name_cn: 蒙奇奇雕像
+  name_ja: モンチッチモニュメント
+  grade: 1
+  cat_id: T07-02-04
+  area_id: J22-05
+  highlight: 主要适合寻找蒙奇奇雕像的爱好者。已在附近时可以短暂停留拍照。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都葛饰区西新小岩1-10 新小岩站北口站前广场
+  tags:
+  - 巡礼
+  - 免费
+  - 步行
+  transport: 新小岩站 总武线 步行1分钟
+  hours: '※无营业时间限制（公园等设施） / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1842/index.html
+  extra_url: https://www.city.katsushika.lg.jp/tourism/1000064/1030204/1027603.html
+  verified_at: '2026-12-20'
+  aliases: モンチッチモニュメント 蒙奇奇雕像
+- id: P01843
+  name_cn: “奥纳干战士 稻城派达利恩”塑像（稻城中央公园）
+  name_ja: 「オネカン戦士稲城ペダリオン」モニュメント（稲城中央公園）
+  grade: 1
+  cat_id: T07-02-04
+  area_id: J46-01
+  highlight: 主要适合寻找“奥纳干战士 稻城派达利恩”塑像的爱好者。已在附近时可以短暂停留拍照。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都稻城市长峰1-1
+  tags:
+  - 巡礼
+  - 巴士
+  transport: 稻城站 京王相模原线 巴士13分钟
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1843/index.html
+  extra_url: https://www.city.inagi.tokyo.jp/cn/kanko/miryoku/1003902/1003675/1010481.html
+  verified_at: '2026-12-20'
+  aliases: 「オネカン戦士稲城ペダリオン」モニュメント(稲城中央公园) “奥纳干战士稻城派达利恩”塑像（稻城中央公园） 「オネカン戦士稲城ペダリオン」モニュメント（稲城中央公園）
+- id: PB082
+  name_cn: 宝可梦中心池袋 Mega Tokyo
+  name_ja: ポケモンセンターメガトウキョー
+  grade: 5
+  cat_id: T07-03-01
+  area_id: J16-01
+  highlight: 阳光城内的宝可梦大店，可和池袋动漫商品、扭蛋店组成半日路线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区東池袋3-1-2 サンシャインシティ アルパ2F
+  tags:
+  - 巡礼
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 亲子
+  transport: 东池袋站或池袋站
+  hours: 通常10:00–20:00
+  related_id: P00031
+  source_name: 运营方／机构
+  source_url: https://shop.pokemon.co.jp/ja/shop/pokemoncenter-megatokyo/
+  verified_at: '2026-12-20'
+  aliases: Pokemon Center Mega Tokyo 神奇宝贝中心 ポケモンセンターメガトウキョー 宝可梦中心池袋MegaTokyo
+- id: PC0429
+  name_cn: 东京高达基地
+  name_ja: THE GUNDAM BASE TOKYO
+  grade: 5
+  cat_id: T07-03-01
+  area_id: J08-03
+  highlight: 万代官方高达拼装模型旗舰综合设施，约600坪空间汇集海量限定钢普拉、制作工作室与名家涂装展柜，楼下即是独角兽高达立像。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区青海1-1-10 ダイバーシティ東京 プラザ7F
+  tags:
+  - 动漫
+  - 购物
+  - 模型
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 百合海鸥线 台场站 步行约5分钟；临海线 东京电讯站 步行约3分钟
+  hours: 平日 11:00–20:00；周末及节假日 10:00–21:00（依商场营业时间）
+  fee: 入场免费
+  reservation: 建议预约
+  related_id: P00505
+  status: 正常开放
+  notes: 周末及新品发售日经常实行事前抽选入场，出行前务必确认官网入店规则
+  source_name: 运营方／机构
+  source_url: https://www.gundam-base.net/
+  verified_at: '2026-12-22'
+  aliases: THE GUNDAM BASE TOKYO 台场高达基地 钢普拉旗舰店
+- id: PS035
+  name_cn: 任天堂东京直营店
+  name_ja: Nintendo TOKYO
+  grade: 5
+  cat_id: T07-03-01
+  area_id: J13-01
+  highlight: 任天堂多系列周边集中，适合粉丝专程选购，周末先确认入场安排。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区宇田川町15-1 渋谷PARCO 6F
+  tags:
+  - 巡礼
+  related_id: PB001
+  source_name: 运营方／机构
+  source_url: https://www.nintendo.com/jp/officialstore/index.html?modalid=goods05
+  verified_at: '2026-12-20'
+  aliases: Nintendo TOKYO 任天堂东京直营店 NintendoTOKYO
+- id: PS036
+  name_cn: 安利美特池袋本店
+  name_ja: アニメイト池袋本店
+  grade: 5
+  cat_id: T07-03-01
+  area_id: J16-01
+  highlight: 适合集中找漫画、音像和角色周边，并顺访东池袋其他专门店。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区東池袋1-20-7
+  tags:
+  - 巡礼
+  source_name: 运营方／机构
+  source_url: https://www.animate.co.jp/shop/
+  verified_at: '2026-12-20'
+  aliases: アニメイト池袋本店 安利美特池袋本店
+- id: PB083
+  name_cn: 宝可梦中心东京 DX
+  name_ja: ポケモンセンタートウキョーDX
+  grade: 4
+  cat_id: T07-03-01
+  area_id: J02-02
+  highlight: 选日本桥这家可将角色周边与高岛屋购物合并，目标是东馆五楼。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区日本橋2-11-2 日本橋髙島屋S.C.東館5F
+  tags:
+  - 巡礼
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 亲子
+  transport: 日本桥站
+  hours: 通常10:30–21:00
+  related_id: P00444
+  source_name: 运营方／机构
+  source_url: https://shop.pokemon.co.jp/ja/shop/pokemoncenter-tokyodx
+  verified_at: '2026-12-20'
+  aliases: Pokemon Center Tokyo DX 日本桥宝可梦中心 ポケモンセンタートウキョーDX 宝可梦中心东京DX
+- id: PB249
+  name_cn: 吉伊卡哇东京站店
+  name_ja: ちいかわらんど TOKYO Station
+  grade: 4
+  cat_id: T07-03-01
+  area_id: J01-01
+  highlight: 在东京动漫人物街挑角色周边，限量发售时先查入店规则，避免赶车前排长队。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区丸の内1-9-1 東京駅一番街B1
+  tags:
+  - 巡礼
+  - 购物
+  - 室内
+  - 雨天可玩
+  transport: 东京站八重洲侧地下一层
+  hours: 通常10:00–20:30，假期另查。
+  related_id: P00660
+  source_name: 运营方／机构
+  source_url: https://www.tokyoeki-1bangai.co.jp/shop/detail/?cd=000198
+  verified_at: '2026-12-20'
+  aliases: Chiikawa 东京站 吉伊卡哇 吉伊卡哇乐园 ちいかわらんど TOKYO Station 吉伊卡哇东京站店 ちいかわらんどTOKYOStation
+- id: PC0430
+  name_cn: CAPCOM STORE TOKYO
+  name_ja: CAPCOM STORE TOKYO
+  grade: 4
+  cat_id: T07-03-01
+  area_id: J13-01
+  highlight: 卡普空官方直营周边旗舰店，主打怪物猎人、生化危机、街头霸王、逆转裁判与洛克人等经典游戏IP的东京限定周边与毛绒玩偶。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区宇田川町15-1 渋谷PARCO 6F
+  tags:
+  - 游戏
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR/地铁 涩谷站 步行约5分钟
+  hours: 10:00–21:00（依涩谷PARCO营业时间）
+  fee: 入场免费
+  reservation: 无需预约
+  related_id: PB001
+  status: 正常开放
+  notes: 就在任天堂东京与JUMP SHOP隔壁，游戏迷一站式扫货必去
+  source_name: 运营方／机构
+  source_url: https://www.capcom.co.jp/amusement/brands/capcomstore/tokyo/
+  verified_at: '2026-12-22'
+  aliases: CAPCOM STORE TOKYO 卡普空东京商店
+- id: PC0431
+  name_cn: JUMP SHOP 涩谷店
+  name_ja: JUMP SHOP 渋谷店
+  grade: 4
+  cat_id: T07-03-01
+  area_id: J13-01
+  highlight: 集英社《周刊少年JUMP》官方常设周边旗舰店，位于涩谷PARCO六楼二次元专区，涵盖海贼王、咒术回战、鬼灭之刃等原作周边。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区宇田川町15-1 渋谷PARCO 6F
+  tags:
+  - 动漫
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR/地铁 涩谷站 步行约5分钟
+  hours: 10:00–21:00（依涩谷PARCO营业时间）
+  fee: 入场免费
+  reservation: 无需预约
+  related_id: PB001
+  status: 正常开放
+  notes: 同层汇聚任天堂、宝可梦中心与卡普空商店，新品发售日可能需领整理券
+  source_name: 运营方／机构
+  source_url: https://jumpshop-benelic.com/pages/shop
+  verified_at: '2026-12-22'
+  aliases: JUMP SHOP Shibuya 少年JUMP官方店
+- id: PC0432
+  name_cn: ONE PIECE 草帽商店 涩谷本店
+  name_ja: ONE PIECE 麦わらストア 渋谷本店
+  grade: 4
+  cat_id: T07-03-01
+  area_id: J13-01
+  highlight: 《航海王》史上最大官方周边旗舰总店，除限定手办、文具与服饰外，店内还设有草帽一伙等身大立像可供粉丝拍照打卡。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区神南1-23-10 MAGNET by SHIBUYA109 6F
+  tags:
+  - 动漫
+  - 购物
+  - 打卡
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR涩谷站 八公口 步行约1分钟（十字路口旁）
+  hours: 10:00–21:00（依MAGNET by SHIBUYA109营业时间）
+  fee: 入场免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 出涩谷站即达，适合与涩谷PARCO二次元楼层一同扫货
+  source_name: 运营方／机构
+  source_url: https://www.mugiwara-store.com/store/shibuya/
+  verified_at: '2026-12-22'
+  aliases: ONE PIECE Mugiwara Store Shibuya 海贼王草帽商店
+- id: PC0433
+  name_cn: 哆啦A梦未来百货公司
+  name_ja: ドラえもん未来デパート
+  grade: 4
+  cat_id: T07-03-01
+  area_id: J08-03
+  highlight: 全球首家哆啦A梦官方常设旗舰店，2026年12月完成翻新升级，除限定周边与定制刺绣工坊外，还设有秘密道具体验互动区与专用邮筒。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区青海1-1-10 ダイバーシティ東京 プラザ2F
+  tags:
+  - 动漫
+  - 购物
+  - 亲子
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 百合海鸥线 台场站 步行约5分钟；东京电讯站 步行约3分钟
+  hours: 平日 11:00–20:00；周末及节假日 10:00–21:00
+  fee: 入场免费（体验道具代币另付费）
+  reservation: 无需预约
+  related_id: P00505
+  status: 正常开放
+  notes: 店外广场设有哆啦A梦机关报时钟，可与楼上高达基地顺路同逛
+  source_name: 运营方／机构
+  source_url: https://mirai-dora-world-online.com/
+  extra_url: https://mitsui-shopping-park.com/divercity-tokyo/shopguide/1456788.html
+  verified_at: '2026-12-22'
+  aliases: Doraemon Future Department Store 台场哆啦A梦商店
+- id: PC0434
+  name_cn: 橡子共和国 东京晴空街道店
+  name_ja: ジブリがいっぱい どんぐり共和国 東京スカイツリータウン・ソラマチ店
+  grade: 4
+  cat_id: T07-03-01
+  area_id: J07-02
+  highlight: 吉卜力工作室官方周边代表旗舰店，2025年翻新后空间更富森林童话氛围，龙猫、魔女宅急便与千与千寻全系列周边齐全。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都墨田区押上1-1-2 東京スカイツリータウン・ソラマチ イーストヤード2F
+  tags:
+  - 动漫
+  - 购物
+  - 亲子
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 押上站或东京晴空塔站 直通
+  hours: 10:00–21:00（依东京晴空街道营业时间）
+  fee: 入场免费
+  reservation: 无需预约
+  related_id: PB067
+  status: 正常开放
+  notes: 逛晴空塔或卡比咖啡厅时可轻松顺路选购吉卜力伴手礼
+  source_name: 运营方／机构
+  source_url: https://benelic.com/donguri/shop-list/
+  verified_at: '2026-12-22'
+  aliases: Donguri Republic Tokyo Solamachi 吉卜力橡子共和国
+- id: PS034
+  name_cn: 宝可梦中心涩谷店
+  name_ja: ポケモンセンターシブヤ
+  grade: 4
+  cat_id: T07-03-01
+  area_id: J13-01
+  highlight: 与任天堂店在同一楼层，适合比较两家角色商品，减少换乘。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区宇田川町15-1 渋谷PARCO 6F
+  tags:
+  - 巡礼
+  related_id: PB001
+  source_name: 运营方／机构
+  source_url: https://shop.pokemon.co.jp/ja/shop/pokemoncenter-shibuya/
+  verified_at: '2026-12-20'
+  aliases: ポケモンセンターシブヤ 宝可梦中心涩谷店
+- id: P01863
+  name_cn: 哥斯拉专卖店东京
+  name_ja: ゴジラ・ストアTokyo
+  grade: 3
+  cat_id: T07-03-01
+  area_id: J04-01
+  highlight: 哥斯拉专卖店东京（官方周边店），作品爱好者可把这里加入巡礼路线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新宿区新宿3-1-26
+  tags:
+  - 巡礼
+  - 免费
+  - 步行
+  - 地铁
+  - 信用卡
+  - 现金
+  transport: 新宿三丁目 东京Metro地铁丸之内线 副都心线 步行3分钟
+  hours: 11:00～20:00 ※因季节或时期而有所变动
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1863/index.html
+  extra_url: https://godzilla.store/tokyo/
+  verified_at: '2026-12-20'
+  aliases: ゴジラ・ストアTokyo 哥斯拉专卖店东京
+- id: PC0435
+  name_cn: TAMASHII NATIONS STORE TOKYO
+  name_ja: TAMASHII NATIONS STORE TOKYO
+  grade: 5
+  cat_id: T07-03-02
+  area_id: J01-07
+  highlight: 万代魂全球唯一官方直营旗舰展售馆，紧邻秋叶原站电气街口，免费展出最新S.H.Figuarts、超合金与圣斗士试作品并售限定款。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区神田花岡町1-1
+  tags:
+  - 动漫
+  - 模型
+  - 手办
+  - 购物
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR秋叶原站 电气街口 步行约1分钟
+  hours: 10:00–20:00；不定休
+  fee: 入场免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 展品轮换频率高且免费拍照，限定商品发售日可能实施排队限流
+  source_name: 运营方／机构
+  source_url: https://tamashiiweb.com/store/tokyo/
+  verified_at: '2026-12-22'
+  aliases: TAMASHII NATIONS STORE TOKYO 万代魂旗舰店
+- id: PB149
+  name_cn: AmiAmi 秋叶原无线电会馆店
+  name_ja: あみあみ 秋葉原ラジオ会館店
+  grade: 4
+  cat_id: T07-03-02
+  area_id: J01-07
+  highlight: 在四楼集中看手办和动画模型，再到同楼其他店对比价格与现货。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田1-15-16 秋葉原ラジオ会館4F
+  tags:
+  - 巡礼
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 亲子
+  transport: 秋叶原站电器街口
+  related_id: PB086
+  source_name: 运营方／机构
+  source_url: https://akihabara-radiokaikan.co.jp/shoplist/amiami/
+  extra_url: https://akihabara-radiokaikan.co.jp/access/
+  verified_at: '2026-12-20'
+  aliases: amiami 秋叶原广播会馆 あみあみ 秋叶原ラジオ会馆店 AmiAmi秋叶原无线电会馆店 あみあみ秋葉原ラジオ会館店
+- id: PB174
+  name_cn: Volks Hobby Square 秋叶原
+  name_ja: ボークスホビースクエア秋葉原
+  grade: 4
+  cat_id: T07-03-02
+  area_id: J01-07
+  highlight: 模型套件和铁道模型适合逐柜比较，想买制作材料可与四楼手办店分开安排。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田1-15-16 秋葉原ラジオ会館8F
+  tags:
+  - 巡礼
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 亲子
+  transport: 秋叶原站电器街口
+  related_id: PB086
+  source_name: 运营方／机构
+  source_url: https://akihabara-radiokaikan.co.jp/shoplist/volks-hobby-square/
+  extra_url: https://akihabara-radiokaikan.co.jp/access/
+  verified_at: '2026-12-20'
+  aliases: ボークスホビースクエア秋叶原 VolksHobbySquare秋叶原 ボークスホビースクエア秋葉原
+- id: PC0436
+  name_cn: Yellow Submarine 秋叶原本店★Mint
+  name_ja: イエローサブマリン 秋葉原本店★ミント
+  grade: 4
+  cat_id: T07-03-02
+  area_id: J01-07
+  highlight: 秋叶原无线电会馆六楼的老牌综合模型与手办圣地，涵盖高达模型、拼装工具、零配件散卖以及桌游卡牌，胶佬与手办控必逛。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田1-15-16 秋葉原ラジオ会館6F
+  tags:
+  - 动漫
+  - 模型
+  - 手办
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR秋叶原站 电气街口 步行约1分钟
+  hours: 10:00–20:00；无休
+  fee: 入场免费
+  reservation: 无需预约
+  related_id: PB086
+  status: 正常开放
+  notes: 同栋无线电会馆可一站式打卡AmiAmi、Volks与多家模型卡牌名店
+  source_name: 运营方／机构
+  source_url: https://yellowsubmarine.co.jp/shop/%E7%A7%8B%E8%91%89%E5%8E%9F%E6%9C%AC%E5%BA%97%E2%98%85%E3%83%9F%E3%83%B3%E3%83%88/
+  verified_at: '2026-12-22'
+  aliases: Yellow Submarine Akihabara Mint 黄色潜水艇秋叶原
+- id: PC0437
+  name_cn: 田宫模型工厂东京
+  name_ja: TAMIYA PLAMODEL FACTORY TOKYO
+  grade: 4
+  cat_id: T07-03-02
+  area_id: J03-05
+  highlight: 田宫2024年在新桥全新升级开幕的巨型模型旗舰店，陈列约6,000种拼装模型、迷你四驱车与工具，内设大型四驱车赛道与咖啡区。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区新橋4-3-1 新虎安田ビル1F
+  tags:
+  - 模型
+  - 购物
+  - 亲子
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR/地铁 新桥站 乌森口 步行约5分钟
+  hours: 平日 11:00–20:00；周末及节假日 10:00–19:00
+  fee: 入场免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 店中央悬吊1:1等比迷你四驱车实车极吸睛，模型与四驱车迷必访
+  source_name: 运营方／机构
+  source_url: https://www.tamiya-plamodelfactory.co.jp/
+  verified_at: '2026-12-22'
+  aliases: TAMIYA PLAMODEL FACTORY TOKYO 新桥田宫旗舰店
+- id: P01779
+  name_cn: 寿屋
+  name_ja: 壽屋
+  grade: 3
+  cat_id: T07-03-02
+  area_id: J25-01
+  highlight: 寿屋的看点包括玩具、动漫，作品爱好者可把这里加入巡礼路线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都立川市绿町4-5 寿屋大厦２F
+  tags:
+  - 巡礼
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 立川站 JR中央线 北口 步行8分钟
+  hours: '11:00～19:00 周一至周五 周六 周日 / 休息日: 不定期休息 ※营业时间／根据情况可能会发生变动'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1779/index.html
+  extra_url: https://www.kotobukiya.co.jp/
+  verified_at: '2026-12-20'
+- id: PC0438
+  name_cn: Cardrush 秋叶原0号店TC
+  name_ja: カードラッシュ 秋葉原0号店TC
+  grade: 4
+  cat_id: T07-03-03
+  area_id: J01-07
+  highlight: 东京人气极高的集换式卡牌连锁秋叶原核心门店，宝可梦、游戏王、航海王与万智牌单卡库存海量，价格透明且适合淘宝高罕卡。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田1-18-18 BiTO AKIBA PLAZA 7F
+  tags:
+  - 卡牌
+  - 游戏
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR秋叶原站 电气街口 步行约1分钟
+  hours: 平日 13:00–21:00；周末及节假日 11:00–21:00；无休
+  fee: 入场免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 原1号店临时休业中，推荐直接前往车站前0号店TC选购与对战
+  source_name: 运营方／机构
+  source_url: https://www.cardrush.jp/phone/page/15
+  verified_at: '2026-12-22'
+  aliases: Cardrush Akihabara 0 TC 卡牌拉什秋叶原
+- id: PC0439
+  name_cn: magi 秋叶原店
+  name_ja: カードショップmagi 秋葉原店
+  grade: 4
+  cat_id: T07-03-03
+  area_id: J01-07
+  highlight: 专攻收藏级高价卡牌的知名门店，主打宝可梦旧背、PSA评级卡、游戏王初期绝版卡与航海王卡，橱窗展示堪称卡牌小型博物馆。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田3-14-9 第26東ビル5F
+  tags:
+  - 卡牌
+  - 收藏
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR秋叶原站 电气街口 步行约4分钟；末广町站 步行约3分钟
+  hours: 14:00–20:00（周末及节假日多为12:00起，依官网为准）
+  fee: 入场免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 同品牌在无线电会馆5楼亦设分店，本店高罕收藏卡种类更齐全
+  source_name: 运营方／机构
+  source_url: https://cardshopmagi.com/shop/magi-akiba/
+  verified_at: '2026-12-22'
+  aliases: Cardshop magi Akihabara magi卡牌秋叶原
+- id: PB164
+  name_cn: 买贼王无线电会馆店
+  name_ja: カードショップ買賊王 ラジオ会館店
+  grade: 3
+  cat_id: T07-03-03
+  area_id: J01-07
+  highlight: 集中找集换式卡牌、牌套与桌垫，适合在无线电会馆从低楼层开始逛。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田1-15-16 秋葉原ラジオ会館2F
+  tags:
+  - 巡礼
+  - 购物
+  - 室内
+  - 雨天可玩
+  transport: 秋叶原站电器街口
+  hours: 11:00–20:00
+  related_id: PB086
+  source_name: 运营方／机构
+  source_url: https://akihabara-radiokaikan.co.jp/shoplist/%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E8%B2%B7%E8%B3%8A%E7%8E%8B%E3%80%80%E3%83%A9%E3%82%B8%E3%82%AA%E4%BC%9A%E9%A4%A8%E5%BA%97/
+  extra_url: https://akihabara-radiokaikan.co.jp/access/
+  verified_at: '2026-12-20'
+  aliases: カードショップ买贼王 ラジオ会馆店 买贼王无线电会馆店 カードショップ買賊王ラジオ会館店
+- id: PC0440
+  name_cn: BIG MAGIC 秋叶原店
+  name_ja: BIG MAGIC 秋葉原店
+  grade: 3
+  cat_id: T07-03-03
+  area_id: J01-07
+  highlight: 位于无线电会馆九楼的老牌大型卡牌专卖店，万智牌、宝可梦与多种主流TCG单卡及卡套配件齐备，兼设对战席。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田1-15-16 秋葉原ラジオ会館9F
+  tags:
+  - 卡牌
+  - 游戏
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR秋叶原站 电气街口 步行约1分钟
+  hours: 10:00–20:00；无休
+  fee: 入场免费
+  reservation: 无需预约
+  related_id: PB086
+  status: 正常开放
+  notes: 同层9楼还有Card Labo本店，一次电梯可逛两家头部卡牌店
+  source_name: 运营方／机构
+  source_url: https://akihabara-radiokaikan.co.jp/shoplist/big-magic/
+  verified_at: '2026-12-22'
+  aliases: BIG MAGIC Akihabara Radio Kaikan
+- id: PC0441
+  name_cn: K-BOOKS 池袋同人馆
+  name_ja: K-BOOKS 池袋同人館
+  grade: 4
+  cat_id: T07-03-04
+  area_id: J16-01
+  highlight: 坐落于池袋乙女路的日本最大级中古女性向同人志专卖店，库存逾20万册，从最新热门作品到冷门怀旧绝版本都能按作品精细检索。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区東池袋3-12-12 正和ビル3F
+  tags:
+  - 动漫
+  - 漫画
+  - 同人
+  - 中古
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR/地铁 池袋站 东口 步行约8分钟
+  hours: 平日 12:00–20:00；周末及节假日 11:30–20:00
+  fee: 入场免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 部分成人专区限年满18岁进入，店员按CP与作者分类极细致
+  source_name: 运营方／机构
+  source_url: https://www.k-books.co.jp/shop/doujin
+  verified_at: '2026-12-22'
+  aliases: K-BOOKS Ikebukuro Doujinkan 乙女路同人馆
+- id: PC0442
+  name_cn: 虎之穴 池袋店
+  name_ja: コミックとらのあな 池袋店
+  grade: 4
+  cat_id: T07-03-04
+  area_id: J16-01
+  highlight: 老牌同人志巨头虎之穴在日本保留的核心实体直营旗舰店，主打女性向同人志、漫画与同人周边，亦支持网购到店自提。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区東池袋1-9-1 セイコーサンシャインビルXI 7F
+  tags:
+  - 动漫
+  - 漫画
+  - 同人
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR/地铁 池袋站 东口 步行约4分钟
+  hours: 平日 12:00–21:00；周末及节假日 11:00–20:00；无休
+  fee: 入场免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 含成人向专区需年满18岁，逛池袋乙女路及安利美特时可顺路同逛
+  source_name: 运营方／机构
+  source_url: https://www.toranoana.jp/shop/ikebukuro-b/
+  verified_at: '2026-12-22'
+  aliases: Comic Toranoana Ikebukuro 虎之穴池袋
+- id: PC0443
+  name_cn: 蜜瓜书店 秋叶原1号店
+  name_ja: メロンブックス 秋葉原1号店
+  grade: 4
+  cat_id: T07-03-04
+  area_id: J01-07
+  highlight: 日本规模最大的同人志专门连锁旗舰店，专攻男性向及全年龄同人志、画集、同人音乐CD与漫画店铺限定特典。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田1-10-5 廣瀬本社ビルB1F
+  tags:
+  - 动漫
+  - 漫画
+  - 同人
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR秋叶原站 电气街口 步行约4分钟
+  hours: 10:00–21:00（依官网公告调整）；无休
+  fee: 入场免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 店内含18禁分区，未成年人禁止入内且店内严禁拍照
+  source_name: 运营方／机构
+  source_url: https://www.melonbooks.co.jp/
+  verified_at: '2026-12-22'
+  aliases: Melonbooks Akihabara 1 蜜瓜书店秋叶原
+- id: PC0444
+  name_cn: COMIC ZIN 秋叶原店
+  name_ja: COMIC ZIN 秋葉原店
+  grade: 3
+  cat_id: T07-03-04
+  area_id: J01-07
+  highlight: 秋叶原中央通旁深耕多年的漫画与同人志专业书店，以独家插画卡特典、技术系/评论系同人志以及小众优质漫画选书著称。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田1-11-7
+  tags:
+  - 动漫
+  - 漫画
+  - 同人
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR秋叶原站 电气街口 步行约3分钟
+  hours: 10:00–22:00（2楼11:00起、3楼12:00起）；无休
+  fee: 入场免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 高楼层含成人同人专区，1楼以普通商业漫画及特典本为主
+  source_name: 运营方／机构
+  source_url: https://www.comiczin.jp/shop/
+  verified_at: '2026-12-22'
+  aliases: COMIC ZIN Akihabara
+- id: PC0445
+  name_cn: 骏河屋 秋叶原本馆
+  name_ja: 駿河屋 秋葉原本館
+  grade: 5
+  cat_id: T07-03-05
+  area_id: J01-07
+  highlight: 八层整栋的巨型中古ACG旗舰百货，手办、景品、谷子徽章、游戏、卡牌、桌游与CD一应俱全，淘宝性价比极高。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田3-11-3
+  tags:
+  - 动漫
+  - 中古
+  - 手办
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR秋叶原站 电气街口 步行约4分钟；末广町站 步行约3分钟
+  hours: 平日 11:00–21:00；周末及节假日 10:00–21:00；无休
+  fee: 入场免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 支持免税结账（以店内柜台规定为准），2026年卡牌桌游区也整合至1楼
+  source_name: 运营方／机构
+  source_url: https://www.suruga-ya.jp/feature/realstore/akihabara_main/index.html
+  verified_at: '2026-12-22'
+  aliases: Surugaya Akihabara Main Store 骏河屋秋叶原
+- id: PS037
+  name_cn: 曼陀罗中野店
+  name_ja: まんだらけ 中野店
+  grade: 5
+  cat_id: T07-03-05
+  area_id: J14-01
+  highlight: 中野百老汇内按收藏门类分区，寻找老玩具、绝版漫画时值得留足时间。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中野区中野5-52-15
+  tags:
+  - 巡礼
+  related_id: P00072
+  source_name: 运营方／机构
+  source_url: https://www.mandarake.co.jp/shop/image/map-v3.pdf#page=1
+  verified_at: '2026-12-20'
+  aliases: まんだらけ 中野店 曼陀罗中野店 まんだらけ中野店
+- id: PB087
+  name_cn: 曼陀罗秋叶原 Complex 2
+  name_ja: まんだらけ コンプレックス2
+  grade: 4
+  cat_id: T07-03-05
+  area_id: J01-07
+  highlight: 寻找二手模型、迷你车和铁道收藏时可直奔二馆，按收藏门类挑楼层。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田3-12-2
+  tags:
+  - 巡礼
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 秋叶原站电器街口步行约4分钟
+  source_name: 运营方／机构
+  source_url: https://www.mandarake.co.jp/dir/cmp2/
+  verified_at: '2026-12-20'
+  aliases: Mandarake Complex 2 まんだらけ コンプレックス2 曼陀罗秋叶原Complex2 まんだらけコンプレックス2
+- id: PC0446
+  name_cn: K-BOOKS 秋叶原本馆
+  name_ja: K-BOOKS 秋葉原本館
+  grade: 4
+  cat_id: T07-03-05
+  area_id: J01-07
+  highlight: 无线电会馆三楼的大型中古二次元周边卖场，主打热门动画、VTuber与手游的立牌、徽章、手办和插画挂画，分类一目了然。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田1-15-16 秋葉原ラジオ会館3F
+  tags:
+  - 动漫
+  - 中古
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR秋叶原站 电气街口 步行约1分钟
+  hours: 平日 12:00–20:00；周末及节假日 11:30–20:00
+  fee: 入场免费
+  reservation: 无需预约
+  related_id: PB086
+  status: 正常开放
+  notes: 货品保存状态标示清楚，买VTuber和近期热门番周边非常省心
+  source_name: 运营方／机构
+  source_url: https://www.k-books.co.jp/shop/akihabara_honkan
+  verified_at: '2026-12-22'
+  aliases: K-BOOKS Akihabara Honkan
+- id: PC0447
+  name_cn: 罗针盘 秋叶原店新馆
+  name_ja: らしんばん 秋葉原店新館
+  grade: 4
+  cat_id: T07-03-05
+  area_id: J01-07
+  highlight: AKIBA Cultures Zone一二楼的大型中古二次元周边名店，徽章、立牌、手办、声优周边与同人志分区清晰，适合快速吃谷扫货。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田1-7-6 AKIBAカルチャーズZONE 1F・2F
+  tags:
+  - 动漫
+  - 中古
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR秋叶原站 电气街口 步行约3分钟
+  hours: 11:00–21:00；无休
+  fee: 入场免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 同栋大楼3楼还有TRIO偶像店与多家二次元店铺，可一次逛透
+  source_name: 运营方／机构
+  source_url: https://www.lashinbang.com/store/15/
+  verified_at: '2026-12-22'
+  aliases: Lashinbang Akihabara New Building 罗针盘秋叶原
+- id: PC0448
+  name_cn: FAMILY CLUB.STORE 涩谷店
+  name_ja: ファミクラストア 渋谷店
+  grade: 4
+  cat_id: T07-03-06
+  area_id: J13-01
+  highlight: STARTO ENTERTAINMENT旗下男团官方周边旗舰店，贩售Snow Man、SixTONES、浪花男子等官方生写真、立牌与应援周边。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区神南1-16-8 PARKWAY SQUARE3 1F・2F
+  tags:
+  - 偶像
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 预约
+  - 步行
+  transport: JR/地铁 涩谷站 八公口 步行约6分钟
+  hours: 10:00–20:00（依官网公告）
+  fee: 入场免费
+  reservation: 需预约
+  status: 正常开放
+  notes: 通常实行官网事前预约入店制，出发前务必在官方门店页面确认入场预约规则
+  source_name: 运营方／机构
+  source_url: https://famikura-store.jp/s/ticket/
+  verified_at: '2026-12-22'
+  aliases: FAMILY CLUB STORE Shibuya 杰尼斯商店 涩谷偶像周边店
+- id: PC0449
+  name_cn: K-BOOKS 池袋偶像馆
+  name_ja: K-BOOKS 池袋アイドル館
+  grade: 4
+  cat_id: T07-03-06
+  area_id: J16-01
+  highlight: 池袋东口专攻J-POP男女偶像中古应援周边的专门馆，涵盖Snow Man、SixTONES及KAWAII LAB.等当红团体的生写真、扇子与娃衣。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区東池袋1-15-3 アークランドビル1F
+  tags:
+  - 偶像
+  - 中古
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR/地铁 池袋站 东口 步行约4分钟
+  hours: 平日 12:00–20:00；周末及节假日 11:30–20:00
+  fee: 入场免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 附近还有同品牌池袋K-POP馆与二次元Live馆，追星扫货极为方便
+  source_name: 运营方／机构
+  source_url: https://www.k-books.co.jp/shop/idol
+  verified_at: '2026-12-22'
+  aliases: K-BOOKS Ikebukuro Idol-kan 池袋偶像周边馆
+- id: PC0450
+  name_cn: TRIO AKIBA Cultures 店
+  name_ja: TRIO AKIBAカルチャーズ店
+  grade: 3
+  cat_id: T07-03-06
+  area_id: J01-07
+  highlight: 整合原无线电会馆店后的秋叶原老牌偶像中古专卖旗舰，网罗坂道系、AKB系、早安家族与日本乐团的演唱会应援物、生写真与CD。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田1-7-6 AKIBAカルチャーズZONE 3F
+  tags:
+  - 偶像
+  - 中古
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR秋叶原站 电气街口 步行约4分钟
+  hours: 11:00–21:00；无休
+  fee: 入场免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 日系女团与男团绝版演唱会周边丰富，楼下即可顺逛罗针盘
+  source_name: 运营方／机构
+  source_url: https://www.akibacultureszone.com/
+  verified_at: '2026-12-22'
+  aliases: TRIO AKIBA Cultures Zone 秋叶原TRIO偶像店
+- id: PC0451
+  name_cn: 韩流商店 MOIZA 新大久保
+  name_ja: 韓流ショップ MOIZA
+  grade: 3
+  cat_id: T07-03-06
+  area_id: J04-04
+  highlight: 新大久保韩国街代表性K-POP偶像周边大店，主打当红韩团官方专辑、应援棒、小卡卡套与各式推活DIY挂件配件，营业至晚间。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区大久保1-16-28
+  tags:
+  - 偶像
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR山手线 新大久保站 步行约6分钟
+  hours: 10:00–22:00；无休
+  fee: 入场免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 新大久保沿线聚集大量K-POP周边与推活咖啡厅，适合组合打卡
+  source_name: 当地观光／媒体资料
+  source_url: https://annyon-shinokubo.com/shopping/808/
+  verified_at: '2026-12-22'
+  aliases: MOIZA Shin-Okubo K-POP Idol Shop 新大久保韩流周边
+- id: PC0452
+  name_cn: 高田马场 Mikado 街机厅
+  name_ja: 高田馬場ゲーセン・ミカド
+  grade: 5
+  cat_id: T07-04-01
+  area_id: J04-07
+  highlight: 享誉全球的硬核复古街机圣地，集中保存大量80至90年代经典格斗、弹幕射击与动作街机原装框体，每晚常有高手对战与直播。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区高田馬場4-5-10 オアシスプラザビル1F・2F
+  tags:
+  - 游戏
+  - 街机
+  - 复古
+  - 室内
+  - 雨天可玩
+  - 夜间可玩
+  - 步行
+  transport: JR/西武/东西线 高田马场站 早稻田口 步行约1分钟
+  hours: 10:00–24:00；无休
+  fee: 入场免费（投币50–100日元/局）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 街机文化朝圣必去，仅使用硬币投币，店内配有兑币机
+  source_name: 运营方／机构
+  source_url: https://mi-ka-do.net/
+  verified_at: '2026-12-22'
+  aliases: Takadanobaba Game Center Mikado 帝王街机厅
+- id: PC0453
+  name_cn: GiGO 总本店
+  name_ja: GiGO総本店
+  grade: 4
+  cat_id: T07-04-01
+  area_id: J16-01
+  highlight: 池袋东口旗舰级大型街机娱乐中心，横跨地下至地上多层，集结数百台夹娃娃机、音游、大头贴与限定联名鲷鱼烧柜台。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区東池袋1-13-6 ロクマルゲートIKEBUKURO B1F–3F
+  tags:
+  - 游戏
+  - 街机
+  - 室内
+  - 雨天可玩
+  - 夜间可玩
+  - 步行
+  transport: JR/地铁 池袋站 东口 步行约3分钟
+  hours: 10:00–23:30；无休
+  fee: 入场免费（单次游玩约100–200日元）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 二楼附设GiGO联名鲷鱼烧专柜，支持多种电子支付
+  source_name: 运营方／机构
+  source_url: https://www.gigo.co.jp/shops/sohonten
+  verified_at: '2026-12-22'
+  aliases: GiGO Sohonten Ikebukuro 池袋GiGO总本店
+- id: PC0454
+  name_cn: 秋叶原 HEY
+  name_ja: 秋葉原 Hey
+  grade: 4
+  cat_id: T07-04-01
+  area_id: J01-07
+  highlight: TAITO旗下以硬核射击（STG）、经典格斗与怀旧框体闻名世界的传奇街机厅，二楼和三楼满满老牌机台维护极佳。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田1-10-5 廣瀬本社ビル1F–4F
+  tags:
+  - 游戏
+  - 街机
+  - 复古
+  - 室内
+  - 雨天可玩
+  - 夜间可玩
+  - 步行
+  transport: JR秋叶原站 电气街口 步行约2分钟
+  hours: 10:00–23:30；无休
+  fee: 入场免费（单次游玩100日元起）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 地下一楼即为蜜瓜书店1号店，2026年旁侧还新增了Hey2扩展空间
+  source_name: 运营方／机构
+  source_url: https://www.taito.co.jp/store/00001703
+  verified_at: '2026-12-22'
+  aliases: Hirose Entertainment Yard Akihabara HEY
+- id: PC0455
+  name_cn: TAITO STATION 新宿南口游戏世界店
+  name_ja: タイトーステーション 新宿南口ゲームワールド店
+  grade: 3
+  cat_id: T07-04-01
+  area_id: J04-01
+  highlight: 新宿站东南口旁的六层大型综合街机厅，夹娃娃机、节奏音游、大头贴与地下二楼“暗黑游乐园”恐怖密室体验一应俱全。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区新宿3-35-8
+  tags:
+  - 游戏
+  - 街机
+  - 室内
+  - 雨天可玩
+  - 夜间可玩
+  - 步行
+  transport: JR新宿站 东南口 步行约2分钟
+  hours: 10:00–24:00（B2暗黑游乐园至23:00）；无休
+  fee: 入场免费（单项游玩100日元起）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 逛新宿晚饭后消遣的便利去处，支持交通IC卡刷卡游玩
+  source_name: 运营方／机构
+  source_url: https://www.taito.co.jp/store/00001459
+  verified_at: '2026-12-22'
+  aliases: TAITO STATION Shinjuku South Exit Game World 新宿南口游戏中心
+- id: PC0456
+  name_cn: 秋叶原扭蛋会馆
+  name_ja: 秋葉原ガチャポン会館
+  grade: 4
+  cat_id: T07-04-02
+  area_id: J01-07
+  highlight: 秋叶原老牌扭蛋圣地，一楼满墙排列约500台精选机台，除了主流动漫角色外，还有大量脑洞微缩杂货与冷门奇趣扭蛋。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田3-15-5
+  tags:
+  - 动漫
+  - 扭蛋
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 银座线 末广町站 步行约2分钟；JR秋叶原站 步行约6分钟
+  hours: 周一至周六 11:00–20:00；周日及节假日 11:00–19:00
+  fee: 入场免费（单次约200–500日元）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 店内备有硬币兑换机，闭店比站前大型扭蛋店略早，建议傍晚前前往
+  source_name: 当地观光／商店街协会
+  source_url: https://visit-chiyoda.tokyo/app/spot/detail/440
+  verified_at: '2026-12-22'
+  aliases: Akihabara Gachapon Kaikan 秋叶原扭蛋会馆
+- id: PS038
+  name_cn: 万代扭蛋池袋店
+  name_ja: ガシャポンバンダイオフィシャルショップ池袋店
+  grade: 4
+  cat_id: T07-04-02
+  area_id: J16-01
+  highlight: 可和太阳城水族馆一起安排，适合集中比较当季扭蛋系列。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区東池袋3-1-3 3F
+  tags:
+  - 巡礼
+  related_id: P00031
+  source_name: 运营方／机构
+  source_url: https://bandainamco-am.co.jp/others/gashapon-bandai-officialshop/store/ikebukuro/
+  verified_at: '2026-12-20'
+  aliases: ガシャポンバンダイオフィシャルショップ池袋店 万代扭蛋池袋店
+- id: PB089
+  name_cn: 万代扭蛋百货秋叶原店
+  name_ja: ガシャポンのデパート秋葉原店
+  grade: 3
+  cat_id: T07-04-02
+  area_id: J01-07
+  highlight: 秋叶原电器街口一带可集中找系列扭蛋，和无线电会馆步行衔接。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田1-15-9 4F
+  tags:
+  - 巡礼
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 亲子
+  transport: 秋叶原站
+  source_name: 运营方／机构
+  source_url: https://bandainamco-am.co.jp/others/capsule-toy-store/store/akihabara/
+  verified_at: '2026-12-20'
+  aliases: Gashapon ガシャポンのデパート秋叶原店 万代扭蛋百货秋叶原店 ガシャポンのデパート秋葉原店
+- id: PC0457
+  name_cn: '#C-pla 原宿竹下通店'
+  name_ja: '#C-pla 原宿竹下通り店'
+  grade: 3
+  cat_id: T07-04-02
+  area_id: J13-02
+  highlight: 竹下通入口附近的大型人气扭蛋专门店，配置超过850种机台，涵盖三丽鸥、吉伊卡哇、原宿系可爱杂货与限定微型摆件。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区神宮前1-16-3
+  tags:
+  - 扭蛋
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR原宿站 竹下口 步行约2分钟
+  hours: 9:30–21:00；无休
+  fee: 入场免费（单次约300–500日元）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 店内常设微缩拍照布景台，扭完可直接拍出可爱的打卡照
+  source_name: 运营方／机构
+  source_url: https://toshin.jpn.com/shop/%EF%BC%83c-pla%EF%BC%8B%E5%8E%9F%E5%AE%BF%E7%AB%B9%E4%B8%8B%E9%80%9A%E3%82%8A%E5%BA%97/
+  verified_at: '2026-12-22'
+  aliases: C-pla Harajuku Takeshita Street 原宿扭蛋店
+- id: PC0458
+  name_cn: 扭蛋之森 池袋阳光城ALTA店
+  name_ja: ガチャガチャの森 池袋サンシャインシティアルタ店
+  grade: 3
+  cat_id: T07-04-02
+  area_id: J16-01
+  highlight: 阳光城ALTA一楼的高颜值扭蛋专门连锁代表店，约470台机台以整齐迷宫陈列，主打女性与年轻游客喜爱的精致迷你模型与角色扭蛋。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区東池袋3-1-3 サンシャインシティ アルタ1F
+  tags:
+  - 扭蛋
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东池袋站 步行约3分钟；JR池袋站 东口 步行约8分钟
+  hours: 10:00–21:00（依阳光城ALTA营业时间）
+  fee: 入场免费（单次约300–500日元）
+  reservation: 无需预约
+  related_id: P00031
+  status: 正常开放
+  notes: 可与阳光城3楼万代扭蛋旗舰店一次逛完双倍扭蛋墙
+  source_name: 运营方／机构
+  source_url: https://sunshinecity.jp/shop/shop_list/entry-13359.html
+  verified_at: '2026-12-22'
+  aliases: Gacha Gacha no Mori Sunshine City ALTA 扭蛋之森
+- id: PC0459
+  name_cn: BEEP 秋叶原店
+  name_ja: BEEP 秋葉原店
+  grade: 5
+  cat_id: T07-04-03
+  area_id: J01-07
+  highlight: 硬核复古游戏迷心目中的殿堂级老店，2026年迁入高架下SEEKBASE，专售PC-98、MSX、街机基板、怀旧主机软硬件与游戏攻略本。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区神田練塀町15-1 SEEKBASE内 3区画
+  tags:
+  - 游戏
+  - 复古
+  - 中古
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR秋叶原站 电气街口 步行约3分钟
+  hours: 平日 12:00–20:00；周末及节假日 11:00–20:00（周三定休）
+  fee: 入场免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 2026年已迁至SEEKBASE高架下商业区，藏品稀缺度与整备品质极高
+  source_name: 运营方／机构
+  source_url: https://www.akihabara-beep.com/
+  verified_at: '2026-12-22'
+  aliases: BEEP Akihabara 复古电脑与街机基板专门店
+- id: PB088
+  name_cn: 超级土豆秋叶原店
+  name_ja: スーパーポテト 秋葉原店
+  grade: 4
+  cat_id: T07-04-03
+  area_id: J01-07
+  highlight: 想翻老主机、卡带和复古游戏周边时值得绕路，购买前确认制式和语言。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田1-11-2
+  tags:
+  - 巡礼
+  - 购物
+  - 室内
+  - 雨天可玩
+  transport: 秋叶原站电器街口
+  source_name: 运营方／机构
+  source_url: https://www.superpotato.com/shop/akihabara/
+  verified_at: '2026-12-20'
+  aliases: Super Potato スーパーポテト 秋叶原店 超级土豆秋叶原店 スーパーポテト秋葉原店
+- id: PC0460
+  name_cn: Retro Game Camp 秋叶原店
+  name_ja: レトロげーむキャンプ 秋葉原店
+  grade: 4
+  cat_id: T07-04-03
+  area_id: J01-07
+  highlight: 位于中央通上的两层怀旧游戏名店，红白机、超任、Game Boy、PS1/PS2与世嘉主机盒装及裸卡数量庞大，陈列整齐便于找货。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田3-14-7 新末広ビル1F・2F
+  tags:
+  - 游戏
+  - 复古
+  - 中古
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR秋叶原站 电气街口 步行约5分钟；末广町站 步行约2分钟
+  hours: 11:00–20:00；无休
+  fee: 入场免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 所有卡带均经清洁与电池检测，海外复古游戏玩家口碑极好
+  source_name: 运营方／机构
+  source_url: https://www.retrogamecamp.com/
+  verified_at: '2026-12-22'
+  aliases: Retro Game Camp Akihabara 复古游戏营地
+- id: PC0461
+  name_cn: TRADER 秋叶原本店
+  name_ja: トレーダー 本店
+  grade: 4
+  cat_id: T07-04-03
+  area_id: J01-07
+  highlight: 秋叶原中央通醒目的多层老牌游戏中古旗舰，涵盖现役主机游戏与大片怀旧FC/SFC/N64/掌机软硬件，价格相对平实且支持免税。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田4-2-1 トレーダー本店ビル
+  tags:
+  - 游戏
+  - 复古
+  - 中古
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR秋叶原站 电气街口 步行约4分钟；末广町站 步行约2分钟
+  hours: 11:00–20:00；无休
+  fee: 入场免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 除怀旧与现役游戏外，高楼层亦售手办、蓝光碟及美少女游戏周边
+  source_name: 运营方／机构
+  source_url: https://www.e-trader.jp/akiba-trader-a101/
+  verified_at: '2026-12-22'
+  aliases: TRADER Main Store Akihabara 秋叶原Trader游戏店
+- id: PC0462
+  name_cn: HADO ARENA お台场店
+  name_ja: HADO ARENA お台場店
+  grade: 4
+  cat_id: T07-04-04
+  area_id: J03-08
+  highlight: 日本原创AR增强现实科技运动“HADO”旗舰竞技场，佩戴头显与腕带即可在实景场地发射能量波与护盾进行3对3体感电竞对战。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区台場1-7-1 アクアシティお台場 東エリア5F
+  tags:
+  - 电竞
+  - AR
+  - 亲子
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 百合海鸥线 台场站 步行约1分钟
+  hours: 平日 14:00–22:00；周末及节假日 10:00–20:00
+  fee: 体验方案约1,000–3,000日元起
+  reservation: 建议预约
+  related_id: P00407
+  status: 正常开放
+  notes: 运动量较大建议穿运动鞋，适合朋友组队或亲子同乐
+  source_name: 运营方／机构
+  source_url: https://hado-official.com/hado-arena/store/odaiba/
+  verified_at: '2026-12-22'
+  aliases: HADO ARENA Odaiba Aqua City AR科技竞技场
+- id: PC0463
+  name_cn: eSPORTS CAFE AIM 池袋本店
+  name_ja: eSPORTS CAFE AIM 池袋本店
+  grade: 4
+  cat_id: T07-04-04
+  area_id: J16-01
+  highlight: 2025年3月开业的大型专业电竞馆，配备80台高规格电竞PC与5人联机包间，适合FPS/MOBA玩家组队开黑与体验职业级外设。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区東池袋1-43-6 D-BOXビルB1F
+  tags:
+  - 电竞
+  - 游戏
+  - 室内
+  - 雨天可玩
+  - 夜间可玩
+  - 步行
+  transport: JR/地铁 池袋站 东口 步行约4分钟
+  hours: 营业时间请核对官网公告（含夜间及通宵时段）
+  fee: 按小时计费（需办理会员登录）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 实行会员制，初次入场需出示有效带照片身份证件（护照）注册
+  source_name: 运营方／机构
+  source_url: https://aim-esportscafe.jp/spec_ikebukuro2/
+  verified_at: '2026-12-22'
+  aliases: eSPORTS CAFE AIM Ikebukuro 池袋电竞馆
+- id: PC0464
+  name_cn: GALLERIA Lounge 秋叶原
+  name_ja: GALLERIA Lounge
+  grade: 3
+  cat_id: T07-04-04
+  area_id: J01-07
+  highlight: Dospara打造的秋叶原电竞主机与外设体验旗舰空间，2025年焕新升级，可免费试玩高配电竞整机并试用各大品牌职业键鼠耳机。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田1-11-4 ミツワビル1F・B1F
+  tags:
+  - 电竞
+  - 游戏
+  - 购物
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR秋叶原站 电气街口 步行约3分钟
+  hours: 11:00–20:00；无休
+  fee: 体验免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 楼上即是at-home cafe秋叶原本店，适合游戏硬件与外设控顺路打卡
+  source_name: 运营方／机构
+  source_url: https://www.dospara.co.jp/shop/galleria-lounge.html
+  verified_at: '2026-12-22'
+  aliases: GALLERIA Lounge Akihabara Dospara 电竞体验馆
+- id: PC0465
+  name_cn: e-sports cafe 新大久保
+  name_ja: e-sports cafe（ESC）
+  grade: 3
+  cat_id: T07-04-04
+  area_id: J04-04
+  highlight: 紧邻新大久保站的老牌24小时电竞专营空间，全席配备高刷显示器与电竞外设，四楼还设有赛事级舞台对战区HEROES。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区百人町2-10-1 南雲ビル4F・5F
+  tags:
+  - 电竞
+  - 游戏
+  - 室内
+  - 雨天可玩
+  - 夜间可玩
+  - 步行
+  transport: JR山手线 新大久保站 步行约1分钟
+  hours: 24小时营业
+  fee: 充值计费制（约1小时数百日元起）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 初次使用需携带护照等身份证件办理会员卡，店内提供多语种引导
+  source_name: 运营方／机构
+  source_url: https://esportscafe.co.jp/
+  verified_at: '2026-12-22'
+  aliases: e-sports cafe ESC Shin-Okubo 新大久保电竞网吧
+- id: PC0466
+  name_cn: JELLY JELLY CAFE 涩谷本店
+  name_ja: JELLY JELLY CAFE 渋谷本店
+  grade: 4
+  cat_id: T07-04-05
+  area_id: J13-01
+  highlight: 日本最具代表性的桌游咖啡馆连锁一号总店，收藏数百款欧美与日本原创桌游，允许自带食物且有店员协助推荐与讲解规则。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区宇田川町10-2 新東京ビル202
+  tags:
+  - 桌游
+  - 游戏
+  - 室内
+  - 雨天可玩
+  - 夜间可玩
+  - 步行
+  transport: JR/地铁 涩谷站 八公口 步行约7分钟
+  hours: 昼场 13:00–18:00；夜场 18:00–23:00；不定休
+  fee: 分昼夜场约1,800–2,800日元起（含1杯饮品，平假日不同）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 支持自由拼桌或多人预约包桌，适合朋友雨天或夜间聚会
+  source_name: 运营方／机构
+  source_url: https://jellyjellycafe.com/shibuya
+  verified_at: '2026-12-22'
+  aliases: JELLY JELLY CAFE Shibuya 涩谷桌游吧
+- id: PC0467
+  name_cn: Sugorokuya 神保町店
+  name_ja: すごろくや 神保町店
+  grade: 4
+  cat_id: T07-04-05
+  area_id: J01-08
+  highlight: 东京口碑第一的桌游专卖店，坐落于神保町古书中心七楼，陈列逾千款精选家庭、策略与日本原创盒装桌游，包装与介绍极用心。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区神田神保町2-3 神田古書センター7F
+  tags:
+  - 桌游
+  - 购物
+  - 亲子
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 神保町站 A6出口 步行约1分钟
+  hours: 平日 13:00–20:00；周末及节假日 11:00–20:00；周一、周二定休
+  fee: 入场免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 纯零售商店无游玩区，逛神保町书店街时顺路挑一盒日本原创桌游极佳
+  source_name: 运营方／机构
+  source_url: https://sugorokuya.jp/shops/jimbocho
+  verified_at: '2026-12-22'
+  aliases: Sugorokuya Jimbocho 双六屋桌游店
+- id: PC0468
+  name_cn: Yellow Submarine 秋叶原RPG商店
+  name_ja: イエローサブマリン 秋葉原RPGショップ
+  grade: 4
+  cat_id: T07-04-05
+  area_id: J01-07
+  highlight: 专注桌上角色扮演游戏（TRPG）、德式策略桌游、战棋微缩模型与海量特色骰子的老牌硬核专卖店，另附付费游戏游玩空间。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田1-11-5 スーパービル8F
+  tags:
+  - 桌游
+  - 游戏
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR秋叶原站 电气街口 步行约3分钟
+  hours: 平日 12:00–20:00；周六 11:00–20:00；周日节假日 11:00–19:00
+  fee: 入场免费（游玩区另收费）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 跑团规则书、多面骰子与战棋涂装颜料齐全，TRPG与桌游核心玩家必访
+  source_name: 运营方／机构
+  source_url: https://yellowsubmarine.co.jp/shop/%E7%A7%8B%E8%91%89%E5%8E%9Frpg%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97/
+  verified_at: '2026-12-22'
+  aliases: Yellow Submarine Akihabara RPG Shop TRPG桌游专卖
+- id: PC0469
+  name_cn: 桌游咖啡馆 Korokorodo 秋叶原店
+  name_ja: ボードゲームカフェ コロコロ堂 秋葉原店
+  grade: 3
+  cat_id: T07-04-05
+  area_id: J01-07
+  highlight: 口碑极佳的独立桌游咖啡空间，收藏数百款策略与聚会桌游，由专业店员按人数与经验推荐并细致教学，新手也能轻松开局。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区神田須田町1-14-1 Aフロント神田須田町ビルB1F
+  tags:
+  - 桌游
+  - 游戏
+  - 室内
+  - 雨天可玩
+  - 夜间可玩
+  - 步行
+  transport: 淡路町站/小川町站 步行约2分钟；JR秋叶原站 步行约8分钟
+  hours: 平日 13:00–23:00；周末及节假日 10:00–23:00（休业日见官网）
+  fee: 约1,500–2,800日元（分时段，含饮品或另点）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 周末易满座建议提前通过官网预约，在上野御徒町另有分店
+  source_name: 运营方／机构
+  source_url: https://korokorodou.com/akihabara
+  verified_at: '2026-12-22'
+  aliases: Board Game Cafe Korokorodo Akihabara 桌游咖啡馆
+- id: PC0470
+  name_cn: 晴屋2 秋叶原塔店
+  name_ja: 晴れる屋2（ハレツー）秋葉原タワー店
+  grade: 5
+  cat_id: T07-04-06
+  area_id: J01-07
+  highlight: 日本最大级宝可梦集换式卡牌（PTCG）整栋专门大楼，除海量单卡与珍稀卡展柜外，还设有152席大型免费对战与日常赛事楼层。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田1-2-13 石丸3号館ビル
+  tags:
+  - 卡牌
+  - 对战
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR秋叶原站 电气街口 步行约2分钟
+  hours: 10:00–21:00（依各楼层与活动调整）；无休
+  fee: 入场及常规对战区免费（比赛另收报名费）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 支持平板检索海量宝可梦单卡并即时取货，宝可梦卡牌迷必打卡
+  source_name: 运营方／机构
+  source_url: https://www.hareruya2.com/pages/store_tower
+  verified_at: '2026-12-22'
+  aliases: Hareruya 2 Akihabara Tower Pokemon Card PTCG晴屋2
+- id: PC0471
+  name_cn: 晴屋东京锦标赛中心
+  name_ja: 晴れる屋 トーナメントセンター 東京
+  grade: 5
+  cat_id: T07-04-06
+  area_id: J04-07
+  highlight: 全球规模最大的万智牌（MTG）专卖与赛事对战圣地，拥有数百张专业对战席，每日滚动举办多场官方赛并配有庞大单卡自助终端。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区高田馬場3-12-2 OCビル2F
+  tags:
+  - 卡牌
+  - 对战
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 夜间可玩
+  - 步行
+  transport: JR/西武/东西线 高田马场站 早稻田口 步行约5分钟
+  hours: 9:00–23:00；无休
+  fee: 入场免费（参赛需按场次缴报名费）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 营业时间超长且国际化氛围浓厚，万智牌玩家访日必朝圣
+  source_name: 运营方／机构
+  source_url: https://www.hareruyamtg.com/ja/user_data/shop_tctokyo?shop=1
+  verified_at: '2026-12-22'
+  aliases: Hareruya Tournament Center Tokyo 万智牌晴屋总店
+- id: PC0472
+  name_cn: Card Labo 秋叶原无线电会馆本店
+  name_ja: カードラボ 秋葉原ラジオ会館本店
+  grade: 4
+  cat_id: T07-04-06
+  area_id: J01-07
+  highlight: 无线电会馆九楼的综合TCG旗舰门店与大型对战空间，覆盖游戏王、宝可梦、WS、航海王与影之诗等主流卡牌，几乎天天有交流赛。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田1-15-16 秋葉原ラジオ会館9F
+  tags:
+  - 卡牌
+  - 对战
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR秋叶原站 电气街口 步行约1分钟
+  hours: 10:00–20:00；无休
+  fee: 入场免费（部分赛事收报名费）
+  reservation: 无需预约
+  related_id: PB086
+  status: 正常开放
+  notes: 秋叶原站前交通最便利的对战据点之一，周边卡套与卡盒选择极多
+  source_name: 运营方／机构
+  source_url: https://www.c-labo.jp/shop/radiohonten/
+  verified_at: '2026-12-22'
+  aliases: Card Labo Akihabara Radio Kaikan
+- id: PC0473
+  name_cn: 万代南梦宫 Cross Store 东京
+  name_ja: バンダイナムコ Cross Store 東京
+  grade: 4
+  cat_id: T07-04-06
+  area_id: J16-01
+  highlight: 阳光城三楼的大型官方体验复合馆，内设ONE PIECE卡牌游戏官方对战区、一番赏总本店与各IP直营柜台，常办万代卡牌官方赛事。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区東池袋3-1-3 サンシャインシティ ワールドインポートマートビル3F
+  tags:
+  - 卡牌
+  - 对战
+  - 动漫
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东池袋站 步行约3分钟；JR池袋站 东口 步行约8分钟
+  hours: 10:00–21:00；无休
+  fee: 入场免费
+  reservation: 无需预约
+  related_id: P00031
+  status: 正常开放
+  notes: 官方航海王、数码宝贝与龙珠卡牌对战活动需通过Bandai TCG+报名
+  source_name: 运营方／机构
+  source_url: https://bandainamco-am.co.jp/crossstore/store/crossstore_tokyo/
+  extra_url: https://bandainamco-am.co.jp/official_shop/onepiece-cardgame/
+  verified_at: '2026-12-22'
+  aliases: Bandai Namco Cross Store Tokyo ONE PIECE Card Game Official Shop
+- id: PC0474
+  name_cn: 卡比咖啡厅 TOKYO
+  name_ja: カービィカフェ TOKYO
+  grade: 5
+  cat_id: T07-05-01
+  area_id: J07-02
+  highlight: 星之卡比官方常设主题餐厅，以超高颜值造型汉堡、汉堡包陶瓷盘与梦幻森林装潢闻名，同层还附设限定周边商店。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都墨田区押上1-1-2 東京スカイツリータウン・ソラマチ イーストヤード4F
+  tags:
+  - 动漫
+  - 角色
+  - 主题餐饮
+  - 打卡
+  - 室内
+  - 预约
+  - 步行
+  transport: 押上站或东京晴空塔站 直通
+  hours: 10:00–22:00（最后点单21:00）
+  fee: 人均约2,500–4,000日元
+  reservation: 需预约
+  related_id: PB067
+  status: 正常开放
+  notes: 人气极高须提前在每月10日官网抢下月座位，周边店另可逛
+  source_name: 运营方／机构
+  source_url: https://kirbycafe.jp/cafe/tokyo/
+  verified_at: '2026-12-22'
+  aliases: Kirby Cafe TOKYO 星之卡比咖啡厅 晴空塔卡比餐厅
+- id: PB197
+  name_cn: 东京宝可梦咖啡厅
+  name_ja: ポケモンカフェ TOKYO
+  grade: 4
+  cat_id: T07-05-01
+  area_id: J02-02
+  highlight: 角色造型餐点可与同层宝可梦中心一起安排，先拿到预约再决定哪天去日本桥。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区日本橋2-11-2 日本橋髙島屋S.C.東館5F
+  tags:
+  - 亲子
+  - 美食
+  - 巡礼
+  - 室内
+  - 必须预约
+  transport: 东京站八重洲北口步行约5分钟
+  reservation: 预约制
+  related_id: P00444
+  source_name: 运营方／机构
+  source_url: https://www.pokemon-cafe.jp/ja/cafe/?id=access
+  verified_at: '2026-12-20'
+  aliases: Pokemon Cafe 宝可梦咖啡馆 ポケモンカフェ TOKYO 东京宝可梦咖啡厅 ポケモンカフェTOKYO
+- id: PC0475
+  name_cn: 东映英雄厨房（假面骑士餐厅）
+  name_ja: 東映ヒーローズキッチン（仮面ライダー ザ ダイナー）
+  grade: 4
+  cat_id: T07-05-01
+  area_id: J16-01
+  highlight: 东映官方常设特摄主题餐厅复合体，同层汇集假面骑士餐厅、超级战队餐厅与英雄咖啡区，店内陈列大量等身骑士立像与变身腰带。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区西池袋1-21-9 パセラリゾーツ池袋本店4F
+  tags:
+  - 特摄
+  - 角色
+  - 主题餐饮
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR/地铁 池袋站 西口 步行约2分钟
+  hours: 平日 11:30–21:00；周末及节假日 11:00–22:00（依官网排期）
+  fee: 人均约2,000–3,500日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 假面骑士与超级战队主题菜品可同席点单，特摄粉丝必打卡
+  source_name: 运营方／机构
+  source_url: https://paselabo.pasela.co.jp/toei-heroes-kitchen/
+  extra_url: https://paselabo.pasela.co.jp/rider/
+  verified_at: '2026-12-22'
+  aliases: Toei Heroes Kitchen Kamen Rider The Diner Super Sentai Restaurant 假面骑士餐厅
+- id: PC0476
+  name_cn: 怪兽酒场 新桥蒸馏所
+  name_ja: 怪獣酒場 新橋蒸溜所
+  grade: 4
+  cat_id: T07-05-01
+  area_id: J03-05
+  highlight: 圆谷官方授权的奥特曼反派怪兽常设主题居酒屋餐厅，由梅菲拉斯星人担任店长，装潢满是特摄彩蛋与怪兽创意料理，氛围欢乐。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区新橋2丁目東口地下街1号 京急ショッピングプラザ・ウィング新橋B1F
+  tags:
+  - 特摄
+  - 角色
+  - 主题餐饮
+  - 夜间可玩
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR/地铁 新桥站 东口地下直通（Wing新桥B1F）
+  hours: 周一至周六 11:00–23:30；周日及节假日 11:00–23:00
+  fee: 人均约2,000–4,000日元（提供午餐及晚餐）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 原川崎店已于2025年4月闭店，现为东京圈唯一常设怪兽酒场
+  source_name: 运营方／机构
+  source_url: https://kaiju-sakaba.com/shop_shinbashi/
+  verified_at: '2026-12-22'
+  aliases: Kaiju Sakaba Shimbashi 奥特曼怪兽酒场新桥
+- id: PC0477
+  name_cn: 最终幻想 艾欧泽亚咖啡厅
+  name_ja: ファイナルファンタジー エオルゼアカフェ
+  grade: 4
+  cat_id: T07-05-01
+  area_id: J01-07
+  highlight: Square Enix与Pasela联合运营的《最终幻想14》官方常设主题餐厅，高度还原格里达尼亚酒馆实景，菜品皆以蛮神与职业命名。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田1-1-10 パセラリゾーツAKIBAマルチエンターテインメント2F
+  tags:
+  - 游戏
+  - 主题餐饮
+  - 打卡
+  - 室内
+  - 雨天可玩
+  - 预约
+  - 步行
+  transport: JR秋叶原站 电气街口 步行约3分钟
+  hours: 全日分场次90分钟轮换制（11:30–22:00，详见官网预约表）
+  fee: 入场券约1,200日元起（含1杯饮品与限定杯垫，餐费另计）
+  reservation: 需预约
+  status: 正常开放
+  notes: 提前在TableCheck在线预约场次，点餐赠送随机角色职业杯垫
+  source_name: 运营方／机构
+  source_url: https://paselabo.pasela.co.jp/ff_eorzea/
+  verified_at: '2026-12-22'
+  aliases: Final Fantasy Eorzea Cafe Akihabara FF14咖啡厅
+- id: P01819
+  name_cn: 大怪兽沙龙
+  name_ja: 大怪獣サロン
+  grade: 3
+  cat_id: T07-05-01
+  area_id: J14-01
+  highlight: 中野站附近可安排大怪兽沙龙（角色常设餐厅），作品爱好者可把这里加入巡礼路线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都中野区新井1-14-16
+  tags:
+  - 巡礼
+  - 步行
+  - 现金
+  transport: 中野站 JR中央线/总武线 步行8分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1819/index.html
+  extra_url: http://daikaijyu-salon.com/
+  verified_at: '2026-12-20'
+  aliases: 大怪獣サロン 大怪兽沙龙
+- id: PC0478
+  name_cn: CAPCOM CAFE 池袋店
+  name_ja: カプコンカフェ 池袋店
+  grade: 4
+  cat_id: T07-05-02
+  area_id: J16-01
+  highlight: 卡普空官方常设联动主题咖啡馆，每期轮换怪物猎人、逆转裁判、鬼泣、生化危机或跨界动漫主题餐点与限定周边。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区東池袋1-30-3 グランドスケープ池袋3F
+  tags:
+  - 游戏
+  - 动漫
+  - 主题餐饮
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR/地铁 池袋站 东口 步行约4分钟
+  hours: 10:00–21:00（餐饮最后点单20:00）
+  fee: 人均约2,000–3,000日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 主题每隔约一至两月切换，出发前先查官网确认当期联动IP并预约
+  source_name: 运营方／机构
+  source_url: https://www.capcom.co.jp/amusement/brands/capcomcafe-ikebukuro/
+  verified_at: '2026-12-22'
+  aliases: CAPCOM CAFE Ikebukuro 卡普空咖啡厅池袋
+- id: PC0479
+  name_cn: Square Enix ARTNIA
+  name_ja: ARTNIA（アルトニア）
+  grade: 4
+  cat_id: T07-05-02
+  area_id: J04-01
+  highlight: 史克威尔艾尼克斯总部旁纯白蛋形官方咖啡馆与周边馆，白昼供应史莱姆松饼等主题甜点，入夜兼营酒吧，内设水晶展览室。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区新宿6-27-30 新宿イーストサイドスクエア1F
+  tags:
+  - 游戏
+  - 主题餐饮
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 副都心线/大江户线 东新宿站 A3出口直通；新宿三丁目站 步行约8分钟
+  hours: 11:00–21:00（最后点单20:00）；不定休
+  fee: 入场免费 / 餐饮约1,500–2,500日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 举办热门作品联动期间实行抽选预约，常规期间一般可现场入内
+  source_name: 运营方／机构
+  source_url: https://www.jp.square-enix.com/artnia/
+  verified_at: '2026-12-22'
+  aliases: ARTNIA Square Enix Cafe Shinjuku 史克威尔艾尼克斯咖啡馆
+- id: PC0480
+  name_cn: 三丽鸥咖啡厅 池袋店
+  name_ja: SANRIO CAFE 池袋店
+  grade: 4
+  cat_id: T07-05-02
+  area_id: J16-01
+  highlight: 三丽鸥官方常设可爱主题咖啡厅，供应凯蒂猫、大耳狗、美乐蒂、布丁狗等造型汉堡、可丽饼、拉花拿铁与大包子外带窗口。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区東池袋1-28-1 サンシャインシティ アルパB1F
+  tags:
+  - 动漫
+  - 角色
+  - 甜点
+  - 亲子
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东池袋站 步行约3分钟；JR池袋站 东口 步行约8分钟
+  hours: 10:00–21:00（最后点单20:00）
+  fee: 人均约1,200–2,200日元
+  reservation: 无需预约
+  related_id: P00031
+  status: 正常开放
+  notes: 分堂食区与咖啡车外带区，无需预约现场排队即可体验
+  source_name: 运营方／机构
+  source_url: https://www.sanrio.co.jp/specialsite/sanriocafe/ikebukuro/
+  verified_at: '2026-12-22'
+  aliases: SANRIO CAFE Ikebukuro Sunshine City 三丽鸥咖啡馆
+- id: PC0481
+  name_cn: 吉伊卡哇面包房 原宿
+  name_ja: ちいかわベーカリー
+  grade: 4
+  cat_id: T07-05-02
+  area_id: J13-03
+  highlight: 东急广场表参道Omokado三楼的吉伊卡哇常设官方烘焙坊，每日现烤多款超萌角色造型面包并附设限定周边卖场。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区神宮前4-30-3 東急プラザ表参道「オモカド」3F
+  tags:
+  - 动漫
+  - 角色
+  - 烘焙
+  - 打卡
+  - 室内
+  - 预约
+  - 步行
+  transport: 明治神宫前站 5号出口 步行约1分钟；JR原宿站 步行约4分钟
+  hours: 11:00–20:00；不定休
+  fee: 入场依预约券规定 / 面包单价约500日元起
+  reservation: 建议预约
+  related_id: P00695
+  status: 正常开放
+  notes: 为防排长队经常实行事前电子优先券制度，行前请查官网预约页面
+  source_name: 运营方／机构
+  source_url: https://chiikawabakery.jp/
+  verified_at: '2026-12-22'
+  aliases: Chiikawa Bakery Harajuku Omotesando 吉伊卡哇面包店
+- id: PC0482
+  name_cn: 安利美特咖啡厅 池袋
+  name_ja: アニメイトカフェ池袋
+  grade: 3
+  cat_id: T07-05-02
+  area_id: J16-01
+  highlight: Animate旗下最核心的常设联动咖啡馆，紧跟当季热门番剧、乙女手游与漫画推出沉浸式布景、限定特调饮品与随机特典杯垫。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区東池袋3-2-1 池袋PACKS 7F・8F
+  tags:
+  - 动漫
+  - 主题餐饮
+  - 室内
+  - 雨天可玩
+  - 预约
+  - 步行
+  transport: JR/地铁 池袋站 东口 步行约7分钟
+  hours: 10:30–21:10（依当期联动时段调整）
+  fee: 人均约1,500–2,500日元
+  reservation: 需预约
+  status: 正常开放
+  notes: 热门IP多采用事前抽选预约制，冷门时段或后期可能开放自由入场
+  source_name: 运营方／机构
+  source_url: https://www.animatecafe.jp/shop/ikebukuro
+  verified_at: '2026-12-22'
+  aliases: Animate Cafe Ikebukuro 安利美特主题咖啡
+- id: PC0483
+  name_cn: 鬼太郎茶屋 调布天神通店
+  name_ja: 鬼太郎茶屋
+  grade: 3
+  cat_id: T07-05-02
+  area_id: J31-02
+  highlight: 原深大寺人气地标于2024年11月迁至调布站前天神通商店街焕新营业，主打妖怪造型外带甜点饮品与丰富《鬼太郎》限定周边。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都調布市布田1-34-1 永祥ビル1F
+  tags:
+  - 动漫
+  - 甜点
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 京王线 调布站 中央口 步行约5分钟
+  hours: 10:00–19:00（外带饮品甜点至18:30）；周二定休
+  fee: 入场免费 / 甜点饮品约500–1,000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 新店以周边零售与妖怪外带甜点为主，不再位于深大寺门前，注意勿跑错
+  source_name: 运营方／机构
+  source_url: https://kitaro-chaya.jp/
+  verified_at: '2026-12-22'
+  aliases: Kitaro Chaya Chofu Tenjin-dori 鬼太郎茶屋调布
+- id: PC0484
+  name_cn: 8bit cafe 新宿
+  name_ja: 8bit cafe
+  grade: 4
+  cat_id: T07-05-03
+  area_id: J04-01
+  highlight: 藏身新宿三丁目大楼五楼的80至90年代复古游戏主题酒吧，陈列满墙红白机卡带与手办，可品尝游戏命名特调鸡尾酒并重温像素机。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区新宿3-8-9 新宿Qビル5F
+  tags:
+  - 游戏
+  - 复古
+  - 酒吧
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 新宿三丁目站 C5出口 步行约1分钟；JR新宿站 东口 步行约7分钟
+  hours: 19:00–24:00（周二定休，具体营业日见官网）
+  fee: 入场席费+饮品约2,000–3,500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 仅限年满20岁成人入内，复古宅文化氛围极浓且对外国游客友好
+  source_name: 运营方／机构
+  source_url: https://8bitcafe.tokyo/
+  verified_at: '2026-12-22'
+  aliases: 8bit cafe Shinjuku 新宿8bit游戏酒吧
+- id: PC0485
+  name_cn: HUNTERS BAR 怪物猎人酒场
+  name_ja: HUNTERS BAR モンハン酒場 東京秋葉原
+  grade: 4
+  cat_id: T07-05-03
+  area_id: J01-07
+  highlight: 卡普空官方授权的《怪物猎人》主题酒场，木质集会所装潢悬挂巨型武器模型，供应回复药特调鸡尾酒与烤肉等经典猎人料理。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田1-1-10 パセラリゾーツAKIBAマルチエンターテインメント3F
+  tags:
+  - 游戏
+  - 酒吧
+  - 主题餐饮
+  - 室内
+  - 雨天可玩
+  - 夜间可玩
+  - 步行
+  transport: JR秋叶原站 电气街口 步行约3分钟
+  hours: 平日 12:00–21:00；周末及节假日 11:00–21:00（详见官网）
+  fee: 人均约2,500–4,500日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 楼下2楼即为FF14艾欧泽亚咖啡厅，猎人主题菜单与周边极具代入感
+  source_name: 运营方／机构
+  source_url: https://paselabo.pasela.co.jp/hunters-bar/
+  verified_at: '2026-12-22'
+  aliases: HUNTERS BAR Monster Hunter Bar Akihabara 怪猎酒场
+- id: PC0486
+  name_cn: EXBAR TOKYO plus 秋叶原
+  name_ja: EXBAR TOKYO plus 秋葉原
+  grade: 3
+  cat_id: T07-05-03
+  area_id: J01-07
+  highlight: TAITO在秋叶原东西自由通路打造的精酿啤酒与复古游戏周边酒吧，提供十余种自助精酿生啤拉霸与《太空侵略者》等游戏联名商品。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区神田佐久間町1-6-1 秋葉原東西自由通路
+  tags:
+  - 游戏
+  - 酒吧
+  - 精酿
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 夜间可玩
+  - 步行
+  transport: JR秋叶原站 中央改札口 步行约1分钟
+  hours: 10:00–23:00（最后点单22:30）；无休
+  fee: 饮品约700日元起（无入场费）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 白天逛累秋叶原也可随时进去小酌一杯精酿或选购复古游戏T恤
+  source_name: 运营方／机构
+  source_url: https://exbar.jp/akihabara/
+  verified_at: '2026-12-22'
+  aliases: EXBAR TOKYO plus Akihabara TAITO精酿游戏吧
+- id: PC0487
+  name_cn: GAME BAR A-Button
+  name_ja: GAME BAR A-Button
+  grade: 3
+  cat_id: T07-05-03
+  area_id: J01-07
+  highlight: 2008年开业的老牌秋叶原游戏发烧友秘密基地酒吧，满室陈列店主收藏的历代游戏周边与主机，适合晚间边喝边与同好聊游戏。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都台東区台東1-13-9 第五光正ビル1F
+  tags:
+  - 游戏
+  - 复古
+  - 酒吧
+  - 夜生活
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR秋叶原站 昭和通口 步行约6分钟
+  hours: 16:00–24:00（不定休，出访前请核对官方社交账号）
+  fee: 席费+饮品约2,000–3,000日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 仅限年满20岁成人入店，座位较少且偶有包场活动，建议行前确认营业
+  source_name: 运营方／机构
+  source_url: http://a-button.jp/
+  verified_at: '2026-12-22'
+  aliases: GAME BAR A-Button Akihabara 秋叶原A键游戏酒吧
+- id: PC0488
+  name_cn: Cure Maid Cafe
+  name_ja: キュアメイドカフェ
+  grade: 4
+  cat_id: T07-05-04
+  area_id: J01-07
+  highlight: 创立于2001年的日本现存历史最悠久古典风女仆咖啡馆，没有浮夸喊口号，主打维多利亚长裙女仆、正统红茶与高频动漫官方联动。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田1-2-7 オノデンビル4F ジーストア・アキバ内
+  tags:
+  - 动漫
+  - 女仆咖啡
+  - 红茶
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR秋叶原站 电气街口 步行约2分钟
+  hours: 11:00–20:00（餐饮最后点单19:00）
+  fee: 无入场费，单点饮品甜点约700–1,500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 氛围优雅安静适合不习惯热闹互动的旅人，禁止拍摄店内女仆
+  source_name: 运营方／机构
+  source_url: https://www.curemaid.jp/
+  verified_at: '2026-12-22'
+  aliases: Cure Maid Cafe Akihabara 元祖古典女仆咖啡馆
+- id: PC0489
+  name_cn: at-home cafe 秋叶原本店
+  name_ja: あっとほぉーむカフェ 秋葉原本店
+  grade: 4
+  cat_id: T07-05-04
+  area_id: J01-07
+  highlight: 秋叶原最具代表性的王道女仆咖啡馆殿堂，横跨3至7楼不同装潢楼层，以“欢迎回家”仪式、蛋包饭施咒与拍立得合影闻名全球。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田1-11-4 ミツワビル3F–7F
+  tags:
+  - 动漫
+  - 女仆咖啡
+  - 打卡
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR秋叶原站 电气街口 步行约4分钟
+  hours: 平日 11:00–22:00；周末及节假日 10:00–22:00
+  fee: 入场费+1饮品套餐约2,200日元起（60分钟制）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 对初次体验及海外游客极友好，有英文/中文菜单，未经许可禁拍女仆
+  source_name: 运营方／机构
+  source_url: https://www.cafe-athome.com/
+  verified_at: '2026-12-22'
+  aliases: at-home cafe Akihabara Main Store 秋叶原女仆咖啡
+- id: PC0490
+  name_cn: maidreamin 秋叶原本店
+  name_ja: めいどりーみん 秋葉原本店
+  grade: 4
+  cat_id: T07-05-04
+  area_id: J01-07
+  highlight: 全球门店最多的秋叶原女仆咖啡品牌发源总店，主打活力舞台唱跳、可爱动物造型蛋包饭与热烈互动，适合结伴体验萌系文化。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田3-16-17 住吉ビル6F
+  tags:
+  - 动漫
+  - 女仆咖啡
+  - 演出
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 银座线 末广町站 步行约1分钟；JR秋叶原站 电气街口 步行约5分钟
+  hours: 平日 11:30–23:00；周末及节假日 10:30–23:00
+  fee: 入场费+单点或新手套餐约2,500–3,500日元起（60分钟制）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 同区另有Live舞台更大的Heaven's Gate店，可按需求官网选店预约
+  source_name: 运营方／机构
+  source_url: https://maidreamin.com/shop/detail.html?id=1
+  verified_at: '2026-12-22'
+  aliases: maidreamin Akihabara Main Store 梦境女仆咖啡
+- id: PC0491
+  name_cn: Cafe Mai:lish
+  name_ja: カフェ メイリッシュ
+  grade: 3
+  cat_id: T07-05-04
+  area_id: J01-07
+  highlight: 2002年开业的老牌宅系女仆咖啡馆，因成为动画《命运石之门》中“MayQueen+Nyan²”原型而享誉全球，巡礼与品茗皆宜。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区外神田3-6-2 FH協和スクエア2F
+  tags:
+  - 动漫
+  - 女仆咖啡
+  - 巡礼
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 银座线 末广町站 步行约4分钟；JR秋叶原站 步行约7分钟
+  hours: 周一/二/四 14:00–22:00；周五至周日及节假日 12:00–22:00（周三定休）
+  fee: 无固定入场费（需每人点单，人均约1,500–2,500日元）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 《命运石之门》圣地巡礼必访老店，菜单兼供应轻食与酒饮
+  source_name: 运营方／机构
+  source_url: https://www.mailish.jp/
+  verified_at: '2026-12-22'
+  aliases: Cafe Mailish Steins Gate 命运石之门原型女仆店

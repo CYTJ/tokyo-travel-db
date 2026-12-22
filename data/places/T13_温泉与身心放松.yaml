@@ -1,0 +1,1726 @@
+- id: P00051
+  name_cn: 东京巨蛋天然温泉 Spa LaQua
+  name_ja: 東京ドーム天然温泉 スパ ラクーア
+  grade: 4
+  cat_id: T13-01-01
+  area_id: J05-01
+  highlight: 东京巨蛋天然温泉 Spa LaQua的看点包括露天浴池、桑拿，适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都文京区春日1-1-1 东京巨蛋城 LaQua 5楼～9楼（服务台 6楼）
+  tags:
+  - 放松
+  - 雨天可玩
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 后乐园站 东京Metro丸之内线 东京Metro南北线 步行1分钟
+  hours: '11:00～9:00 周一至周五 周六 周日 节假日 ※入场截止时间为营业结束前60分钟 / 休息日: 不定期休息 ※会因维修施工等闭馆'
+  fee: 普通费用:3,500日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/51/index.html
+  extra_url: https://zh-chs.www.laqua.jp/
+  verified_at: '2026-12-20'
+- id: P00394
+  name_cn: 神津岛温泉保养中心
+  name_ja: 神津島温泉保養センター
+  grade: 4
+  cat_id: T13-01-01
+  area_id: J57-01
+  highlight: 神津岛温泉保养中心的看点包括露天浴池、桑拿，适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都神津岛村锖崎
+  tags:
+  - 放松
+  - 待核交通
+  hours: '11:00～20:00 周一 周二 周四 周五 周六 周日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前60分钟 / 休息日: 周三'
+  fee: 普通费用:800日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/394/index.html
+  extra_url: https://kozushima.com/kanko/meisho/other/230/
+  verified_at: '2026-12-20'
+- id: P00397
+  name_cn: 秋川溪谷 濑音之汤
+  name_ja: 秋川渓谷 瀬音の湯
+  grade: 4
+  cat_id: T13-01-01
+  area_id: J48-02
+  highlight: 秋川溪谷 濑音之汤的看点包括露天浴池、桑拿、岩石，适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都秋溜野市乙津565
+  tags:
+  - 放松
+  - 步行
+  - 巴士
+  - 现金
+  transport: 武藏五日市站 JR五日市线 濑音之汤巴士站 步行1分钟
+  hours: '10:00～22:00 周一至周五 周六 周日 节假日 ※因店铺、设施或楼层而异 ※因季节或时期而有所变动 ※入场截止时间为营业结束前60分钟 / 休息日: 周二'
+  fee: 普通费用:1000日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/397/index.html
+  extra_url: http://www.seotonoyu.jp/
+  verified_at: '2026-12-20'
+- id: P00590
+  name_cn: 水浴设施和天然温泉 丰岛园 庭之汤
+  name_ja: バーデと天然温泉 豊島園 庭の湯
+  grade: 4
+  cat_id: T13-01-01
+  area_id: J20-02
+  highlight: 水浴设施和天然温泉 丰岛园 庭之汤的看点包括桑拿、日本庭园，适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都练马区向山3-25-1
+  tags:
+  - 放松
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 丰岛园站 西武池袋线 步行2分钟
+  hours: 10:00～23:00 周一至周五 周六 周日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前60分钟
+  fee: 普通费用:2,520日元 · 费用因体验内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/590/index.html
+  extra_url: https://www.seibu-leisure.co.jp/niwanoyu/english/index.html
+  verified_at: '2026-12-20'
+- id: P00693
+  name_cn: 京王高尾山温泉 极乐汤
+  name_ja: 京王高尾山温泉 極楽湯
+  grade: 4
+  cat_id: T13-01-01
+  area_id: J24-03
+  highlight: 京王高尾山温泉 极乐汤的看点包括桑拿，适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都八王子市高尾町2229-7
+  tags:
+  - 放松
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 高尾山口站 京王高尾线 步行1分钟
+  hours: '8:00～22:30 周一至周五 周六 周日 ※入场截止时间为营业结束前45分钟 / 休息日: ※可能由于设施安检等临时闭馆。'
+  fee: 普通费用:1,100日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/693/index.html
+  extra_url: https://www.takaosan-onsen.jp/chinese/index.html
+  verified_at: '2026-12-20'
+- id: PC0841
+  name_cn: 深大寺天然温泉 汤守之里
+  name_ja: 深大寺天然温泉 湯守の里
+  grade: 4
+  cat_id: T13-01-01
+  area_id: J31-01
+  highlight: 紧邻深大寺森林的关东代表性黑汤天然温泉，所有浴池皆引自地下深层纯正黑褐色原汤，逛完深大寺吃荞麦面再泡汤极其惬意。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都調布市深大寺元町2-12-2
+  tags:
+  - 天然温泉
+  - 黑汤
+  - 露天
+  - 历史氛围
+  - 巴士
+  transport: 京王线调布站或JR武藏境站搭乘免费接驳巴士（或深大寺步行约6分钟）
+  hours: 10:00-22:00（最终入馆21:00）；年中无休（检修日除外）
+  fee: 成人平日1080日元、周末1180日元（另有60分钟短时票）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 禁止纹身入场；毛巾可自带或现场租借
+  source_name: 运营方／机构
+  source_url: https://yumorinosato.com/
+  verified_at: '2026-12-22'
+  aliases: Jindaiji Onsen Yumorinosato 深大寺汤守之里
+- id: P00328
+  name_cn: 麻布黑美水温泉竹之汤
+  name_ja: 麻布黒美水温泉 竹の湯
+  grade: 3
+  cat_id: T13-01-01
+  area_id: J03-03
+  highlight: 麻布黑美水温泉竹之汤的看点包括壁画、富士山，适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区南麻布1-15-12
+  tags:
+  - 放松
+  - 富士山
+  - 现金
+  hours: '15:30～23:30 周二 周三 周四 周六 周日 / 休息日: 周一 周五 ※夏季关闭、年末年初关闭、有临时营业及关闭的情况'
+  fee: 普通费用:550日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/328/index.html
+  extra_url: https://takenoyuazabu.wixsite.com/takeno-yu?lang=en
+  verified_at: '2026-12-20'
+- id: P00331
+  name_cn: 天然温泉 平和岛
+  name_ja: 天然温泉 平和島
+  grade: 3
+  cat_id: T13-01-01
+  area_id: J11-01
+  highlight: 京急平和岛站附近可安排天然温泉 平和岛（天然温泉浴场），适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都大田区平和岛1-1-1 BIGFUN平和岛2F
+  tags:
+  - 放松
+  - 必须预约
+  - 信用卡
+  - 现金
+  transport: 京急平和岛站 京滨急行线 乘坐班车5分钟
+  hours: '周一至周五 周六 周日 节假日 ※因店铺、设施或楼层而异 ※24小时营业 ※入场截止时间为营业结束前60分钟 / 休息日: 全年无休 ※每年因法定检查闭馆数次（约在6月、10月期间，每次2-3天）'
+  fee: 普通费用:2,400日元
+  reservation: 需预约
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/331/index.html
+  extra_url: https://www.heiwajima-onsen.jp/en/
+  verified_at: '2026-12-20'
+- id: P00333
+  name_cn: 武藏小山温泉
+  name_ja: 武蔵小山温泉
+  grade: 3
+  cat_id: T13-01-01
+  area_id: J09-07
+  highlight: 武藏小山温泉的看点包括桑拿，适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都品川区小山3-9-1
+  tags:
+  - 放松
+  - 步行
+  transport: 武藏小山站 目黑线 步行5分钟
+  hours: 12:00～0:00 周二至周五 周六 节假日 8:00～0:00 周日
+  fee: 普通费用:550日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/333/index.html
+  extra_url: http://www.shimizuyu.com/
+  verified_at: '2026-12-20'
+- id: P00456
+  name_cn: 奥多摩温泉 萌葱之汤
+  name_ja: 奥多摩温泉 もえぎの湯
+  grade: 3
+  cat_id: T13-01-01
+  area_id: J53-03
+  highlight: 奥多摩温泉 萌葱之汤的看点包括露天浴池、足浴、红叶，适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都奥多摩町冰川119-1
+  tags:
+  - 放松
+  - 红叶
+  - 步行
+  - 现金
+  transport: 奥多摩站 JR青梅线 步行10分钟
+  hours: '10:00～20:00 ※入场截止时间为营业结束前60分钟 / 休息日: 周一 休息日逢节假日则次日休息 ※可能因天气、人流状况及季节变化而调整'
+  fee: 普通费用:1,050日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/456/index.html
+  extra_url: https://www.okutamas.co.jp/moegi/
+  verified_at: '2026-12-20'
+- id: P00479
+  name_cn: 间间下温泉 砂蒸浴场
+  name_ja: まました温泉
+  grade: 3
+  cat_id: T13-01-01
+  area_id: J56-01
+  highlight: 间间下温泉 砂蒸浴场的看点包括夕阳，适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新岛村濑户山
+  tags:
+  - 放松
+  - 待核交通
+  hours: 13:00～21:00 周一 周二 周四 周五 周六 周日
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/479/index.html
+  extra_url: https://niijima-info.jp/spot/2366/
+  verified_at: '2026-12-20'
+- id: P00691
+  name_cn: 故乡之汤
+  name_ja: ふるさとの湯
+  grade: 3
+  cat_id: T13-01-01
+  area_id: J58-01
+  highlight: 故乡之汤的看点包括夕阳、岩石、海岸线，适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都三宅村阿古644
+  tags:
+  - 放松
+  - 海景
+  - 待核交通
+  - 现金
+  hours: '11:00～20:00 周一 周二 周四 周五 周六 周日 节假日 11:00～21:00 周一 周二 周四 周五 周六 周日 节假日 ※因季节或时期而有所变动 / 休息日: 周三'
+  fee: 普通费用:500日元
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/691/index.html
+  extra_url: https://www.miyakejima.gr.jp/play/furusatonoyu/
+  verified_at: '2026-12-20'
+- id: P00699
+  name_cn: 昭岛温泉 汤乐之里
+  name_ja: 昭島温泉 湯楽の里
+  grade: 3
+  cat_id: T13-01-01
+  area_id: J30-01
+  highlight: 昭岛温泉 汤乐之里的看点包括桑拿、拉面，适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都昭岛市美堀町3-14-10
+  tags:
+  - 放松
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 昭岛站 JR线 步行15分钟
+  hours: '9:00～1:00 周一至周五 周六 周日 节假日 ※因店铺、设施或楼层而异 ※入场截止时间为营业结束前30分钟 / 休息日: 不定期休息 ※会因维修施工等闭馆'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/699/index.html
+  extra_url: https://www.yurakirari.com/akishima/
+  verified_at: '2026-12-20'
+- id: P00757
+  name_cn: 末吉温泉 见晴汤
+  name_ja: 末吉温泉 みはらしの湯
+  grade: 3
+  cat_id: T13-01-01
+  area_id: J60-03
+  highlight: 末吉温泉 见晴汤的看点包括露天浴池、夜景、日落，适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都八丈町末吉581−1
+  tags:
+  - 放松
+  - 待核交通
+  - 现金
+  hours: 10:30～21:30 周一 周三 周四 周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟
+  fee: 普通费用:500日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/757/index.html
+  verified_at: '2026-12-20'
+- id: P00861
+  name_cn: 生涯青春之汤光滑温泉
+  name_ja: 生涯青春の湯 つるつる温泉
+  grade: 3
+  cat_id: T13-01-01
+  area_id: J51-03
+  highlight: 武藏五日市站附近可安排生涯青春之汤光滑温泉（天然温泉浴场），适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都西多摩郡日之出町 大久野4718 光滑温泉
+  tags:
+  - 放松
+  - 巴士
+  - 信用卡
+  - 现金
+  transport: JR武藏五日市站 JR五日市线 乘坐巴士20分钟
+  hours: '10:00～20:00 周一至周五 周六 周日 ※入场截止时间为营业结束前60分钟 / 休息日: 不定期休息 ※第3个周二 请确认官网。'
+  fee: 普通费用:960日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/861/index.html
+  extra_url: http://www.tsurutsuru-onsen.com/
+  verified_at: '2026-12-20'
+- id: P00919
+  name_cn: 爱之岛中心御神火温泉
+  name_ja: 愛らんどセンター御神火温泉
+  grade: 3
+  cat_id: T13-01-01
+  area_id: J54-01
+  highlight: 爱之岛中心御神火温泉（天然温泉浴场），适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都大岛町元町字仲野原
+  tags:
+  - 放松
+  - 待核交通
+  - 现金
+  fee: 普通费用:710日元
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/919/index.html
+  extra_url: https://izu-oshima.or.jp/gojinka_spa/
+  verified_at: '2026-12-20'
+- id: P00927
+  name_cn: 里见瀑布温泉
+  name_ja: 裏見ケ滝温泉
+  grade: 3
+  cat_id: T13-01-01
+  area_id: J60-03
+  highlight: 里见瀑布温泉（天然温泉浴场），适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都八丈町中之乡
+  tags:
+  - 放松
+  - 待核交通
+  - 免费
+  hours: '9:00～21:00 / 休息日: 全年无休'
+  fee: 免费
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/927/index.html
+  extra_url: http://www.town.hachijo.tokyo.jp/onsen/uramigataki.html
+  verified_at: '2026-12-20'
+- id: P00982
+  name_cn: 汤～CITY蒲田
+  name_ja: ゆ～シティー蒲田
+  grade: 3
+  cat_id: T13-01-01
+  area_id: J11-02
+  highlight: 蒲田站附近可安排汤～CITY蒲田（天然温泉浴场），适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都大田区蒲田1-26-16
+  tags:
+  - 放松
+  - 步行
+  - 现金
+  transport: 蒲田站 JR京滨东北线 池上线 多摩川线 步行5分钟
+  hours: '11:00～0:00 周一 周三 周四 周五 周六 周日 节假日 / 休息日: 周二'
+  fee: 普通费用:550日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/982/index.html
+  extra_url: https://youcity26.com/
+  verified_at: '2026-12-20'
+- id: P01006
+  name_cn: 桧原温泉中心数马之汤
+  name_ja: 檜原温泉センター数馬の湯
+  grade: 3
+  cat_id: T13-01-01
+  area_id: J52-02
+  highlight: 桧原温泉中心数马之汤的看点包括露天浴池、桑拿、登山，适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都桧原村数马2430
+  tags:
+  - 放松
+  - 巴士
+  - 现金
+  transport: JR武藏五日市站 武藏五日市线 乘坐巴士60分钟
+  hours: '10:00～19:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前60分钟 / 休息日: 周一 休息日逢节假日则次日休息'
+  fee: 普通费用:1,050日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1006/index.html
+  extra_url: http://kazumanoyu.net/
+  verified_at: '2026-12-20'
+- id: P01073
+  name_cn: 东京天然温泉古代之汤
+  name_ja: 東京天然温泉古代の湯
+  grade: 3
+  cat_id: T13-01-01
+  area_id: J22-05
+  highlight: 新小岩站附近可安排东京天然温泉古代之汤（天然温泉浴场），适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都葛饰区奥户4-2-1
+  tags:
+  - 放松
+  - 巴士
+  - 信用卡
+  - 现金
+  transport: 新小岩站 JR总武线 新小岩站南出口 乘坐免费接送巴士10分钟
+  hours: '10:00～23:00 周一至周五 周六 周日 节假日 ※因店铺、设施或楼层而异 ※入场截止时间为营业结束前60分钟 / 休息日: 全年无休 ※最后入场时间为21:30'
+  fee: 普通费用:2,680日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1073/index.html
+  extra_url: http://www.kodainoyu.jp/
+  verified_at: '2026-12-20'
+- id: P01091
+  name_cn: 小平天然温泉Terme小川
+  name_ja: 小平天然温泉 テルメ小川
+  grade: 3
+  cat_id: T13-01-01
+  area_id: J34-02
+  highlight: 小平天然温泉Terme小川的看点包括露天浴池、足浴，适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都小平市小川町1-2494
+  tags:
+  - 放松
+  - 步行
+  - 巴士
+  - 信用卡
+  - 现金
+  transport: JR新小平站 JR武藏野线 小川寺巴士站 步行1分钟
+  hours: '10:00～23:00 周一至周五 周六 周日 节假日 ※入场截止时间为营业结束前45分钟 / 休息日: 不定期休息 ※第2个周三闭馆，逢第2个周三为节假日则第3个周三闭馆'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1091/index.html
+  extra_url: http://www.terme-ogawa.com/index.htm
+  verified_at: '2026-12-20'
+- id: P01134
+  name_cn: 樫立向里温泉（亲近之汤）
+  name_ja: 樫立向里温泉「ふれあいの湯」
+  grade: 3
+  cat_id: T13-01-01
+  area_id: J60-03
+  highlight: 樫立向里温泉（亲近之汤）的看点包括露天浴池，适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都八丈町樫立1812-3
+  tags:
+  - 放松
+  - 待核交通
+  - 现金
+  hours: 10:00～22:00 周二至周五 周六 周日 ※入场截止时间为营业结束前30分钟
+  fee: 普通费用:300日元
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1134/index.html
+  extra_url: http://www.town.hachijo.tokyo.jp/onsen/hureai.html
+  verified_at: '2026-12-20'
+- id: P01135
+  name_cn: 八丈町中之乡温泉安乐之汤
+  name_ja: 中之郷温泉「やすらぎの湯」
+  grade: 3
+  cat_id: T13-01-01
+  area_id: J60-03
+  highlight: 八丈町中之乡温泉安乐之汤（天然温泉浴场），适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都八丈町中之乡1442
+  tags:
+  - 放松
+  - 待核交通
+  - 现金
+  hours: 10:00～21:00 周一 周二 周三 周五 周六 周日 ※入场截止时间为营业结束前30分钟
+  fee: 普通费用:300日元
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1135/index.html
+  extra_url: http://www.town.hachijo.tokyo.jp/onsen/yasuragi.html
+  verified_at: '2026-12-20'
+- id: P01192
+  name_cn: 乐天地SPA
+  name_ja: 天然温泉 楽天地スパ
+  grade: 3
+  cat_id: T13-01-01
+  area_id: J07-02
+  highlight: 乐天地SPA的看点包括桑拿，适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都墨田区江东桥4-27-14 乐天地大楼9楼
+  tags:
+  - 放松
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 锦系町站 JR中央线 JR总武线 南出口 步行1分钟
+  hours: ※24小时营业
+  fee: 普通费用:2,850日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1192/index.html
+  extra_url: https://rakutenchi-oasis.com/raku_spa/
+  verified_at: '2026-12-20'
+- id: P01220
+  name_cn: 式根岛温泉憩之家
+  name_ja: 式根島温泉憩の家
+  grade: 3
+  cat_id: T13-01-01
+  area_id: J56-02
+  highlight: 式根岛温泉憩之家（天然温泉浴场），适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新岛村式根岛995-2
+  tags:
+  - 放松
+  - 待核交通
+  - 现金
+  hours: '10:00～20:00 周一 周二 周五 周六 周日 节假日 15:00～20:00 周四 ※入场截止时间为营业结束前30分钟 / 休息日: 周三 年末年初'
+  fee: 普通费用:200日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1220/index.html
+  extra_url: https://shikinejima.tokyo/hotspring/ikoinoie/
+  verified_at: '2026-12-20'
+- id: P01236
+  name_cn: 蒲田温泉
+  name_ja: 蒲田温泉
+  grade: 3
+  cat_id: T13-01-01
+  area_id: J11-02
+  highlight: 蒲田温泉的看点包括桑拿，适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都大田区蒲田本町2-23-2
+  tags:
+  - 放松
+  - 步行
+  - 现金
+  transport: 蒲田站 京滨东北线 池上线 多摩川线 步行10分钟
+  hours: '10:00～0:00 周一至周五 周六 周日 节假日 12:00～21:00 周一 周二 周四 周五 周六 周日 节假日 ※因店铺、设施或楼层而异 ※入场截止时间为营业结束前15分钟 / 休息日: 全年无休'
+  fee: 普通费用:550日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1236/index.html
+  extra_url: https://kamata-onsen.com/english/
+  verified_at: '2026-12-20'
+- id: P01254
+  name_cn: 天然温泉 nu land 相模汤
+  name_ja: 天然温泉 nu land さがみゆ
+  grade: 3
+  cat_id: T13-01-01
+  area_id: J11-01
+  highlight: 天然温泉 nu land 相模汤的看点包括露天浴池、桑拿，适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都大田区仲六乡2-7-5
+  tags:
+  - 放松
+  - 步行
+  - 信用卡
+  transport: 杂色站 京急线 步行5分钟
+  hours: 10:00～23:00 周一至周五 周六 周日
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1254/index.html
+  extra_url: http://nu-land.com/
+  verified_at: '2026-12-20'
+- id: PC0842
+  name_cn: 热海 Ocean Spa Fuua 观海露天立汤
+  name_ja: オーシャンスパ Fuua
+  grade: 5
+  cat_id: T13-01-02
+  area_id: R41-01
+  highlight: 热海最大级海景日归温泉，王牌是全长约25米的日本最大级无边海景露天立汤，宛如漂浮在相模湾海天之间，另配有格调岩盘浴休息厅。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 静岡県熱海市和田浜南町10-1 ATAMI BAY RESORT KORAKUEN内
+  tags:
+  - 露天温泉
+  - 无边海景
+  - 岩盘浴
+  - 打卡
+  - 巴士
+  transport: JR热海站搭乘免费接驳巴士约10分钟
+  hours: 10:00-22:00（最终入馆21:00）；不定期设检修休馆日
+  fee: 成人平日3080日元、周末及节假日3410日元（含馆内服与毛巾）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 禁止纹身；4岁以上方可入馆，岩盘浴区限中学生以上使用
+  source_name: 运营方／机构
+  source_url: https://www.atamibayresort.com/fuua/
+  verified_at: '2026-12-22'
+  aliases: Ocean Spa Fuua Atami 热海Fuua无边温泉
+- id: PC0843
+  name_cn: 箱根天山汤治乡
+  name_ja: 天山湯治郷
+  grade: 5
+  cat_id: T13-01-02
+  area_id: R10-01
+  highlight: 箱根口碑极高的源泉挂流山林露天温泉，完全不加水循环，五座岩石露天池依山势错落，还设洞窟汤与宽敞榻榻米休息处。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県足柄下郡箱根町湯本茶屋208
+  tags:
+  - 露天温泉
+  - 源泉挂流
+  - 森林
+  - 日归泡汤
+  - 巴士
+  transport: 箱根汤本站搭乘温泉乡循环巴士（K线）约10分钟至奥湯本入口
+  hours: 9:00-23:00（最终受理22:00）；12月中旬设数日检修休馆
+  fee: 成人1450日元，儿童（1岁-小学生）700日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 仅收现金，不接受团体与纹身游客入场；仅可小面积遮贴纹身贴不保证通行
+  source_name: 运营方／机构
+  source_url: https://tenzan.jp/
+  verified_at: '2026-12-22'
+  aliases: Tenzan Tohji-kyo Hakone 箱根天山温泉
+- id: P00481
+  name_cn: 汤之滨露天浴场
+  name_ja: 湯の浜露天風呂
+  grade: 4
+  cat_id: T13-01-02
+  area_id: J56-02
+  highlight: 汤之滨露天浴场的看点包括夕阳、星空，适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新岛村本村间间下
+  tags:
+  - 放松
+  - 待核交通
+  - 免费
+  hours: '※因季节或时期而有所变动 / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/481/index.html
+  extra_url: https://niijima-info.jp/spot/2390/
+  verified_at: '2026-12-20'
+- id: PC0844
+  name_cn: 镰仓稻村崎温泉
+  name_ja: 稲村ヶ崎温泉
+  grade: 4
+  cat_id: T13-01-02
+  area_id: R03-04
+  highlight: 镰仓唯一的天然黑金泉海景露天浴场，泉水富含植物有机质触感滑腻，晴天泡在露天池里即可望见江之岛与夕阳中的富士山。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県鎌倉市稲村ガ崎1-16-13
+  tags:
+  - 露天温泉
+  - 海景
+  - 富士山景
+  - 黑汤
+  - 步行
+  transport: 江之岛电铁稻村崎站 步行约3分钟
+  hours: 9:00-21:00（最终受理20:00）；全年无休（检修日除外）
+  fee: 13岁以上1500日元（仅限中学生以上入场）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 限13岁以上入场，禁止纹身；江之电沿线看日落收尾绝佳
+  source_name: 运营方／机构
+  source_url: https://www.inamuragasaki-onsen.jp/
+  verified_at: '2026-12-22'
+  aliases: Inamuragasaki Onsen Kamakura 镰仓稻村崎海景温泉
+- id: P00406
+  name_cn: 足付温泉
+  name_ja: 足付温泉
+  grade: 3
+  cat_id: T13-01-02
+  area_id: J56-02
+  highlight: 足付温泉的看点包括露天浴池、岩石，适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新岛村式根岛1006
+  tags:
+  - 放松
+  - 待核交通
+  hours: ※因季节或时期而有所变动 ※24小时营业
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/406/index.html
+  extra_url: https://shikinejima.tokyo/hotspring/ashitsuki/
+  verified_at: '2026-12-20'
+- id: P00981
+  name_cn: 浜之汤
+  name_ja: 浜の湯
+  grade: 3
+  cat_id: T13-01-02
+  area_id: J54-01
+  highlight: 浜之汤（露天浴场），适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都大岛町元町
+  tags:
+  - 放松
+  - 待核交通
+  - 现金
+  hours: 13:00～19:00 周一至周五 周六 周日 ※因季节或时期而有所变动
+  fee: 普通费用:300日元
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/981/index.html
+  extra_url: https://www.town.oshima.tokyo.jp/soshiki/kankou/hamanoyu.html
+  verified_at: '2026-12-20'
+- id: PC0845
+  name_cn: 丰洲千客万来展望足汤庭园
+  name_ja: 豊洲 千客万来 千客万来足湯庭園
+  grade: 4
+  cat_id: T13-01-03
+  area_id: J08-01
+  highlight: 位于丰洲千客万来8层屋顶的免费观景足汤，引入箱根・汤河原运送天然温泉，边泡脚边眺望东京湾与彩虹大桥，逛完市场歇脚极佳。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区豊洲6-5-1 豊洲 千客万来8F
+  tags:
+  - 足汤
+  - 免费
+  - 海景
+  - 夜景
+  - 步行
+  transport: 百合海鸥号市场前站 步行约4分钟
+  hours: 10:00-20:00（以官方公告为准）；全年无休
+  fee: 免费（现场可花200日元购买一次性擦脚毛巾）
+  reservation: 无需预约
+  related_id: P01858
+  status: 正常开放
+  notes: 旁有咖啡甜品外带窗，可边喝饮品边泡足汤看日落
+  source_name: 运营方／机构
+  source_url: https://www.toyosu-senkyakubanrai.jp/
+  verified_at: '2026-12-22'
+  aliases: Toyosu Senkyakubanrai Footbath Garden 丰洲千客万来免费足汤
+- id: P01267
+  name_cn: 足汤KIRAMEKI
+  name_ja: 足湯きらめき
+  grade: 3
+  cat_id: T13-01-03
+  area_id: J60-03
+  highlight: 足汤KIRAMEKI（足汤），适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都八丈町中之乡
+  tags:
+  - 放松
+  - 海景
+  - 待核交通
+  hours: '11:00～17:00 / 休息日: 全年无休'
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1267/index.html
+  extra_url: http://www.town.hachijo.tokyo.jp/onsen/kirameki.html
+  verified_at: '2026-12-20'
+- id: PC0846
+  name_cn: 热海站前家康之汤足汤
+  name_ja: 熱海駅前 足湯「家康の湯」
+  grade: 3
+  cat_id: T13-01-03
+  area_id: R41-01
+  highlight: 热海站正前方广场的100%天然温泉源泉挂流免费足汤，2026年9月整修重开，每晚清池换水干净卫生，等新干线或巴士时顺脚必泡。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 静岡県熱海市田原本町9（熱海駅前）
+  tags:
+  - 足汤
+  - 免费
+  - 源泉挂流
+  - 交通枢纽
+  - 步行
+  transport: JR热海站出站即达
+  hours: 9:00-16:00；全年无休（恶劣天气或维护时暂停）
+  fee: 免费（旁有100日元毛巾自动售卖机）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 2026年9月1日已恢复开放；下午16:00即关闭，注意时间
+  source_name: 自治体官网
+  source_url: https://www.city.atami.lg.jp/kanko/kankoshisetsu/1001839/1001841.html
+  extra_url: https://www.ataminews.gr.jp/spot/138
+  verified_at: '2026-12-22'
+  aliases: Ieyasu no Yu Footbath Atami Station 热海家康之汤足汤
+- id: PC0847
+  name_cn: 鬼怒川温泉站前 鬼怒太之汤足汤
+  name_ja: 鬼怒川温泉駅前足湯「鬼怒太の湯」
+  grade: 3
+  cat_id: T13-01-03
+  area_id: R46-03
+  highlight: 东武鬼怒川温泉站广场一侧的免费露天足汤，以可爱的鬼怒太小鬼雕像为标志，弱碱性温泉柔滑解乏，候车看SL大树调头时最合适。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 栃木県日光市鬼怒川温泉大原（東武鬼怒川温泉駅前広場）
+  tags:
+  - 足汤
+  - 免费
+  - 温泉街
+  - 交通枢纽
+  - 步行
+  transport: 东武鬼怒川线鬼怒川温泉站 出站即达
+  hours: 9:00-17:00（冬季可能略早结束）；全年无休
+  fee: 免费（请自备毛巾）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 就在SL大树转车台广场旁，可一边泡脚一边等蒸汽机车进场
+  source_name: 当地观光／商店街协会
+  source_url: https://www.nikko-kankou.org/spot/56
+  verified_at: '2026-12-22'
+  aliases: Kinuta no Yu Footbath Kinugawa Onsen 鬼怒太之汤
+- id: PC0848
+  name_cn: 箱根汤寮 包场露天私汤「离汤屋 花传」
+  name_ja: 箱根湯寮 貸切個室露天風呂「離れ湯屋 花伝」
+  grade: 5
+  cat_id: T13-01-04
+  area_id: R10-01
+  highlight: 首都圈最大级的19间古民居风日归包场私汤，每室独享山林露天汤池与独立和室休憩空间，情侣、亲子或有纹身游客均可安心泡汤。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県足柄下郡箱根町塔之澤4
+  tags:
+  - 私汤
+  - 露天温泉
+  - 纹身友好
+  - 亲子
+  - 情侣
+  - 需预约
+  transport: 箱根汤本站搭乘免费接驳巴士约3分钟
+  hours: 平日10:00-20:00，周末及节假日10:00-21:00；全年无休
+  fee: 包间每小时4700-7400日元起（按房型及平假日区分，最多2-4人）
+  reservation: 需预约
+  status: 正常开放
+  notes: 包场私汤可提前在线预约且允许带学龄前儿童与纹身客使用；大浴场谢绝纹身
+  source_name: 运营方／机构
+  source_url: https://www.hakoneyuryo.jp/spa/private/
+  extra_url: https://www.hakoneyuryo.jp/
+  verified_at: '2026-12-22'
+  aliases: Hakone Yuryo Hanare Yuya Kaden 箱根汤寮花传私汤
+- id: PC0849
+  name_cn: 箱根汤之里冈田 家族包场私汤
+  name_ja: 湯の里おかだ 貸切家族風呂
+  grade: 4
+  cat_id: T13-01-04
+  area_id: R10-01
+  highlight: 坐拥五口自家源泉的汤坂山半山温泉馆，日归游客可追加预约45分钟独立家族私汤，性价比高，也能顺享开阔山景露天大浴场。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県足柄下郡箱根町湯本茶屋191
+  tags:
+  - 私汤
+  - 天然温泉
+  - 亲子
+  - 情侣
+  - 高性价比
+  - 巴士
+  transport: 箱根汤本站搭乘温泉乡巡回巴士（A线）约10分钟至ホテルおかだ
+  hours: 11:00-23:00（最终受理22:00）；不定休
+  fee: 入馆成人1500日元 + 家族私汤45分钟1500日元/室
+  reservation: 建议预约
+  status: 正常开放
+  notes: 私汤每整点开场，需先购入馆券再在前台登记或提前电话预约
+  source_name: 运营方／机构
+  source_url: https://www.yunosato-y.jp/
+  verified_at: '2026-12-22'
+  aliases: Yunosato Okada Private Bath 箱根汤之里冈田家族风吕
+- id: PC0850
+  name_cn: 箱根汤本天成园 包场源泉私汤
+  name_ja: 箱根湯本温泉 天成園 貸切風呂
+  grade: 4
+  cat_id: T13-01-04
+  area_id: R10-01
+  highlight: 箱根汤本大型温泉旅馆的12间日归源泉挂流包场私汤，配和室休息区，同馆还有17米屋顶天空露天大浴场与玉帘瀑布庭园。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県足柄下郡箱根町湯本682
+  tags:
+  - 私汤
+  - 源泉挂流
+  - 庭园
+  - 情侣
+  - 亲子
+  - 巴士
+  transport: 箱根汤本站步行约12分钟，或搭乘温泉乡巡回巴士约5分钟
+  hours: 日归10:00-次日9:00（家族私汤通常12:00-22:00受理）
+  fee: 日归入馆成人2730日元起 + 包场私汤每小时2200日元/室
+  reservation: 无需预约
+  status: 正常开放
+  notes: 日归私汤原则为当日现场先到先得预约，节假日建议中午前到馆
+  source_name: 运营方／机构
+  source_url: https://www.tenseien.co.jp/private_bath/
+  extra_url: https://www.tenseien.co.jp/dayuse/
+  verified_at: '2026-12-22'
+  aliases: Tenseien Hakone Private Bath 箱根天成园私汤
+- id: PC0851
+  name_cn: 东京丰洲 万叶俱乐部
+  name_ja: 東京豊洲 万葉倶楽部
+  grade: 5
+  cat_id: T13-01-05
+  area_id: J08-01
+  highlight: 2024年新开的24小时都市大型日归温泉馆，每日油罐车直运箱根与汤河原名汤，顶层360度展望足汤可饱览东京湾与彩虹大桥夜景。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区豊洲6-5-1
+  tags:
+  - 日归温泉
+  - 24小时
+  - 海景
+  - 夜景
+  - 岩盘浴
+  - 步行
+  transport: 百合海鸥号市场前站 步行约4分钟
+  hours: 24小时营业（浴室凌晨3:00-5:00清扫）；全年无休
+  fee: 入馆套餐成人3850日元（含浴衣毛巾；深夜滞留另加3000日元）
+  reservation: 无需预约
+  related_id: P01858
+  status: 正常开放
+  notes: 禁止纹身；自带大型躺椅休息室与餐厅，适合逛完丰洲市场直接住一晚
+  source_name: 运营方／机构
+  source_url: https://tokyo-toyosu.manyo.co.jp/
+  verified_at: '2026-12-22'
+  aliases: Tokyo Toyosu Manyo Club 丰洲万叶俱乐部
+- id: PC0852
+  name_cn: 前野原温泉 沙耶之汤处
+  name_ja: 前野原温泉 さやの湯処
+  grade: 5
+  cat_id: T13-01-05
+  area_id: J19-04
+  highlight: 东京都23区内极为罕见的源泉挂流“莺色”浊汤日归温泉，拥有枯山水庭园与昭和老宅改装的十割荞麦面馆，泡汤赏景氛围一绝。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都板橋区前野町3-41-1
+  tags:
+  - 日归温泉
+  - 源泉挂流
+  - 日式庭园
+  - 高性价比
+  - 步行
+  transport: 都营三田线志村坂上站 A2口步行约8分钟
+  hours: 9:00-24:00（最终入馆23:00）；全年无休（检修日除外）
+  fee: 成人平日930日元、周末及节假日1300日元（岩盘浴另计）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 禁止纹身；周末午后人流较多，建议工作日上午或晚间前往
+  source_name: 运营方／机构
+  source_url: https://www.sayanoyudokoro.co.jp/
+  verified_at: '2026-12-22'
+  aliases: Maenohara Onsen Sayano Yudokoro 沙耶之汤处 东京源泉挂流
+- id: PC0853
+  name_cn: 星野温泉 蜻蜓之汤
+  name_ja: 星野温泉 トンボの湯
+  grade: 5
+  cat_id: T13-01-05
+  area_id: R59-02
+  highlight: 轻井泽星野区域代表性的森林源泉挂流日归温泉，高挑桧木内汤与四季森林露天池极有质感，泡完顺路逛榆树街小镇喝咖啡。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 長野県北佐久郡軽井沢町長倉2148
+  tags:
+  - 日归温泉
+  - 源泉挂流
+  - 森林
+  - 美肌汤
+  - 巴士
+  transport: 信浓铁道中轻井泽站步行约17分钟，或轻井泽站转乘西武观光巴士约15分钟
+  hours: 10:00-22:00（最终受理21:15，随季节微调）；不定期检修休
+  fee: 成人1350-1550日元，儿童（3岁-小学生）800-1050日元（旺季浮动）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 禁止纹身；秋季红叶与冬季雪景泡汤体验极佳，官网可实时查拥挤度
+  source_name: 运营方／机构
+  source_url: https://www.hoshino-area.jp/tombo-no-yu/
+  verified_at: '2026-12-22'
+  aliases: Hoshino Onsen Tombo-no-Yu 轻井泽星野蜻蜓之汤
+- id: PC0854
+  name_cn: 羽田机场 泉天空之汤
+  name_ja: 泉天空の湯 羽田空港
+  grade: 4
+  cat_id: T13-01-05
+  area_id: J11-01
+  highlight: 直连羽田机场T3航站楼的24小时天然展望温泉，在顶层露天风吕中可看飞机起降、晴日还能远眺富士山，红眼航班中转神器。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都大田区羽田空港2-7-1 羽田エアポートガーデン12F
+  tags:
+  - 日归温泉
+  - 24小时
+  - 机场直连
+  - 岩盘浴
+  - 展望
+  - 步行
+  transport: 京急线／东京单轨电车羽田机场第3航站楼站 直通步行约5分钟
+  hours: 24小时营业（10:00-12:30浴场清扫不可入浴）；全年无休
+  fee: 成人4800日元（含毛巾、馆内服与岩盘浴；深夜另加4000日元）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 禁止纹身；直通羽田机场花园商场，可寄存大型行李箱
+  source_name: 运营方／机构
+  source_url: https://www.shopping-sumitomo-rd.com/haneda/spa-izumi/
+  verified_at: '2026-12-22'
+  aliases: Izumi Tenku no Yu Haneda Airport 羽田机场泉天空之汤
+- id: PC0855
+  name_cn: 墨田黄金汤
+  name_ja: 黄金湯
+  grade: 5
+  cat_id: T13-02-01
+  area_id: J07-05
+  highlight: 由建筑师长坂常操刀爆改的1932年老字号设计师钱汤，入口就是精酿啤酒DJ吧台，配麦饭石桑拿、深水冷水池与二楼极简旅宿。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都墨田区太平4-14-6
+  tags:
+  - 钱汤
+  - 设计师改造
+  - 桑拿
+  - 精酿啤酒
+  - 纹身友好
+  - 步行
+  transport: JR／东京Metro锦丝町站北口 步行约6分钟
+  hours: 6:00-9:00、11:00-24:30（周一15:00起）；每月第2、4个周一休
+  fee: 东京都公定钱汤费成人550日元（桑拿另加500-550日元）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 钱汤对纹身友好；每周三男女汤互换，平时桑拿仅男汤带外气浴，周三女性可享
+  source_name: 运营方／机构
+  source_url: https://koganeyu.com/
+  verified_at: '2026-12-22'
+  aliases: Koganeyu Sumida Kinshicho 墨田黄金汤 东京网红钱汤
+- id: PC0856
+  name_cn: 高圆寺小杉汤
+  name_ja: 小杉湯
+  grade: 5
+  cat_id: T13-02-01
+  area_id: J15-01
+  highlight: 1933年创业的唐破风木造瓦顶老牌钱汤，招牌牛奶浴与“温冷交互浴”文化闻名全国，紧邻的共享客厅小杉汤邻里充满社区温度。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都杉並区高円寺北3-32-17
+  tags:
+  - 钱汤
+  - 复古建筑
+  - 纹身友好
+  - 老字号
+  - 步行
+  transport: JR中央线／总武线高圆寺站北口 步行约5分钟
+  hours: 平日15:30-次日1:45，周末8:00-次日1:45；周四休
+  fee: 东京都公定钱汤费成人550日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 不设桑拿，主打柔和牛奶浴与冷水池交替泡法；对纹身友好
+  source_name: 运营方／机构
+  source_url: https://kosugiyu.co.jp/
+  verified_at: '2026-12-22'
+  aliases: Kosugiyu Koenji 高圆寺小杉汤
+- id: P00168
+  name_cn: 福之汤
+  name_ja: ふくの湯
+  grade: 3
+  cat_id: T13-02-01
+  area_id: J05-05
+  highlight: 本驹込站附近可安排福之汤（社区钱汤），适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都文京区千驮木5-41-5 村西综合大楼 福之汤
+  tags:
+  - 放松
+  - 步行
+  transport: 本驹込站 南北线 步行5分钟
+  hours: '11:00～0:00 周一 周二 周三 周五 8:00～0:00 周六 周日 / 休息日: 周四'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/168/index.html
+  extra_url: http://www.sentou-bunkyo.com/pg65.html
+  verified_at: '2026-12-20'
+- id: P00218
+  name_cn: Mannenyu
+  name_ja: Mannenyu
+  grade: 3
+  cat_id: T13-02-01
+  area_id: J04-04
+  highlight: 新大久保站附近可安排Mannenyu（社区钱汤），适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新宿区大久保1-15-17
+  tags:
+  - 放松
+  - 步行
+  - 现金
+  transport: 新大久保站 JR山手线 步行5分钟
+  hours: '15:00～0:00 周一至周五 周日 ※入场截止时间为营业结束前30分钟 / 休息日: 周六'
+  fee: 普通费用:550日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/218/index.html
+  extra_url: https://mannenyu.jp/
+  verified_at: '2026-12-20'
+- id: P00316
+  name_cn: 松下雅汤
+  name_ja: 松が下雅湯
+  grade: 3
+  cat_id: T13-02-01
+  area_id: J56-02
+  highlight: 松下雅汤的看点包括足浴、天然温泉、星空，适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新岛村式根岛
+  tags:
+  - 放松
+  - 待核交通
+  hours: ※24小时营业
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/316/index.html
+  extra_url: https://shikinejima.tokyo/hotspring/matugashita/
+  verified_at: '2026-12-20'
+- id: P01822
+  name_cn: 立川汤洗浴 梅之汤
+  name_ja: 立川湯屋敷 梅の湯
+  grade: 3
+  cat_id: T13-02-01
+  area_id: J25-01
+  highlight: 立川汤洗浴 梅之汤的看点包括桑拿，适合排在步行或郊游行程之后。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都立川市高松町3-13-2
+  tags:
+  - 放松
+  - 步行
+  transport: 立川站 JR中央线 步行7分钟
+  hours: '15:00～0:00 / 休息日: 全年无休 元旦3天除外'
+  fee: 普通费用:480日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1822/index.html
+  extra_url: https://www.ume-no-yu.net/
+  verified_at: '2026-12-20'
+- id: PC0857
+  name_cn: 东久留米 Spadium Japon
+  name_ja: スパジアムジャポン
+  grade: 4
+  cat_id: T13-02-02
+  area_id: J43-01
+  highlight: 关东最大级超级钱汤，坐拥15种浴池与桑拿，5层岩盘浴休息区藏书逾3万册漫画并配吊床窝棚，价格亲民可躺平一整天。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都東久留米市上の原2-7-7
+  tags:
+  - 超级钱汤
+  - 岩盘浴
+  - 漫画
+  - 亲子
+  - 高性价比
+  - 巴士
+  transport: 西武池袋线东久留米站东口或东武东上线志木站搭乘免费接驳巴士
+  hours: 周一至周四9:00-次日1:00，周五至次日2:00，周六8:00-次日2:00，周日8:00-次日1:00
+  fee: 入浴成人平日850日元、周末950日元；岩盘浴另加850-950日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 禁止纹身；周末人流量大，建议平日前往或早班免费班车入馆
+  source_name: 运营方／机构
+  source_url: https://www.spajapo.com/
+  verified_at: '2026-12-22'
+  aliases: Spadium Japon Spa Japo 东久留米超级钱汤
+- id: PC0858
+  name_cn: 川崎绳文天然温泉 志乐之汤
+  name_ja: 縄文天然温泉 志楽の湯
+  grade: 4
+  cat_id: T13-02-02
+  area_id: R02-01
+  highlight: 离都心仅半小时的古朴秘汤风超级钱汤，抽取1300米地下化石海水天然温泉，野趣巨石露天池与御柱桧木浴池质感胜似深山旅馆。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県川崎市幸区塚越4-314-1
+  tags:
+  - 超级钱汤
+  - 天然温泉
+  - 秘汤风
+  - 露天
+  - 步行
+  transport: JR南武线矢向站 步行约6分钟
+  hours: 10:00-24:00（最终受理23:30）；全年无休
+  fee: 成人平日950日元、周末及节假日1150日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 禁止纹身；不设电视喧嚣，注重静谧疗愈氛围，适合放空
+  source_name: 运营方／机构
+  source_url: https://www.shiraku.jp/
+  verified_at: '2026-12-22'
+  aliases: Jomon Tennen Onsen Shiraku no Yu 志乐之汤 川崎温泉
+- id: PC0859
+  name_cn: 横滨天然温泉 SPA EAS
+  name_ja: 横浜天然温泉 SPA EAS
+  grade: 4
+  cat_id: T13-02-02
+  area_id: R01-04
+  highlight: 横滨站步行5分钟的16岁以上成人限定都市温泉馆，2026年7月完成翻新重开，含琥珀色源泉汤、岩盘浴热波表演与安静办公休息区。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市西区北幸2-2-1 ハマボールイアス4-7F
+  tags:
+  - 超级钱汤
+  - 天然温泉
+  - 成人限定
+  - 岩盘浴
+  - 步行
+  transport: JR／各线横滨站西口 步行约5分钟
+  hours: 9:30-23:00（最终入馆21:30）；不定期检修休
+  fee: 成人平日2770日元、周末及节假日3320日元（含毛巾馆内服）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 2026年7月翻新重开；限16岁以上入馆，禁止纹身
+  source_name: 运营方／机构
+  source_url: https://spa-eas.com/
+  verified_at: '2026-12-22'
+  aliases: Yokohama Natural Hot Spring SPA EAS 横滨SPA EAS
+- id: PC0860
+  name_cn: 池袋 Karumaru 桑拿
+  name_ja: サウナ＆ホテル かるまる池袋
+  grade: 5
+  cat_id: T13-02-03
+  area_id: J16-01
+  highlight: 以“人间蒸笼”极致体验著称的顶级桑拿主题馆，含柴火薪桑拿、岩桑拿与单人零下水浴“圣雷水池”，另附设舒适胶囊住宿。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区池袋2-7-7 6F
+  tags:
+  - 桑拿
+  - 专业设施
+  - 可过夜
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR／各线池袋站西口 C6口步行约30秒
+  hours: 11:00-次日9:00（浴场凌晨清扫时段以官网为准）；全年无休
+  fee: 一般入馆3480日元起（60分钟快捷2480日元；周末与深夜另加）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 原则男性专用（每月设女性专场需预约）；禁止纹身且强调静音独享
+  source_name: 运营方／机构
+  source_url: https://karumaru.jp/ikebukuro/
+  verified_at: '2026-12-22'
+  aliases: Karumaru Ikebukuro 池袋Karumaru桑拿
+- id: PC0861
+  name_cn: 赤坂桑拿东京
+  name_ja: サウナ東京
+  grade: 5
+  cat_id: T13-02-03
+  area_id: J03-01
+  highlight: 关东最大级专业桑拿殿堂，一口气集齐5间风格迥异桑拿室与3种温度冷水池，另设超宽敞静音休憩饮品大厅，堪称桑拿控天堂。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区赤坂3-13-4
+  tags:
+  - 桑拿
+  - 24小时
+  - 专业设施
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京Metro千代田线赤坂站 1号口步行约1分钟
+  hours: 24小时营业（周日或部分清晨设维护时段，以官网为准）
+  fee: 1小时1600日元起，3小时2900日元起（周末及深夜加价）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 原则男性专用（每月不定期举办女性专场Ladies Day）；禁止纹身
+  source_name: 运营方／机构
+  source_url: https://sauna-tokyo.jp/
+  verified_at: '2026-12-22'
+  aliases: Sauna Tokyo Akasaka 桑拿东京 赤坂桑拿
+- id: PC0862
+  name_cn: 大井町品川桑拿
+  name_ja: 泊まれるサウナ屋さん 品川サウナ
+  grade: 4
+  cat_id: T13-02-03
+  area_id: J09-04
+  highlight: 2024年开业即登顶人气榜的精品桑拿旅馆，设“空”与“禅”两间特色桑拿、140cm深冷池及绿植环绕的屋顶露天外气浴花园。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都品川区大井1-6-1
+  tags:
+  - 桑拿
+  - 屋顶外气浴
+  - 可过夜
+  - 室内外
+  - 步行
+  transport: JR京浜东北线／东急／临海线大井町站 步行约1分钟
+  hours: 日归5:30-次日2:30（清扫时段除外）；全年无休
+  fee: 日归60分钟约980日元起、90分钟约1280日元起（周末略涨）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 原则男性专用（不定期办女性日）；离羽田机场交通极便
+  source_name: 运营方／机构
+  source_url: https://www.shinagawa-sauna.com/
+  verified_at: '2026-12-22'
+  aliases: Shinagawa Sauna Oimachi 品川桑拿 大井町桑拿
+- id: PC0863
+  name_cn: 涩谷 SAUNAS
+  name_ja: 渋谷SAUNAS
+  grade: 4
+  cat_id: T13-02-03
+  area_id: J13-01
+  highlight: 由漫画《桑拿道》作者田中克己监修的都市设计系桑拿馆，男女两区共设9间主题桑拿室与深水冷池，含卧躺桑拿与声音疗愈室。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区桜丘町18-9
+  tags:
+  - 桑拿
+  - 设计师空间
+  - 男女均可
+  - 室内
+  - 步行
+  transport: JR／各线涩谷站新南口或西口 步行约5分钟
+  hours: 8:00-24:00（最终入馆23:00）；不定休
+  fee: 平日约3080日元，周末及节假日约3850日元（约2.5-3.5小时）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 男女分区常设（单双日互换WOODS与LAMPI两侧）；禁止纹身
+  source_name: 运营方／机构
+  source_url: https://saunas-saunas.com/shibuya/
+  verified_at: '2026-12-22'
+  aliases: Shibuya SAUNAS 涩谷SAUNAS桑拿
+- id: PC0864
+  name_cn: 两国汤屋 江户游
+  name_ja: 両国湯屋 江戸遊
+  grade: 4
+  cat_id: T13-02-04
+  area_id: J07-03
+  highlight: 葛饰北斋浮世绘主题的质感岩盘浴与都会温浴馆，设白珪房、月光房等3种宽敞岩盘浴与共享办公休憩区，逛完相扑馆或美术馆顺路去极佳。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都墨田区亀沢1-5-8
+  tags:
+  - 岩盘浴
+  - 浮世绘
+  - 办公友好
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 都营大江户线两国站 A3/A4口步行约1分钟，或JR两国站步行约7分钟
+  hours: 10:00-次日8:30（浴场清扫时段除外）；不定期休
+  fee: 入馆成人2970日元（已含岩盘浴、毛巾与馆内服，深夜另加费）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 禁止纹身；原则中学生以上入馆（未满18岁限23:00前且需家长陪同）
+  source_name: 运营方／机构
+  source_url: https://www.edoyu.com/ryougoku/
+  extra_url: https://www.edoyu.com/ryougoku/hot-stones-bath
+  verified_at: '2026-12-22'
+  aliases: Ryogoku Yuya Edoyu 两国江户游岩盘浴
+- id: PC0865
+  name_cn: 永山竹取之汤 岩盘浴
+  name_ja: 永山健康ランド 竹取の湯
+  grade: 4
+  cat_id: T13-02-04
+  area_id: J45-03
+  highlight: 多摩地区以“入馆即免费畅享7种岩盘浴”闻名的温浴岩盘浴圣地，含喜马拉雅岩盐房、麦饭石房与降雪冷却房，性价比极高。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都多摩市永山1-3-4 ヒューマックスパビリオン永山3-5F
+  tags:
+  - 岩盘浴
+  - 高性价比
+  - 24小时
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 京王相模原线京王永山站／小田急永山站 步行约1分钟
+  hours: 9:00-次日8:30（通宵营业，深夜另加费）；全年无休
+  fee: 成人平日2400日元、周末及节假日2800日元（费用已含7种岩盘浴与馆内服）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 禁止纹身；车站出站即达，雨天从早泡到晚非常划算
+  source_name: 运营方／机构
+  source_url: https://www.taketorinoyu.com/
+  verified_at: '2026-12-22'
+  aliases: Taketori no Yu Nagayama 永山竹取之汤
+- id: PC0866
+  name_cn: 阿佐谷东京岩盘浴
+  name_ja: 東京岩盤浴（阿佐ヶ谷）
+  grade: 4
+  cat_id: T13-02-04
+  area_id: J15-02
+  highlight: 东京都心罕见的专营大型岩盘浴馆，铺设95%天然麦饭石温热床并划分高低温室，还附设泰式草本蒸汽帐篷，全程安静排汗。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都杉並区阿佐谷南1-36-4 三幸ビル2F
+  tags:
+  - 岩盘浴
+  - 排汗养生
+  - 女性友好
+  - 室内
+  - 需预约
+  - 步行
+  transport: JR中央线／总武线阿佐谷站南口 步行约5分钟
+  hours: 平日10:00-22:00，周末及节假日10:00-20:00；不定期休
+  fee: 单次体验约1000-2500日元（含作务衣与毛巾，视初次体验或单次价）
+  reservation: 需预约
+  status: 正常开放
+  notes: 完全事前预约制，男女分区明确（设男性专用区域与女性专区）
+  source_name: 运营方／机构
+  source_url: https://tokyoganbanyoku.com/
+  verified_at: '2026-12-22'
+  aliases: Tokyo Ganbanyoku Asagaya 阿佐谷东京岩盘浴
+- id: PC0867
+  name_cn: 横滨 Sky Spa
+  name_ja: スカイスパYOKOHAMA
+  grade: 5
+  cat_id: T13-03-01
+  area_id: R01-04
+  highlight: 坐落横滨站直通摩天楼14层的欧式高空水疗馆，标志性全景窗桑拿室可边蒸边看横滨港海景与晚霞，还配有高空共享办公空间。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市西区高島2-19-12 スカイビル14F
+  tags:
+  - 水疗中心
+  - 高空海景
+  - 桑拿
+  - 24小时
+  - 办公友好
+  - 步行
+  transport: JR／各线横滨站东口地下街直通步行约3分钟
+  hours: 10:30-次日9:00（几乎全天营业，清扫时段除外）；全年无休
+  fee: 一般入浴成人平日2550日元起、周末3150日元起（另有短时与通宵方案）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 禁止纹身；定时举办专业热波师表演，直通YCAT机场巴士站极方便
+  source_name: 运营方／机构
+  source_url: https://www.skyspa.co.jp/
+  verified_at: '2026-12-22'
+  aliases: Sky Spa Yokohama 横滨天空水疗
+- id: PC0868
+  name_cn: 池袋 Times Spa Resta 水疗中心
+  name_ja: タイムズ スパ・レスタ
+  grade: 5
+  cat_id: T13-03-01
+  area_id: J16-01
+  highlight: 18岁以上成人限定的都会奢享水疗中心，以芬兰桑拿热波、微气泡绢汤、芳疗护理和宽敞电影躺椅闻名，安静不喧闹。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区東池袋4-25-9 タイムズステーション池袋10-12F
+  tags:
+  - 水疗中心
+  - 成人限定
+  - 芳疗
+  - 桑拿
+  - 室内
+  - 步行
+  transport: 东京Metro有乐町线东池袋站2号口步行约3分钟，或JR池袋站东口步行约8分钟
+  hours: 11:00-次日8:30（浴场凌晨设清扫时间）；不定期检修休
+  fee: 一般入馆3150日元起（周末及特定日加价，另提供100分钟快捷票）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 限18岁以上入馆，禁止纹身；紧邻太阳城购物中心，环境静谧高雅
+  source_name: 运营方／机构
+  source_url: http://www.timesspa-resta.jp/
+  verified_at: '2026-12-22'
+  aliases: Times Spa Resta Ikebukuro 池袋时代水疗中心
+- id: PC0869
+  name_cn: 新宿 Thermae-Yu 水疗馆
+  name_ja: テルマー湯 新宿店
+  grade: 4
+  cat_id: T13-03-01
+  area_id: J04-03
+  highlight: 歌舞伎町核心区的24小时罗马风大型都市水疗馆，每日运送中伊豆神代之汤天然温泉，并集结高浓度碳酸泉、岩盘浴与SPA护理。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区歌舞伎町1-1-2
+  tags:
+  - 水疗中心
+  - 24小时
+  - 天然温泉
+  - 岩盘浴
+  - 夜生活
+  - 步行
+  transport: 东京Metro／都营地铁新宿三丁目站E1口步行约2分钟，或JR新宿站东口步行约9分钟
+  hours: 24小时营业（早间设浴场清扫时段）；全年无休
+  fee: 入馆成人平日2700日元起、周末及深夜加价（岩盘浴另加约900日元）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 限中学生以上入馆（18岁以下夜间受限），禁止纹身
+  source_name: 运营方／机构
+  source_url: https://thermae-yu.jp/
+  verified_at: '2026-12-22'
+  aliases: Thermae-Yu Shinjuku 新宿罗马温泉水疗馆
+- id: PC0870
+  name_cn: Baan Rak 银座御幸通泰式古法按摩
+  name_ja: タイ古式マッサージ バーンラック 銀座みゆき通り店
+  grade: 4
+  cat_id: T13-03-02
+  area_id: J02-01
+  highlight: 高口碑全独立包间泰式古法与整体拉伸沙龙，将传统泰式伸展与日式指压精准结合，逛完银座直接舒展僵硬双腿，营业至晚11点。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区銀座5-10-6 御幸ビル3F
+  tags:
+  - 按摩
+  - 泰式古法
+  - 独立包间
+  - 夜生活
+  - 室内
+  - 建议预约
+  - 步行
+  transport: 东京Metro银座站A5口步行约2分钟，或东银座站步行约2分钟
+  hours: 11:00-23:00；不定休
+  fee: 60分钟约7500日元起，90分钟约11000日元起
+  reservation: 建议预约
+  status: 正常开放
+  notes: 连锁品牌精选银座核心代表店，提供免费更换服装且男女均可利用
+  source_name: 运营方／机构
+  source_url: https://baanrak.jp/salon-ginza.php
+  extra_url: https://ginza.massage-tokyo.jp/
+  verified_at: '2026-12-22'
+  aliases: Baan Rak Ginza Miyuki Street 银座泰式按摩
+- id: PC0871
+  name_cn: 悟空之梦 银座头疗馆
+  name_ja: 悟空のきもち 銀座店
+  grade: 4
+  cat_id: T13-03-02
+  area_id: J02-01
+  highlight: 日本现象级干式头部SPA发源名店，主打“10分钟绝顶睡眠”独创头皮舒压手法，太空船般暗谧空间让人瞬间卸下旅途疲惫。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区銀座1-2-4 サクセス銀座ファーストビル10F
+  tags:
+  - 按摩
+  - 头疗
+  - 助眠
+  - 网红名店
+  - 室内
+  - 需预约
+  - 步行
+  transport: 东京Metro有乐町线银座一丁目站 3号口步行约1分钟
+  hours: 10:10-21:00；不定休
+  fee: 60分钟约7000-7700日元起
+  reservation: 需预约
+  status: 正常开放
+  notes: 预约极为抢手，常需提前数月线上候补或捡漏取消席位
+  source_name: 运营方／机构
+  source_url: https://goku-nokimochi.com/sp/ginza.html
+  verified_at: '2026-12-22'
+  aliases: Goku no Kimochi Ginza 悟空之梦头疗
+- id: PC0872
+  name_cn: 浪越指压治疗中心
+  name_ja: 浪越指圧治療センター
+  grade: 4
+  cat_id: T13-03-02
+  area_id: J05-03
+  highlight: 由将“Shiatsu（指压）”推向世界的宗师浪越德治郎创立的正统指压本家，全员持国家资格证，暴走东京后松解肩颈腰背极专业。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都文京区小石川2-15-6
+  tags:
+  - 按摩
+  - 正统指压
+  - 老字号
+  - 专业理疗
+  - 室内
+  - 需预约
+  - 步行
+  transport: 东京Metro丸之内线／南北线后乐园站或都营春日站 步行约5-7分钟
+  hours: 10:00-20:00（最终受理19:00）；周二及年末年初休
+  fee: 60分钟全身指压约7700日元起（另有40分钟与90分钟课程）
+  reservation: 需预约
+  status: 正常开放
+  notes: 日本指压专科学校直属施术院，手法扎实地道，建议提前官网或电话预约
+  source_name: 运营方／机构
+  source_url: https://www.namikoshi-center.info/
+  verified_at: '2026-12-22'
+  aliases: Namikoshi Shiatsu Treatment Center 浪越指压中心 日本指压发源地
+- id: PC0873
+  name_cn: 东云 Float Spa COCORODO
+  name_ja: フロートスパ COCORODO
+  grade: 3
+  cat_id: T13-03-03
+  area_id: J08-01
+  highlight: 东京都内口碑出众的专业感官剥夺漂浮舱体验馆，在高浓度体温级泻盐水中隔绝声光与重力漂浮60至90分钟，深度缓解时差与脑疲劳。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区東雲1-9-11-222
+  tags:
+  - 漂浮体验
+  - 深度放松
+  - 冥想
+  - 室内
+  - 需预约
+  transport: 东京Metro有乐町线辰巳站步行约10分钟，或临海线东云站步行约10分钟
+  hours: 9:00-22:00（依预约时段）；不定休
+  fee: 60分钟约8800日元起，90分钟约11000日元起
+  reservation: 需预约
+  status: 正常开放
+  notes: 完全预约制且独立单间配备淋浴，体验前48小时避免刚染发或有明显外伤
+  source_name: 运营方／机构
+  source_url: https://www.cocorodo-float.com/
+  verified_at: '2026-12-22'
+  aliases: Float Spa COCORODO Tokyo 东京漂浮舱 感官剥夺体验
+- id: PC0874
+  name_cn: 东池袋 Sel Flotte 24小时漂浮馆
+  name_ja: セルフロッテ Sel Flotte
+  grade: 3
+  cat_id: T13-03-03
+  area_id: J16-03
+  highlight: 主打24小时全自助无人预约的独立漂浮舱空间，私密性极强且价格相对亲民，红眼航班抵京或深夜睡不着也能随时体验无重力冥想。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区東池袋2-10-5 ステージ東池袋303
+  tags:
+  - 漂浮体验
+  - 24小时
+  - 独行友好
+  - 室内
+  - 需预约
+  transport: JR山手线大塚站南口步行约8分钟，或东池袋站步行约9分钟
+  hours: 24小时营业（完全事前预约制）；全年无休
+  fee: 90分钟枠（含前后淋浴）约6500-8800日元起
+  reservation: 需预约
+  status: 正常开放
+  notes: 无人自助式完全包间，须提前在官网线上支付预约获取入室密码
+  source_name: 运营方／机构
+  source_url: https://selflotte.com/
+  verified_at: '2026-12-22'
+  aliases: Sel Flotte Ikebukuro 池袋24小时漂浮体验馆
+- id: PC0875
+  name_cn: 自由之丘 Pur Spa 无重力漂浮馆
+  name_ja: Pur Spa（東京・自由が丘ピュールスパ）
+  grade: 3
+  cat_id: T13-03-03
+  area_id: J10-02
+  highlight: 自由之丘步行3分钟的静音无重力漂浮水疗沙龙，引入正统美式隔离漂浮舱与高纯度泻盐池，适合搭配自由之丘慢节奏逛街安排深度充电。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都目黒区自由が丘2-13-3 サウスポイントアイ3F
+  tags:
+  - 漂浮体验
+  - 深度放松
+  - 女性友好
+  - 室内
+  - 需预约
+  - 步行
+  transport: 东急东横线／大井町线自由之丘站正面口 步行约3分钟
+  hours: 10:00-20:00；周四休
+  fee: 无重力漂浮60分钟约11000日元起（以官网最新价目为准）
+  reservation: 需预约
+  status: 正常开放
+  notes: 完全预约制，以女性客为主（男性利用请提前官网确认接待条件）
+  source_name: 运营方／机构
+  source_url: https://pur-spa.com/floatingtank
+  verified_at: '2026-12-22'
+  aliases: Pur Spa Jiyugaoka Floating Tank 自由之丘无重力水疗
+- id: PC0876
+  name_cn: 代代木 Under The Light 瑜伽学院
+  name_ja: アンダーザライト ヨガスクール
+  grade: 4
+  cat_id: T13-03-04
+  area_id: J13-04
+  highlight: 日本历史悠久且师资最权威的瑜伽专业学府，木地板宽敞采光佳，面向旅客开放单次Drop-in课程，涵盖阿斯汤加、阴瑜伽与正念冥想。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区代々木1-53-4 奨学会館別館4F
+  tags:
+  - 瑜伽
+  - 单次体验
+  - 专业课程
+  - 室内
+  - 建议预约
+  - 步行
+  transport: JR／都营大江户线代代木站北口 步行约2分钟
+  hours: 约7:00-21:30（依每日课表开放）；不定休
+  fee: 单次Drop-in约3500日元（含瑜伽垫租借或现场另付，以官网为准）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 对旅行者友好无需入会即可单次购课，提前在官网查每日课表与语言
+  source_name: 运营方／机构
+  source_url: https://underthelight.jp/
+  verified_at: '2026-12-22'
+  aliases: Under The Light Yoga School UTL Yoyogi 代代木瑜伽
+- id: PC0877
+  name_cn: 原宿 IGNITE 瑜伽工作室
+  name_ja: IGNITE yoga studio h 原宿
+  grade: 4
+  cat_id: T13-03-04
+  area_id: J13-02
+  highlight: 坐落原宿猫街旁设计感露台建筑内的潮流音乐流瑜伽空间，融合动感电子乐、现代流瑜伽与呼吸冥想，单次可预约且不乏英语授课场次。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区神宮前5-16-13 Six Harajuku Terrace 2F
+  tags:
+  - 瑜伽
+  - 时尚空间
+  - 英语友好
+  - 单次体验
+  - 室内
+  - 需预约
+  - 步行
+  transport: 东京Metro明治神宫前站步行约5分钟，或JR原宿站步行约8分钟
+  hours: 约7:30-21:00（依每日课表开放）；不定休
+  fee: 单次Drop-in约3850-4400日元（提供免费或付费租垫与淋浴）
+  reservation: 需预约
+  status: 正常开放
+  notes: 支持官网单次购票预约，适合想体验东京都市健康生活方式的游客
+  source_name: 运营方／机构
+  source_url: https://igniteyoga.jp/
+  verified_at: '2026-12-22'
+  aliases: IGNITE Yoga Studio Harajuku 原宿IGNITE瑜伽
+- id: PC0878
+  name_cn: 赤坂 Nami 瑜伽工作室
+  name_ja: Nami Yoga Studio
+  grade: 4
+  cat_id: T13-03-04
+  area_id: J03-01
+  highlight: 东京都心少见的全英语及双语精品瑜伽教室，课程氛围温暖包容，设流瑜伽、恢复瑜伽与声音浴，特别欢迎短期访日游客单次预约。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区元赤坂1-5-8 虎屋第2ビル7F
+  tags:
+  - 瑜伽
+  - 英语友好
+  - 单次体验
+  - 疗愈
+  - 室内
+  - 需预约
+  - 步行
+  transport: 东京Metro赤坂见附站B口 步行约3分钟
+  hours: 依每日课表开放（通常早8:00至晚20:30间多场次）
+  fee: 单次Drop-in约3300-3800日元（含垫子等辅具）
+  reservation: 需预约
+  status: 正常开放
+  notes: 外籍与旅日客友好度极高，英文官网可直接线上选课预约
+  source_name: 运营方／机构
+  source_url: https://www.namiyogastudio.com/
+  verified_at: '2026-12-22'
+  aliases: Nami Yoga Studio Akasaka 东京英文瑜伽工作室

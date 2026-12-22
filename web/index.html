@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>东京及周边旅行资料库 · Tokyo & Around Travel Atlas</title>
+  <meta name="description" content="收录东京都与周边一日游 2,292 处经核实的旅行地点，涵盖 14 个主题、368 个细分类型与 382 个旅行片区，支持多维筛选、全文搜索与行程收藏。" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b495c'/%3E%3Ccircle cx='32' cy='28' r='11' fill='%23faf8f4'/%3E%3Cpath d='M32 54 L21 35 A13 13 0 1 1 43 35 Z' fill='%23a84225' opacity='.9'/%3E%3Ccircle cx='32' cy='27' r='5' fill='%23faf8f4'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-kicker">TOKYO &amp; AROUND · TRAVEL ATLAS</div>
+        <h1 class="brand-title">东京及周边旅行资料库</h1>
+        <p class="brand-meta" id="header-meta">正在载入资料库…</p>
+      </div>
+      <div class="header-actions">
+        <nav class="main-nav" aria-label="视图切换">
+          <button class="nav-tab is-active" data-view="explore" id="tab-explore">地点检索</button>
+          <button class="nav-tab" data-view="themes" id="tab-themes">分类索引</button>
+          <button class="nav-tab" data-view="areas" id="tab-areas">片区索引</button>
+        </nav>
+        <div class="utility-actions">
+          <button class="btn btn-ghost" id="btn-saved-toggle" title="查看我的收藏清单">
+            <span class="star-icon">★</span>
+            <span>清单</span>
+            <span class="count-pill" id="saved-count">0</span>
+          </button>
+          <a class="btn btn-primary" id="btn-download-xlsx" href="./东京及周边旅行资料库.xlsx" download>下载 Excel</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- VIEW 1: EXPLORE -->
+    <section id="view-explore" class="view-section">
+      <div class="filter-panel">
+        <div class="search-row">
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7.5" />
+              <path d="M20 20l-3.8-3.8" stroke-linecap="round" />
+            </svg>
+            <input
+              type="search"
+              id="search-input"
+              placeholder="搜索中文名、日文原名、片区、看点、车站或别名（按 / 聚焦）"
+              autocomplete="off"
+            />
+            <button type="button" class="search-clear" id="search-clear" aria-label="清除搜索" hidden>×</button>
+          </div>
+          <div class="segmented" role="group" aria-label="范围筛选">
+            <button type="button" class="seg-btn is-active" data-scope="">全部</button>
+            <button type="button" class="seg-btn" data-scope="东京都">东京都</button>
+            <button type="button" class="seg-btn" data-scope="周边一日游">周边一日游</button>
+          </div>
+        </div>
+
+        <div class="select-grid">
+          <label class="field">
+            <span class="field-label">一级主题</span>
+            <select id="filter-l1"><option value="">全部主题</option></select>
+          </label>
+          <label class="field">
+            <span class="field-label">二级分类</span>
+            <select id="filter-l2" disabled><option value="">请先选主题</option></select>
+          </label>
+          <label class="field">
+            <span class="field-label">三级类型</span>
+            <select id="filter-l3" disabled><option value="">全部类型</option></select>
+          </label>
+          <label class="field">
+            <span class="field-label">分区 / 县</span>
+            <select id="filter-region"><option value="">全部分区与县</option></select>
+          </label>
+          <label class="field">
+            <span class="field-label">旅行片区</span>
+            <select id="filter-area"><option value="">全部片区</option></select>
+          </label>
+          <label class="field">
+            <span class="field-label">核实程度</span>
+            <select id="filter-verify">
+              <option value="">全部核实程度</option>
+              <option value="官方核实">官方核实</option>
+              <option value="多源核实">多源核实</option>
+              <option value="单一线索">单一线索</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="grade-tag-row">
+          <div class="grade-group" role="group" aria-label="推荐等级">
+            <span class="row-label">推荐等级</span>
+            <button type="button" class="pill is-active" data-grade="">全部</button>
+            <button type="button" class="pill" data-grade="5">5 · 值得专程</button>
+            <button type="button" class="pill" data-grade="4">4 · 值得绕路</button>
+            <button type="button" class="pill" data-grade="3">3 · 同区优先</button>
+            <button type="button" class="pill" data-grade="2">2 · 顺路可去</button>
+            <button type="button" class="pill" data-grade="1">1 · 备选</button>
+          </div>
+
+          <div class="extra-controls">
+            <button type="button" class="btn btn-subtle" id="btn-tags-toggle" aria-expanded="false">
+              标签筛选 <span id="active-tags-badge" class="inline-badge" hidden>0</span>
+            </button>
+            <select id="sort-select" class="compact-select" aria-label="排序方式">
+              <option value="grade-desc">按推荐等级</option>
+              <option value="cat-asc">按分类编号</option>
+              <option value="area-asc">按区域编号</option>
+              <option value="name-asc">按名称排序</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="tags-drawer" id="tags-drawer" hidden>
+          <div class="tags-drawer-head">
+            <span>常用标签（多选交集）</span>
+            <button type="button" class="link-btn" id="btn-clear-tags">清空标签</button>
+          </div>
+          <div class="tags-cloud" id="tags-cloud"></div>
+        </div>
+
+        <div class="active-bar" id="active-bar" hidden>
+          <div class="active-chips" id="active-chips"></div>
+          <button type="button" class="link-btn" id="btn-reset-all">重置全部筛选</button>
+        </div>
+      </div>
+
+      <div class="results-toolbar">
+        <div class="results-summary" id="results-summary">共 0 条结果</div>
+        <div class="toolbar-right">
+          <button type="button" class="btn btn-subtle" id="btn-export-saved" hidden>导出收藏 Markdown</button>
+          <div class="view-mode-group" role="group" aria-label="展示模式">
+            <button type="button" class="mode-btn is-active" data-mode="cards" id="mode-cards">卡片</button>
+            <button type="button" class="mode-btn" data-mode="table" id="mode-table">表格</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="results-cards" class="cards-grid"></div>
+
+      <div id="results-table-wrap" class="table-wrap" hidden>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th style="width:62px">等级</th>
+              <th style="width:24%">名称</th>
+              <th style="width:15%">三级类型</th>
+              <th style="width:12%">旅行片区</th>
+              <th>看点与推荐理由</th>
+              <th style="width:88px">核实</th>
+              <th style="width:104px">快捷</th>
+            </tr>
+          </thead>
+          <tbody id="results-table-body"></tbody>
+        </table>
+      </div>
+
+      <div id="empty-state" class="empty-state" hidden>
+        <p class="empty-title">没有符合当前条件的地点</p>
+        <p class="empty-sub">试试放宽关键词、等级或标签筛选条件。</p>
+        <button type="button" class="btn btn-primary" id="btn-empty-reset">清空筛选条件</button>
+      </div>
+
+      <div class="pagination-bar" id="pagination-bar" hidden>
+        <button type="button" class="btn btn-outline" id="btn-load-more">加载更多</button>
+        <span class="pagination-note" id="pagination-note"></span>
+      </div>
+    </section>
+
+    <!-- VIEW 2: THEMES -->
+    <section id="view-themes" class="view-section" hidden>
+      <div class="section-intro">
+        <h2>分类索引</h2>
+        <p>共 14 个地点主题、69 个二级分类、368 个三级类型。点击任意主题、二级分类或三级类型即可直达筛选结果。</p>
+      </div>
+      <div id="themes-grid" class="index-stack"></div>
+    </section>
+
+    <!-- VIEW 3: AREAS -->
+    <section id="view-areas" class="view-section" hidden>
+      <div class="section-intro">
+        <h2>片区索引</h2>
+        <p>覆盖东京都 23 区、多摩与离岛，以及周边一日游共 382 个旅行片区。点击任意片区查看当地收录地点。</p>
+      </div>
+      <div class="area-filter-row">
+        <input type="search" id="area-search-input" placeholder="快速定位片区或市区町村（如：涩谷、镰仓、箱根、河口湖）" />
+        <label class="checkbox-inline">
+          <input type="checkbox" id="area-hide-empty" checked />
+          <span>仅显示有收录的片区</span>
+        </label>
+      </div>
+      <div id="areas-container" class="index-stack"></div>
+    </section>
+  </main>
+
+  <!-- DETAIL DRAWER -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="detail-drawer" id="detail-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+    <div class="drawer-header">
+      <div class="drawer-header-meta">
+        <span class="grade-badge" id="drawer-grade">5</span>
+        <span class="mono-id" id="drawer-id">P00001</span>
+        <span class="verify-badge" id="drawer-verify">官方核实</span>
+      </div>
+      <div class="drawer-header-actions">
+        <button type="button" class="icon-btn" id="drawer-save-btn" title="加入行程清单">☆</button>
+        <button type="button" class="icon-btn" id="drawer-copy-link" title="复制直达链接">🔗</button>
+        <button type="button" class="icon-btn" id="drawer-close" aria-label="关闭详情">✕</button>
+      </div>
+    </div>
+    <div class="drawer-body" id="drawer-body"></div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>东京及周边旅行资料库 · 数据来源于 GitHub YAML 仓库并由 GitHub Actions 自动构建</span>
+      <span id="footer-updated"></span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

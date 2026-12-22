@@ -1,0 +1,2323 @@
+- id: PC0939
+  name_cn: 明治神宫棒球场
+  name_ja: 明治神宮野球場
+  grade: 5
+  cat_id: T16-01-01
+  area_id: J04-06
+  highlight: 1926年启用的露天职棒与大学棒球圣地，东京养乐多燕子队主场，夏夜挥舞雨伞应援与球场烟花秀极具东京特色。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区霞ヶ丘町3-1
+  tags:
+  - 观赛
+  - 棒球
+  - 户外
+  - 夜景
+  - 步行
+  transport: 东京地铁银座线 外苑前站3号出口 步行约5分钟；JR信浓町站 步行约12分钟
+  hours: 依赛事及活动日程开放
+  fee: 依赛事票价
+  reservation: 建议预约
+  related_id: P00092
+  status: 正常开放
+  notes: 露天球场雨天可能延赛，职棒热门场次须提前网上购票
+  source_name: 运营方／机构
+  source_url: https://www.jingu-stadium.com/
+  verified_at: '2026-12-22'
+  aliases: Meiji Jingu Stadium Jingu Ballpark 神宫球场
+- id: PC0940
+  name_cn: Belluna巨蛋（西武巨蛋）
+  name_ja: ベルーナドーム
+  grade: 4
+  cat_id: T16-01-01
+  area_id: R28-02
+  highlight: 埼玉西武狮队主场，独特的半开放无墙屋顶巨蛋设计既可挡雨又能感受狭山丘陵自然风，周边配备美食街与亲子游乐区。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 埼玉県所沢市上山口2135
+  tags:
+  - 观赛
+  - 棒球
+  - 半室内
+  - 雨天可玩
+  - 亲子
+  transport: 西武狭山线·山口线 西武球场前站 步行即达
+  hours: 依赛事及演唱会日程开放
+  fee: 依赛事及活动票价
+  reservation: 建议预约
+  status: 正常开放
+  notes: 因无全封闭空调外墙，盛夏较热、初春偏凉，需按季节着装
+  source_name: 运营方／机构
+  source_url: https://bellunadome.seibulions.co.jp/
+  verified_at: '2026-12-22'
+  aliases: Belluna Dome Seibu Dome 西武巨蛋
+- id: PC0941
+  name_cn: ZOZO海洋球场
+  name_ja: ZOZOマリンスタジアム
+  grade: 4
+  cat_id: T16-01-01
+  area_id: R15-01
+  highlight: 千叶罗德海洋队濒海主场，以强劲东京湾海风与全场整齐震撼的应援声浪闻名，夏季夜间赛事还常伴随海上烟花演出。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 千葉県千葉市美浜区美浜1
+  tags:
+  - 观赛
+  - 棒球
+  - 海景
+  - 户外
+  - 夜景
+  transport: JR京叶线 海滨幕张站 步行约15分钟（赛事日有直达接驳巴士）
+  hours: 依赛事及活动日程开放
+  fee: 依赛事票价
+  reservation: 建议预约
+  status: 正常开放
+  notes: 海风强劲，春秋夜赛建议带防风外套
+  source_name: 运营方／机构
+  source_url: https://www.marines.co.jp/stadium/
+  verified_at: '2026-12-22'
+  aliases: ZOZO Marine Stadium Chiba Marine Stadium 幕张海洋球场
+- id: PC0942
+  name_cn: 横滨体育场
+  name_ja: 横浜スタジアム
+  grade: 4
+  cat_id: T16-01-01
+  area_id: R01-02
+  highlight: 横滨DeNA海湾之星队主场，坐落于横滨公园内且紧邻中华街，露天看台与蓝色主场氛围热烈，非赛日外围广场也很适合散步。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市中区横浜公園
+  tags:
+  - 观赛
+  - 棒球
+  - 户外
+  - 步行
+  transport: JR根岸线 关内站南口 步行约2分钟；港未来线 日本大通站 步行约3分钟
+  hours: 依赛事及活动日程开放
+  fee: 依赛事票价
+  reservation: 建议预约
+  status: 正常开放
+  notes: 职棒赛季球票紧俏建议提前官网预订
+  source_name: 运营方／机构
+  source_url: https://npb.jp/stadium/franchise.html
+  verified_at: '2026-12-22'
+  aliases: Yokohama Stadium Hamasta ハマスタ 横滨球场
+- id: PS040
+  name_cn: 东京巨蛋
+  name_ja: 東京ドーム
+  grade: 4
+  cat_id: T16-01-01
+  area_id: J05-01
+  highlight: 适合按球赛或大型演出排期安排行程，周边还有游乐场和温泉。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都文京区後楽1-3-61
+  tags:
+  - 运动
+  source_name: 运营方／机构
+  source_url: https://www.tokyo-dome.co.jp/access
+  verified_at: '2026-12-20'
+- id: PC0943
+  name_cn: 埼玉2002体育场
+  name_ja: 埼玉スタジアム2002
+  grade: 5
+  cat_id: T16-01-02
+  area_id: R27-02
+  highlight: 日本最大专业足球场（容量逾6.3万人），浦和红钻主场及日本国家队重要主场，无跑道近距离观赛视角与狂热红海看台极具冲击力。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 埼玉県さいたま市緑区美園2-1
+  tags:
+  - 观赛
+  - 足球
+  - 体育场
+  - 户外
+  transport: 埼玉高速铁道 浦和美园站 步行约15分钟（赛事日有接驳巴士）
+  hours: 依赛事日程开放（周边公园白天开放，球场参观团详见官网）
+  fee: 依赛事票价（公园免费）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 大型比赛散场时车站排队时间较长，建议预留交通余量
+  source_name: 运营方／机构
+  source_url: http://www.stadium2002.com/
+  verified_at: '2026-12-22'
+  aliases: Saitama Stadium 2002 Saisuta 埼玉体育场
+- id: PC0944
+  name_cn: 三协前沿柏体育场（日立柏足球场）
+  name_ja: 三協フロンテア柏スタジアム
+  grade: 4
+  cat_id: T16-01-02
+  area_id: R20-01
+  highlight: 柏太阳神队专属专业球场，场边与观众席间距仅数米，球员呐喊与传球声清晰可闻，以日本最富临场感的足球观赛体验著称。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 千葉県柏市日立台1-2-50
+  tags:
+  - 观赛
+  - 足球
+  - 体育场
+  - 户外
+  - 步行
+  transport: JR常磐线·东武野田线 柏站东口 步行约20分钟（或乘巴士约10分钟）
+  hours: 依赛事日程开放
+  fee: 依赛事票价
+  reservation: 建议预约
+  status: 正常开放
+  notes: 热门赛事门票紧俏须提前购买
+  source_name: 运营方／机构
+  source_url: https://www.reysol.co.jp/game/stadium/
+  verified_at: '2026-12-22'
+  aliases: Sankyo Frontier Kashiwa Stadium Hitachi Kashiwa Soccer Stadium 柏太阳神主场
+- id: PC0945
+  name_cn: NACK5大宫体育场
+  name_ja: NACK5スタジアム大宮
+  grade: 3
+  cat_id: T16-01-02
+  area_id: R27-01
+  highlight: 位于大宫公园内的日本历史最悠久专业足球场之一，看台与草皮距离极近，适合近距离感受J联赛现场节奏，并可顺游冰川神社。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 埼玉県さいたま市大宮区高鼻町4
+  tags:
+  - 观赛
+  - 足球
+  - 体育场
+  - 户外
+  - 步行
+  transport: 东武野田线 大宫公园站或北大宫站 步行约10分钟；JR大宫站 步行约20分钟
+  hours: 依赛事日程开放
+  fee: 依赛事票价
+  reservation: 建议预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://www.omiyaparksoccerstadium.com/
+  verified_at: '2026-12-22'
+  aliases: NACK5 Stadium Omiya 大宫公园足球场
+- id: PC0946
+  name_cn: 味之素西丘足球场
+  name_ja: 味の素フィールド西が丘
+  grade: 3
+  cat_id: T16-01-02
+  area_id: J17-05
+  highlight: 东京都23区内难得的专业足球场，常举办日本女足WE联赛、大学足球、天皇杯及高中足球赛，无跑道视野清晰紧凑。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都北区西が丘3-15-1
+  tags:
+  - 观赛
+  - 足球
+  - 体育场
+  - 户外
+  - 步行
+  transport: 都营三田线 本莲沼站A1出口 步行约8分钟；JR十条站乘巴士约10分钟
+  hours: 依赛事日程开放
+  fee: 依赛事票价
+  reservation: 建议预约
+  status: 正常开放
+  notes: 部分看台无顶棚，雨天建议带雨衣（通常禁撑伞观赛）
+  source_name: 运营方／机构
+  source_url: https://www.jpnsport.go.jp/hpsc/facility/soccerfield/access.html
+  verified_at: '2026-12-22'
+  aliases: Ajinomoto Field Nishigaoka 国立西丘足球场
+- id: P00118
+  name_cn: MUFG体育场（国立竞技场）
+  name_ja: MUFGスタジアム（国立競技場）
+  grade: 4
+  cat_id: T16-01-03
+  area_id: J04-06
+  highlight: MUFG体育场（国立竞技场）的看点包括隈研吾，先核对场地与路线开放情况。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都新宿区霞丘町10-1
+  tags:
+  - 运动
+  - 步行
+  transport: 国立竞技场站 都营大江户线 A2出口 步行1分钟
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/118/index.html
+  extra_url: https://jns-e.com/
+  verified_at: '2026-12-20'
+- id: PC0947
+  name_cn: 日产体育场（横滨国际综合竞技场）
+  name_ja: 日産スタジアム（横浜国際総合競技場）
+  grade: 4
+  cat_id: T16-01-03
+  area_id: R01-05
+  highlight: 2002年世界杯决赛举办地、日本最大容量综合体育场（逾7.2万席），横滨水手主场及大型演唱会圣地，平时亦提供球场导览参观。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市港北区小机町3300
+  tags:
+  - 观赛
+  - 足球
+  - 体育场
+  - 演出
+  - 步行
+  transport: JR横滨线 小机站步行约7分钟；JR·市营地铁 新横滨站步行约14分钟
+  hours: 依赛事及活动日程开放（球场参观团日程详见官网）
+  fee: 依赛事票价（参观团约500日元）
+  reservation: 建议预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://www.nissan-stadium.jp/
+  verified_at: '2026-12-22'
+  aliases: Nissan Stadium International Stadium Yokohama 横滨国际综合竞技场
+- id: P00326
+  name_cn: 味之素体育场
+  name_ja: 味の素スタジアム
+  grade: 3
+  cat_id: T16-01-03
+  area_id: J31-04
+  highlight: 味之素体育场的看点包括宇宙、草坪，先核对场地与路线开放情况。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都调布市西町376-3
+  tags:
+  - 运动
+  - 步行
+  transport: 飞田给站 京王线 步行5分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/326/index.html
+  extra_url: https://www.ajinomotostadium.com/chinese/
+  verified_at: '2026-12-20'
+- id: P00346
+  name_cn: 国立代代木体育馆
+  name_ja: 国立代々木競技場
+  grade: 3
+  cat_id: T16-01-03
+  area_id: J13-04
+  highlight: 国立代代木体育馆的看点包括丹下健三，先核对场地与路线开放情况。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都涩谷区 神南2-1-1
+  tags:
+  - 运动
+  - 步行
+  transport: 原宿站 JR山手线 步行5分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/346/index.html
+  extra_url: https://www.jpnsport.go.jp/corp/english/tabid/382/Default.aspx
+  verified_at: '2026-12-20'
+- id: P01026
+  name_cn: 台东河岸运动中心
+  name_ja: 台東リバーサイドスポーツセンター
+  grade: 3
+  cat_id: T16-01-03
+  area_id: J06-01
+  highlight: 台东河岸运动中心的看点包括棒球、相扑，先核对场地与路线开放情况。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区今户1-1-10
+  tags:
+  - 运动
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 浅草站 银座线 浅草线 东武晴空塔线 5号出口 A5出口 北出口 步行10分钟
+  hours: '9:00～22:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前60分钟 / 休息日: 年末年初 每周一（每月第1个周一、节假日的周一除外）'
+  fee: 费用因店铺或设施而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1026/index.html
+  extra_url: https://www.taitogeibun.net/riverside/
+  verified_at: '2026-12-20'
+- id: PS041
+  name_cn: 两国国技馆
+  name_ja: 両国国技館
+  grade: 5
+  cat_id: T16-01-04
+  area_id: J07-03
+  highlight: 大相扑东京本场所的比赛场地，想现场看相扑应先落实比赛日和门票。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都墨田区横網1-3-28
+  tags:
+  - 运动
+  source_name: 运营方／机构
+  source_url: https://sumo.or.jp/Watching/guide/tokyo/access/
+  verified_at: '2026-12-20'
+- id: PC0948
+  name_cn: 荒汐部屋
+  name_ja: 荒汐部屋
+  grade: 4
+  cat_id: T16-01-04
+  area_id: J02-09
+  highlight: 东京罕见设有临街大玻璃窗的相扑部屋，训练日清晨无需预约即可隔窗免费观看力士朝稽古（晨练），近距离感受大相扑日常训练。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区日本橋浜町2-47-2
+  tags:
+  - 相扑
+  - 传统文化
+  - 观赛
+  - 免费
+  - 步行
+  transport: 都营新宿线 滨町站A2出口 步行约1分钟；日比谷线 人形町站 步行约8分钟
+  hours: 稽古日约7:30-9:00（巡业、本场所期间及休假无训练，务必先查官网日程）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 须在室外静默观摩，严禁拍打玻璃、使用闪光灯或妨碍街面通行
+  source_name: 运营方／机构
+  source_url: https://arashio.net/tour.html
+  verified_at: '2026-12-22'
+  aliases: Arashio-beya Arashio Stable 荒汐相扑部屋
+- id: PC0949
+  name_cn: 靖国神社相扑场
+  name_ja: 靖国神社相撲場
+  grade: 2
+  cat_id: T16-01-04
+  area_id: J01-10
+  highlight: 位于靖国神社内苑的露天常设相扑土俵与看台，自明治二年延续至今，每年春季四月中旬举行大相扑奉纳赛，平时亦可参观露天土俵。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区九段北3-1-1
+  tags:
+  - 相扑
+  - 传统文化
+  - 户外
+  - 免费
+  - 步行
+  transport: 东京地铁·都营新宿线 九段下站1号出口 步行约5分钟
+  hours: 神社开闭门时间（约6:00-17:00，夏季至18:00）
+  fee: 免费（奉纳大相扑特别席位依当年公告）
+  reservation: 无需预约
+  related_id: P00466
+  status: 正常开放
+  notes: 正式职业相扑表演仅在每年春季奉纳大相扑期间举办
+  source_name: 多源信息
+  source_url: https://nationalstadium-tours.com/?area=20829
+  verified_at: '2026-12-22'
+  aliases: Yasukuni Shrine Sumo Ring 靖国相扑场
+- id: PC0950
+  name_cn: 东京赛马场
+  name_ja: 東京競馬場
+  grade: 5
+  cat_id: T16-01-05
+  area_id: J29-03
+  highlight: 日本德比与日本杯举办地，规模宏大的草地与沙地赛道配超大屏幕，内设赛马博物馆、亲子游乐区与玫瑰园，氛围明快宛如大型公园。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都府中市日吉町1-1
+  tags:
+  - 观赛
+  - 赛马
+  - 亲子
+  - 户外
+  - 步行
+  transport: 京王赛马场线 府中赛马正门前站步行约2分钟；JR府中本町站步行约5分钟
+  hours: 赛事日通常9:00-17:00（具体以JRA赛历为准）
+  fee: 赛事日入场200日元（场外投注日及非赛日免费）
+  reservation: 建议预约
+  status: 正常开放
+  notes: G1大赛日指定席须提前网上抽选预约；未满20岁不可购马券
+  source_name: 运营方／机构
+  source_url: https://www.jra.go.jp/facilities/race/tokyo/
+  verified_at: '2026-12-22'
+  aliases: Tokyo Racecourse Fuchu Racecourse 府中赛马场
+- id: P00348
+  name_cn: 大井赛马场（TOKYO CITY KEIBA）
+  name_ja: 大井競馬場（東京シティ競馬）
+  grade: 4
+  cat_id: T16-01-05
+  area_id: J09-04
+  highlight: 可按比赛日程看夜间赛马。第一停车场另有周末跳蚤市场，开市日单独查询。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都品川区胜岛2-1-2
+  tags:
+  - 运动
+  - 夜间
+  - 步行
+  transport: 大井赛马场前站 东京单轨电车 步行2分钟
+  hours: '14:00～21:00 周一至周五 ※因季节或时期而有所变动 / 休息日: 不定期休息 ※根据举办日期有所不同 ※关于TOKYO MEGA ILLUMI的营业日及费用，请确认TOKYO MEGA ILLUMI的官方网站'
+  fee: 普通费用:100日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/348/index.html
+  extra_url: https://www.tokyocitykeiba.com/
+  verified_at: '2026-12-20'
+- id: PC0951
+  name_cn: 中山赛马场
+  name_ja: 中山競馬場
+  grade: 4
+  cat_id: T16-01-05
+  area_id: R16-01
+  highlight: 岁末国民级大赛“有马纪念”及皋月赏的举办舞台，以冲刺直道急坡闻名，赛事日人声鼎沸，内马场草坪区域同样适合家庭野餐观赛。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 千葉県船橋市古作1-1-1
+  tags:
+  - 观赛
+  - 赛马
+  - 户外
+  - 亲子
+  - 步行
+  transport: JR武藏野线 船桥法典站专用地下通道 步行约10分钟
+  hours: 赛事日通常9:00-17:00（具体以JRA赛历为准）
+  fee: 赛事日入场200日元（非赛日免费）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 有马纪念等G1赛事日实行全席预约入场制；未满20岁不可购马券
+  source_name: 运营方／机构
+  source_url: https://www.jra.go.jp/facilities/race/nakayama/
+  verified_at: '2026-12-22'
+  aliases: Nakayama Racecourse 船桥中山赛马场
+- id: PC0952
+  name_cn: 川崎赛马场
+  name_ja: 川崎競馬場
+  grade: 3
+  cat_id: T16-01-05
+  area_id: R02-01
+  highlight: 除元旦外常年主打浪漫夜间赛马（Sparking Nighter），近距离看骏马在灯光赛道驰骋，场内特色铁板炒面与立饮美食摊人气颇高。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県川崎市川崎区富士見1-5-1
+  tags:
+  - 观赛
+  - 赛马
+  - 夜景
+  - 户外
+  - 步行
+  transport: 京急大师线 港町站 步行约3分钟；JR川崎站 步行约15分钟
+  hours: 夜赛日约14:20-21:00（依南关东赛马排期为准）
+  fee: 赛事日入场100日元（非赛日免费）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 未满20岁不可购马券，内马场草坪非赛日可作市民公园使用
+  source_name: 运营方／机构
+  source_url: https://www.kawasaki-keiba.jp/
+  verified_at: '2026-12-22'
+  aliases: Kawasaki Racecourse 川崎夜赛马场
+- id: PC0953
+  name_cn: 富士国际赛车场
+  name_ja: 富士スピードウェイ
+  grade: 5
+  cat_id: T16-01-06
+  area_id: R43-01
+  highlight: 坐落于富士山脚下的FIA一级国际赛道，以长达1.475公里主直道著称，承办SUPER GT、WEC等顶级赛事，非赛日亦可入场观摩与逛汽车博物馆。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 静岡県駿東郡小山町中日向694
+  tags:
+  - 赛车
+  - 观赛
+  - 运动
+  - 户外
+  - 观景
+  transport: JR御殿场线 骏河小山站或御殿场站乘出租车约20分钟（大赛日有接驳巴士）
+  hours: 通常8:00-17:00（依赛事与活动日程调整）
+  fee: 平日一般入场约1200日元（大型赛事另售观赛票）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 毗邻富士赛车博物馆与凯悦酒店，建议结合御殿场行程安排
+  source_name: 运营方／机构
+  source_url: https://www.fsw.tv/
+  verified_at: '2026-12-22'
+  aliases: Fuji Speedway Fuji International Speedway FSW 富士赛道
+- id: PC0954
+  name_cn: CITY CIRCUIT TOKYO BAY
+  name_ja: CITY CIRCUIT TOKYO BAY
+  grade: 4
+  cat_id: T16-01-06
+  area_id: J08-03
+  highlight: 位于台场青海的东京23区唯一专业都市电动卡丁车赛场，设室外与室内双赛道，无需驾照即可体验高速过弯，夜间灯光竞速尤佳。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区青海1-3-12
+  tags:
+  - 赛车
+  - 运动
+  - 体验
+  - 夜景
+  - 步行
+  transport: 百合海鸥号 青海站步行约2分钟；临海线 东京电讯站步行约4分钟
+  hours: 平日12:00-20:00，周末节假日10:00-20:00（以官网为准）
+  fee: 室外电动卡丁车单节约3500日元起
+  reservation: 建议预约
+  status: 正常开放
+  notes: 需穿运动鞋（不可穿拖鞋凉鞋），室外赛道雨天可能停开
+  source_name: 运营方／机构
+  source_url: https://city-circuit.com/
+  verified_at: '2026-12-22'
+  aliases: City Circuit Tokyo Bay 东京湾城市赛道 台场卡丁车赛道
+- id: PC0955
+  name_cn: 茂木移动度假村赛车场
+  name_ja: モビリティリゾートもてぎ
+  grade: 4
+  cat_id: T16-01-06
+  area_id: R47-01
+  highlight: 本田打造的综合赛车度假区，MotoGP日本站举办地，除国际公路赛道外还整合本田收藏馆、森林空中滑索与卡丁车乐园，老少皆宜。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 栃木県芳賀郡茂木町桧山120-1
+  tags:
+  - 赛车
+  - 观赛
+  - 亲子
+  - 户外
+  - 体验
+  transport: JR宇都宫站乘JR关东巴士约90分钟，或真冈铁道茂木站乘出租车约20分钟
+  hours: 通常9:30-17:00（依季节与赛事日程调整）
+  fee: 入场1900日元起（赛事日另售观赛票）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 地处栃木县茂木町，建议自驾或提前核对宇都宫直达巴士班次
+  source_name: 运营方／机构
+  source_url: https://www.mr-motegi.jp/
+  verified_at: '2026-12-22'
+  aliases: Mobility Resort Motegi Twin Ring Motegi 茂木赛道
+- id: PC0956
+  name_cn: 筑波赛车场
+  name_ja: 筑波サーキット
+  grade: 3
+  cat_id: T16-01-06
+  area_id: R52-02
+  highlight: 日本改装车圈与竞速迷心中的传奇技术型赛道（TC2000），常年举办二轮与四轮锦标赛、Time Attack刷圈赛及爱车体验日。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 茨城県下妻市村岡乙159
+  tags:
+  - 赛车
+  - 观赛
+  - 运动
+  - 户外
+  transport: 关东铁道常总线 宗道站乘出租车约15分钟
+  hours: 8:00-17:00（依赛事与包场日程调整）
+  fee: 依赛事及体验活动定价
+  reservation: 建议预约
+  status: 正常开放
+  notes: 地处茨城县下妻市，建议自驾前往并先查询当日赛事日程
+  source_name: 运营方／机构
+  source_url: https://www.tsukuba-circuit.jp/
+  verified_at: '2026-12-22'
+  aliases: Tsukuba Circuit TC2000 筑波赛道
+- id: PC0957
+  name_cn: B-PUMP TOKYO 秋叶原
+  name_ja: B-PUMP TOKYO 秋葉原
+  grade: 4
+  cat_id: T16-02-01
+  area_id: J05-06
+  highlight: 日本最大级都市抱石攀岩馆之一，四层空间涵盖从零基础体验区到世界级难度岩壁与屋顶露天岩墙，装备齐全可空手租鞋开攀。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都文京区湯島1-1-8
+  tags:
+  - 攀岩
+  - 运动
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR御茶之水站圣桥口或秋叶原站电气街口 步行约5分钟
+  hours: 周一至周五12:00-23:00，周六11:00-21:00，周日节假日10:00-21:00
+  fee: 初回登录费2200日元＋日票约2310日元（租鞋另计）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 首次到馆需完成注册与安全说明，岩点定期更换期间部分区域关闭
+  source_name: 运营方／机构
+  source_url: https://pump-climbing.com/gym/akiba/
+  verified_at: '2026-12-22'
+  aliases: B-PUMP Tokyo Akihabara 秋叶原攀岩馆
+- id: PC0958
+  name_cn: B-PUMP 荻洼
+  name_ja: B-PUMP OGIKUBO
+  grade: 4
+  cat_id: T16-02-01
+  area_id: J15-03
+  highlight: 全球攀岩爱好者慕名朝圣的国际知名抱石馆，以高水准竞赛级定线闻名，同时也设初学者体验课程，距荻洼站仅步行1分钟。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都杉並区上荻1-10-12 3F
+  tags:
+  - 攀岩
+  - 运动
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR中央线·东京地铁丸之内线 荻洼站北口 步行约1分钟
+  hours: 平日13:00-23:00，周末节假日10:00-21:00
+  fee: 初回登录费2200日元＋日票约2310日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 国际定线难度偏高，新手建议参加馆内入门指引
+  source_name: 运营方／机构
+  source_url: https://pump-climbing.com/gym/bpump/
+  verified_at: '2026-12-22'
+  aliases: B-PUMP Ogikubo 荻洼攀岩馆
+- id: PC0959
+  name_cn: PUMP2 川崎
+  name_ja: PUMP2 川崎
+  grade: 3
+  cat_id: T16-02-01
+  area_id: R02-03
+  highlight: 首都圈少见的大型先锋攀与顶绳绳索攀岩综合馆，挑高空间气势十足，同时配备抱石区与专业器材店，适合进阶攀岩者专程训练。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県川崎市多摩区中野島2-9-30
+  tags:
+  - 攀岩
+  - 运动
+  - 室内
+  - 雨天可玩
+  transport: JR南武线 中野岛站 步行约10分钟
+  hours: 周二至周五12:00-23:00，周六10:00-22:00，周日节假日10:00-21:00；周一休
+  fee: 初回登录费2200日元＋日票约2420日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 先锋攀需自备动力绳并通过馆内安全确认
+  source_name: 运营方／机构
+  source_url: https://pump-climbing.com/gym/pump2/
+  verified_at: '2026-12-22'
+  aliases: PUMP 2 Kawasaki 川崎绳索攀岩馆
+- id: PC0960
+  name_cn: 宫下公园抱石墙
+  name_ja: MIYASHITA PARK ボルダリングウォール
+  grade: 3
+  cat_id: T16-02-01
+  area_id: J13-03
+  highlight: 设于涩谷MIYASHITA PARK屋顶草坪旁的露天抱石岩墙，高约4米、收费亲民，逛街间隙即可在涩谷高楼天际线下轻松体验户外抱石。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区神宮前6-20-10 MIYASHITA PARK 4F
+  tags:
+  - 攀岩
+  - 运动
+  - 户外
+  - 都市休闲
+  - 步行
+  transport: JR、东京地铁、东急线 涩谷站B1出口 步行约3分钟
+  hours: 9:00-22:00（雨天暂停开放；年末年始休）
+  fee: 一般每次500日元（2小时制，租赁另计）
+  reservation: 无需预约
+  related_id: P01844
+  status: 正常开放
+  notes: 使用前须在屋顶公园管理中心登记缴费，雨天不开放
+  source_name: 运营方／机构
+  source_url: https://www.seibu-la.co.jp/park/miyashita-park/facility/sports/
+  verified_at: '2026-12-22'
+  aliases: Miyashita Park Bouldering Wall 宫下公园攀岩墙
+- id: PC0961
+  name_cn: MAO RINK 立川立飞
+  name_ja: MAO RINK TACHIKAWA TACHIHI
+  grade: 4
+  cat_id: T16-02-02
+  area_id: J25-01
+  highlight: 花滑名将浅田真央监制的常年双冰面滑冰中心，木质调高质感空间附设花滑展示与餐厅，一般公众亦可体验顶级冰面与租赁冰鞋。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都立川市泉町935-1
+  tags:
+  - 滑冰
+  - 运动
+  - 室内
+  - 雨天可玩
+  - 亲子
+  transport: 多摩单轨电车 立飞站 步行约5分钟
+  hours: 一般开放时段以官网月历为准
+  fee: 成人约1800日元起（租鞋另计，详见官网）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 须佩戴手套，公众滑行时段每日可能不同，出行前务必核对官网
+  source_name: 运营方／机构
+  source_url: https://maorink.com/public-skating/
+  verified_at: '2026-12-22'
+  aliases: Mao Rink Tachikawa Tachihi 浅田真央滑冰场 真央冰场
+- id: PC0962
+  name_cn: 东京辰巳冰上竞技场
+  name_ja: 東京辰巳アイスアリーナ
+  grade: 4
+  cat_id: T16-02-02
+  area_id: J08-08
+  highlight: 由原东京辰巳国际游泳场改建、2025年9月全新启用的东京都立常年室内双冰面滑冰馆，符合国际花滑与冰球标准并对公众开放。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区辰巳2-8-10
+  tags:
+  - 滑冰
+  - 运动
+  - 室内
+  - 雨天可玩
+  - 亲子
+  transport: 东京地铁有乐町线 辰巳站 步行约10分钟
+  hours: 依官网一般滑行开放时段（赛事包场日有变）
+  fee: 详见官网（提供冰鞋租赁）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 须戴手套入场，原游泳馆已永久转型为常年冰上竞技场
+  source_name: 自治体官网
+  source_url: https://www.daredemo-tokyo.metro.tokyo.lg.jp/facility/public/101012056/
+  verified_at: '2026-12-22'
+  aliases: Tokyo Tatsumi Ice Arena 辰巳滑冰场
+- id: PC0963
+  name_cn: 明治神宫外苑滑冰场
+  name_ja: 明治神宮外苑アイススケート場
+  grade: 4
+  cat_id: T16-02-02
+  area_id: J04-06
+  highlight: 东京都心常年开放的世界大赛标准尺寸（60m×30m）室内真冰场，冰面质量佳、交通极便，现场可租冰鞋随时入场畅滑。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区霞ヶ丘町11-1
+  tags:
+  - 滑冰
+  - 运动
+  - 室内
+  - 雨天可玩
+  - 亲子
+  transport: 都营大江户线 国立竞技场站A2出口 步行约1分钟；JR千驮谷站 步行约5分钟
+  hours: 平日13:00-18:00，周末节假日10:00-18:00（赛事包场日有调整）
+  fee: 成人1600日元，小学生以下1100日元（租鞋600日元）
+  reservation: 无需预约
+  related_id: P00092
+  status: 正常开放
+  notes: 须佩戴手套与长袜入冰面，出发前先查官网一般开放时间表
+  source_name: 多源信息
+  source_url: https://kids.rurubu.jp/article/248450/
+  verified_at: '2026-12-22'
+  aliases: Meiji Jingu Gaien Ice Skating Rink 神宫外苑溜冰场
+- id: PC0964
+  name_cn: 横滨银行滑冰场
+  name_ja: 横浜銀行アイスアリーナ
+  grade: 3
+  cat_id: T16-02-02
+  area_id: R01-04
+  highlight: 横滨历史悠久的常年室内真冰场（神奈川滑冰场），配备60m×30m国际规格主冰面与新手练习冰面，交通便利且适合亲子入门。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市神奈川区広台太田町1-1
+  tags:
+  - 滑冰
+  - 运动
+  - 室内
+  - 雨天可玩
+  - 亲子
+  transport: JR京滨东北线 东神奈川站或东急东横线 反町站 步行约5分钟
+  hours: 一般营业通常10:00-16:00或12:30-18:30（依星期调整，详见官网）
+  fee: 成人1600日元，中小学生1000日元（租鞋600日元）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 须戴手套入冰面，周末常有赛事包场需提前查官网时间表
+  source_name: 运营方／机构
+  source_url: https://yokohama-icearena.jp/
+  verified_at: '2026-12-22'
+  aliases: Bank of Yokohama Ice Arena 神奈川滑冰场 横滨滑冰场
+- id: PC0965
+  name_cn: 苗场滑雪场
+  name_ja: 苗場スキー場
+  grade: 5
+  cat_id: T16-02-03
+  area_id: R60-02
+  highlight: 日本规模数一数二的经典度假滑雪场，拥有24条多样雪道、长达4公里滑程与直连神乐雪场的日本最长龙缆车，并设夜滑与雪地乐园。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 新潟県南魚沼郡湯沢町三国202
+  tags:
+  - 滑雪
+  - 运动
+  - 户外
+  - 亲子
+  - 度假
+  transport: JR上越新干线 越后汤泽站乘路线巴士约40-50分钟
+  hours: 12月中旬至4月上旬（通常8:00-17:00，指定日有夜滑）
+  fee: 缆车1日券约7200日元起（小学生以下免费）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 仅冬季雪季开放，可购买Mt.Naeba联票畅滑神乐滑雪场
+  source_name: 运营方／机构
+  source_url: https://www.princehotels.co.jp/ski/
+  verified_at: '2026-12-22'
+  aliases: Naeba Ski Resort 越后汤泽苗场滑雪场
+- id: PC0966
+  name_cn: 轻井泽王子大饭店滑雪场
+  name_ja: 軽井沢プリンスホテルスキー場
+  grade: 5
+  cat_id: T16-02-03
+  area_id: R59-03
+  highlight: 东京乘新干线约1小时直达的晴天率极高滑雪场，人工造雪稳定、初级道占比高且紧邻轻井泽奥特莱斯，极适合滑雪新手与家庭一日游。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 長野県北佐久郡軽井沢町軽井沢
+  tags:
+  - 滑雪
+  - 运动
+  - 户外
+  - 亲子
+  - 购物
+  transport: JR北陆新干线 轻井泽站南口乘免费接驳巴士约1分钟（步行约10分钟）
+  hours: 11月上旬至3月下旬（通常8:00-17:00，以雪季公告为准）
+  fee: 缆车1日券约8000-10000日元（小学生以下免费，详见官网）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 仅冬季雪季开放，装备租赁及滑雪学校建议提前网上预约
+  source_name: 运营方／机构
+  source_url: https://www.princehotels.co.jp/ski/
+  verified_at: '2026-12-22'
+  aliases: Karuizawa Prince Hotel Ski Resort 轻井泽滑雪场
+- id: PC0967
+  name_cn: 狭山滑雪场
+  name_ja: 狭山スキー場
+  grade: 3
+  cat_id: T16-02-03
+  area_id: R28-02
+  highlight: 距池袋电车约40分钟的全天候顶棚人工雪滑雪场，300米宽阔缓坡不受雨雪天气影响，装备租借完善，适合都市初学练手与亲子玩雪。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 埼玉県所沢市上山口2167
+  tags:
+  - 滑雪
+  - 运动
+  - 半室内
+  - 雨天可玩
+  - 亲子
+  transport: 西武狭山线·山口线 西武球场前站 步行约3分钟
+  hours: 11月上旬至3月下旬 10:00-21:00（周末有通宵场，详见官网）
+  fee: 成人1日券约4500日元前后
+  reservation: 无需预约
+  status: 正常开放
+  notes: 秋冬季开放滑雪，夏季转型为水上戏水乐园
+  source_name: 运营方／机构
+  source_url: https://www.princehotels.co.jp/ski/
+  verified_at: '2026-12-22'
+  aliases: Sayama Ski Resort 狭山室内滑雪场
+- id: PQ018
+  name_cn: GALA 汤泽滑雪场
+  name_ja: ガーラ湯沢スキー場
+  grade: 2
+  cat_id: T16-02-03
+  area_id: R60-02
+  highlight: 滑雪季可乘新干线直达。12月20日公告积雪不足，暂不能滑雪，先查当天雪况。
+  verify: 多源核实
+  loc_basis: 地标检索
+  address: 新潟县汤泽町 · ガーラ湯沢スキー場
+  map_url: https://www.google.com/maps/search/?api=1&query=%E3%82%AC%E3%83%BC%E3%83%A9%E6%B9%AF%E6%B2%A2%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%20%E6%96%B0%E6%BD%9F%E5%8E%BF
+  tags:
+  - 运动
+  - 待核交通
+  - 新干线
+  transport: 东京站上越新干线最快约71分钟直达雪场站，越后汤泽站下车则换接驳车。
+  notes: 核对常规交通方向。车次、接驳、游玩时长和返程待按出行日核实。
+  source_name: 运营方／机构
+  source_url: https://gala.co.jp/winter/access/?wovn=en
+  extra_url: https://gala.co.jp/winter/information/today/
+  verified_at: '2026-12-20'
+- id: PC0968
+  name_cn: 东京水上运动中心
+  name_ja: 東京アクアティクスセンター
+  grade: 4
+  cat_id: T16-02-04
+  area_id: J08-08
+  highlight: 2020东京奥运游泳与跳水比赛主馆，折纸造型屋顶与50米国际标准竞赛泳池极具震撼力，非赛事日对市民与游客低价开放泳道。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区辰巳2-2-1
+  tags:
+  - 游泳
+  - 运动
+  - 建筑
+  - 室内
+  - 雨天可玩
+  transport: 东京地铁有乐町线 辰巳站 步行约10分钟；JR京叶线 潮见站 步行约15分钟
+  hours: 9:00-21:00（一般开放时段依赛事排期变动，休馆日详见官网）
+  fee: 一般个人利用700日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 须戴泳帽入水，大赛期间暂停个人开放，出发前必查官网开放日历
+  source_name: 运营方／机构
+  source_url: https://www.tef.or.jp/tac/
+  verified_at: '2026-12-22'
+  aliases: Tokyo Aquatics Centre 东京奥运游泳馆
+- id: P01030
+  name_cn: 萩中公园游泳池
+  name_ja: 萩中公園水泳場
+  grade: 3
+  cat_id: T16-02-04
+  area_id: J11-01
+  highlight: 大鸟居站附近可安排萩中公园游泳池（游泳馆），先核对场地与路线开放情况。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都大田区萩中3-26-46
+  tags:
+  - 运动
+  - 步行
+  - 现金
+  transport: 大鸟居站 京急机场线 西出口 步行6分钟
+  hours: '9:30～21:00 周一 周二 周四 周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 年末年初'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1030/index.html
+  extra_url: https://haginakapool-kyoei.jp/wp-content/uploads/2022/12/2309%E8%8B%B1%E8%AA%9E%E6%A1%88%E5%86%85-%E6%B8%A9%E6%B0%B4%E6%9C%9F.pdf
+  verified_at: '2026-12-20'
+- id: PC0969
+  name_cn: 东京体育馆 室内游泳池
+  name_ja: 東京体育館 屋内プール
+  grade: 3
+  cat_id: T16-02-04
+  area_id: J13-07
+  highlight: 槇文彦设计的千驮谷地标场馆内配备50米与25米双温水室内泳池，距离JR千驮谷站步行1分钟，更衣设施完善，兼作跑者补给站。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区千駄ヶ谷1-17-1
+  tags:
+  - 游泳
+  - 运动
+  - 建筑
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR总武线 千驮谷站、都营大江户线 国立竞技场站 步行约1分钟
+  hours: 平日9:00-23:00，周六9:00-22:00，周日节假日9:00-21:00（休馆日见官网）
+  fee: 成人2小时600日元（超时另计）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 须佩戴泳帽，需注意遮盖纹身规定及临时检修休馆日
+  source_name: 运营方／机构
+  source_url: https://www.tef.or.jp/tmg/pool/
+  verified_at: '2026-12-22'
+  aliases: Tokyo Metropolitan Gymnasium Indoor Pool 东京体育馆游泳池
+- id: PC0970
+  name_cn: 横滨国际游泳池
+  name_ja: 横浜国際プール
+  grade: 3
+  cat_id: T16-02-04
+  area_id: R01-05
+  highlight: 横滨市代表性大型国际标准游泳场馆，设50米主池（夏秋季为泳池，冬季转体育馆）与常年开放的副池，同时兼有健身房与亲子浅水区。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市都筑区北山田7-3-1
+  tags:
+  - 游泳
+  - 运动
+  - 室内
+  - 雨天可玩
+  - 亲子
+  transport: 横滨市营地铁绿线 北山田站 步行约5分钟
+  hours: 9:30-21:30（每月第2周二及年末年始休）
+  fee: 成人2小时700日元（副池等详见官网）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 须戴泳帽，主池与副池开放日程依赛事及季节切换
+  source_name: 运营方／机构
+  source_url: https://yokohama-sport.jp/waterarena/
+  verified_at: '2026-12-22'
+  aliases: Yokohama International Swimming Pool 横滨国际泳池
+- id: PC0971
+  name_cn: 有明都市运动公园（livedoor URBAN SPORTS PARK）
+  name_ja: livedoor URBAN SPORTS PARK
+  grade: 5
+  cat_id: T16-02-05
+  area_id: J08-02
+  highlight: 在2020东京奥运滑板赛场原址上于2024年全新启用的城市运动公园，保留世界顶级碗池与街式赛场，还集结抱石、3x3篮球与体能攀爬。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区有明1-13-7
+  tags:
+  - 滑板
+  - 运动
+  - 户外
+  - 都市休闲
+  - 步行
+  transport: 百合海鸥号 有明网球之森站 步行约2分钟；临海线 国际展示场站 步行约12分钟
+  hours: 平日13:00-21:00，周末节假日10:00-20:00（具体以官网为准）
+  fee: 滑板区一般成人约1100日元起（入园免费）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 部分区域须佩戴护具及头盔，雨天露天滑板池暂停开放
+  source_name: 运营方／机构
+  source_url: https://ariake-usp.com/
+  verified_at: '2026-12-22'
+  aliases: Ariake Urban Sports Park 有明奥运滑板公园
+- id: PC0972
+  name_cn: 宫下公园滑板场
+  name_ja: MIYASHITA PARK スケート場
+  grade: 4
+  cat_id: T16-02-05
+  area_id: J13-03
+  highlight: 涩谷街头文化的象征性屋顶滑板场，设有斜坡、阶梯与扶手等街式道具，高楼环绕灯光璀璨，游客既可自带板入场也能在场边观摩。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区神宮前6-20-10 MIYASHITA PARK 4F
+  tags:
+  - 滑板
+  - 街头文化
+  - 运动
+  - 户外
+  - 步行
+  transport: JR、东京地铁、东急线 涩谷站B1出口 步行约3分钟
+  hours: 9:00-22:00（雨天及年末年始休）
+  fee: 一般2小时500日元
+  reservation: 无需预约
+  related_id: P01844
+  status: 正常开放
+  notes: 入场前须至屋顶管理中心登记缴费，不提供滑板租赁
+  source_name: 运营方／机构
+  source_url: https://www.seibu-la.co.jp/park/miyashita-park/facility/sports/
+  verified_at: '2026-12-22'
+  aliases: Miyashita Park Skatepark 涩谷宫下公园滑板场
+- id: PC0973
+  name_cn: 鹄沼海滨公园 HUG-RIDE PARK 滑板公园
+  name_ja: 鵠沼海浜公園 HUG-RIDE PARK スケートパーク
+  grade: 4
+  cat_id: T16-02-05
+  area_id: R04-02
+  highlight: 湘南海滨老牌滑板圣地于2024年6月全面升级重开，扩建专业碗池与街式区并附设装备专门店，吹着海风远望江之岛畅滑氛围绝佳。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県藤沢市鵠沼海岸4-4-1
+  tags:
+  - 滑板
+  - 海景
+  - 运动
+  - 户外
+  - 步行
+  transport: 小田急江之岛线 鹄沼海岸站 步行约10分钟
+  hours: 9:00-18:00（夏季延长，休园日以官网为准）
+  fee: 一般成人约500-800日元（依时段与区域）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 须遵守场内护具及头盔佩戴规定，雨天暂停开放
+  source_name: 当地观光／商店街协会
+  source_url: https://www.fujisawa-kanko.jp/spot/katase_kugenuma/15.html
+  verified_at: '2026-12-22'
+  aliases: Kugenuma Seaside Park HUG-RIDE PARK 湘南鹄沼滑板公园
+- id: PC0974
+  name_cn: 驹泽奥林匹克公园街头运动广场
+  name_ja: 駒沢オリンピック公園ストリートスポーツ広場
+  grade: 3
+  cat_id: T16-02-05
+  area_id: J12-07
+  highlight: 位于驹泽奥林匹克公园内的免费大型公共滑板与BMX广场，配置迷你U池、斜台与平地练习区，周末聚集大量本地滑手交流切磋。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都世田谷区駒沢公園1-1
+  tags:
+  - 滑板
+  - 运动
+  - 户外
+  - 免费
+  - 步行
+  transport: 东急田园都市线 驹泽大学站 步行约15分钟
+  hours: 约9:00-日落（无夜间照明，雨天不宜滑行）
+  fee: 免费
+  reservation: 无需预约
+  related_id: P00023
+  status: 正常开放
+  notes: 园内仅限指定街头运动广场内滑板，其他区域禁止滑行
+  source_name: 运营方／机构
+  source_url: https://www.tokyo-park.or.jp/park/komazawa-olympic/facility/index.html
+  verified_at: '2026-12-22'
+  aliases: Komazawa Olympic Park Street Sports Plaza 驹泽滑板公园
+- id: PC0975
+  name_cn: 轻井泽72高尔夫球场
+  name_ja: 軽井沢72ゴルフ
+  grade: 5
+  cat_id: T16-02-06
+  area_id: R59-03
+  highlight: 日本顶级高原避暑高尔夫圣地，坐拥东、西、南、北6座球场共108洞，远眺浅间山、夏季凉爽宜人，球童与GPS球车配置一流。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 長野県北佐久郡軽井沢町発地南軽井沢
+  tags:
+  - 高尔夫
+  - 运动
+  - 户外
+  - 度假
+  - 自然
+  transport: JR北陆新干线 轻井泽站乘出租车约10分钟
+  hours: 约4月中旬至11月下旬营业（冬季封场）
+  fee: 18洞约15000-35000日元（依球场与季节）
+  reservation: 需预约
+  status: 正常开放
+  notes: 冬季积雪闭场，需遵守高尔夫着装礼仪
+  source_name: 运营方／机构
+  source_url: https://www.princehotels.co.jp/golf/karu72/
+  verified_at: '2026-12-22'
+  aliases: Karuizawa 72 Golf 轻井泽72高尔夫
+- id: P01178
+  name_cn: 若洲海滨公园若洲高尔夫球场
+  name_ja: 若洲海浜公園若洲ゴルフリンクス
+  grade: 3
+  cat_id: T16-02-06
+  area_id: J08-08
+  highlight: 新木场站附近可安排若洲海滨公园若洲高尔夫球场（高尔夫球场），先核对场地与路线开放情况。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区若洲3-1-2
+  tags:
+  - 运动
+  - 巴士
+  - 地铁
+  - 信用卡
+  - 现金
+  transport: 新木场站 JR京叶线 东京Metro地铁有乐町线 临海线 巴士 10分钟
+  hours: '※因季节或时期而有所变动 / 休息日: 年末年初 不定期休息 ※周二（第3个周二除外）'
+  fee: 费用因体验内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1178/index.html
+  extra_url: https://wakasu.golftk.com/
+  verified_at: '2026-12-20'
+- id: PC0976
+  name_cn: 新东京都民高尔夫球场
+  name_ja: 新東京都民ゴルフ場
+  grade: 3
+  cat_id: T16-02-06
+  area_id: J21-01
+  highlight: 1955年开业、距东京都心最近的荒川河畔9洞公共球场（Par 31），节奏轻快无需一整天，对初学者与短期访日高球客尤为友好。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都足立区新田1-15-1
+  tags:
+  - 高尔夫
+  - 运动
+  - 户外
+  transport: JR京滨东北线 王子站乘都营巴士约12分钟至新田一丁目步行约5分钟
+  hours: 日出至日落（基本无休，恶劣天气休）
+  fee: 9洞约3500-5500日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 提供球杆租赁，河畔风大建议备防风衣物
+  source_name: 运营方／机构
+  source_url: https://sttg.jp/
+  verified_at: '2026-12-22'
+  aliases: Shin Tokyo Tomin Golf Course STTG 东京都民高尔夫
+- id: PC0977
+  name_cn: 赤羽高尔夫俱乐部
+  name_ja: 赤羽ゴルフ倶楽部
+  grade: 3
+  cat_id: T16-02-06
+  area_id: J17-02
+  highlight: 东京都23区内极为罕见的18洞全规河畔球场，坐落于荒川河川敷，电车直达浮间舟渡站再步行即到，可轻松安排半日都市挥杆。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都北区浮間2-18-7
+  tags:
+  - 高尔夫
+  - 运动
+  - 户外
+  - 步行
+  transport: JR埼京线 浮间舟渡站 步行约7分钟
+  hours: 日出至日落（依季节开球时段，元旦等特定日休）
+  fee: 18洞约11000-20000日元（依平日/周末）
+  reservation: 需预约
+  status: 正常开放
+  notes: 须提前预约开球时段，球包租赁需提前确认
+  source_name: 运营方／机构
+  source_url: https://www.akabanegolf.co.jp/
+  verified_at: '2026-12-22'
+  aliases: Akabane Golf Club 赤羽高尔夫球场
+- id: PC0978
+  name_cn: 日本武道馆
+  name_ja: 日本武道館
+  grade: 5
+  cat_id: T16-02-07
+  area_id: J01-10
+  highlight: 1964年东京奥运柔道场馆，模仿法隆寺梦殿的八角大屋顶与金色拟宝珠极具辨识度，既是全日本剑道柔道圣地也是传奇演唱会殿堂。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区北の丸公園2-3
+  tags:
+  - 武道
+  - 建筑
+  - 观赛
+  - 演出
+  - 历史
+  - 步行
+  transport: 东京地铁东西线·半藏门线·都营新宿线 九段下站2号出口 步行约5分钟
+  hours: 依大会及演出日程开放（外观全天可参观）
+  fee: 外观免费（大会及演出按场次购票）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 馆内非大会演出日不对外开放，可连同北之丸公园与千鸟渊散步
+  source_name: 运营方／机构
+  source_url: https://www.nipponbudokan.or.jp/
+  verified_at: '2026-12-22'
+  aliases: Nippon Budokan 武道馆
+- id: PC0979
+  name_cn: 东京武道馆
+  name_ja: 東京武道館
+  grade: 4
+  cat_id: T16-02-07
+  area_id: J21-01
+  highlight: 建筑师六角鬼丈设计的标志性棱镜多面体武道综合场馆，设大道场、柔剑道场与弓道场，既举办各大武道赛事也对公众开放道场与健身。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都足立区綾瀬3-20-1
+  tags:
+  - 武道
+  - 建筑
+  - 运动
+  - 室内
+  - 步行
+  transport: 东京地铁千代田线 绫濑站东口 步行约5分钟
+  hours: 9:00-21:00（每月休馆日及年末年始以官网为准）
+  fee: 参观免费（个人使用道场及赛事观赛另计）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 毗邻东绫濑公园，个人使用武道场需符合相应项目资格或时间段
+  source_name: 运营方／机构
+  source_url: https://www.tef.or.jp/tb/
+  verified_at: '2026-12-22'
+  aliases: Tokyo Budokan 绫濑东京武道馆
+- id: PC0980
+  name_cn: 讲道馆
+  name_ja: 講道館
+  grade: 4
+  cat_id: T16-02-07
+  area_id: J05-01
+  highlight: 嘉纳治五郎创立的世界柔道总本山，七楼大道场可于八楼观览席免费观摩柔道练习，二楼另设柔道资料馆与图书馆可供参观。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都文京区春日1-16-30
+  tags:
+  - 武道
+  - 传统文化
+  - 历史
+  - 室内
+  - 雨天可玩
+  - 免费
+  transport: 都营地铁 春日站步行约1分钟；东京地铁 后乐园站步行约3分钟；JR水道桥站步行约8分钟
+  hours: 资料馆通常10:00-17:00；大道场观览依稽古时间（周日及节假日休）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 观览大道场须在一楼登记，保持安静且未经许可勿随意拍摄
+  source_name: 运营方／机构
+  source_url: https://www.kodokan.org/access/
+  verified_at: '2026-12-22'
+  aliases: Kodokan Judo Institute 讲道馆柔道总本山
+- id: PC0981
+  name_cn: 明治神宫武道场 至诚馆
+  name_ja: 明治神宮武道場 至誠館
+  grade: 3
+  cat_id: T16-02-07
+  area_id: J13-04
+  highlight: 掩映于明治神宫静谧森林中的传统木构武道场，传承柔道、剑道、弓道与合气道等日本古今武道精神，相邻全日弓道联盟中央道场。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区代々木神園町1-1
+  tags:
+  - 武道
+  - 传统文化
+  - 建筑
+  - 步行
+  transport: JR原宿站或代代木站 步行约10-15分钟
+  hours: 道场日常稽古以门生为主，外围参观依明治神宫开闭门时间
+  fee: 外观免费
+  reservation: 需预约
+  related_id: P00076
+  status: 正常开放
+  notes: 入馆参观稽古须提前联系至诚馆确认许可，严禁擅入道场干扰练习
+  source_name: 运营方／机构
+  source_url: https://www.kyudo.jp/schedule/chuoshinsa/overview.html
+  verified_at: '2026-12-22'
+  aliases: Meiji Jingu Shiseikan Budojo 明治神宫至诚馆
+- id: PC0982
+  name_cn: 奥多摩昔道
+  name_ja: 奥多摩むかしみち
+  grade: 4
+  cat_id: T16-03-01
+  area_id: J53-03
+  highlight: 串联奥多摩站与奥多摩湖的旧青梅街道历史古道，全长约9.5公里，沿途穿行多摩川峡谷吊桥、古树与山村神社，春秋新绿红叶绝佳。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都西多摩郡奥多摩町氷川〜原
+  tags:
+  - 徒步
+  - 历史
+  - 自然
+  - 峡谷
+  - 免费
+  transport: JR青梅线 奥多摩站步行起走，终点奥多摩湖可乘西东京巴士返回奥多摩站
+  hours: 全天开放（建议白天徒步）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 全程约3-4小时，部分路段有山林台阶与窄道，建议穿徒步鞋并备饮水
+  source_name: 多源信息
+  source_url: https://www.ishii-sports.com/enjoy_story/294334_0/
+  verified_at: '2026-12-22'
+  aliases: Okutama Mukashi Michi 奥多摩古道
+- id: PC0983
+  name_cn: 镰仓天园徒步路线
+  name_ja: 天園ハイキングコース
+  grade: 4
+  cat_id: T16-03-01
+  area_id: R03-02
+  highlight: 被誉为“镰仓阿尔卑斯”的经典低山纵走步道，串联建长寺半僧坊、大平山与瑞泉寺，约2.5至3小时即可将古都、相模湾与富士山尽收眼底。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県鎌倉市山ノ内〜二階堂
+  tags:
+  - 徒步
+  - 登山
+  - 自然
+  - 观景
+  - 户外
+  transport: JR横须贺线 北镰仓站步行约15分钟至建长寺（起点），终点至镰仓站可乘巴士
+  hours: 全天开放（经建长寺入山须遵守寺院拜观时间8:30-16:30）
+  fee: 步道免费（经建长寺内进入需付寺院拜观料500日元）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 部分岩坡雨后湿滑，建议穿防滑徒步鞋并于日落前下山
+  source_name: 当地观光／商店街协会
+  source_url: https://www.trip-kamakura.com/model_course/detail.php?id=46
+  verified_at: '2026-12-22'
+  aliases: Tenen Hiking Course Kamakura Alps 镰仓阿尔卑斯步道
+- id: PI003
+  name_cn: 御藏岛南乡森林步道
+  name_ja: 御蔵島 南郷コース
+  grade: 4
+  cat_id: T16-03-01
+  area_id: J59-01
+  highlight: 沿途看巨树和旧聚落遗迹，需提前协调向导及接送。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 東京都御蔵島村 · 御蔵島 南郷コース
+  tags:
+  - 运动
+  - 自然
+  - 过夜
+  - 待核交通
+  notes: 离岛请预留过夜时间，提前核实交通和接待。
+  source_name: 御藏岛观光协会
+  source_url: https://mikura-isle.com/mountain/
+  verified_at: '2026-12-20'
+- id: P00690
+  name_cn: 火山体验游步道
+  name_ja: 火山体験遊歩道
+  grade: 3
+  cat_id: T16-03-01
+  area_id: J58-01
+  highlight: 火山体验游步道的看点包括熔岩、岩石，先核对场地与路线开放情况。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都三宅岛三宅村阿古
+  tags:
+  - 运动
+  - 待核交通
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/690/index.html
+  extra_url: https://www.miyakejima.gr.jp/see/kazantaikenyuhodou/
+  verified_at: '2026-12-20'
+- id: P00938
+  name_cn: 多摩横山之道
+  name_ja: 多摩よこやまの道
+  grade: 3
+  cat_id: T16-03-01
+  area_id: J45-01
+  highlight: 唐木田站附近可安排多摩横山之道（登山步道），先核对场地与路线开放情况。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都多摩市唐木田3丁目 ～ 诹访6丁目
+  tags:
+  - 运动
+  - 步行
+  transport: 唐木田站 小田急线 步行10分钟
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/938/index.html
+  extra_url: https://www.city.tama.lg.jp/map/kouen/1002511.html
+  verified_at: '2026-12-20'
+- id: P00401
+  name_cn: 新宿南步道
+  name_ja: 新宿サザンテラス
+  grade: 3
+  cat_id: T16-03-02
+  area_id: J13-04
+  highlight: 新宿站附近可安排新宿南步道（城市绿道），先核对场地与路线开放情况。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都涩谷区 代代木2-2-1
+  tags:
+  - 运动
+  - 步行
+  transport: 新宿站 JR线 丸之内线 大江户线 京王线 京王新线 小田急线 南出口 步行1分钟
+  hours: ※因店铺、设施或楼层而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/401/index.html
+  extra_url: https://www.southernterrace.jp/
+  verified_at: '2026-12-20'
+- id: P00887
+  name_cn: 玉川上水绿道
+  name_ja: 都立玉川上水緑道
+  grade: 3
+  cat_id: T16-03-02
+  area_id: J39-01
+  highlight: 玉川上水绿道的看点包括樱花，先核对场地与路线开放情况。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都福生市、昭岛市、立川市、小平市、三鹰市、武藏野市、杉并区
+  tags:
+  - 运动
+  - 樱花
+  transport: 拜岛站 JR青梅线 西武拜岛线
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/887/index.html
+  extra_url: https://musashinoparks.com/kouen/tamagawa/
+  verified_at: '2026-12-20'
+- id: P01054
+  name_cn: 南砂绿道公园
+  name_ja: 南砂緑道公園
+  grade: 3
+  cat_id: T16-03-02
+  area_id: J08-07
+  highlight: 东阳町站附近可安排南砂绿道公园（城市绿道），先核对场地与路线开放情况。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区南砂2丁目
+  tags:
+  - 运动
+  - 免费
+  - 步行
+  transport: 东阳町站 东西线 步行5分钟
+  hours: '※无营业时间限制（公园等设施） / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1054/index.html
+  extra_url: https://www.city.koto.lg.jp/
+  verified_at: '2026-12-20'
+- id: P01085
+  name_cn: 狭山·境绿道
+  name_ja: 都立狭山・境緑道
+  grade: 3
+  cat_id: T16-03-02
+  area_id: J49-01
+  highlight: 狭山·境绿道的看点包括樱花、绣球花，先核对场地与路线开放情况。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都西东京市 / 小平市 / 东村山市 / 东大和市
+  map_url: https://www.google.com/maps/search/?api=1&query=%E9%83%BD%E7%AB%8B%E7%8B%AD%E5%B1%B1%E3%83%BB%E5%A2%83%E7%B7%91%E9%81%93%20%E4%B8%9C%E4%BA%AC%E9%83%BD%E8%A5%BF%E4%B8%9C%E4%BA%AC%E5%B8%82%20%2F%20%E5%B0%8F%E5%B9%B3%E5%B8%82%20%2F%20%E4%B8%9C%E6%9D%91%E5%B1%B1%E5%B8%82%20%2F%20%E4%B8%9C%E5%A4%A7%E5%92%8C%E5%B8%82
+  tags:
+  - 运动
+  - 樱花
+  - 绣球花
+  transport: 武藏大和站 西武多摩湖线
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1085/index.html
+  extra_url: https://sayamaparks.com/kouen/sayama_sakai/
+  verified_at: '2026-12-20'
+- id: P01096
+  name_cn: 龟户·大岛绿道公园
+  name_ja: 亀戸・大島緑道公園
+  grade: 3
+  cat_id: T16-03-02
+  area_id: J08-06
+  highlight: 龟户站附近可安排龟户·大岛绿道公园（城市绿道），先核对场地与路线开放情况。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区龟户6丁目～大岛4丁目
+  tags:
+  - 运动
+  - 免费
+  transport: 龟户站 JR总武线
+  hours: '※无营业时间限制（公园等设施） / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1096/index.html
+  extra_url: https://www.city.koto.lg.jp/
+  verified_at: '2026-12-20'
+- id: P01127
+  name_cn: 尾根绿道
+  name_ja: 尾根緑道
+  grade: 3
+  cat_id: T16-03-02
+  area_id: J32-01
+  highlight: 尾根绿道的看点包括樱花，先核对场地与路线开放情况。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都町田市下小山田町 常盘町 小山丘
+  tags:
+  - 运动
+  - 樱花
+  - 免费
+  - 巴士
+  transport: 小田急线町田站 小田急线 尾根绿道入口巴士站
+  hours: ※无营业时间限制（公园等设施）
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1127/index.html
+  extra_url: https://machida-guide.or.jp/post-789/
+  verified_at: '2026-12-20'
+- id: P01164
+  name_cn: 京滨运河绿道公园
+  name_ja: 京浜運河緑道公園
+  grade: 3
+  cat_id: T16-03-02
+  area_id: J09-03
+  highlight: 大井赛马场前站附近可安排京滨运河绿道公园（城市绿道），先核对场地与路线开放情况。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都品川区东八潮1、5丁目
+  tags:
+  - 运动
+  - 免费
+  - 步行
+  transport: 大井赛马场前站 单轨电车 步行2分钟
+  hours: '※无营业时间限制（公园等设施） / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1164/index.html
+  extra_url: https://tokyo-south-seaside-parks.com/other-parks/
+  verified_at: '2026-12-20'
+- id: PC0984
+  name_cn: 筑波霞浦林林公路
+  name_ja: つくば霞ヶ浦りんりんロード
+  grade: 5
+  cat_id: T16-03-03
+  area_id: R52-01
+  highlight: 日本国家指定级骑行路线，串联旧筑波铁道废线40公里与霞浦湖岸140公里，全程平缓视野壮阔，可边骑边赏筑波山与宽阔湖景。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 茨城県つくば市・土浦市・桜川市ほか（霞ヶ浦湖岸〜旧筑波鉄道廃線敷）
+  tags:
+  - 骑行
+  - 自然
+  - 海景湖景
+  - 户外
+  - 免费
+  transport: JR常磐线 土浦站（直连骑行基地PLAYatre）或筑波快线 筑波站转巴士接入
+  hours: 全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 沿线多处设有休憩站与租车还车点，土浦站租车最为方便
+  source_name: 自治体官网
+  source_url: https://cycling.pref.ibaraki.jp/ringring/
+  verified_at: '2026-12-22'
+  aliases: Tsukuba Kasumigaura Ring-Ring Road 霞浦骑行道 林林公路
+- id: PC0985
+  name_cn: 多摩湖自行车步行者道
+  name_ja: 多摩湖自転車歩行者道
+  grade: 4
+  cat_id: T16-03-03
+  area_id: J41-02
+  highlight: 全长约22公里的东京都代表性林荫骑行绿道，由11公里笔直水道敷路线与11公里环多摩湖林道组成，春季樱花隧道绵延数公里。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都西東京市新町3丁目〜東大和市多摩湖周回
+  tags:
+  - 骑行
+  - 自然
+  - 樱花
+  - 户外
+  - 免费
+  transport: 西武多摩湖线 多摩湖站、武藏大和站或JR武藏境站附近均可接入
+  hours: 全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 为自行车与行人共用绿道，需控制车速礼让行人
+  source_name: 自治体官网
+  source_url: https://www.city.higashiyamato.lg.jp/kurashi/midokoro/1003873/1007191/1007192.html
+  verified_at: '2026-12-22'
+  aliases: Tamako Cycling Road 多摩湖骑行道
+- id: PC0986
+  name_cn: 皇居外苑周回骑行道（Palace Cycling）
+  name_ja: パレスサイクリング
+  grade: 4
+  cat_id: T16-03-03
+  area_id: J01-03
+  highlight: 周日限定的皇居前内堀通无车骑行路线，往返约3公里平坦宽敞，现场提供免费自行车借用，能在东京最核心地标与护城河畔轻松骑游。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区皇居外苑（内堀通り 祝田橋〜平川門）
+  tags:
+  - 骑行
+  - 运动
+  - 户外
+  - 免费
+  - 亲子
+  transport: 东京地铁 二重桥前站、大手町站或日比谷站 步行约5-8分钟
+  hours: 原则每周日10:00-16:00（7月、8月、12月及部分特定日休止，出发前查官网）
+  fee: 免费（含现场免费租车）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 仅指定周日开放，雨天、酷暑月及大型活动日停办，务必提前核对官网排期
+  source_name: 运营方／机构
+  source_url: https://jbpi.or.jp/guidance/palace/
+  verified_at: '2026-12-22'
+  aliases: Palace Cycling Imperial Palace Cycling Course 皇居周日骑行
+- id: P00415
+  name_cn: 国立科学博物馆 附属自然教育园
+  name_ja: 国立科学博物館 附属自然教育園
+  grade: 4
+  cat_id: T16-03-04
+  area_id: J03-09
+  highlight: 国立科学博物馆 附属自然教育园的看点包括江户时代，先核对场地与路线开放情况。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区白金台5-21-5
+  tags:
+  - 运动
+  - 步行
+  - 现金
+  transport: 目黑站 JR线 东出口 步行9分钟
+  hours: '9:00～16:30 周二至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 普通费用:320日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/415/index.html
+  extra_url: https://ins.kahaku.go.jp/chinese/
+  verified_at: '2026-12-20'
+- id: P00463
+  name_cn: 奥多摩森林疗法基地
+  name_ja: 奥多摩森林セラピー
+  grade: 3
+  cat_id: T16-03-04
+  area_id: J53-03
+  highlight: 奥多摩站附近可安排奥多摩森林疗法基地（自然教育径），先核对场地与路线开放情况。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都奥多摩町冰川215-6
+  tags:
+  - 运动
+  - 信用卡
+  - 现金
+  transport: 奥多摩站 JR青梅线
+  hours: '8:30～17:15 周一至周五 周六 周日 节假日 / 休息日: 不定期休息'
+  fee: 费用因体验内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/463/index.html
+  extra_url: https://www.okutama-therapy.com/english/
+  verified_at: '2026-12-20'
+- id: P00602
+  name_cn: 御岳山岩石园
+  name_ja: 御岳ビジターセンター
+  grade: 3
+  cat_id: T16-03-04
+  area_id: J28-02
+  highlight: 御岳山岩石园的看点包括瀑布、溪流，先核对场地与路线开放情况。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都青梅市御岳山38-5
+  tags:
+  - 运动
+  - 免费
+  - 步行
+  - 巴士
+  transport: 御狱站 JR青梅线 巴士･缆车 御岳山站 步行10分钟
+  hours: '9:00～16:30 周二至周五 周六 周日 节假日 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/602/index.html
+  extra_url: https://www.ces-net.jp/mitakevc/
+  verified_at: '2026-12-20'
+- id: PI004
+  name_cn: 御藏岛坦泰罗步道
+  name_ja: 御蔵島 タンテイロ
+  grade: 3
+  cat_id: T16-03-04
+  area_id: J59-01
+  highlight: 岛上少数可自助走的森林路线，先到观光案内所确认路况。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 東京都御蔵島村 · 御蔵島 タンテイロ
+  tags:
+  - 运动
+  - 自然
+  - 过夜
+  - 待核交通
+  notes: 离岛请预留过夜时间，提前核实交通和接待。
+  source_name: 御藏岛观光协会
+  source_url: https://mikura-isle.com/mountain/
+  verified_at: '2026-12-20'
+- id: PC0987
+  name_cn: 城崎海岸野餐步道
+  name_ja: 城ヶ崎海岸ピクニカルコース
+  grade: 5
+  cat_id: T16-03-05
+  area_id: R44-02
+  highlight: 沿大室山喷发形成的熔岩断崖铺设的绝景海岸步道，串联48米长门胁吊桥与门胁埼灯塔，可近距离俯瞰惊涛拍岸与柱状节理礁石。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 静岡県伊東市富戸（門脇つり橋〜ぼら納屋）
+  tags:
+  - 海景
+  - 徒步
+  - 自然
+  - 摄影
+  - 免费
+  transport: 伊豆急行线 城崎海岸站 步行约25分钟
+  hours: 全天开放（建议白天行走）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 海崖步道起伏且风大，建议穿运动鞋并注意边缘安全
+  source_name: 当地观光／商店街协会
+  source_url: https://itospa.com/spot/detail_54002.html
+  verified_at: '2026-12-22'
+  aliases: Jogasaki Coast Picnical Course 城之崎海岸步道 门胁吊桥步道
+- id: P00261
+  name_cn: 赤崎步道
+  name_ja: 赤崎遊歩道
+  grade: 4
+  cat_id: T16-03-05
+  area_id: J57-02
+  highlight: 赤崎步道的看点包括浮潜，先核对场地与路线开放情况。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都神津岛村赤崎
+  tags:
+  - 运动
+  - 海景
+  - 亲子
+  - 待核交通
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/261/index.html
+  extra_url: https://www.vill.kouzushima.tokyo.jp/
+  verified_at: '2026-12-20'
+- id: PC0988
+  name_cn: 城岛徒步路线
+  name_ja: 城ヶ島ハイキングコース
+  grade: 4
+  cat_id: T16-03-05
+  area_id: R08-02
+  highlight: 环绕三浦半岛南端城岛的海岸地质步道，串联马背洞门海蚀拱、安房埼灯塔与海蚀岩礁，一至二月间还有满坡八重水仙盛开。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県三浦市三崎町城ヶ島
+  tags:
+  - 海景
+  - 徒步
+  - 地质
+  - 自然
+  - 免费
+  transport: 京急久里滨线 三崎口站乘京急巴士至城岛站或白秋碑前站
+  hours: 全天开放（建议白天行走）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 岩礁地段高低不平，建议穿防滑运动鞋，可与三崎渔港串联游览
+  source_name: 当地观光／商店街协会
+  source_url: https://www.kanagawa-kankou.or.jp/spot/6264
+  verified_at: '2026-12-22'
+  aliases: Jogashima Hiking Course 城之岛海岸步道
+- id: PC0989
+  name_cn: 走水观音崎海岸木栈道
+  name_ja: 走水観音崎遊歩道（走水観音崎ボードウォーク）
+  grade: 3
+  cat_id: T16-03-05
+  area_id: R07-03
+  highlight: 沿东京湾入口浦贺水道修筑的平坦亲海木栈道，可边散步边看巨型货轮近距离驶过，直通观音崎公园与横须贺美术馆。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横須賀市走水〜鴨居4丁目
+  tags:
+  - 海景
+  - 散步
+  - 海岸
+  - 免费
+  - 步行
+  transport: 京急线 马堀海岸站乘京急巴士至走水神社或观音崎下车即达
+  hours: 全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 无障碍平缓路面，可串联观音埼灯塔与横须贺美术馆
+  source_name: 自治体官网
+  source_url: https://www.city.yokosuka.kanagawa.jp/5820/minato/amenity_kouen/hasirimizu/index.html
+  verified_at: '2026-12-22'
+  aliases: Hashirimizu Kannonzaki Boardwalk 观音崎海岸步道
+- id: PC0990
+  name_cn: 奥多摩钓鱼中心
+  name_ja: 奥多摩フィッシングセンター
+  grade: 4
+  cat_id: T16-04-01
+  area_id: J28-03
+  highlight: 利用多摩川上游清澈自然溪流打造的溪钓场，细分新手饵钓区与路亚飞蝇区，可租钓具并现场炭烤现钓虹鳟，溪谷氛围清凉舒适。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都青梅市御岳2-333
+  tags:
+  - 钓鱼
+  - 溪谷
+  - 自然
+  - 亲子
+  - 户外
+  transport: JR青梅线 御岳站 步行约15分钟
+  hours: 3-11月7:00-16:00，12-2月7:30-16:00（15:00截止入场；年末年始休）
+  fee: 饵钓一日券约3500日元前后（租竿与烧烤另计，详见官网）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 上游水坝放水检修或河水暴涨时可能临时调整开放区域
+  source_name: 运营方／机构
+  source_url: http://www.okutama-fc.co.jp/
+  verified_at: '2026-12-22'
+  aliases: Okutama Fishing Center 御岳溪钓场
+- id: PC0991
+  name_cn: 市谷鱼中心
+  name_ja: 市ヶ谷フィッシュセンター
+  grade: 4
+  cat_id: T16-04-01
+  area_id: J04-06
+  highlight: JR市谷站窗外就能看到的东京都心传奇钓鱼池，提供钓竿与鱼饵租赁，在摩天楼与电车呼啸的护城河畔空手体验钓鲤鱼与捞金鱼。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区市谷田町1-1
+  tags:
+  - 钓鱼
+  - 亲子
+  - 都市休闲
+  - 户外
+  - 步行
+  transport: JR中央·总武线、东京地铁、都营新宿线 市谷站 步行约2分钟
+  hours: 平日约10:00-19:00，周末节假日9:00-19:00（冬季缩短至18:00，详见官网）
+  fee: 成人1小时约880日元（租竿及鱼饵另计）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 钓获鲤鱼须放流（Catch & Release），另设室内金鱼池
+  source_name: 运营方／机构
+  source_url: https://www.ichigaya-fc.com/
+  verified_at: '2026-12-22'
+  aliases: Ichigaya Fish Center 市ヶ谷钓鱼场 市谷钓鱼池
+- id: PC0992
+  name_cn: 若洲海滨公园海钓设施
+  name_ja: 若洲海浜公園海釣り施設
+  grade: 4
+  cat_id: T16-04-01
+  area_id: J08-08
+  highlight: 紧邻东京京门大桥的570米免费防波堤海钓场，视野直面东京湾巨桥与夕阳，园内卖店可租全套钓具并买饵，适合新手海钓体验。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区若洲3-1-2
+  tags:
+  - 钓鱼
+  - 海景
+  - 户外
+  - 亲子
+  - 免费
+  transport: JR京叶线·有乐町线·临海线 新木场站乘都营巴士木11系统约15分钟至若洲露营场前
+  hours: 6:00-21:00（防波堤部分维护期或恶天候可能限入）
+  fee: 入场免费（钓具租赁另付费）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 禁止远投（投げ釣り）以确保安全，卖店周二可能定休
+  source_name: 运营方／机构
+  source_url: https://www.tptc.co.jp/park/03_07
+  verified_at: '2026-12-22'
+  aliases: Wakasu Seaside Park Fishing Facility 若洲海钓场
+- id: P00805
+  name_cn: 桧原村神户国际鳟鱼钓鱼场
+  name_ja: 檜原村神戸国際マス釣場
+  grade: 3
+  cat_id: T16-04-01
+  area_id: J52-01
+  highlight: 桧原村神户国际鳟鱼钓鱼场的看点包括烧烤，先核对场地与路线开放情况。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都东京都西多摩郡桧原村神户3387
+  tags:
+  - 运动
+  - 信用卡
+  - 现金
+  transport: 武藏五日市站 JR五日市线
+  hours: '8:00～16:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前60分钟 / 休息日: 周三 年末年初 休息日逢节假日则次日休息 ※7月、8月每日营业'
+  fee: 普通费用:3,600日元 · 费用因体验内容而异
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/805/index.html
+  extra_url: http://kanototuriba.com
+  verified_at: '2026-12-20'
+- id: PC0993
+  name_cn: 伊豆海洋公园潜水中心
+  name_ja: 伊豆海洋公園ダイビングセンター
+  grade: 5
+  cat_id: T16-04-02
+  area_id: R44-02
+  highlight: 创立于1964年的日本休闲潜水发源地与殿堂级岸潜基地，城崎熔岩海底地形壮观、鱼群丰富，配有完善冲洗池、气瓶与水下邮筒。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 静岡県伊東市富戸841-1
+  tags:
+  - 潜水
+  - 海洋运动
+  - 自然
+  - 户外
+  transport: 伊豆急行线 城崎海岸站乘出租车约5分钟（步行约20分钟）
+  hours: 平日8:00-17:00，周末节假日8:00-17:30（全年基本无休，海况恶劣除外）
+  fee: 设施使用及潜导费用依方案而定（详见官网）
+  reservation: 需预约
+  status: 正常开放
+  notes: 持证潜水与无证体验潜水均需提前预约，海况受台风浪涌影响
+  source_name: 运营方／机构
+  source_url: https://iop-dc.com/
+  verified_at: '2026-12-22'
+  aliases: Izu Oceanic Park Diving Center IOP Diving Center 伊豆海洋公园潜点
+- id: PC0994
+  name_cn: 热海潜水服务
+  name_ja: ダイビングサービス熱海
+  grade: 4
+  cat_id: T16-04-02
+  area_id: R41-01
+  highlight: 距东京新干线不到1小时车程的著名沉船潜水基地，可船潜探访全长81米的日本最大级沉船“旭十六号”及冬季限定海底洞窟潜点。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 静岡県熱海市和田浜南町9-24
+  tags:
+  - 潜水
+  - 海洋运动
+  - 沉船探险
+  - 户外
+  transport: JR热海站乘出租车约10分钟，或乘巴士至亲水公园一带步行前往
+  hours: 8:00-17:00（依船班与海况调整）
+  fee: 船潜及体验潜水依方案收费
+  reservation: 需预约
+  status: 正常开放
+  notes: 沉船潜点深度较深（约20-30米），须持相应潜水执照并提前预约
+  source_name: 运营方／机构
+  source_url: https://www.atami.biz/
+  verified_at: '2026-12-22'
+  aliases: Diving Service Atami 热海沉船潜水基地
+- id: PC0995
+  name_cn: 馆山波左间海中公园
+  name_ja: 波左間海中公園
+  grade: 4
+  cat_id: T16-04-02
+  area_id: R24-01
+  highlight: 千叶房总半岛人气极高的特色潜水基地，以海底鸟居神社“洲崎神社分社”和亲近潜水员的巨型瘤鲷闻名，运气好还可邂逅翻车鱼。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 千葉県館山市波左間1012
+  tags:
+  - 潜水
+  - 海洋运动
+  - 奇观
+  - 户外
+  transport: JR内房线 馆山站乘JR关东巴士约25分钟至波左间站步行约3分钟
+  hours: 7:00-17:00（海况恶劣时停潜）
+  fee: 船潜及体验潜水依方案收费
+  reservation: 需预约
+  status: 正常开放
+  notes: 须提前预约潜位，潜水后需注意当日飞行间隔安全规范
+  source_name: 当地观光／商店街协会
+  source_url: https://tateyamacity.com/archives/6484
+  verified_at: '2026-12-22'
+  aliases: Hasama Underwater Park Tateyama Diving 馆山海底神社潜点
+- id: PC0996
+  name_cn: 叶山潜水服务
+  name_ja: 葉山ダイビングサービス
+  grade: 3
+  cat_id: T16-04-02
+  area_id: R06-02
+  highlight: 距东京都心约1小时车程的湘南老牌潜水基地，坐落于自然保护区芝崎海岸前，提供岸潜、船潜、体验水肺与浮潜，适合关东一日微潜。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県三浦郡葉山町一色2420
+  tags:
+  - 潜水
+  - 浮潜
+  - 海洋运动
+  - 户外
+  transport: JR逗子站乘京急巴士逗11/逗12线约20分钟至芝崎站下车即达
+  hours: 8:30-17:00（不定休，视海况）
+  fee: 体验潜水与持证导潜依方案收费（详见官网）
+  reservation: 需预约
+  status: 正常开放
+  notes: 须提前预约，海风浪大时改为平稳潜点或延期
+  source_name: 运营方／机构
+  source_url: https://hayamadive.com/access/
+  verified_at: '2026-12-22'
+  aliases: Hayama Diving Service 叶山芝崎潜水基地
+- id: PC0997
+  name_cn: fujisanbike 河口湖自行车租赁站
+  name_ja: fujisanbike 河口湖
+  grade: 4
+  cat_id: T16-04-03
+  area_id: R34-01
+  highlight: 河口湖站前交通极便的环湖租车基地，备有电助力自行车、公路车与标准单车并附设行李寄存服务，方便一天轻松环游河口湖与大石公园。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 山梨県南都留郡富士河口湖町船津3634-2
+  tags:
+  - 骑行
+  - 观景
+  - 户外
+  - 富士山
+  - 步行
+  transport: 富士急行线 河口湖站 步行约1分钟
+  hours: 9:00-18:00（冬季或恶劣天气可能调整）
+  fee: 电助力车约1500日元起（依车型与时长）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 樱花季及红叶季电助力车紧俏，建议提前网上预订
+  source_name: 运营方／机构
+  source_url: https://fujisanbike.com/
+  verified_at: '2026-12-22'
+  aliases: Fujisanbike Kawaguchiko 河口湖租车站
+- id: PC0998
+  name_cn: 国营昭和纪念公园自行车租赁处
+  name_ja: 国営昭和記念公園レンタサイクル
+  grade: 4
+  cat_id: T16-04-03
+  area_id: J25-02
+  highlight: 在立川口、西立川口与砂川口均设大型租车点，逾千辆成人及儿童单车供租，畅游14公里专用林荫道穿梭花海与银杏林最省力。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都立川市緑町3173 国営昭和記念公園内
+  tags:
+  - 骑行
+  - 公园
+  - 赏花
+  - 亲子
+  - 户外
+  transport: JR青梅线 西立川站步行约2分钟；JR立川站步行约10分钟
+  hours: 9:30-闭园前30分钟（3-10月至17:00，11-2月至16:30）
+  fee: 高中生以上3小时600日元、1日券800日元（另需公园门票450日元）
+  reservation: 无需预约
+  related_id: P00255
+  status: 正常开放
+  notes: 仅限园内专用自行车道骑行，支持跨口还车，赏花旺季建议早到
+  source_name: 运营方／机构
+  source_url: https://www.showakinen-koen.jp/park-information/price/
+  verified_at: '2026-12-22'
+  aliases: Showa Kinen Park Rental Cycle 昭和纪念公园租车中心
+- id: PC0999
+  name_cn: 代代木公园自行车中心（Pedalico）
+  name_ja: 代々木公園サイクリングセンター
+  grade: 3
+  cat_id: T16-04-03
+  area_id: J13-04
+  highlight: 2025年末翻新重开的代代木公园园内租车站，提供单人车、双人协力车与儿童车，可沿园内1.85公里林荫专用道轻松骑行。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区代々木神園町2-1 代々木公園内
+  tags:
+  - 骑行
+  - 亲子
+  - 公园
+  - 户外
+  - 步行
+  transport: JR原宿站、东京地铁代代木公园站 步行约5-8分钟
+  hours: 9:00-16:30（16:00截止借出；年末年始休，雨天可能停租）
+  fee: 高中生以上210日元/小时起（协力车另计）
+  reservation: 无需预约
+  related_id: P00021
+  status: 正常开放
+  notes: 仅限代代木公园专用骑行道内骑行，周末午后协力车常需排队
+  source_name: 运营方／机构
+  source_url: https://www.tokyo-park.or.jp/park/yoyogi/index.html
+  verified_at: '2026-12-22'
+  aliases: Yoyogi Park Cycling Center Pedalico 代代木公园租车站
+- id: PC1000
+  name_cn: 丰洲环游公园免装备烧烤广场
+  name_ja: 豊洲ぐるり公園手ぶらBBQ広場
+  grade: 4
+  cat_id: T16-04-04
+  area_id: J08-01
+  highlight: 坐落于丰洲半岛尖端临海绿地的热门都市海景BBQ基地，直面彩虹大桥与东京塔全景，提供食材与炉具全包套餐，空手即可开烤。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区豊洲6-5先 豊洲ぐるり公園内
+  tags:
+  - 烧烤
+  - 海景
+  - 夜景
+  - 户外
+  - 亲子
+  transport: 百合海鸥号 市场前站 步行约15分钟
+  hours: 分昼夜两场（通常10:00-14:00、16:00-20:00；休业日以官网为准）
+  fee: 器材含食材套餐约4000日元起/人
+  reservation: 需预约
+  status: 正常开放
+  notes: 须官网提前预约，可顺游丰洲市场与丰洲千客万来
+  source_name: 运营方／机构
+  source_url: https://toyosugururi-bbq.com/
+  verified_at: '2026-12-22'
+  aliases: Toyosu Gururi Park BBQ 丰洲海景烧烤场
+- id: PC1001
+  name_cn: 葛西临海公园烧烤广场
+  name_ja: 葛西臨海公園バーベキュー広場
+  grade: 4
+  cat_id: T16-04-04
+  area_id: J23-01
+  highlight: 位于广袤海滨绿地葛西临海公园内的免装备烧烤区，提供从全包食材套餐到纯租场地的多样选择，可结合水族园与摩天轮安排全家一日游。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江戸川区臨海町6-2 葛西臨海公園内
+  tags:
+  - 烧烤
+  - 公园
+  - 海景
+  - 户外
+  - 亲子
+  transport: JR京叶线 葛西临海公园站 步行约7分钟
+  hours: 10:00-16:00（夏季部分时段延长；12-2月周三及年末年始休）
+  fee: 纯场地约500日元起，手ぶら套餐约4000日元起/人
+  reservation: 需预约
+  related_id: P00277
+  status: 正常开放
+  notes: 须提前网上预约，严禁在指定广场外生火
+  source_name: 运营方／机构
+  source_url: https://kasai-bbq.zetton.co.jp/
+  verified_at: '2026-12-22'
+  aliases: Kasai Rinkai Park BBQ Plaza 葛西临海公园BBQ
+- id: P00403
+  name_cn: 秋川桥河川公园烧烤场
+  name_ja: 秋川橋河川公園バーベキューランド
+  grade: 3
+  cat_id: T16-04-04
+  area_id: J48-02
+  highlight: 秋川桥河川公园烧烤场的看点包括啤酒，先核对场地与路线开放情况。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都秋溜野市留原813秋川桥河川公园管理事务所
+  tags:
+  - 运动
+  - 免费
+  - 步行
+  - 现金
+  transport: 武藏五日市站 JR五日市线 步行5分钟
+  hours: '8:30～16:00 周一 周三 周四 周五 周六 周日 节假日 9:00～16:00 周一 周三 周四 周五 周六 周日 节假日 ※因季节或时期而有所变动 / 休息日: 周二 年末年初 休息日逢节假日则次日休息 ※夏季营业期间（7月20日～8月31日）无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/403/index.html
+  extra_url: https://www.akirunokanko.com/?p=307
+  verified_at: '2026-12-20'
+- id: P01215
+  name_cn: 秋川亲近乐园
+  name_ja: 秋川ふれあいランド
+  grade: 3
+  cat_id: T16-04-04
+  area_id: J48-03
+  highlight: 东秋留站附近可安排秋川亲近乐园（烧烤场），先核对场地与路线开放情况。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都秋溜野市小川1343-101
+  tags:
+  - 运动
+  - 亲子
+  transport: 东秋留站 JR五日市线
+  hours: '8:30～16:00 周一 周二 周四 周五 周六 周日 ※因季节或时期而有所变动 / 休息日: 周三 年末年初'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1215/index.html
+  extra_url: https://www.akirunokanko.com/?p=3975
+  verified_at: '2026-12-20'
+- id: PC1002
+  name_cn: 梦之岛公园烧烤广场
+  name_ja: 夢の島公園バーベキュー広場
+  grade: 3
+  cat_id: T16-04-04
+  area_id: J08-08
+  highlight: 紧邻梦之岛游艇码头的免费场地型海滨公园烧烤区，绿树成荫且距新木场站近，既可自带食材器具也能通过合作商预订器材配送。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区夢の島2-1-2 夢の島公園内
+  tags:
+  - 烧烤
+  - 公园
+  - 户外
+  - 亲子
+  - 免费
+  transport: JR京叶线、有乐町线、临海线 新木场站 步行约10分钟
+  hours: 10:00-16:00（年末年始休）
+  fee: 场地免费（须提前预约；器材食材需自备或另订租赁）
+  reservation: 需预约
+  related_id: P01156
+  status: 正常开放
+  notes: 须提前向管理事务所预约席位，严禁直火及卡拉OK等噪音行为
+  source_name: 运营方／机构
+  source_url: https://www.yumenoshima.jp/barbecue
+  verified_at: '2026-12-22'
+  aliases: Yumenoshima Park BBQ Area 梦之岛烧烤场
+- id: PC1003
+  name_cn: 海之森水上竞技场
+  name_ja: 海の森水上競技場
+  grade: 4
+  cat_id: T16-04-05
+  area_id: J08-03
+  highlight: 2020东京奥运赛艇与皮划艇静水赛场，拥有2000米国际标准静水赛道与开阔东京湾景致，除举办大赛外亦定期开放皮划艇与桨板体验。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区海の森3-6-44
+  tags:
+  - 水上运动
+  - 划艇
+  - 奥运遗产
+  - 海景
+  - 户外
+  transport: 临海线 国际展示场站乘免费接驳巴士约15分钟（依开放日班次）
+  hours: 9:00-17:00（休馆日与体验活动日程以官网为准）
+  fee: 入场参观免费（水上体验活动另付费）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 位置偏临海填海区，出行前务必核对免费接驳巴士运行日及体验预约
+  source_name: 运营方／机构
+  source_url: https://www.uminomori.tokyo/
+  verified_at: '2026-12-22'
+  aliases: Sea Forest Waterway Umi no Mori Waterway 海之森赛艇场
+- id: PC1004
+  name_cn: 湘南港 江之岛游艇港
+  name_ja: 湘南港（江の島ヨットハーバー）
+  grade: 4
+  cat_id: T16-04-05
+  area_id: R04-01
+  highlight: 1964年与2020年两届东京奥运帆船比赛赛场，坐拥千艘帆船云集的壮观港湾，面向大众提供帆船体验课程与海景游艇会所观景台。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県藤沢市江の島1-12-2
+  tags:
+  - 水上运动
+  - 帆船
+  - 奥运遗产
+  - 海景
+  - 户外
+  transport: 小田急江之岛线 片濑江之岛站步行约20分钟；江之电 江之岛站步行约23分钟
+  hours: 8:30-17:00（夏季至18:00；休港日详见官网）
+  fee: 港内及观景台免费（帆船体验课程另付费）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 帆船体验须提前向运营方或合作俱乐部预约，栈桥限许可人员进入
+  source_name: 运营方／机构
+  source_url: https://www.riviera.co.jp/area/enoshima/
+  verified_at: '2026-12-22'
+  aliases: Shonan Port Enoshima Yacht Harbor 江之岛帆船港
+- id: PC1005
+  name_cn: 葛西皮划艇激流回旋中心
+  name_ja: カヌー・スラロームセンター
+  grade: 4
+  cat_id: T16-04-05
+  area_id: J23-01
+  highlight: 日本首座人工白水激流回旋赛场与2020东京奥运遗留场馆，面向大众开放激动人心的橡皮艇激流漂流及静水皮划艇体验课程。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江戸川区臨海町6-1-1
+  tags:
+  - 水上运动
+  - 漂流
+  - 皮划艇
+  - 奥运遗产
+  - 户外
+  transport: JR京叶线 葛西临海公园站 步行约12分钟
+  hours: 9:00-17:00（12/29-1/3休）
+  fee: 入场观摩免费（激流漂流与皮划艇体验约3000-5000日元起）
+  reservation: 需预约
+  status: 正常开放
+  notes: 水上体验须官网提前预约并自备可湿水衣物与换洗衣物
+  source_name: 运营方／机构
+  source_url: https://canoe-slalom.tokyo/
+  verified_at: '2026-12-22'
+  aliases: Canoe Slalom Centre Kasai Canoe Slalom 葛西激流回旋中心
+- id: PC1006
+  name_cn: 东京梦之岛码头
+  name_ja: 東京夢の島マリーナ
+  grade: 3
+  cat_id: T16-04-05
+  area_id: J08-08
+  highlight: 东京湾最大级游艇港，可停泊逾600艘帆船与游艇，充满异国海港度假气息，提供帆船体验、游艇执照课程及观海咖啡休憩空间。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区夢の島3-3
+  tags:
+  - 水上运动
+  - 帆船
+  - 海景
+  - 户外
+  - 散步
+  transport: JR京叶线、有乐町线、临海线 新木场站 步行约15分钟
+  hours: 码头区域常年开放（会所约9:00-17:00，周二休）
+  fee: 散步参观免费（帆船出海及包船体验另付费）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 帆船与游艇体验活动须提前预约，普通游客不可进入私人泊位栈桥
+  source_name: 运营方／机构
+  source_url: https://yumenoshima-marina.com/
+  verified_at: '2026-12-22'
+  aliases: Tokyo Yumenoshima Marina 梦之岛游艇码头

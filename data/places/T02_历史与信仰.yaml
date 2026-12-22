@@ -1,0 +1,3729 @@
+- id: PC0068
+  name_cn: 大洗矶前神社
+  name_ja: 大洗磯前神社
+  grade: 5
+  cat_id: T02-01-01
+  area_id: R53-01
+  highlight: 创建于平安时代的海岸古社，立于太平洋巨礁上的「神矶鸟居」迎浪而立，日出时分红日与浪花穿透鸟居的绝景吸引无数摄影与祈福旅人专程前往。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 茨城県東茨城郡大洗町磯浜町6890
+  tags:
+  - 寺社
+  - 日出
+  - 海景
+  - 摄影
+  - 历史
+  - 免费
+  - 一日游
+  transport: 鹿岛临海铁道 大洗站 乘海游号巡回巴士约15分钟至「大洗矶前神社下」
+  hours: 境内5:30-18:00（10-3月至17:00）；海边神矶鸟居全天可观
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://www.oarai-isosakijinja.net/
+  verified_at: '2026-12-22'
+  aliases: Oarai Isosaki Shrine Kamiiso Torii 海上鸟居 大洗神社
+- id: PC0069
+  name_cn: 秩父三峰神社
+  name_ja: 三峯神社
+  grade: 5
+  cat_id: T02-01-01
+  area_id: R30-02
+  highlight: 坐落海拔1100米深山云海间的关东最强灵气山岳古社，罕见三柱鸟居与狼形狛犬守门，江户极彩色雕刻本殿华丽庄严，秋季红叶漫山绝美。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 埼玉県秩父市三峰298-1
+  tags:
+  - 寺社
+  - 山景
+  - 红叶
+  - 历史
+  - 免费
+  - 一日游
+  transport: 西武铁道 西武秩父站 乘急行巴士约75分钟直达「三峰神社」
+  hours: 境内自由参拜（社务所9:00-17:00）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 山路较长且急行巴士班次有限，务必提前查好往返时刻表
+  source_name: 运营方／机构
+  source_url: https://www.mitsuminejinja.or.jp/
+  verified_at: '2026-12-22'
+  aliases: Mitsumine Shrine Chichibu 三峯神社 三柱鸟居
+- id: PR009
+  name_cn: 鹤冈八幡宫
+  name_ja: 鶴岡八幡宮
+  grade: 5
+  cat_id: T02-01-01
+  area_id: R03-01
+  highlight: 沿参道走向本宫，适合作为理解镰仓武家文化的第一站。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 神奈川县镰仓市 · 鶴岡八幡宮
+  map_url: https://www.google.com/maps/search/?api=1&query=%E9%B6%B4%E5%B2%A1%E5%85%AB%E5%B9%A1%E5%AE%AE%20%E7%A5%9E%E5%A5%88%E5%B7%9D%E5%8E%BF
+  tags:
+  - 传统
+  - 散步
+  - 待核交通
+  transport: 东京站乘JR约53分钟到镰仓。长谷另转江之电。
+  notes: 已核常规去程，返程班次与末段接驳待按出行日确认。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/destinations/beyond-tokyo/kamakura.html
+  verified_at: '2026-12-20'
+- id: PR015
+  name_cn: 箱根神社
+  name_ja: 箱根神社
+  grade: 5
+  cat_id: T02-01-01
+  area_id: R10-04
+  highlight: 湖畔鸟居和林间参道反差鲜明，建议与元箱根港一起走。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 神奈川县箱根町 · 箱根神社
+  map_url: https://www.google.com/maps/search/?api=1&query=%E7%AE%B1%E6%A0%B9%E7%A5%9E%E7%A4%BE%20%E7%A5%9E%E5%A5%88%E5%B7%9D%E5%8E%BF
+  tags:
+  - 传统
+  - 散步
+  - 待核交通
+  - 巴士
+  transport: 新宿乘特快约90分钟到箱根汤本，山区另转巴士。回程先核末班。
+  notes: 已核常规去程，返程班次与末段接驳待按出行日确认。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/destinations/beyond-tokyo/hakone.html
+  verified_at: '2026-12-20'
+- id: PR027
+  name_cn: 日光东照宫
+  name_ja: 日光東照宮
+  grade: 5
+  cat_id: T02-01-01
+  area_id: R46-01
+  highlight: 木雕、彩绘和金饰密集，适合作为日光历史建筑游的主站。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 栃木县日光市 · 日光東照宮
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E5%85%89%E6%9D%B1%E7%85%A7%E5%AE%AE%20%E6%A0%83%E6%9C%A8%E5%8E%BF
+  tags:
+  - 传统
+  - 散步
+  - 待核交通
+  - 巴士
+  transport: 新宿至日光约2至3小时。前往奥日光还需巴士，当天建议只选一个片区。
+  notes: 已核常规去程，返程班次与末段接驳待按出行日确认。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/destinations/beyond-tokyo/nikko.html
+  verified_at: '2026-12-20'
+- id: P00017
+  name_cn: 神田明神
+  name_ja: 神田明神
+  grade: 4
+  cat_id: T02-01-01
+  area_id: J01-06
+  highlight: 神田明神的看点包括德川家康、江户时代、和服，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都千代田区 外神田2-16-2
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  transport: 末广町站 银座线 步行5分钟
+  hours: '※因季节或时期而有所变动 / 休息日: 全年无休'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/17/index.html
+  extra_url: https://www.kandamyoujin.or.jp/what/
+  verified_at: '2026-12-20'
+  aliases: 神田神社
+- id: P00070
+  name_cn: 根津神社
+  name_ja: 根津神社
+  grade: 4
+  cat_id: T02-01-01
+  area_id: J05-04
+  highlight: 根津神社的看点包括德川家康、池塘、鸟居，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都文京区根津1-28-9
+  tags:
+  - 传统
+  - 散步
+  - 免费
+  - 步行
+  - 现金
+  transport: 根津站 千代田线 步行5分钟
+  hours: '6:00～17:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前00分钟 / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/70/index.html
+  extra_url: https://nedujinja.or.jp/
+  verified_at: '2026-12-20'
+- id: P00343
+  name_cn: 日枝神社
+  name_ja: 日枝神社
+  grade: 4
+  cat_id: T02-01-01
+  area_id: J01-12
+  highlight: 溜池山王站附近可安排日枝神社（一般神社），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都千代田区 永田町2-10-5
+  tags:
+  - 传统
+  - 散步
+  - 免费
+  - 步行
+  - 现金
+  transport: 溜池山王站 银座线 南北线 7号出口 步行3分钟
+  hours: '6:00～17:00 周一至周五 周六 周日 节假日 ※因店铺、设施或楼层而异 / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/343/index.html
+  extra_url: https://www.hiejinja.net/
+  verified_at: '2026-12-20'
+- id: P00377
+  name_cn: 大国魂神社
+  name_ja: 大國魂神社
+  grade: 4
+  cat_id: T02-01-01
+  area_id: J29-02
+  highlight: 府中站附近可安排大国魂神社（一般神社），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都府中市宫町3-1
+  tags:
+  - 传统
+  - 散步
+  - 免费
+  - 步行
+  - 现金
+  transport: 府中站 京王线 步行5分钟
+  hours: '6:30～17:00 6:00～17:00 ※因季节或时期而有所变动 / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/377/index.html
+  extra_url: https://www.ookunitamajinja.or.jp/
+  verified_at: '2026-12-20'
+- id: P00399
+  name_cn: 上野东照宫
+  name_ja: 上野東照宮
+  grade: 4
+  cat_id: T02-01-01
+  area_id: J06-03
+  highlight: 上野东照宫的看点包括江户时代，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区上野公园9-88
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  - 现金
+  transport: 上野站 JR山手线 JR京滨东北线 JR常磐线 JR东北线 JR高崎线 银座线 日比谷线 京成线 公园出口 步行5分钟
+  hours: '9:00～16:30 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 全年无休'
+  fee: 普通费用:700日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/399/index.html
+  extra_url: https://www.uenotoshogu.com/en/
+  verified_at: '2026-12-20'
+- id: P00465
+  name_cn: 爱宕神社
+  name_ja: 愛宕神社
+  grade: 4
+  cat_id: T02-01-01
+  area_id: J03-04
+  highlight: 爱宕神社的看点包括德川家康、东京塔、梅花，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区爱宕1-5-3
+  tags:
+  - 传统
+  - 散步
+  - 梅花
+  - 步行
+  - 现金
+  transport: 神谷町站 日比谷线 3号出口 步行5分钟
+  hours: 9:00～16:00 周一至周五 周六 周日 节假日
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/465/index.html
+  extra_url: http://www.atago-jinja.com
+  verified_at: '2026-12-20'
+- id: PC0070
+  name_cn: 富冈八幡宫
+  name_ja: 富岡八幡宮
+  grade: 4
+  cat_id: T02-01-01
+  area_id: J08-04
+  highlight: 创建于1627年的深川总镇守与江户最大八幡宫，亦是江户劝进相扑发祥地，境内陈列横纲力士碑与镶嵌宝石的日本最大黄金神轿，适合连游深川不动堂。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区富岡1-20-3
+  tags:
+  - 寺社
+  - 历史
+  - 下町
+  - 文化
+  - 免费
+  - 交通便利
+  transport: 东京Metro东西线・都营大江户线 门前仲町站 步行约3-6分钟
+  hours: 境内全天开放（社务所9:00-17:00）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: http://www.tomiokahachimangu.or.jp/
+  verified_at: '2026-12-22'
+  aliases: Tomioka Hachimangu Shrine 深川八幡宫
+- id: PC0071
+  name_cn: 热海来宫神社
+  name_ja: 來宮神社
+  grade: 4
+  cat_id: T02-01-01
+  area_id: R41-02
+  highlight: 以树龄逾2100年的国家天然纪念物「大楠」神木闻名的热海地主神古社，相传绕树一周可增寿一年，境内融合精致木造露台咖啡与夜间光影点灯。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 静岡県熱海市西山町43-1
+  tags:
+  - 寺社
+  - 自然
+  - 神木
+  - 夜景
+  - 免费
+  - 一日游
+  transport: JR伊东线 来宫站 步行约5分钟；热海站 乘巴士约10分钟
+  hours: 境内全天开放（授与所9:00-17:00，大楠点灯至23:00）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://kinomiya.or.jp/
+  verified_at: '2026-12-22'
+  aliases: Kinomiya Shrine Atami 大楠神木 来宫神社
+- id: PC0072
+  name_cn: 龟户天神社
+  name_ja: 亀戸天神社
+  grade: 4
+  cat_id: T02-01-01
+  area_id: J08-06
+  highlight: 祭祀学问之神菅原道真的江户名社，心字池朱红太鼓桥倒映紫藤与晴空塔，被浮世绘大师歌川广重屡次入画，4月下旬紫藤花祭尤为盛大。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区亀戸3-6-1
+  tags:
+  - 寺社
+  - 历史
+  - 赏花
+  - 摄影
+  - 免费
+  transport: JR总武线・东武龟户线 龟户站 北口 步行约15分钟；锦丝町站 北口 步行约15分钟
+  hours: 境内全天开放（本殿参拜6:00-17:00）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://kameidotenjin-sha.jp/
+  verified_at: '2026-12-22'
+  aliases: Kameido Tenjin Shrine 龟户天神 紫藤神社
+- id: PQ004
+  name_cn: 江岛神社
+  name_ja: 江島神社
+  grade: 4
+  cat_id: T02-01-01
+  area_id: R04-01
+  highlight: 沿岛上参道登坡，把神社建筑和海湾景色一起看。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 神奈川县藤泽市 · 江島神社
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%B1%9F%E5%B3%B6%E7%A5%9E%E7%A4%BE%20%E7%A5%9E%E5%A5%88%E5%B7%9D%E5%8E%BF
+  tags:
+  - 传统
+  - 散步
+  - 待核交通
+  - 步行
+  transport: 新宿出发经藤泽到片濑江之岛，过桥步行。
+  notes: 核对常规交通方向。车次、接驳、游玩时长和返程待按出行日核实。
+  source_name: 日本国家旅游局
+  source_url: https://www.japan.travel/en/spot/2096/
+  verified_at: '2026-12-20'
+- id: PR020
+  name_cn: 川越冰川神社
+  name_ja: 川越氷川神社
+  grade: 4
+  cat_id: T02-01-01
+  area_id: R26-02
+  highlight: 可围绕结缘文化和参道安排停留，再回到老街用餐。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 埼玉县川越市 · 川越氷川神社
+  map_url: https://www.google.com/maps/search/?api=1&query=%E5%B7%9D%E8%B6%8A%E6%B0%B7%E5%B7%9D%E7%A5%9E%E7%A4%BE%20%E5%9F%BC%E7%8E%89%E5%8E%BF
+  tags:
+  - 传统
+  - 散步
+  - 待核交通
+  transport: 池袋乘东武东上线约30分钟到川越，再换乘市内交通。
+  notes: 已核常规去程，返程班次与末段接驳待按出行日确认。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/destinations/beyond-tokyo/kawagoe.html
+  verified_at: '2026-12-20'
+- id: PR028
+  name_cn: 日光二荒山神社
+  name_ja: 日光二荒山神社
+  grade: 4
+  cat_id: T02-01-01
+  area_id: R46-01
+  highlight: 对山岳信仰有兴趣时值得留时间，与相邻社寺步行串联。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 栃木县日光市 · 日光二荒山神社
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E5%85%89%E4%BA%8C%E8%8D%92%E5%B1%B1%E7%A5%9E%E7%A4%BE%20%E6%A0%83%E6%9C%A8%E5%8E%BF
+  tags:
+  - 传统
+  - 散步
+  - 待核交通
+  - 巴士
+  transport: 新宿至日光约2至3小时。前往奥日光还需巴士，当天建议只选一个片区。
+  notes: 已核常规去程，返程班次与末段接驳待按出行日确认。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/destinations/beyond-tokyo/nikko.html
+  verified_at: '2026-12-20'
+- id: P00116
+  name_cn: 汤岛天神
+  name_ja: 湯島天満宮（湯島天神）
+  grade: 3
+  cat_id: T02-01-01
+  area_id: J05-06
+  highlight: 汤岛天神的看点包括梅花，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都文京区汤岛3-30-1
+  tags:
+  - 传统
+  - 散步
+  - 梅花
+  - 步行
+  - 现金
+  transport: 汤岛站 千代田线 3号出口 步行2分钟
+  hours: 9:00～19:30 周一至周五 周六 周日
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/116/index.html
+  extra_url: https://www.yushimatenjin.or.jp/pc/index.htm
+  verified_at: '2026-12-20'
+- id: P00254
+  name_cn: 虎之门 金刀比罗宫
+  name_ja: 虎ノ門 金刀比羅宮
+  grade: 3
+  cat_id: T02-01-01
+  area_id: J03-01
+  highlight: 虎之门站附近可安排虎之门 金刀比罗宫（一般神社），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区虎之门1-2-7
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  - 现金
+  transport: 虎之门站 银座线 步行1分钟
+  hours: 9:00～17:00 周一至周五 9:00～16:00 周六 周日 节假日 ※因季节或时期而有所变动
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/254/index.html
+  extra_url: http://www.kotohira.or.jp/
+  verified_at: '2026-12-20'
+- id: P00383
+  name_cn: 浅草神社
+  name_ja: 浅草神社
+  grade: 3
+  cat_id: T02-01-01
+  area_id: J06-01
+  highlight: 紧邻浅草寺，适合顺路对比神社鸟居和佛寺山门两种参拜空间。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区浅草2-3-1
+  tags:
+  - 传统
+  - 散步
+  - 亲子
+  - 步行
+  - 地铁
+  transport: 浅草站 东京Metro地铁 银座线 1号出口 步行7分钟
+  hours: ※因店铺、设施或楼层而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/383/index.html
+  extra_url: https://www.asakusajinja.jp/english/
+  verified_at: '2026-12-20'
+- id: P00392
+  name_cn: 水天宫
+  name_ja: 水天宮
+  grade: 3
+  cat_id: T02-01-01
+  area_id: J02-02
+  highlight: 水天宫（一般神社），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都中央区日本桥蛎壳町2-4-1
+  tags:
+  - 传统
+  - 散步
+  hours: 7:00～18:00 周一至周五 周六 周日
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/392/index.html
+  extra_url: https://www.suitengu.or.jp/
+  verified_at: '2026-12-20'
+- id: P00466
+  name_cn: 靖国神社
+  name_ja: 靖国神社
+  grade: 3
+  cat_id: T02-01-01
+  area_id: J01-10
+  highlight: 靖国神社的看点包括明治天皇、樱花、江户时代，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都千代田区 九段北3-1-1
+  tags:
+  - 传统
+  - 散步
+  - 樱花
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 九段下站 东西线 半藏门线 都营新宿线 步行5分钟
+  hours: '6:00～18:00 周一至周五 周六 周日 节假日 6:00～17:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 / 休息日: 全年无休'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/466/index.html
+  extra_url: https://www.yasukuni.or.jp/english/
+  verified_at: '2026-12-20'
+- id: P00504
+  name_cn: 田无神社
+  name_ja: 田無神社
+  grade: 3
+  cat_id: T02-01-01
+  area_id: J49-01
+  highlight: 田无神社的看点包括雕塑、江户时代，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都西东京市市田无町3-7-4
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  - 现金
+  transport: 田无站 西武新宿线 北出口 步行6分钟
+  hours: '9:00～17:00 周一至周五 周六 周日 节假日 / 休息日: 全年无休'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/504/index.html
+  extra_url: https://www.tanashijinja.or.jp/
+  verified_at: '2026-12-20'
+- id: P00511
+  name_cn: 芝东照宫
+  name_ja: 芝東照宮
+  grade: 3
+  cat_id: T02-01-01
+  area_id: J03-04
+  highlight: 芝东照宫的看点包括德川家康、东京晴空塔、银杏，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区芝公园4-8-10
+  tags:
+  - 传统
+  - 散步
+  - 银杏
+  - 晴空塔
+  - 免费
+  - 步行
+  transport: 芝公园站 三田线 A4出口 步行1分钟
+  hours: '周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/511/index.html
+  extra_url: https://www.shibatoshogu.com/
+  verified_at: '2026-12-20'
+- id: P00597
+  name_cn: 王子神社
+  name_ja: 王子神社
+  grade: 3
+  cat_id: T02-01-01
+  area_id: J17-01
+  highlight: 王子站附近可安排王子神社（一般神社），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都北区王子本町1-1-12
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  transport: 王子站 JR京滨东北线 南北线 步行3分钟
+  hours: 9:00～17:00 周一至周五 周六 周日 节假日
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/597/index.html
+  extra_url: http://ojijinja.tokyo.jp/
+  verified_at: '2026-12-20'
+- id: P00642
+  name_cn: 福德神社
+  name_ja: 福徳神社
+  grade: 3
+  cat_id: T02-01-01
+  area_id: J02-02
+  highlight: 福德神社的看点包括江户时代，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都中央区日本桥室町2-4-14
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  - 地铁
+  transport: 三越前站 东京Metro地铁半藏门线 东京Metro地铁银座线 A6号出口 步行1分钟
+  hours: '10:00～17:00 周一至周五 周六 周日 节假日 / 休息日: 全年无休'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/642/index.html
+  extra_url: https://mebuki.jp/en/
+  verified_at: '2026-12-20'
+- id: P00667
+  name_cn: 赤坂冰川神社
+  name_ja: 赤坂氷川神社
+  grade: 3
+  cat_id: T02-01-01
+  area_id: J03-01
+  highlight: 赤坂站附近可安排赤坂冰川神社（一般神社），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区赤坂6-10-12
+  tags:
+  - 传统
+  - 散步
+  - 免费
+  - 步行
+  - 现金
+  transport: 赤坂站 千代田线 6号出口 步行8分钟
+  hours: '9:00～17:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/667/index.html
+  extra_url: https://www.akasakahikawa.or.jp/
+  verified_at: '2026-12-20'
+- id: P00700
+  name_cn: 熊野神社（藏敷熊野神社）
+  name_ja: 熊野神社（蔵敷熊野神社）
+  grade: 3
+  cat_id: T02-01-01
+  area_id: J41-01
+  highlight: 熊野神社（藏敷熊野神社）（一般神社），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都东大和市藏敷1-419
+  tags:
+  - 传统
+  - 散步
+  hours: '※24小时营业 / 休息日: 全年无休'
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/700/index.html
+  verified_at: '2026-12-20'
+- id: P00702
+  name_cn: 代代木八幡宫
+  name_ja: 代々木八幡宮
+  grade: 3
+  cat_id: T02-01-01
+  area_id: J13-04
+  highlight: 代代木八幡宫的看点包括绳文时代，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都涩谷区 代代木5-1-1
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  transport: 代代木八幡站 小田急线 步行5分钟
+  hours: '9:00～17:00 / 休息日: 全年无休'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/702/index.html
+  extra_url: http://www.yoyogihachimangu.or.jp/
+  verified_at: '2026-12-20'
+- id: P00888
+  name_cn: 物忌奈命神社（神津岛）
+  name_ja: 物忌奈命神社（神津島）
+  grade: 3
+  cat_id: T02-01-01
+  area_id: J57-01
+  highlight: 物忌奈命神社（神津岛）（一般神社），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都神津岛村4―1
+  tags:
+  - 传统
+  - 散步
+  - 待核交通
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/888/index.html
+  extra_url: https://kozushima.com/kanko/meisho/jinja/209/
+  verified_at: '2026-12-20'
+- id: P00921
+  name_cn: 椎取神社
+  name_ja: 椎取神社
+  grade: 3
+  cat_id: T02-01-01
+  area_id: J58-01
+  highlight: 椎取神社（一般神社），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都三宅村神着
+  tags:
+  - 传统
+  - 散步
+  - 待核交通
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/921/index.html
+  extra_url: https://www.miyakejima.gr.jp/see/shiitorijinja/
+  verified_at: '2026-12-20'
+- id: P01021
+  name_cn: 二宫神社
+  name_ja: 二宮神社
+  grade: 3
+  cat_id: T02-01-01
+  area_id: J48-03
+  highlight: 东秋留站附近可安排二宫神社（一般神社），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都秋溜野市2252 二宮
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  transport: 东秋留站 JR五日市线 步行约3分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1021/index.html
+  extra_url: https://www.city.akiruno.tokyo.jp/0000001481.html
+  verified_at: '2026-12-20'
+- id: P01023
+  name_cn: 阿伎留神社
+  name_ja: 阿伎留神社
+  grade: 3
+  cat_id: T02-01-01
+  area_id: J48-01
+  highlight: 武藏五日市站附近可安排阿伎留神社（一般神社），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都秋溜野市五日市1081
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  transport: 武藏五日市站 JR五日市线 步行约15分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1023/index.html
+  extra_url: https://www.city.akiruno.tokyo.jp/0000001439.html
+  verified_at: '2026-12-20'
+- id: P01064
+  name_cn: 品川神社
+  name_ja: 品川神社
+  grade: 3
+  cat_id: T02-01-01
+  area_id: J09-06
+  highlight: 品川神社的看点包括明治天皇、鸟居，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都品川区北品川3-7-15
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  - 现金
+  transport: 新马场站 京急线 北出口 步行1分钟
+  hours: '9:00～17:00 周一至周五 周六 周日 节假日 / 休息日: 全年无休'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1064/index.html
+  extra_url: https://shinagawajinja.tokyo/
+  verified_at: '2026-12-20'
+- id: P01121
+  name_cn: 龟有香取神社
+  name_ja: 亀有香取神社
+  grade: 3
+  cat_id: T02-01-01
+  area_id: J22-02
+  highlight: 龟有站附近可安排龟有香取神社（一般神社），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都葛饰区龟有3-42-24
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  - 现金
+  transport: 龟有站 JR常磐线 南出口 步行3分钟
+  hours: '9:00～17:00 ※因季节或时期而有所变动 / 休息日: 全年无休'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1121/index.html
+  extra_url: https://www.kameari-katori.or.jp/
+  verified_at: '2026-12-20'
+- id: P01250
+  name_cn: 谷保天满宫社丛
+  name_ja: 谷保天満宮社叢
+  grade: 3
+  cat_id: T02-01-01
+  area_id: J38-02
+  highlight: 谷保站附近可安排谷保天满宫社丛（一般神社），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都国立市谷保5209
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  - 现金
+  transport: 谷保站 JR南武线 步行3分钟
+  hours: '休息日: 全年无休'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1250/index.html
+  extra_url: https://www.yabotenmangu.or.jp/
+  verified_at: '2026-12-20'
+- id: P01694
+  name_cn: 乃木神社
+  name_ja: 乃木神社
+  grade: 3
+  cat_id: T02-01-01
+  area_id: J03-01
+  highlight: 乃木神社的看点包括明治天皇、鸟居、明治时代，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区赤坂8-11-27
+  tags:
+  - 传统
+  - 散步
+  - 免费
+  - 步行
+  - 现金
+  transport: 乃木坂站 千代田线 1号出口 步行1分钟
+  hours: '6:00～17:00 周一至周五 周六 周日 节假日 / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1694/index.html
+  extra_url: https://nogijinja.or.jp/english/
+  verified_at: '2026-12-20'
+- id: PR016
+  name_cn: 九头龙神社本宫
+  name_ja: 九頭龍神社 本宮
+  grade: 3
+  cat_id: T02-01-01
+  area_id: R10-04
+  highlight: 位置更深入湖畔，适合有时间沿林间步道慢走的人。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 神奈川县箱根町 · 九頭龍神社 本宮
+  map_url: https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E9%A0%AD%E9%BE%8D%E7%A5%9E%E7%A4%BE%20%E6%9C%AC%E5%AE%AE%20%E7%A5%9E%E5%A5%88%E5%B7%9D%E5%8E%BF
+  tags:
+  - 传统
+  - 散步
+  - 待核交通
+  - 巴士
+  transport: 新宿乘特快约90分钟到箱根汤本，山区另转巴士。回程先核末班。
+  notes: 已核常规去程，返程班次与末段接驳待按出行日确认。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/destinations/beyond-tokyo/hakone.html
+  verified_at: '2026-12-20'
+- id: PR021
+  name_cn: 川越熊野神社
+  name_ja: 川越熊野神社
+  grade: 3
+  cat_id: T02-01-01
+  area_id: R26-03
+  highlight: 从本川越站走向老街时可以顺访，适合比较不同参拜习俗。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 埼玉县川越市 · 川越熊野神社
+  map_url: https://www.google.com/maps/search/?api=1&query=%E5%B7%9D%E8%B6%8A%E7%86%8A%E9%87%8E%E7%A5%9E%E7%A4%BE%20%E5%9F%BC%E7%8E%89%E5%8E%BF
+  tags:
+  - 传统
+  - 散步
+  - 待核交通
+  transport: 池袋乘东武东上线约30分钟到川越，再换乘市内交通。
+  notes: 已核常规去程，返程班次与末段接驳待按出行日确认。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/destinations/beyond-tokyo/kawagoe.html
+  verified_at: '2026-12-20'
+- id: PS045
+  name_cn: 鸟越神社
+  name_ja: 鳥越神社
+  grade: 3
+  cat_id: T02-01-01
+  area_id: J06-06
+  highlight: 神社与藏前手艺街相近，新年火祭是了解当地岁时风俗的机会。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都台東区鳥越2-4-1
+  tags:
+  - 传统
+  - 散步
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/ev158/index.html
+  verified_at: '2026-12-20'
+- id: P00015
+  name_cn: 浅草寺
+  name_ja: 浅草寺
+  grade: 5
+  cat_id: T02-01-02
+  area_id: J06-01
+  highlight: 从雷门穿过仲见世走到本堂，一条轴线就能看浅草最典型的寺院与下町风景。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区浅草2-3-1
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  transport: 浅草站 东武伊势崎线 银座线 筑波快线 步行5分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/15/index.html
+  extra_url: https://www.senso-ji.jp/chinese/kan/
+  verified_at: '2026-12-20'
+- id: PB126
+  name_cn: 镰仓长谷寺
+  name_ja: 鎌倉 長谷寺
+  grade: 5
+  cat_id: T02-01-02
+  area_id: R03-03
+  highlight: 观音、山坡海景和初夏绣球花可同看，花期先查分时入场规则。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県鎌倉市長谷3-11-2
+  tags:
+  - 传统
+  - 散步
+  - 绣球花
+  - 待核交通
+  transport: 东京站乘横须贺线至镰仓，再转江之电至长谷站。
+  notes: 周边一日游候选，出行前请按日期确认往返班次与末段接驳。
+  source_name: 运营方／机构
+  source_url: https://www.hasedera.jp/guide/
+  verified_at: '2026-12-20'
+  aliases: 长谷观音
+- id: PC0073
+  name_cn: 北镰仓圆觉寺
+  name_ja: 円覚寺
+  grade: 5
+  cat_id: T02-01-02
+  area_id: R03-02
+  highlight: 镰仓五山第二位临济宗大本山，1282年为纪念元寇战殁者所建，拥有神奈川唯一国宝建筑「舍利殿」与古朴高大的三门，深秋红叶与青苔石阶极富禅意。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県鎌倉市山ノ内409
+  tags:
+  - 寺社
+  - 历史
+  - 红叶
+  - 建筑
+  - 一日游
+  transport: JR横须贺线 北镰仓站 步行约1分钟
+  hours: 3-11月8:30-16:30，12-2月8:30-16:00
+  fee: 成人500日元
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://www.engakuji.or.jp/
+  verified_at: '2026-12-22'
+  aliases: Engakuji Temple Kita-Kamakura 圆觉寺 镰仓五山
+- id: PC0074
+  name_cn: 调布深大寺
+  name_ja: 深大寺
+  grade: 5
+  cat_id: T02-01-02
+  area_id: J31-01
+  highlight: 公元733年开山的东京都第二古老寺院，藏有国宝白凤释迦如来倚像，清泉绿树环绕的参道两侧遍布二十余家手工深大寺荞麦面老店与鬼太郎茶屋。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都調布市深大寺元町5-15-1
+  tags:
+  - 寺社
+  - 历史
+  - 自然
+  - 散步
+  - 免费
+  transport: 京王线 调布站或杜鹃丘站、JR三鹰站或吉祥寺站 乘京王/小田急巴士约15-20分钟至「深大寺」
+  hours: 6:00-17:00（寺务所9:00-17:00，国宝释迦堂拜观至16:30）
+  fee: 境内免费（释迦堂拜观约300日元）
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://www.jindaiji.or.jp/
+  verified_at: '2026-12-22'
+  aliases: Jindaiji Temple Chofu 深大寺荞麦面
+- id: PC0075
+  name_cn: 锯山日本寺
+  name_ja: 鋸山 日本寺
+  grade: 5
+  cat_id: T02-01-02
+  area_id: R23-01
+  highlight: 横跨房总半岛锯山南坡的千年古刹，坐拥31米高的日本最大石刻大佛、千五百罗汉群与悬空百米绝壁「地狱窥视」，山海全景壮阔无比。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 千葉県安房郡鋸南町鋸山
+  tags:
+  - 寺社
+  - 山景
+  - 海景
+  - 徒步
+  - 摄影
+  - 一日游
+  transport: JR内房线 滨金谷站 步行约8分钟换乘锯山索道直达山顶口
+  hours: 9:00-16:00（最终入场15:00）
+  fee: 成人700日元（锯山索道往返另计）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 境内多陡峭石阶，建议穿舒适运动鞋并留足2小时以上游览
+  source_name: 运营方／机构
+  source_url: https://www.nihonji.jp/
+  verified_at: '2026-12-22'
+  aliases: Nihonji Temple Mount Nokogiri 地狱窥视 锯山大佛
+- id: PC0076
+  name_cn: 镰仓报国寺
+  name_ja: 報国寺
+  grade: 5
+  cat_id: T02-01-02
+  area_id: R03-01
+  highlight: 以约两千株翠绿孟宗竹林闻名的「竹寺」，枯山水庭园雅致清幽，可在竹林深处的休耕庵茶席手捧一碗抹茶与和菓子，静听风拂竹叶的沙沙声。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県鎌倉市浄明寺2-7-4
+  tags:
+  - 寺社
+  - 竹林
+  - 庭园
+  - 茶饮
+  - 摄影
+  - 一日游
+  transport: JR镰仓站 东口乘京急巴士约12分钟至「净明寺」步行约3分钟
+  hours: 9:00-16:00（12月29日-1月3日休，抹茶接待至15:30）
+  fee: 竹林拜观400日元（抹茶券另600日元）
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://houkokuji.or.jp/
+  verified_at: '2026-12-22'
+  aliases: Hokokuji Bamboo Temple Kamakura 报国寺竹林
+- id: PR010
+  name_cn: 高德院镰仓大佛
+  name_ja: 鎌倉大仏殿高徳院
+  grade: 5
+  cat_id: T02-01-02
+  area_id: R03-03
+  highlight: 露天铜佛的尺度和周边青山相映，江之电长谷站步行约7分钟。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 神奈川县镰仓市 · 鎌倉大仏殿高徳院
+  map_url: https://www.google.com/maps/search/?api=1&query=%E9%8E%8C%E5%80%89%E5%A4%A7%E4%BB%8F%E6%AE%BF%E9%AB%98%E5%BE%B3%E9%99%A2%20%E7%A5%9E%E5%A5%88%E5%B7%9D%E5%8E%BF
+  tags:
+  - 传统
+  - 散步
+  - 待核交通
+  transport: 东京站乘JR约53分钟到镰仓。长谷另转江之电。
+  notes: 已核常规去程，返程班次与末段接驳待按出行日确认。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/destinations/beyond-tokyo/kamakura.html
+  verified_at: '2026-12-20'
+- id: P00011
+  name_cn: 帝释天·题经寺
+  name_ja: 帝釈天 題経寺
+  grade: 4
+  cat_id: T02-01-02
+  area_id: J22-01
+  highlight: 帝释天·题经寺的看点包括日本庭园，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都葛饰区柴又7-10-3
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  - 现金
+  transport: 柴又站 京成线 步行3分钟
+  hours: 9:00～17:00 周一至周五 9:00～18:00 周六 周日 节假日 ※因店铺、设施或楼层而异
+  fee: 普通费用:400日元 · 费用因店铺或设施而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/11/index.html
+  extra_url: https://www.taishakuten.com/zh
+  verified_at: '2026-12-20'
+- id: P00012
+  name_cn: 筑地本愿寺
+  name_ja: 築地本願寺
+  grade: 4
+  cat_id: T02-01-02
+  area_id: J02-04
+  highlight: 筑地本愿寺的看点包括莲花，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都中央区筑地3-15-1
+  tags:
+  - 传统
+  - 散步
+  - 免费
+  - 地铁
+  transport: 筑地站 东京Metro地铁日比谷线 出口1直达
+  hours: '6:00～16:00 ※因店铺、设施或楼层而异 / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/12/index.html
+  extra_url: https://tsukijihongwanji.jp/global/zh-hans/guide/
+  verified_at: '2026-12-20'
+- id: P00047
+  name_cn: 增上寺（物质文化财产：三解脱门）
+  name_ja: 増上寺（有形文化財：三解脱門）
+  grade: 4
+  cat_id: T02-01-02
+  area_id: J03-04
+  highlight: 增上寺（物质文化财产：三解脱门）的看点包括浮世绘、东京塔、玩具，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区芝公园4-7-35
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  transport: 御成门站 都营三田线 步行3分钟
+  hours: 9:00～17:00 周一至周五 周六 周日 节假日 11:00～15:00 周一 周三 周四 周五 周六 周日 节假日 ※因季节或时期而有所变动 ※因上映或展示日程而异 ※入场截止时间为营业结束前15分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/47/index.html
+  extra_url: https://www.zojoji.or.jp/en/
+  verified_at: '2026-12-20'
+- id: P00284
+  name_cn: 髙尾山药王院
+  name_ja: 髙尾山薬王院
+  grade: 4
+  cat_id: T02-01-02
+  area_id: J24-02
+  highlight: 髙尾山药王院的看点包括瀑布，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都八王子市高尾町2177
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  - 现金
+  transport: 高尾山站 地面缆车 步行20分钟
+  hours: '9:00～16:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 / 休息日: 全年无休'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/284/index.html
+  extra_url: https://www.takaosan.or.jp/china/
+  verified_at: '2026-12-20'
+- id: PB101
+  name_cn: 豪德寺
+  name_ja: 豪徳寺
+  grade: 4
+  cat_id: T02-01-02
+  area_id: J12-04
+  highlight: 以招福猫和寺院庭院闻名，可与世田谷线沿线散步结合，拍照时留出参拜通道。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都世田谷区豪徳寺2-24-7
+  tags:
+  - 传统
+  - 散步
+  transport: 宫之坂站或豪德寺站
+  source_name: 运营方／机构
+  source_url: https://www.gotokuji.jp/manekineko/
+  verified_at: '2026-12-20'
+  aliases: 招财猫寺 豪德寺 Gotokuji
+- id: PC0077
+  name_cn: 池上本门寺
+  name_ja: 池上本門寺
+  grade: 4
+  cat_id: T02-01-02
+  area_id: J11-04
+  highlight: 日莲圣人圆寂之地暨日莲宗大本山，攀上加藤清正寄进的96级石阶即见气势恢宏的大堂与建于1608年的关东最古老国宝级重要文化财五重塔。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都大田区池上1-1-1
+  tags:
+  - 寺社
+  - 历史
+  - 建筑
+  - 赏樱
+  - 免费
+  transport: 东急池上线 池上站 步行约10分钟；都营浅草线 西马込站 步行约12分钟
+  hours: 境内自由参拜（大堂6:00-17:00，朗峰会馆等另计时）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://honmonji.jp/
+  verified_at: '2026-12-22'
+  aliases: Ikegami Honmonji Temple 五重塔 池上本门寺
+- id: PQ001
+  name_cn: 成田山新胜寺
+  name_ja: 成田山新勝寺
+  grade: 4
+  cat_id: T02-01-02
+  area_id: R17-01
+  highlight: 从表参道走到大本堂，寺院和门前町适合安排半天。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 千叶县成田市 · 成田山新勝寺
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%88%90%E7%94%B0%E5%B1%B1%E6%96%B0%E5%8B%9D%E5%AF%BA%20%E5%8D%83%E5%8F%B6%E5%8E%BF
+  tags:
+  - 传统
+  - 散步
+  - 待核交通
+  - 步行
+  transport: 东京站搭JR至成田，沿表参道步行。机场出发需区分航站楼车站。
+  notes: 核对常规交通方向。车次、接驳、游玩时长和返程待按出行日核实。
+  source_name: 日本国家旅游局
+  source_url: https://www.japan.travel/en/spot/1549/
+  verified_at: '2026-12-20'
+- id: PQ009
+  name_cn: 川崎大师平间寺
+  name_ja: 川崎大師 平間寺
+  grade: 4
+  cat_id: T02-01-02
+  area_id: R02-02
+  highlight: 大殿和门前商店街可连成短途参拜路线，新年避开拥挤时段。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 神奈川县川崎市 · 川崎大師 平間寺
+  map_url: https://www.google.com/maps/search/?api=1&query=%E5%B7%9D%E5%B4%8E%E5%A4%A7%E5%B8%AB%20%E5%B9%B3%E9%96%93%E5%AF%BA%20%E7%A5%9E%E5%A5%88%E5%B7%9D%E5%8E%BF
+  tags:
+  - 传统
+  - 散步
+  - 待核交通
+  - 步行
+  transport: 品川乘京急经京急川崎至川崎大师站，约20分钟后另步行。
+  notes: 核对常规交通方向。车次、接驳、游玩时长和返程待按出行日核实。
+  source_name: 日本国家旅游局
+  source_url: https://www.japan.travel/en/spot/1614/
+  verified_at: '2026-12-20'
+- id: PQ015
+  name_cn: 少林山达磨寺
+  name_ja: 少林山達磨寺
+  grade: 4
+  cat_id: T02-01-02
+  area_id: R55-02
+  highlight: 成排达摩和当地祈愿习俗是高崎的特色，建议与市内行程搭配。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 群马县高崎市 · 少林山達磨寺
+  map_url: https://www.google.com/maps/search/?api=1&query=%E5%B0%91%E6%9E%97%E5%B1%B1%E9%81%94%E7%A3%A8%E5%AF%BA%20%E7%BE%A4%E9%A9%AC%E5%8E%BF
+  tags:
+  - 传统
+  - 散步
+  - 待核交通
+  - 新干线
+  - 巴士
+  transport: 东京站新干线约1小时到高崎，另核前往寺院的巴士时刻。
+  notes: 核对常规交通方向。车次、接驳、游玩时长和返程待按出行日核实。
+  source_name: 日本国家旅游局
+  source_url: https://www.japan.travel/en/destinations/kanto/gunma/takasaki-and-beyond-ikaho-haruna-shima-tomioka/
+  verified_at: '2026-12-20'
+- id: PR011
+  name_cn: 明月院
+  name_ja: 明月院
+  grade: 4
+  cat_id: T02-01-02
+  area_id: R03-02
+  highlight: 六月绣球花是主要看点，旺季建议避开正午人流。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 神奈川县镰仓市 · 明月院
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%98%8E%E6%9C%88%E9%99%A2%20%E7%A5%9E%E5%A5%88%E5%B7%9D%E5%8E%BF
+  tags:
+  - 传统
+  - 散步
+  - 待核交通
+  transport: 东京站乘JR约53分钟到镰仓。长谷另转江之电。
+  notes: 已核常规去程，返程班次与末段接驳待按出行日确认。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/destinations/beyond-tokyo/kamakura.html
+  verified_at: '2026-12-20'
+- id: PR012
+  name_cn: 建长寺
+  name_ja: 建長寺
+  grade: 4
+  cat_id: T02-01-02
+  area_id: R03-02
+  highlight: 可沿轴线看禅寺建筑，另有面向公众的坐禅会。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 神奈川县镰仓市 · 建長寺
+  map_url: https://www.google.com/maps/search/?api=1&query=%E5%BB%BA%E9%95%B7%E5%AF%BA%20%E7%A5%9E%E5%A5%88%E5%B7%9D%E5%8E%BF
+  tags:
+  - 传统
+  - 散步
+  - 待核交通
+  transport: 东京站乘JR约53分钟到镰仓。长谷另转江之电。
+  notes: 已核常规去程，返程班次与末段接驳待按出行日确认。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/destinations/beyond-tokyo/kamakura.html
+  verified_at: '2026-12-20'
+- id: PR029
+  name_cn: 日光山轮王寺
+  name_ja: 日光山輪王寺
+  grade: 4
+  cat_id: T02-01-02
+  area_id: R46-01
+  highlight: 适合对比佛寺与神社的空间布局，和东照宫同日可达。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 栃木县日光市 · 日光山輪王寺
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E5%85%89%E5%B1%B1%E8%BC%AA%E7%8E%8B%E5%AF%BA%20%E6%A0%83%E6%9C%A8%E5%8E%BF
+  tags:
+  - 传统
+  - 散步
+  - 待核交通
+  - 巴士
+  transport: 新宿至日光约2至3小时。前往奥日光还需巴士，当天建议只选一个片区。
+  notes: 已核常规去程，返程班次与末段接驳待按出行日确认。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/destinations/beyond-tokyo/nikko.html
+  verified_at: '2026-12-20'
+- id: PS046
+  name_cn: 高幡不动尊金刚寺
+  name_ja: 高幡不動尊金剛寺
+  grade: 4
+  cat_id: T02-01-02
+  area_id: J35-01
+  highlight: 达摩市和境内参拜可以连在一起，适合安排京王线沿途的半日行程。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都日野市高幡733
+  tags:
+  - 传统
+  - 散步
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/ev177/index.html
+  verified_at: '2026-12-20'
+- id: P00046
+  name_cn: 拔刺地藏 高岩寺
+  name_ja: とげぬき地蔵尊 高岩寺
+  grade: 3
+  cat_id: T02-01-02
+  area_id: J16-02
+  highlight: 巢鸭站附近可安排拔刺地藏 高岩寺（佛教寺院），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都丰岛区巢鸭3-35-2
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  transport: 巢鸭站 三田线 A3出口 步行5分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/46/index.html
+  extra_url: https://togenuki.jp/
+  verified_at: '2026-12-20'
+- id: P00329
+  name_cn: 丰川稻荷东京别院
+  name_ja: 豊川稲荷東京別院
+  grade: 3
+  cat_id: T02-01-02
+  area_id: J03-01
+  highlight: 赤坂见附站附近可安排丰川稻荷东京别院（佛教寺院），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区元赤坂1-4-7
+  tags:
+  - 传统
+  - 散步
+  - 免费
+  - 步行
+  - 现金
+  transport: 赤坂见附站 银座线 丸之内线 B出口 步行5分钟
+  hours: '6:00～20:00 周一至周五 周六 周日 节假日 ※因店铺、设施或楼层而异 / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/329/index.html
+  extra_url: http://www.toyokawainari-tokyo.jp/english/
+  verified_at: '2026-12-20'
+- id: P00398
+  name_cn: 新井药师 梅照院
+  name_ja: 新井薬師 梅照院
+  grade: 3
+  cat_id: T02-01-02
+  area_id: J14-04
+  highlight: 新井药师 梅照院的看点包括樱花、古董，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都中野区新井5-3-5
+  tags:
+  - 传统
+  - 散步
+  - 樱花
+  - 步行
+  - 现金
+  transport: 新井药师前站 西武新宿线 步行5分钟
+  hours: 9:00～16:00 周一至周五 周六 周日 节假日
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/398/index.html
+  extra_url: https://araiyakushi.or.jp/
+  verified_at: '2026-12-20'
+- id: P00469
+  name_cn: 杂司谷鬼子母神堂
+  name_ja: 雑司ヶ谷鬼子母神堂
+  grade: 3
+  cat_id: T02-01-02
+  area_id: J16-05
+  highlight: 杂司谷鬼子母神堂的看点包括江户时代，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都丰岛区杂司谷3-15-20
+  tags:
+  - 传统
+  - 散步
+  - 免费
+  - 步行
+  - 地铁
+  - 现金
+  transport: 杂司谷站 东京Metro地铁副都心线 1号出口 步行5分钟
+  hours: '9:00～17:00 周一至周五 周六 周日 节假日 / 休息日: 全年无休 ※境内的“千团子”（大黑堂）的售卖日期为带8的日期、周六、周日 营业时间：10:30〜16:30。'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/469/index.html
+  extra_url: https://www.kishimojin.jp/
+  verified_at: '2026-12-20'
+- id: P00615
+  name_cn: 西新井大师 总持寺
+  name_ja: 西新井大師 總持寺
+  grade: 3
+  cat_id: T02-01-02
+  area_id: J21-02
+  highlight: 大师前站附近可安排西新井大师 总持寺（佛教寺院），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都足立区西新井1-15-1
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  - 现金
+  transport: 大师前站 东武大师线 步行5分钟
+  hours: '9:00～16:30 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前10分钟 / 休息日: 全年无休'
+  fee: 费用因体验内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/615/index.html
+  extra_url: https://www.nishiaraidaishi.or.jp/
+  verified_at: '2026-12-20'
+- id: P00855
+  name_cn: 长命寺
+  name_ja: 長命寺
+  grade: 3
+  cat_id: T02-01-02
+  area_id: J07-04
+  highlight: 长命寺的看点包括东京晴空塔、隅田川，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都墨田区向岛5-4-4
+  tags:
+  - 传统
+  - 散步
+  - 晴空塔
+  - 步行
+  transport: 押上站（晴空塔前） 半藏门线 浅草线 东武晴空塔线 京成押上线 A3出口 步行15分钟
+  hours: 10:00～15:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/855/index.html
+  extra_url: https://visit-sumida.jp/spot/6016/
+  verified_at: '2026-12-20'
+- id: P00908
+  name_cn: 宽永寺
+  name_ja: 東叡山 寛永寺
+  grade: 3
+  cat_id: T02-01-02
+  area_id: J06-03
+  highlight: 莺谷站附近可安排宽永寺（佛教寺院），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区上野樱木1-14-11
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  - 现金
+  transport: 莺谷站 JR山手线 京滨东北线 南出口 步行10分钟
+  hours: '10:00～16:00 ※入场截止时间为营业结束前10分钟 / 休息日: 全年无休'
+  fee: 普通费用:500日元 · 费用因体验内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/908/index.html
+  extra_url: https://kaneiji.jp/pdf/chinese.pdf
+  verified_at: '2026-12-20'
+- id: P00912
+  name_cn: 回向院
+  name_ja: 回向院
+  grade: 3
+  cat_id: T02-01-02
+  area_id: J07-03
+  highlight: 回向院的看点包括浮世绘、佛像、歌舞伎，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都墨田区两国2-8-10
+  tags:
+  - 传统
+  - 散步
+  - 免费
+  - 步行
+  transport: 两国站 JR总武线 西出口 步行3分钟
+  hours: '9:00～17:00 / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/912/index.html
+  extra_url: https://ekoin.or.jp/
+  verified_at: '2026-12-20'
+- id: P00925
+  name_cn: 高安寺
+  name_ja: 髙安寺
+  grade: 3
+  cat_id: T02-01-02
+  area_id: J29-01
+  highlight: 分倍河原站附近可安排高安寺（佛教寺院），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都府中市片町 2-4-1
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  transport: 分倍河原站 JR南武线 京王线 步行7分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/925/index.html
+  extra_url: https://www.kankou-fuchu.com/?p=we-page-entry&spot=40303
+  verified_at: '2026-12-20'
+- id: P00971
+  name_cn: 善明寺
+  name_ja: 善明寺
+  grade: 3
+  cat_id: T02-01-02
+  area_id: J29-01
+  highlight: 善明寺的看点包括江户时代，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都府中市本町 1-5-4
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  transport: 府中本町站 JR南武线 步行3分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/971/index.html
+  extra_url: https://www.kankou-fuchu.com/?p=we-page-entry&spot=40276
+  verified_at: '2026-12-20'
+- id: P00972
+  name_cn: 大圆寺
+  name_ja: 大圓寺
+  grade: 3
+  cat_id: T02-01-02
+  area_id: J10-01
+  highlight: 目黑站附近可安排大圆寺（佛教寺院），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都目黑区下目黑 1-8-5
+  tags:
+  - 传统
+  - 散步
+  - 免费
+  - 步行
+  transport: 目黑站 JR山手线 南北线 三田线 目黑线 西出口 步行3分钟
+  hours: '8:00～17:00 周一至周五 周六 周日 节假日 8:00～17:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/972/index.html
+  extra_url: https://meguro-daienji.com/
+  verified_at: '2026-12-20'
+- id: P00988
+  name_cn: 护国寺
+  name_ja: 護国寺
+  grade: 3
+  cat_id: T02-01-02
+  area_id: J05-07
+  highlight: 护国寺站附近可安排护国寺（佛教寺院），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都文京区大冢 5-40-1
+  tags:
+  - 传统
+  - 散步
+  - 免费
+  - 步行
+  - 现金
+  transport: 护国寺站 有乐町线 3号出口 步行1分钟
+  hours: '10:00～16:00 ※无营业时间限制（公园等设施） ※入场截止时间为营业结束前05分钟 / 休息日: 全年无休 ※12:00～13:00闭堂'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/988/index.html
+  extra_url: https://www.gokokuji.or.jp/english
+  verified_at: '2026-12-20'
+- id: P00992
+  name_cn: 待乳山圣天本龙院
+  name_ja: 待乳山聖天本龍院
+  grade: 3
+  cat_id: T02-01-02
+  area_id: J06-01
+  highlight: 浅草站附近可安排待乳山圣天本龙院（佛教寺院），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区浅草7-4-1
+  tags:
+  - 传统
+  - 散步
+  - 免费
+  - 步行
+  transport: 浅草站 银座线 浅草线 东武线 筑波快线 7号/A5出口 步行10分钟
+  hours: '6:00～16:30 周一至周五 周六 周日 节假日 6:00～16:30 周一至周五 周六 周日 节假日 ※入场截止时间为营业结束前05分钟 / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/992/index.html
+  extra_url: http://www.matsuchiyama.jp/english.html
+  verified_at: '2026-12-20'
+- id: P01000
+  name_cn: 毗沙门天善国寺
+  name_ja: 毘沙門天善國寺
+  grade: 3
+  cat_id: T02-01-02
+  area_id: J04-05
+  highlight: 饭田桥站附近可安排毗沙门天善国寺（佛教寺院），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新宿区神乐坂5-36
+  tags:
+  - 传统
+  - 散步
+  - 免费
+  - 步行
+  - 现金
+  transport: 饭田桥站 有乐町线 南北线 B3出口 步行5分钟
+  hours: '9:00～17:00 周一至周五 周六 周日 节假日 / 休息日: 全年无休 ※上述营业时间为寺务所的时间'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1000/index.html
+  extra_url: https://kagurazaka-bishamonten.com/
+  verified_at: '2026-12-20'
+- id: P01003
+  name_cn: 妙法寺
+  name_ja: 妙法寺
+  grade: 3
+  cat_id: T02-01-02
+  area_id: J15-01
+  highlight: 东高圆寺站附近可安排妙法寺（佛教寺院），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都杉并区堀之内3-48-8
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  - 地铁
+  transport: 东高圆寺站 东京Metro地铁丸之内线 步行15分钟
+  hours: 6:00～16:30 周一至周五 周六 周日 节假日 5:30～17:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1003/index.html
+  extra_url: https://www.yakuyoke.or.jp/
+  verified_at: '2026-12-20'
+- id: P01005
+  name_cn: 傅通院
+  name_ja: 傳通院
+  grade: 3
+  cat_id: T02-01-02
+  area_id: J05-03
+  highlight: 后乐园站附近可安排傅通院（佛教寺院），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都文京区小石川3-14-6
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  transport: 后乐园站 丸之内线 南北线 步行10分钟
+  hours: 9:30～5:30 周一至周五 周六 周日
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1005/index.html
+  extra_url: http://www.denzuin.or.jp/
+  verified_at: '2026-12-20'
+- id: P01007
+  name_cn: 长国寺
+  name_ja: 長國寺
+  grade: 3
+  cat_id: T02-01-02
+  area_id: J06-08
+  highlight: 长国寺的看点包括绣球花、赏花，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区千束3-19-6
+  tags:
+  - 传统
+  - 散步
+  - 绣球花
+  - 赏花
+  - 步行
+  transport: 入谷站|三之轮站 日比谷线 步行10分钟
+  hours: '9:00～17:00 周一至周五 周六 周日 节假日 ※入场截止时间为营业结束前05分钟 / 休息日: 全年无休'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1007/index.html
+  extra_url: https://torinoichi.jp/
+  verified_at: '2026-12-20'
+- id: P01053
+  name_cn: 真言宗智山派正福寺
+  name_ja: 真言宗智山派正福寺
+  grade: 3
+  cat_id: T02-01-02
+  area_id: J07-02
+  highlight: 钟之渊站附近可安排真言宗智山派正福寺（佛教寺院），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都墨田区墨田2-6-20
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  - 现金
+  transport: 钟之渊站 东武晴空塔线 步行3分钟
+  hours: '7:30～16:30 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 / 休息日: 全年无休'
+  fee: 费用因体验内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1053/index.html
+  extra_url: http://shofukujitemple.com/
+  verified_at: '2026-12-20'
+- id: P01090
+  name_cn: 瑞圣寺
+  name_ja: 瑞聖寺
+  grade: 3
+  cat_id: T02-01-02
+  area_id: J03-09
+  highlight: 瑞圣寺的看点包括隈研吾、樱花，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区白金台3-2-19
+  tags:
+  - 传统
+  - 散步
+  - 樱花
+  - 免费
+  - 步行
+  - 地铁
+  transport: 白金台站 东京Metro地铁南北线 都营三田线 2号出口 步行1分钟
+  hours: '9:00～16:30 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1090/index.html
+  extra_url: https://visit-minato-city.tokyo/ja-jp/places/994
+  verified_at: '2026-12-20'
+- id: P01186
+  name_cn: 国分寺药师堂
+  name_ja: 国分寺薬師堂
+  grade: 3
+  cat_id: T02-01-02
+  area_id: J37-01
+  highlight: 国分寺药师堂的看点包括佛像、木雕，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都国分寺市西元町1-13-16
+  tags:
+  - 传统
+  - 散步
+  - 免费
+  - 步行
+  transport: 西国分寺站 JR中央线 JR武藏野线 南出口 步行约11分钟
+  hours: ※无营业时间限制（公园等设施）
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1186/index.html
+  extra_url: https://www.musashikokubunji.jp/
+  verified_at: '2026-12-20'
+- id: P00076
+  name_cn: 明治神宫
+  name_ja: 明治神宮
+  grade: 5
+  cat_id: T02-01-03
+  area_id: J13-04
+  highlight: 从原宿进入林间参道，街区喧闹和神宫静谧反差很大，适合清晨。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都涩谷区 代代木神园町1−1
+  tags:
+  - 传统
+  - 散步
+  - 免费
+  - 步行
+  transport: 原宿站 步行1分钟
+  hours: '※因季节或时期而有所变动 / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/76/index.html
+  extra_url: https://www.meijijingu.or.jp/
+  verified_at: '2026-12-20'
+- id: PC0078
+  name_cn: 富士山本宫浅间大社
+  name_ja: 富士山本宮浅間大社
+  grade: 5
+  cat_id: T02-01-03
+  area_id: R45-01
+  highlight: 全国1300余座浅间神社总本宫暨世界文化遗产构成资产，德川家康寄进的浅间造双层楼阁本殿极为珍稀，境内涌玉池终年涌出清冽富士雪水。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 静岡県富士宮市宮町1-1
+  tags:
+  - 寺社
+  - 世界遗产
+  - 富士山
+  - 历史
+  - 涌泉
+  - 免费
+  - 一日游
+  transport: JR身延线 富士宫站 步行约10分钟
+  hours: 4-9月5:00-20:00，3・10月5:30-19:30，11-2月6:00-19:00
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://www.fuji-hongu.or.jp/
+  verified_at: '2026-12-22'
+  aliases: Fujisan Hongu Sengen Taisha 富士宫浅间大社 涌玉池
+- id: PC0079
+  name_cn: 香取神宫
+  name_ja: 香取神宮
+  grade: 5
+  cat_id: T02-01-03
+  area_id: R18-02
+  highlight: 全国约400座香取神社总本社、下总国一宫，参天古杉参道尽头耸立江户时代朱红楼门与黑漆金饰本殿，庄严静谧，极适合与佐原水乡同日联游。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 千葉県香取市香取1697-1
+  tags:
+  - 寺社
+  - 历史
+  - 建筑
+  - 红叶
+  - 免费
+  - 一日游
+  transport: JR成田线 佐原站 乘巡回巴士约15分钟至「香取神宫」；或JR香取站 步行约30分钟
+  hours: 境内全天开放（授与所8:30-17:00）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://katori-jingu.or.jp/
+  verified_at: '2026-12-22'
+  aliases: Katori Jingu Shrine 东国三社 香取神宫
+- id: P00042
+  name_cn: 东京大神宫
+  name_ja: 東京大神宮
+  grade: 4
+  cat_id: T02-01-03
+  area_id: J01-11
+  highlight: 以祈求良缘闻名，适合和饭田桥、神乐坂的小巷一起徒步游览。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都千代田区 富士见2-4-1
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  - 地铁
+  - 现金
+  transport: 饭田桥站 东京Metro地铁有乐町线 东京Metro地铁南北线 B2a出口 步行5分钟
+  hours: 6:00～21:00 8:00～19:00
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/42/index.html
+  extra_url: https://www.tokyodaijingu.or.jp/english/
+  verified_at: '2026-12-20'
+- id: PC0080
+  name_cn: 武藏一宫冰川神社
+  name_ja: 武蔵一宮 氷川神社
+  grade: 4
+  cat_id: T02-01-03
+  area_id: R27-01
+  highlight: 拥有逾2400年历史的武藏国一宫与全国冰川神社总本社，全长约2公里的榉树冰川参道堪称日本最长级表参道，朱红楼门与神池相映成趣。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 埼玉県さいたま市大宮区高鼻町1-407
+  tags:
+  - 寺社
+  - 历史
+  - 散步
+  - 自然
+  - 免费
+  - 一日游
+  transport: JR・东武 大宫站 东口 步行约15分钟
+  hours: 5:30-17:30左右（随季节开闭门时间微调）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://musashiichinomiya-hikawa.or.jp/
+  verified_at: '2026-12-22'
+  aliases: Musashi Ichinomiya Hikawa Shrine Omiya 大宫冰川神社
+- id: PC0081
+  name_cn: 笠间稻荷神社
+  name_ja: 笠間稲荷神社
+  grade: 4
+  cat_id: T02-01-04
+  area_id: R54-01
+  highlight: 始建于651年的「日本三大稻荷」之一，本殿四周以江户名匠三头龙与兰亭曲水木雕列为国家重要文化财，晚秋举办日本最古老的笠间菊花节。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 茨城県笠間市笠間1
+  tags:
+  - 寺社
+  - 历史
+  - 建筑
+  - 赏花
+  - 免费
+  - 一日游
+  transport: JR水户线 笠间站 步行约20分钟或乘巴士约7分钟至「稻荷神社前」
+  hours: 境内全天开放（授与所8:00-16:30）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://www.kasama.or.jp/
+  verified_at: '2026-12-22'
+  aliases: Kasama Inari Shrine 日本三大稻荷 笠间稻荷
+- id: PC0082
+  name_cn: 镰仓佐助稻荷神社
+  name_ja: 佐助稲荷神社
+  grade: 4
+  cat_id: T02-01-04
+  area_id: R03-01
+  highlight: 相传托梦助源赖朝起兵建立镰仓幕府的「出世稻荷」，数十座朱红鸟居顺清幽林谷拾级而上，青苔山坡上密布数百尊祈愿白狐陶像，幽深神秘。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県鎌倉市佐助2-22-12
+  tags:
+  - 寺社
+  - 历史
+  - 摄影
+  - 自然
+  - 免费
+  - 一日游
+  transport: JR横须贺线 镰仓站 西口 步行约20分钟（可顺游钱洗弁财天）
+  hours: 境内全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://sasukeinari.jp/
+  verified_at: '2026-12-22'
+  aliases: Sasuke Inari Shrine Kamakura 佐助稻荷千本鸟居
+- id: P00851
+  name_cn: 王子稻荷神社
+  name_ja: 王子稲荷神社
+  grade: 3
+  cat_id: T02-01-04
+  area_id: J17-01
+  highlight: 王子站附近可安排王子稻荷神社（稻荷社），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都北区岸町1-12-26
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  transport: 王子站 JR京滨东北线 北出口 步行8分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/851/index.html
+  extra_url: https://kanko.city.kita.lg.jp/spot/375-2/
+  verified_at: '2026-12-20'
+- id: P01258
+  name_cn: 东伏见稻荷神社
+  name_ja: 東伏見稲荷神社
+  grade: 3
+  cat_id: T02-01-04
+  area_id: J49-01
+  highlight: 东伏见稻荷神社的看点包括鸟居，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都西东京市东伏见1-5-38
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  - 现金
+  transport: 东伏见站 西武新宿线 步行7分钟
+  hours: '9:00～16:30 周一至周五 周六 周日 节假日 / 休息日: 全年无休'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1258/index.html
+  extra_url: http://www.higashifushimi-inari.jp/
+  verified_at: '2026-12-20'
+- id: PC0083
+  name_cn: 羽田穴守稻荷神社
+  name_ja: 穴守稲荷神社
+  grade: 3
+  cat_id: T02-01-04
+  area_id: J11-01
+  highlight: 与羽田机场渊源深厚的江户渔村守护社，旧址曾位于今机场跑道内，境内连绵朱红千本鸟居与「奥之宫」神砂极富特色，是祈求航行平安的灵验神社。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都大田区羽田5-2-7
+  tags:
+  - 寺社
+  - 历史
+  - 摄影
+  - 免费
+  - 交通便利
+  transport: 京急机场线 穴守稻荷站 步行约3分钟
+  hours: 境内全天开放（授与所8:30-17:00）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 当地观光／商店街协会
+  source_url: https://www.o-2.jp/contents/%E7%A9%B4%E5%AE%88%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE/
+  verified_at: '2026-12-22'
+  aliases: Anamori Inari Shrine Haneda 穴守稻荷千本鸟居
+- id: PC0084
+  name_cn: 上野宽永寺清水观音堂
+  name_ja: 寛永寺 清水観音堂
+  grade: 4
+  cat_id: T02-01-05
+  area_id: J06-03
+  highlight: 1631年仿京都清水寺建成的悬造舞台佛堂，现存上野公园最古的国家重要文化财建筑，堂前「月之松」环形松枝正对不忍池弁天堂，再现歌川广重浮世绘。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都台東区上野公園1-29
+  tags:
+  - 寺社
+  - 历史
+  - 建筑
+  - 摄影
+  - 免费
+  - 交通便利
+  transport: JR・东京Metro 上野站 公园口 步行约5分钟
+  hours: 9:00-17:00
+  fee: 免费
+  reservation: 无需预约
+  related_id: P00482
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://kaneiji.jp/access
+  verified_at: '2026-12-22'
+  aliases: Kiyomizu Kannon-do Temple Ueno 月之松 清水观音堂
+- id: PC0085
+  name_cn: 宇都宫大谷寺 大谷观音
+  name_ja: 大谷寺（大谷観音）
+  grade: 4
+  cat_id: T02-01-05
+  area_id: R47-02
+  highlight: 建于巨大凝灰岩洞窟之内的千年石窟观音堂，岩壁直接雕刻4米高平安初期「大谷观音」千手观音摩崖佛，列为国家特别史迹与重要文化财，气韵古朴。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 栃木県宇都宮市大谷町1198
+  tags:
+  - 寺社
+  - 历史
+  - 石窟
+  - 文化财
+  - 一日游
+  transport: JR宇都宫站 西口乘关东巴士约30分钟至「大谷观音前」步行约2分钟
+  hours: 4-9月8:30-16:30，10-3月9:00-16:30（12-3月周四及年末休）
+  fee: 成人500日元
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://www.ooyaji.jp/
+  verified_at: '2026-12-22'
+  aliases: Oya-ji Temple Oya Kannon 大谷观音 摩崖佛
+- id: PC0086
+  name_cn: 高崎白衣大观音 慈眼院
+  name_ja: 高崎白衣大観音 慈眼院
+  grade: 4
+  cat_id: T02-01-05
+  area_id: R55-01
+  highlight: 1936年耸立于观音山顶的41.8米纯白钢筋混凝土大观音像，可购票步入胎内攀登9层146级阶梯，经20尊佛像从观音双肩小窗远眺关东平原与群马群山。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 群馬県高崎市石原町2710-1
+  tags:
+  - 寺社
+  - 地标
+  - 观景
+  - 历史
+  - 一日游
+  transport: JR高崎站 西口乘ぐるりん巴士观音山线约20分钟至「观音山顶」
+  hours: 3-10月9:00-17:00，11-2月9:00-16:30
+  fee: 境内免费（胎内拜观成人300日元）
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://takasakikannon.or.jp/
+  verified_at: '2026-12-22'
+  aliases: Takasaki Byakue Daikannon Jigenin 高崎白衣大观音
+- id: PC0087
+  name_cn: 江户城遗址 皇居东御苑
+  name_ja: 皇居東御苑（旧江戸城跡）
+  grade: 5
+  cat_id: T02-02-01
+  area_id: J01-03
+  highlight: 免费开放的原江户城本丸、二之丸与三之丸核心城址，保留高大石垣天守台、百人番所、富士见橹与二之丸回游庭园，是追溯德川幕府历史的首选之地。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区千代田1-1
+  tags:
+  - 历史
+  - 城郭
+  - 庭园
+  - 免费
+  - 散步
+  - 交通便利
+  transport: 东京Metro 大手町站 C13a口 步行约5分钟；JR东京站 丸之内北口 步行约15分钟
+  hours: 9:00-16:00~17:00随季节变（周一、周五及年末年初休，遇节假日调整）
+  fee: 免费（入口领取入园票）
+  reservation: 无需预约
+  related_id: PS048
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://www.kunaicho.go.jp/visit/higashigyoen/index.html
+  verified_at: '2026-12-22'
+  aliases: Imperial Palace East Gardens Edo Castle Ruins 皇居东御苑 江户城天守台
+- id: PC0088
+  name_cn: 川越城本丸御殿
+  name_ja: 川越城本丸御殿
+  grade: 4
+  cat_id: T02-02-01
+  area_id: R26-01
+  highlight: 东日本唯一完整留存的江户城郭本丸御殿建筑，建于1848年，宽阔唐破风玄关、大广间与家老诘所蜡像场景生动再现幕末藩政生活，票价仅100日元。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 埼玉県川越市郭町2-13-1
+  tags:
+  - 历史
+  - 城郭
+  - 建筑
+  - 室内
+  - 雨天可玩
+  - 一日游
+  transport: 东武・JR川越站或西武本川越站乘小江户巡回巴士至「本丸御殿」
+  hours: 9:00-17:00（最终入馆16:30，周一及第4个周五、年末年初休）
+  fee: 成人100日元
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 自治体官网
+  source_url: https://www.city.kawagoe.saitama.jp/museum/honmaru/index.html
+  verified_at: '2026-12-22'
+  aliases: Kawagoe Castle Honmaru Goten 川越城御殿
+- id: PQ010
+  name_cn: 小田原城
+  name_ja: 小田原城
+  grade: 4
+  cat_id: T02-02-01
+  area_id: R09-01
+  highlight: 天守和城址公园适合一起游览，带行李去箱根可先寄存。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 神奈川县小田原市 · 小田原城
+  map_url: https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E7%94%B0%E5%8E%9F%E5%9F%8E%20%E7%A5%9E%E5%A5%88%E5%B7%9D%E5%8E%BF
+  tags:
+  - 传统
+  - 散步
+  - 待核交通
+  - 步行
+  - 新干线
+  transport: 东京站乘东海道线或新干线到小田原，出站步行约10分钟。
+  notes: 核对常规交通方向。车次、接驳、游玩时长和返程待按出行日核实。
+  source_name: 日本国家旅游局
+  source_url: https://www.japan.travel/en/spot/1568/
+  verified_at: '2026-12-20'
+- id: P01118
+  name_cn: 平山城址公园
+  name_ja: 平山城址公園
+  grade: 3
+  cat_id: T02-02-01
+  area_id: J24-01
+  highlight: 平山城址公园的看点包括武士，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都八王子市堀之内
+  tags:
+  - 传统
+  - 散步
+  - 免费
+  - 步行
+  transport: 平山城址公园站 京王线 步行20分钟
+  hours: '休息日: 全年无休 管理的樱丘公园服务中心年末年初关闭'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1118/index.html
+  extra_url: https://www.tokyo-park.or.jp/park/hirayama-joshi/
+  verified_at: '2026-12-20'
+- id: P01140
+  name_cn: 片仓城遗址公园
+  name_ja: 片倉城跡公園
+  grade: 3
+  cat_id: T02-02-01
+  area_id: J24-01
+  highlight: 片仓城遗址公园的看点包括樱花、池塘，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都八王子市片仓町2475
+  tags:
+  - 传统
+  - 散步
+  - 樱花
+  - 免费
+  transport: 片仓站|京王片仓站 JR横滨线 京王高尾线
+  hours: ※无营业时间限制（公园等设施）
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1140/index.html
+  extra_url: https://www.city.hachioji.tokyo.jp/shisetsu/009/p011931.html
+  verified_at: '2026-12-20'
+- id: P01225
+  name_cn: 泷山公园
+  name_ja: 滝山公園
+  grade: 3
+  cat_id: T02-02-01
+  area_id: J24-01
+  highlight: 泷山公园的看点包括多摩川、樱花，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都八王子市高月町／丹木町2、3丁目
+  tags:
+  - 传统
+  - 散步
+  - 樱花
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1225/index.html
+  extra_url: https://tamaparks.com/kouen/takiyama/
+  verified_at: '2026-12-20'
+- id: PC0089
+  name_cn: 日光田母泽御用邸纪念公园
+  name_ja: 日光田母沢御用邸記念公園
+  grade: 5
+  cat_id: T02-02-02
+  area_id: R46-01
+  highlight: 大正天皇曾使用的最大规模木造现存御用邸，融合江户、明治与大正三代建筑精华，106间和洋折衷房间与四季庭园可脱鞋深入参观，极具历史厚重感。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 栃木県日光市本町8-27
+  tags:
+  - 历史
+  - 皇室
+  - 建筑
+  - 庭园
+  - 室内
+  - 雨天可玩
+  - 一日游
+  transport: JR・东武日光站 乘东武巴士约10分钟至「日光田母泽御用邸纪念公园」
+  hours: 4-10月9:00-17:00，11-3月9:00-16:30（周二及年末休）
+  fee: 成人600日元
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://www.park-tochigi.com/tamozawa/access
+  verified_at: '2026-12-22'
+  aliases: Nikko Tamozawa Imperial Villa Memorial Park 田母泽御用邸
+- id: PS048
+  name_cn: 皇居
+  name_ja: 皇居
+  grade: 5
+  cat_id: T02-02-02
+  area_id: J01-03
+  highlight: 适合了解江户城与近代皇室历史。公开区域和一般参贺的入场方式不同。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区千代田1-1
+  tags:
+  - 传统
+  - 散步
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/ev157/index.html
+  verified_at: '2026-12-20'
+- id: PC0090
+  name_cn: 叶山潮骚公园
+  name_ja: 葉山しおさい公園
+  grade: 4
+  cat_id: T02-02-02
+  area_id: R06-02
+  highlight: 建于旧叶山御用邸附属邸遗址上的临海日本庭园，园内池泉瀑布、茶室「一景庵」与昭和天皇海洋生物研究相关的博物馆浑然一体，隔墙即是绝美一色海岸。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県三浦郡葉山町一色2123-1
+  tags:
+  - 历史
+  - 皇室
+  - 庭园
+  - 海景
+  - 散步
+  - 一日游
+  transport: JR逗子站或京急逗子・叶山站 乘京急巴士约20分钟至「一色海岸」步行约2分钟
+  hours: 8:30-17:00（最终入园16:30，周一及年末年初休）
+  fee: 成人300日元
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 自治体官网
+  source_url: https://www.town.hayama.lg.jp/soshiki/shougaigakushuu/2/2/7822.html
+  verified_at: '2026-12-22'
+  aliases: Hayama Shiosai Park Former Imperial Villa 叶山御用邸遗址
+- id: PC0091
+  name_cn: 武藏陵墓地
+  name_ja: 武蔵陵墓地
+  grade: 3
+  cat_id: T02-02-02
+  area_id: J24-03
+  highlight: 八王子高尾山麓的皇室陵墓区，安葬大正天皇、昭和天皇及两位皇后，长达400米的笔直北山杉表参道静穆深邃，适合与高尾山行程顺路凭吊。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都八王子市長房町1833
+  tags:
+  - 历史
+  - 皇室
+  - 自然
+  - 散步
+  - 免费
+  transport: JR中央线・京王高尾线 高尾站 北口 步行约15分钟
+  hours: 9:00-16:00（最终入内15:30，视宫内厅祭祀活动临时调整）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 庄严肃穆场所，请保持绝对安静并遵守园内摄影限制
+  source_name: 运营方／机构
+  source_url: https://www.kunaicho.go.jp/visit/ryobo/124.html
+  verified_at: '2026-12-22'
+  aliases: Musashi Imperial Graveyard 多摩御陵 武藏陵墓地
+- id: PC0092
+  name_cn: 日光杉并木街道
+  name_ja: 日光杉並木街道
+  grade: 4
+  cat_id: T02-02-03
+  area_id: R46-01
+  highlight: 松平正纲父子耗时二十余年亲手栽种奉纳给东照宫的千年古道，绵延约35公里、现存逾1.2万株400年巨杉，获吉尼斯世界纪录认证为世界最长林荫道。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 栃木県日光市瀬川ほか（日光街道・例幣使街道・会津西街道）
+  tags:
+  - 历史
+  - 古道
+  - 自然
+  - 摄影
+  - 免费
+  - 一日游
+  transport: JR今市站・东武下今市站 步行约10分钟至杉并木公园段最易步行体验
+  hours: 全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 当地观光／商店街协会
+  source_url: https://www.nikko-kankou.org/spot/36
+  verified_at: '2026-12-22'
+  aliases: Cedar Avenue of Nikko 日光杉并木古道
+- id: PC0093
+  name_cn: 镰仓朝夷奈切通古道
+  name_ja: 朝夷奈切通
+  grade: 4
+  cat_id: T02-02-03
+  area_id: R03-01
+  highlight: 镰仓七口中最完整保留中世风貌的国家指定史迹古道，13世纪人工凿开砂岩山脊而成的峡谷通道蜿蜒林间，沿途尚见磨崖佛、古瀑与苔石车辙痕迹。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県鎌倉市十二所〜横浜市金沢区朝比奈町
+  tags:
+  - 历史
+  - 古道
+  - 徒步
+  - 自然
+  - 免费
+  - 一日游
+  transport: JR镰仓站 东口乘京急巴士至「十二所神社」步行约10分钟至登山口
+  hours: 全天通行（建议晴朗白天穿防滑登山鞋通行）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 雨后岩面湿滑泥泞，切勿穿平底皮鞋或凉鞋前往
+  source_name: 当地观光／商店街协会
+  source_url: https://www.trip-kamakura.com/facility/detail.php?id=173
+  verified_at: '2026-12-22'
+  aliases: Asaina Kiridoshi Pass Kamakura 朝比奈切通 镰仓七口
+- id: P00968
+  name_cn: 府中高札场
+  name_ja: 府中高札場
+  grade: 3
+  cat_id: T02-02-03
+  area_id: J29-01
+  highlight: 府中高札场的看点包括江户时代，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都府中市宫西町 5-1
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  transport: 府中本町站 JR南武线 步行6分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/968/index.html
+  verified_at: '2026-12-20'
+- id: P01270
+  name_cn: 日野宿本阵
+  name_ja: 日野宿本陣
+  grade: 3
+  cat_id: T02-02-03
+  area_id: J35-03
+  highlight: 日野宿本阵的看点包括土方岁三、江户时代，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都日野市日野本町2-15-9
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 日野站 JR中央线 步行7分钟
+  hours: '9:30～17:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 普通费用:200日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1270/index.html
+  extra_url: https://www.city.hino.lg.jp/shisetsu/bunka/kanko/1014008.html
+  verified_at: '2026-12-20'
+- id: PC0094
+  name_cn: 旧东海道品川宿
+  name_ja: 旧東海道 品川宿
+  grade: 3
+  cat_id: T02-02-03
+  area_id: J09-06
+  highlight: 江户五街道东海道第一宿场町，北品川至青物横丁约2公里仍延续旧时窄巷肌理，保留石板路、老字号和菓子铺、品川宿交流馆与众多江户古社。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都品川区北品川1〜2丁目周辺
+  tags:
+  - 历史
+  - 古道
+  - 下町
+  - 散步
+  - 免费
+  transport: 京急本线 北品川站或新马场站 步行约2分钟
+  hours: 全天开放（品川宿交流馆10:00-18:00，周一休）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 当地观光／商店街协会
+  source_url: https://www.gltjp.com/ja/directory/item/11086/
+  verified_at: '2026-12-22'
+  aliases: Old Tokaido Shinagawa-juku 品川宿古街道
+- id: PC0095
+  name_cn: 埼玉古坟公园
+  name_ja: さきたま古墳公園
+  grade: 4
+  cat_id: T02-02-04
+  area_id: R33-02
+  highlight: 埼玉县名起源地，广阔绿地内汇聚9座5至7世纪大型古坟，包括日本最大级圆坟丸墓山古坟与出土国宝金错铭铁剑的稻荷山古坟，可亲身登顶远眺。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 埼玉県行田市大字埼玉4834
+  tags:
+  - 历史
+  - 考古
+  - 公园
+  - 赏樱
+  - 免费
+  - 一日游
+  transport: JR高崎线 吹上站 乘朝日巴士约15分钟至「产业道路」步行约15分钟；或行田站乘市内循环巴士
+  hours: 公园全天开放（史迹博物馆9:00-16:30，周一休）
+  fee: 公园免费（博物馆成人200日元）
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://sakitama-muse.spec.ed.jp/%E3%81%95%E3%81%8D%E3%81%9F%E3%81%BE%E5%8F%A4%E5%A2%B3%E5%85%AC%E5%9C%92
+  verified_at: '2026-12-22'
+  aliases: Sakitama Kofun Park Gyoda 埼玉古坟群 丸墓山古坟
+- id: P00928
+  name_cn: 阵屋迹（玉石垣）
+  name_ja: 陣屋跡（大里玉石垣）
+  grade: 3
+  cat_id: T02-02-04
+  area_id: J60-03
+  highlight: 阵屋迹（玉石垣）（考古遗址），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都八丈町大贺乡
+  tags:
+  - 传统
+  - 散步
+  - 待核交通
+  - 免费
+  fee: 免费
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/928/index.html
+  extra_url: http://www.town.hachijo.tokyo.jp/kankou_spot/okago.html#10
+  verified_at: '2026-12-20'
+- id: PC0096
+  name_cn: 下野谷遗址公园
+  name_ja: 下野谷遺跡公園
+  grade: 3
+  cat_id: T02-02-04
+  area_id: J49-01
+  highlight: 南关东规模最大的绳文时代中期环状村落国家史迹，园内原址复原数座茅草竖穴式住居与土器发掘体验广场，直观呈现四五千年前多摩台地先民生活。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都西東京市東伏見6-4
+  tags:
+  - 历史
+  - 考古
+  - 公园
+  - 亲子
+  - 免费
+  transport: 西武新宿线 东伏见站 南口 步行约7分钟
+  hours: 全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 自治体官网
+  source_url: https://www.city.nishitokyo.lg.jp/enjoy/rekishi_bunka/rekishi_bunka2/sitanoyaiseki.html
+  verified_at: '2026-12-22'
+  aliases: Shitanoya Archaeological Site Park 绳文村落遗址
+- id: PC0097
+  name_cn: 史迹武藏国分寺遗址
+  name_ja: 史跡武蔵国分寺跡
+  grade: 3
+  cat_id: T02-02-04
+  area_id: J37-03
+  highlight: 奈良时代圣武天皇敕建的武藏国官立大寺遗址，现存讲堂、金堂与七重塔原址柱础石及草坪复原区，紧邻东山道武藏路遗迹与资料馆，幽静开阔。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都国分寺市西元町1-13-10周辺
+  tags:
+  - 历史
+  - 考古
+  - 公园
+  - 散步
+  - 免费
+  transport: JR中央线・武藏野线 西国分寺站 步行约15分钟；国分寺站 南口 步行约18分钟
+  hours: 遗址公园全天开放（资料馆9:00-17:00，周一休）
+  fee: 遗址免费（资料馆成人100日元）
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 自治体官网
+  source_url: https://www.city.kokubunji.tokyo.jp/shisetsu/kouen/1005196/1004222.html
+  verified_at: '2026-12-22'
+  aliases: Musashi Kokubunji Temple Ruins 武藏国分寺迹
+- id: PC0098
+  name_cn: 猿岛要塞遗址与炮台
+  name_ja: 猿島要塞跡
+  grade: 5
+  cat_id: T02-02-05
+  area_id: R07-02
+  highlight: 东京湾唯一自然无人岛上的明治陆军红砖要塞，藤蔓缠绕的法式砌砖弹药库、幽暗隧道与露天炮台遗址宛如《天空之城》现实版，乘船10分钟即达。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横須賀市猿島1
+  tags:
+  - 历史
+  - 海岛
+  - 摄影
+  - 徒步
+  - 军事遗址
+  - 一日游
+  transport: 京急本线 横须贺中央站 步行约15分钟至三笠栈桥，乘渡轮约10分钟登岛
+  hours: 随渡轮航班开放（约8:30-17:00，冬季末班较早，恶天气停航）
+  fee: 往返渡轮+入园费成人约2000日元
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://sarushima.jp/sightseeing/
+  verified_at: '2026-12-22'
+  aliases: Sarushima Island Fortress Ruins 东京湾天空之城 猿岛炮台
+- id: PC0099
+  name_cn: 箱根关所
+  name_ja: 箱根関所
+  grade: 4
+  cat_id: T02-02-05
+  area_id: R10-04
+  highlight: 严格依据江户时代史料与发掘结果1:1复原的东海道核心关卡，完整再现大番所、牢屋、远见番所与木栅门，登上山坡眺望台可俯瞰芦之湖与鸟居。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県足柄下郡箱根町箱根1
+  tags:
+  - 历史
+  - 建筑
+  - 文化
+  - 湖景
+  - 一日游
+  transport: 箱根登山巴士「箱根关所迹」下车步行约2分钟；或芦之湖海贼船「箱根町港」步行约10分钟
+  hours: 9:00-17:00（12-2月至16:30，最终入场闭前30分）
+  fee: 成人500日元
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 当地观光／商店街协会
+  source_url: https://www.hakonenavi.jp/spot/1381
+  verified_at: '2026-12-22'
+  aliases: Hakone Sekisho Checkpoint 箱根关所迹
+- id: P00486
+  name_cn: 台场公园
+  name_ja: 台場公園
+  grade: 3
+  cat_id: T02-02-05
+  area_id: J03-08
+  highlight: 台场公园的看点包括樱花、石墙、江户时代，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区台场1丁目
+  tags:
+  - 传统
+  - 散步
+  - 樱花
+  - 海景
+  - 步行
+  transport: 台场海滨公园站 百合海鸥号 步行10分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/486/index.html
+  extra_url: https://www.tptc.co.jp/park/01_02
+  verified_at: '2026-12-20'
+- id: PC0100
+  name_cn: 观音崎炮台遗址群
+  name_ja: 観音崎砲台跡
+  grade: 3
+  cat_id: T02-02-05
+  area_id: R07-03
+  highlight: 扼守东京湾浦贺水道咽喉的日本首座西洋式近代海防要塞遗迹，北门第一、三轩家与花立等砖石炮台散落于观音崎森林步道间，可联游观音崎灯塔。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横須賀市鴨居4-1262 観音崎公園内
+  tags:
+  - 历史
+  - 军事遗址
+  - 海景
+  - 徒步
+  - 免费
+  - 一日游
+  transport: 京急本线 马堀海岸站 乘京急巴士约10分钟至「观音崎」步行即达
+  hours: 全天开放（建议白天结伴探索）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://www.kanagawa-park.or.jp/kannonzaki/
+  verified_at: '2026-12-22'
+  aliases: Kannonzaki Battery Ruins 观音崎要塞炮台
+- id: PC0101
+  name_cn: 松户户定邸
+  name_ja: 戸定邸
+  grade: 4
+  cat_id: T02-03-01
+  area_id: R19-01
+  highlight: 末代将军德川庆喜胞弟德川昭武所建的现存唯一公开德川家住居，列为国家重要文化财，全木造和式大宅连同国家名胜户定历史公园庭园视野极佳，晴日可远望富士山。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 千葉県松戸市松戸714-1
+  tags:
+  - 历史
+  - 武家建筑
+  - 庭园
+  - 室内
+  - 雨天可玩
+  - 一日游
+  transport: JR常磐线・新京成线 松户站 东口 步行约10分钟
+  hours: 9:30-17:00（最终入馆16:30，周一及年末年初休）
+  fee: 成人250日元（含历史馆联票320日元）
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 自治体官网
+  source_url: https://www.city.matsudo.chiba.jp/tojo/annai.html
+  verified_at: '2026-12-22'
+  aliases: Tojotei House Matsudo 德川昭武宅邸 户定邸
+- id: PC0102
+  name_cn: 水户弘道馆
+  name_ja: 弘道館
+  grade: 4
+  cat_id: T02-03-01
+  area_id: R50-01
+  highlight: 水户藩主德川齐昭建于1841年的日本最大规模藩校，正厅、至善堂与八卦堂等重要文化财木构保存完好，亦是末代将军德川庆喜蛰居之地，早春梅林极美。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 茨城県水戸市三の丸1-6-29
+  tags:
+  - 历史
+  - 武家建筑
+  - 赏梅
+  - 庭园
+  - 室内
+  - 一日游
+  transport: JR常磐线 水户站 北口 步行约8分钟
+  hours: 2月20日-9月30日9:00-17:00，10月1日-2月19日9:00-16:30（年末休）
+  fee: 成人400日元
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://kodokan-ibaraki.jp/
+  verified_at: '2026-12-22'
+  aliases: Kodokan Mito Water Domain School 水户藩校弘道馆
+- id: PC0103
+  name_cn: 旧因州池田屋敷表门 黑门
+  name_ja: 旧因州池田屋敷表門
+  grade: 3
+  cat_id: T02-03-01
+  area_id: J06-03
+  highlight: 原立于丸之内大名小路的鸟取藩主池田家江户上屋敷正门，移筑至东京国立博物馆正门西侧，宽阔入母屋造黑漆瓦顶与唐破风番所尽显大名威仪。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都台東区上野公園13-9 東京国立博物館構内
+  tags:
+  - 历史
+  - 武家建筑
+  - 文化财
+  - 摄影
+  - 免费
+  transport: JR上野站 公园口 步行约10分钟
+  hours: 外部全天可瞻仰（正门开启与东博开馆日联动，9:30-17:00）
+  fee: 外部免费（入内参观东博另购门票）
+  reservation: 无需预约
+  related_id: P00123
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://www.tnm.jp/modules/r_free_page/index.php?id=93
+  verified_at: '2026-12-22'
+  aliases: Kuromon Former Ikeda Clan Gate Tokyo National Museum 旧因州池田屋敷黑门
+- id: PC0104
+  name_cn: 川崎市立日本民家园
+  name_ja: 川崎市立日本民家園
+  grade: 5
+  cat_id: T02-03-02
+  area_id: R02-03
+  highlight: 生田绿地山林间的露天古建筑博物馆，移筑保存了来自东日本各地的25栋江户时代合掌造、武家门与农村歌舞伎舞台，还常设传统蓝染体验与围炉里生火。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県川崎市多摩区枡形7-1-1
+  tags:
+  - 历史
+  - 古民家
+  - 建筑
+  - 自然
+  - 摄影
+  - 一日游
+  transport: 小田急线 向丘游园站 南口 步行约13分钟
+  hours: 3-10月9:30-17:00，11-2月9:30-16:30（周一及年末年初休）
+  fee: 成人550日元
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://www.nihonminkaen.jp/
+  verified_at: '2026-12-22'
+  aliases: Japan Open-Air Folk House Museum Kawasaki 日本民家园 生田绿地
+- id: PC0105
+  name_cn: 西湖疗愈之里根场
+  name_ja: 西湖いやしの里根場
+  grade: 4
+  cat_id: T02-03-02
+  area_id: R34-02
+  highlight: 富士五湖西湖畔复原重建的约20栋传统茅草屋（兜造）聚落，晴日以富士山为背景宛如世外桃源，各栋民家内设手作体验、和服试穿与乡土资料展示。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 山梨県南都留郡富士河口湖町西湖根場2710
+  tags:
+  - 历史
+  - 古民家
+  - 富士山
+  - 摄影
+  - 文化体验
+  - 一日游
+  transport: 富士急行 河口湖站 乘绿线周游巴士约40分钟至「西湖いやしの里根场」
+  hours: 3-11月9:00-17:00，12-2月9:30-16:30
+  fee: 成人500日元
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://saikoiyashinosatonenba.jp/
+  verified_at: '2026-12-22'
+  aliases: Saiko Iyashi no Sato Nenba 西湖合掌村 根场古村
+- id: P00518
+  name_cn: 小平古里村
+  name_ja: 小平ふるさと村
+  grade: 3
+  cat_id: T02-03-02
+  area_id: J34-02
+  highlight: 小平站附近可安排小平古里村（古民家群），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都小平市天神町3-9-1
+  tags:
+  - 传统
+  - 散步
+  - 免费
+  - 步行
+  transport: 小平站 西武新宿线 南出口 步行20分钟
+  hours: '10:00～16:00 周二至周五 周六 周日 节假日 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※第3个周二'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/518/index.html
+  extra_url: http://kodaira-furusatomura.jp/
+  verified_at: '2026-12-20'
+- id: PC0106
+  name_cn: 世田谷次大夫堀公园民家园
+  name_ja: 次大夫堀公園民家園
+  grade: 3
+  cat_id: T02-03-02
+  area_id: J12-06
+  highlight: 在东京23区内原汁原味复原江户后期至明治初期农村风景的免费露天园，集结名主宅邸、茅草农舍、铁匠铺与古水渠，每日定时点燃围炉里炊烟袅袅。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都世田谷区喜多見5-27-14
+  tags:
+  - 历史
+  - 古民家
+  - 自然
+  - 免费
+  - 亲子
+  transport: 小田急线 成城学园前站 南口 步行约15分钟（或乘巴士至「次大夫堀公园前」）
+  hours: 9:30-16:30（周一及年末年初休）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 自治体官网
+  source_url: https://www.city.setagaya.lg.jp/02059/18906.html
+  verified_at: '2026-12-22'
+  aliases: Jidayubori Park Old Folk House Garden 世田谷民家园
+- id: PC0107
+  name_cn: 川越大泽家住宅
+  name_ja: 大沢家住宅
+  grade: 4
+  cat_id: T02-03-03
+  area_id: R26-01
+  highlight: 建于1792年的川越现存最古老藏造商屋，1893年川越大火中凭厚重土墙幸免于难并引领整条一番街采用防火藏造，为国家重要文化财，一楼仍作民艺商铺营业。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 埼玉県川越市元町1-15-2
+  tags:
+  - 历史
+  - 建筑
+  - 文化财
+  - 街区
+  - 免费
+  - 一日游
+  transport: 西武新宿线 本川越站 步行约12分钟；JR・东武川越站乘巴士至「札之辻」步行约2分钟
+  hours: 外观全天可赏（一楼商铺白天营业，具体以店铺为准）
+  fee: 外观免费
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 自治体官网
+  source_url: https://www.city.kawagoe.saitama.jp/kurashi/bunka/1003787/1003798/1003800/1003815.html
+  verified_at: '2026-12-22'
+  aliases: Osawa Residence Kawagoe 大泽家住宅 藏造老铺
+- id: PC0108
+  name_cn: 浅草神谷酒吧本馆
+  name_ja: 神谷バー
+  grade: 4
+  cat_id: T02-03-03
+  area_id: J06-01
+  highlight: 创立于1880年的日本首家西式酒吧，现存建于1921年的红砖风格近代洋楼为国家登录有形文化财，屹立浅草一丁目一号地标路口，招牌「电气白兰」闻名百年。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都台東区浅草1-1-1
+  tags:
+  - 历史
+  - 建筑
+  - 酒馆
+  - 复古
+  - 交通便利
+  transport: 东京Metro银座线 浅草站 3号口 出站即达
+  hours: 11:00-21:00（周二休，各楼层L.O.略异）
+  fee: 外观免费（入店消费另计）
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: http://www.kamiya-bar.com/
+  verified_at: '2026-12-22'
+  aliases: Kamiya Bar Asakusa 电气白兰 神谷酒吧
+- id: PC0109
+  name_cn: 神田甘味处竹村
+  name_ja: 甘味処 竹むら
+  grade: 4
+  cat_id: T02-03-03
+  area_id: J01-06
+  highlight: 建于1930年的东京都选定历史建筑三层木构町家，二战空袭中奇迹留存，木格窗棂与暖帘充满浓厚昭和初期下町韵味，可顺道品尝招牌炸馒头与红豆年糕汤。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区神田須田町1-19
+  tags:
+  - 历史
+  - 建筑
+  - 甜品
+  - 复古
+  - 交通便利
+  transport: 东京Metro丸之内线 淡路町站 A3口 步行约3分钟；JR神田站 步行约6分钟
+  hours: 11:00-20:00（周日、周一及节假日休，以现场公告为准）
+  fee: 外观免费（入店品尝甘味约600-1000日元）
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 自治体官网
+  source_url: https://with-tokyorekiken.metro.tokyo.lg.jp/rekiken/911/
+  verified_at: '2026-12-22'
+  aliases: Kanmidokoro Takemura Kanda 神田竹村 历史建筑甜品店
+- id: P00228
+  name_cn: 下町博物馆附属展厅“旧吉田屋酒店”
+  name_ja: したまちミュージアム付設展示場「旧吉田屋酒店」
+  grade: 3
+  cat_id: T02-03-03
+  area_id: J06-03
+  highlight: 下町博物馆附属展厅“旧吉田屋酒店”的看点包括江户时代，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区上野樱木2-10-6
+  tags:
+  - 传统
+  - 散步
+  - 免费
+  - 步行
+  - 地铁
+  transport: 根津站 东京Metro地铁千代田线 步行10分钟
+  hours: '9:30～16:30 周二至周五 周六 周日 节假日 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/228/index.html
+  extra_url: https://www.taitogeibun.net/shitamachi/
+  verified_at: '2026-12-20'
+- id: PB121
+  name_cn: 横滨红砖仓库
+  name_ja: 横浜赤レンガ倉庫
+  grade: 5
+  cat_id: T02-03-04
+  area_id: R01-01
+  highlight: 港口红砖仓库群结合历史建筑、店铺和海滨步道，适合下午到访并等到入夜。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市中区新港1-1
+  tags:
+  - 传统
+  - 散步
+  - 拍照
+  - 海景
+  - 购物
+  - 步行
+  - 待核交通
+  transport: 涩谷乘东横线往横滨方向，接港未来线至马车道站步行。
+  notes: 周边一日游候选，出行前请按日期确认往返班次与末段接驳。
+  source_name: 运营方／机构
+  source_url: https://www.yokohama-akarenga.jp/access/
+  verified_at: '2026-12-20'
+  aliases: 横滨红砖仓库 横滨红砖仓库群 Yokohama Red Brick Warehouse
+- id: PC0110
+  name_cn: 栃木冢田历史传说馆 巴波川土藏群
+  name_ja: 塚田歴史伝説館
+  grade: 3
+  cat_id: T02-03-04
+  area_id: R49-01
+  highlight: 紧邻巴波川的江户豪商百年黑漆土藏仓库群，绵延临河的黑板墙与白灰泥仓库构成栃木最上镜河景，馆内以人偶与珍藏器物生动展示昔日船运商贸史。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 栃木県栃木市倭町2-16
+  tags:
+  - 历史
+  - 仓库建筑
+  - 运河
+  - 室内
+  - 雨天可玩
+  - 一日游
+  transport: JR两毛线・东武日光线 栃木站 北口 步行约10分钟
+  hours: 9:30-16:00（周一休，遇节假日顺延）
+  fee: 待核实（成人约800日元）
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 当地观光／商店街协会
+  source_url: https://www.tochigi-kankou.or.jp/
+  verified_at: '2026-12-22'
+  aliases: Tsukada Historical Museum Tochigi 巴波川黑塀土藏
+- id: PC0111
+  name_cn: 横滨北仲砖瓦旧帝蚕仓库
+  name_ja: 北仲BRICK（旧帝蚕倉庫事務所）
+  grade: 3
+  cat_id: T02-03-04
+  area_id: R01-01
+  highlight: 建于1926年用于生丝贸易检验的旧帝国蚕丝仓库红砖建筑，经精密移筑修复后融入现代水岸广场，保留圆拱红砖外墙，内设文化演出与休闲空间。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市中区北仲通5-57-2
+  tags:
+  - 历史
+  - 仓库建筑
+  - 近代建筑
+  - 免费
+  - 一日游
+  transport: 港未来线 马车道站 2a口 步行约1分钟
+  hours: 外部全天开放（馆内商铺与空间视营业时间而定）
+  fee: 免费进入公共区
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 当地观光／商店街协会
+  source_url: https://minatomirai21.com/
+  verified_at: '2026-12-22'
+  aliases: Kitanaka Brick Former Teisan Warehouse 旧帝蚕仓库
+- id: PC0112
+  name_cn: 江户川史迹一之江名主屋敷
+  name_ja: 史跡一之江名主屋敷
+  grade: 3
+  cat_id: T02-03-05
+  area_id: J23-04
+  highlight: 江户时期新田开发名主田岛家延续十余代的珍贵茅草长屋门农家主屋，为东京都指定史迹，护城水渠、竹林与土间灶台完整重现昔日江户水乡农家格局。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都江戸川区春江町2-21-20
+  tags:
+  - 历史
+  - 传统农舍
+  - 古民家
+  - 文化财
+  transport: 都营新宿线 一之江站 乘都营巴士约8分钟至「一之江名主屋敷」；或瑞江站步行约18分钟
+  hours: 10:00-16:00（周一及年末年初休）
+  fee: 成人100日元
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 当地观光／商店街协会
+  source_url: https://iko-yo.net/facilities/21796
+  verified_at: '2026-12-22'
+  aliases: Ichinoe Nanushi Yashiki Edogawa 一之江名主屋敷
+- id: PC0113
+  name_cn: 町田药师池公园旧永井家住宅
+  name_ja: 旧永井家住宅
+  grade: 3
+  cat_id: T02-03-05
+  area_id: J32-02
+  highlight: 建于17世纪末的多摩地区最古老级茅草农舍，列为国家重要文化财，移筑至风景如画的药师池畔，无钉榫卯结构与质朴土间展现江户前期关东民居原型。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都町田市野津田町3270 薬師池公園内
+  tags:
+  - 历史
+  - 传统农舍
+  - 文化财
+  - 公园
+  - 免费
+  transport: 小田急・JR 町田站 乘神奈中巴士约25分钟至「药师池」步行约5分钟
+  hours: 9:30-16:00左右（年末年初休）
+  fee: 免费
+  reservation: 无需预约
+  related_id: P01129
+  status: 正常开放
+  source_name: 自治体官网
+  source_url: https://www.city.machida.tokyo.jp/bunka/park/shisetu/shikisai_no_mori/park01.html
+  verified_at: '2026-12-22'
+  aliases: Former Nagai House Yakushiike Park 药师池旧永井家
+- id: PC0114
+  name_cn: 练马池渊史迹公园旧内田家住宅
+  name_ja: 旧内田家住宅
+  grade: 3
+  cat_id: T02-03-05
+  area_id: J20-04
+  highlight: 建于明治20年代的典型武藏野茅草顶农舍，移筑保存于石神井池畔绿意盎然的池渊史迹公园内，免费开放入内细看粗壮榉木梁柱、围炉里与古农具。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都練馬区石神井町5-13 池淵史跡公園内
+  tags:
+  - 历史
+  - 传统农舍
+  - 古民家
+  - 免费
+  - 公园
+  transport: 西武池袋线 石神井公园站 南口 步行约15分钟
+  hours: 9:00-16:30（11-3月至16:00，周一及年末年初休）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 自治体官网
+  source_url: https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/rekishiwoshiru/rekishibunkazai/bunkazai/shozaichi-h240323.html
+  verified_at: '2026-12-22'
+  aliases: Former Uchida Residence Shakujii Park 旧内田家农舍
+- id: PC0115
+  name_cn: 三鹰市山本有三纪念馆
+  name_ja: 三鷹市山本有三記念館
+  grade: 4
+  cat_id: T02-04-01
+  area_id: J27-01
+  highlight: 作家山本有三曾居住的1926年英国风红砖壁炉洋馆，毗邻玉川上水风之散步道，室内暖炉、彩绘窗与绿茵庭园雅致清幽，极适合与吉卜力美术馆同日串联。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都三鷹市下連雀2-12-27
+  tags:
+  - 历史
+  - 文学
+  - 名人故居
+  - 洋馆
+  - 室内
+  - 雨天可玩
+  transport: JR中央・总武线 三鹰站 南口 步行约12分钟
+  hours: 9:30-17:00（周一及年末年初休）
+  fee: 成人300日元
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 自治体官网
+  source_url: https://www.city.mitaka.lg.jp/c_service/001/001673.html
+  verified_at: '2026-12-22'
+  aliases: Mitaka City Yuzo Yamamoto Memorial Museum 山本有三故居
+- id: PC0116
+  name_cn: 佐原伊能忠敬旧宅
+  name_ja: 伊能忠敬旧宅
+  grade: 4
+  cat_id: T02-04-01
+  area_id: R18-01
+  highlight: 绘制日本首幅实测全国地图的伟人伊能忠敬自17岁起生活逾三十年的故居，位于小野川樋桥旁，国家指定史迹木构店铺、书院与土藏免费开放参观。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 千葉県香取市佐原イ1900-1
+  tags:
+  - 历史
+  - 名人故居
+  - 建筑
+  - 免费
+  - 一日游
+  transport: JR成田线 佐原站 步行约12分钟
+  hours: 9:00-16:30（年末年初休）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 自治体官网
+  source_url: https://www.city.katori.lg.jp/sightseeing/meisho/rekishi/s_kyutaku.html
+  verified_at: '2026-12-22'
+  aliases: Ino Tadataka Former Residence Sawara 伊能忠敬故居
+- id: PC0117
+  name_cn: 新宿区立漱石山房纪念馆
+  name_ja: 新宿区立漱石山房記念館
+  grade: 4
+  cat_id: T02-04-01
+  area_id: J04-08
+  highlight: 建于文豪夏目漱石晚年居住九年并写就《心》《三四郎》的故居原址，逼真复原书斋「漱石山房」与回廊，附设文艺主题咖啡厅「CAFE SOSEKI」。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区早稲田南町7
+  tags:
+  - 历史
+  - 文学
+  - 名人故居
+  - 室内
+  - 雨天可玩
+  transport: 东京Metro东西线 早稻田站 1号口 步行约10分钟；神乐坂站 步行约10分钟
+  hours: 10:00-18:00（最终入馆17:30，周一及年末年初休）
+  fee: 成人300日元
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 当地观光／商店街协会
+  source_url: https://www.kanko-shinjuku.jp/spot/-/article_1821.html
+  verified_at: '2026-12-22'
+  aliases: Soseki Sanbo Memorial Museum Natsume Soseki 夏目漱石故居
+- id: P00918
+  name_cn: 子规庵
+  name_ja: 子規庵
+  grade: 3
+  cat_id: T02-04-01
+  area_id: J06-09
+  highlight: 子规庵的看点包括明治时代，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区根岸 2-5-11
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  - 现金
+  transport: 莺谷站 JR山手线 京滨东北线 北出口 步行5分钟
+  hours: '10:30～12:00 周三 周六 周日 节假日 13:00～16:00 周三 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前20分钟 / 休息日: 周一 周二 周四 周五 年末年初 ※8月为夏季定休 ※9月之后请确认官网'
+  fee: 普通费用:500日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/918/index.html
+  extra_url: https://shikian.or.jp/
+  verified_at: '2026-12-20'
+- id: PC0118
+  name_cn: 史迹足利学校
+  name_ja: 史跡足利学校
+  grade: 4
+  cat_id: T02-04-02
+  area_id: R48-02
+  highlight: 号称「日本最古老学校」的儒学圣地，战国时代曾由传教士沙勿略盛赞传回欧洲，复原的方丈木构讲堂、杏坛门与孔子庙庭园古风盎然，可体验汉诗论语抄写。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 栃木県足利市昌平町2338
+  tags:
+  - 历史
+  - 文学
+  - 文化遗迹
+  - 建筑
+  - 一日游
+  transport: JR两毛线 足利站 北口 步行约10分钟；东武伊势崎线 足利市站 步行约15分钟
+  hours: 4-9月9:00-17:00，10-3月9:00-16:30（每月第3个周三及年末休）
+  fee: 成人480日元
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 当地观光／商店街协会
+  source_url: https://www.ashikaga-kankou.jp/spot/ashikagagakko
+  verified_at: '2026-12-22'
+  aliases: Ashikaga Gakko Oldest School in Japan 足利学校遗迹
+- id: P00949
+  name_cn: 马込文士村
+  name_ja: 馬込文士村
+  grade: 3
+  cat_id: T02-04-02
+  area_id: J11-03
+  highlight: 马込文士村的看点包括大正时代、昭和时代，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都大田区南马込、山王、中央
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  transport: 大森站 JR京滨东北线 西出口 步行15分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/949/index.html
+  extra_url: https://www.magome-bunshimura.jp/
+  verified_at: '2026-12-20'
+- id: PC0119
+  name_cn: 本乡菊坂樋口一叶旧居迹
+  name_ja: 樋口一葉旧居跡
+  grade: 3
+  cat_id: T02-04-02
+  area_id: J05-02
+  highlight: 5000日元旧纸币肖像女作家樋口一叶在20岁前后清贫写作的旧居巷弄，低洼小巷至今仍保留当年她汲水的老井与昭和木屋氛围，深具东京近代文学气息。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都文京区本郷4-32付近
+  tags:
+  - 历史
+  - 文学
+  - 街巷
+  - 小众
+  - 散步
+  - 免费
+  transport: 东京Metro丸之内线・都营大江户线 本乡三丁目站 步行约5分钟
+  hours: 全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 位于居民私巷深处，探访时请保持安静、切勿窥视或拍摄民宅内部
+  source_name: 自治体官网
+  source_url: https://www.city.bunkyo.lg.jp/b014/p003778.html
+  verified_at: '2026-12-22'
+  aliases: Higuchi Ichiyo Former Residence Site Hongo Kikuzaka 樋口一叶旧居水井
+- id: PC0120
+  name_cn: 深川芭蕉采荼庵迹
+  name_ja: 採荼庵跡
+  grade: 3
+  cat_id: T02-04-02
+  area_id: J08-05
+  highlight: 俳圣松尾芭蕉1689年踏上名著《奥之细道》千里旅途的出发原点，小名木川畔立有笠帽行脚芭蕉坐像与石碑，适合与清澄白河芭蕉纪念馆连线寻访。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区深川1-11（海辺橋橋台地）
+  tags:
+  - 历史
+  - 文学
+  - 小众
+  - 散步
+  - 免费
+  transport: 东京Metro半藏门线・都营大江户线 清澄白河站 步行约7分钟
+  hours: 全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 自治体官网
+  source_url: https://www.city.koto.lg.jp/103020/bunkasports/bunka/bunkazaisiseki/shiseki/16022.html
+  verified_at: '2026-12-22'
+  aliases: Saitoan Site Matsuo Basho 奥之细道出发地 采荼庵迹
+- id: P00358
+  name_cn: 东京都慰灵堂
+  name_ja: 東京都慰霊堂
+  grade: 3
+  cat_id: T02-04-03
+  area_id: J07-03
+  highlight: 两国站附近可安排东京都慰灵堂（战争与和平纪念地），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都墨田区横网2-3-25
+  tags:
+  - 传统
+  - 散步
+  - 免费
+  - 步行
+  transport: 两国站 大江户线 A1出口 步行2分钟
+  hours: '9:00～16:30 周一至周五 周六 周日 节假日 / 休息日: 年末年初'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/358/index.html
+  extra_url: https://tokyoireikyoukai.or.jp/ireidou/history.html
+  verified_at: '2026-12-20'
+- id: P00951
+  name_cn: 归还者们的记忆博物馆（平和祈念展示资料馆）
+  name_ja: 平和祈念展示資料館
+  grade: 3
+  cat_id: T02-04-03
+  area_id: J04-02
+  highlight: 都厅前站附近可安排归还者们的记忆博物馆（平和祈念展示资料馆）（战争与和平纪念地），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新宿区西新宿2-6-1 新宿住友大厦33楼
+  tags:
+  - 传统
+  - 散步
+  - 免费
+  - 步行
+  transport: 都厅前站 都营大江户线 A2出口 步行3分钟
+  hours: '9:30～17:30 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 大楼全馆闭馆日'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/951/index.html
+  extra_url: https://www.heiwakinen.go.jp/english-index/
+  verified_at: '2026-12-20'
+- id: P00961
+  name_cn: 活动·展览馆“女性战争与和平资料馆”（wam）
+  name_ja: アクティブ・ミュージアム「女たちの戦争と平和資料館」（wam）
+  grade: 3
+  cat_id: T02-04-03
+  area_id: J04-08
+  highlight: 早稻田站附近可安排活动·展览馆“女性战争与和平资料馆”（wam）（战争与和平纪念地），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新宿区西早稻田2-3-18 AVACO大厦2楼
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  - 现金
+  transport: 早稻田站 东西线 3B出口 步行5分钟
+  hours: '13:00～18:00 周一 周五 周六 周日 / 休息日: 周二 周三 周四 年末年初 不定期休息 ※换展期间'
+  fee: 普通费用:500日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/961/index.html
+  extra_url: https://wam-peace.org/en/
+  verified_at: '2026-12-20'
+- id: P01180
+  name_cn: 继承馆（战争伤员史料馆）
+  name_ja: しょうけい館 戦傷病者史料館
+  grade: 3
+  cat_id: T02-04-03
+  area_id: J01-10
+  highlight: 九段下站附近可安排继承馆（战争伤员史料馆）（战争与和平纪念地），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都千代田区 九段北1-11-5 GREEN OAK九段2楼
+  tags:
+  - 传统
+  - 散步
+  - 免费
+  - 步行
+  transport: 九段下站 东西线 半藏门线 都营新宿线 7号出口 步行3分钟
+  hours: '10:00～17:30 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1180/index.html
+  extra_url: https://www.shokeikan.go.jp/
+  verified_at: '2026-12-20'
+- id: PC0121
+  name_cn: 千鸟渊战殁者墓苑
+  name_ja: 千鳥ヶ淵戦没者墓苑
+  grade: 3
+  cat_id: T02-04-03
+  area_id: J01-10
+  highlight: 皇居千鸟渊绿道畔的国立无宗教追悼园，安放二战海外无名战殁者遗骨，六角堂造型简洁庄严，四周古樱成荫，与邻近繁杂街区形成肃穆宁静的对照。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区三番町2
+  tags:
+  - 历史
+  - 和平纪念
+  - 免费
+  - 散步
+  - 交通便利
+  transport: 东京Metro东西线・半藏门线・都营新宿线 九段下站 2号口 步行约10分钟
+  hours: 4-9月9:00-17:00，10-3月9:00-16:30（全年无休）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://boen.or.jp/access/
+  verified_at: '2026-12-22'
+  aliases: Chidorigafuchi National Cemetery 千鸟渊墓苑
+- id: PC0122
+  name_cn: 伊豆大岛博物馆 GEONOS
+  name_ja: 伊豆大島ミュージアム ジオノス
+  grade: 4
+  cat_id: T02-04-04
+  area_id: J54-01
+  highlight: 由原伊豆大岛火山博物馆全面翻新升级的地质灾害与岛屿文化馆，以震撼影像与熔岩标本回顾1986年三原山全岛避难喷发史，深度解读人与活火山共存之道。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都大島町元町神田屋敷617
+  tags:
+  - 灾害纪念
+  - 火山
+  - 博物馆
+  - 室内
+  - 雨天可玩
+  - 离岛
+  transport: 元町港 步行约15分钟或乘大岛巴士约5分钟至「元町港・ジオノス」
+  hours: 9:30-16:30（最终入馆16:00，不定休以官网为准）
+  fee: 成人820日元
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://izuoshima-geo.org/know/shisetsu.html
+  verified_at: '2026-12-22'
+  aliases: Izu Oshima Museum Geonos Volcano Museum 伊豆大岛火山博物馆
+- id: P01257
+  name_cn: 东京都复兴纪念馆
+  name_ja: 東京都復興記念館
+  grade: 3
+  cat_id: T02-04-04
+  area_id: J07-03
+  highlight: 两国站附近可安排东京都复兴纪念馆（灾害纪念地），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都墨田区横网2-3-25
+  tags:
+  - 传统
+  - 散步
+  - 免费
+  - 步行
+  transport: 两国站 大江户线 总武线 A1出口 步行2分钟
+  hours: '9:00～17:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1257/index.html
+  extra_url: https://tokyoireikyoukai.or.jp/index.html
+  verified_at: '2026-12-20'
+- id: P00432
+  name_cn: 青山灵园
+  name_ja: 青山霊園
+  grade: 3
+  cat_id: T02-04-05
+  area_id: J03-07
+  highlight: 青山灵园的看点包括樱花，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区南青山2-32-2
+  tags:
+  - 传统
+  - 散步
+  - 樱花
+  - 步行
+  - 地铁
+  transport: 外苑前站 东京Metro地铁银座线 步行10分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/432/index.html
+  extra_url: https://www.tokyo-park.or.jp/reien/aoyama/
+  verified_at: '2026-12-20'
+- id: P00677
+  name_cn: 谷中陵园
+  name_ja: 谷中霊園
+  grade: 3
+  cat_id: T02-04-05
+  area_id: J06-05
+  highlight: 谷中陵园的看点包括涩泽荣一、樱花、明治时代，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区谷中7-5-24
+  tags:
+  - 传统
+  - 散步
+  - 樱花
+  - 步行
+  transport: 日暮里站 JR线 京成线 日暮里・舍人线 步行5分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/677/index.html
+  extra_url: https://www.tokyo-park.or.jp/reien/yanaka/index.html
+  verified_at: '2026-12-20'
+- id: P00852
+  name_cn: 多磨灵园
+  name_ja: 多磨霊園
+  grade: 3
+  cat_id: T02-04-05
+  area_id: J29-01
+  highlight: 多磨灵园的看点包括樱花，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都府中市多磨町4-628
+  tags:
+  - 传统
+  - 散步
+  - 樱花
+  - 步行
+  transport: 多磨站 西武多摩川线 步行5分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/852/index.html
+  extra_url: https://www.tokyo-park.or.jp/reien/tama/
+  verified_at: '2026-12-20'
+- id: P01104
+  name_cn: 染井灵园
+  name_ja: 染井霊園
+  grade: 3
+  cat_id: T02-04-05
+  area_id: J16-06
+  highlight: 染井灵园的看点包括樱花，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都丰岛区驹込5-5-1
+  tags:
+  - 传统
+  - 散步
+  - 樱花
+  - 免费
+  - 步行
+  transport: 巢鸭站 JR线 步行10分钟
+  hours: '8:30～17:30 周一至周五 周六 周日 节假日 / 休息日: 年末年初'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1104/index.html
+  extra_url: https://www.tokyo-park.or.jp/reien/somei/
+  verified_at: '2026-12-20'
+- id: PC0123
+  name_cn: 轻井泽高原教会
+  name_ja: 軽井沢高原教会
+  grade: 5
+  cat_id: T02-05-01
+  area_id: R59-02
+  highlight: 源起1921年星野游学堂的森林三角形木造教堂，隐于中轻井泽青翠针叶林间，木质梁柱散发温暖质感，夏夜与圣诞期间点亮数千支灯笼浪漫至极。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 長野県北佐久郡軽井沢町星野
+  tags:
+  - 教堂
+  - 建筑
+  - 自然
+  - 浪漫
+  - 免费
+  - 一日游
+  transport: 信浓铁道 中轻井泽站 北口 步行约17分钟或乘星野接驳巴士直达
+  hours: 10:00-17:00（婚礼举行期间暂不开放入内）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 遇新人婚礼时教堂内部暂停开放，可参观牧师馆或先游览邻近石之教堂
+  source_name: 运营方／机构
+  source_url: https://www.karuizawachurch.org/
+  verified_at: '2026-12-22'
+  aliases: Karuizawa Kogen Church 星野高原教堂
+- id: P00007
+  name_cn: 东京大教堂关口教会
+  name_ja: 東京カテドラル聖マリア大聖堂
+  grade: 4
+  cat_id: T02-05-01
+  area_id: J05-07
+  highlight: 东京大教堂关口教会的看点包括丹下健三，适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都文京区关口3-16-15
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  transport: 护国寺站 有乐町线 6号出口 步行10分钟
+  hours: 9:00～17:00
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/7/index.html
+  extra_url: https://catholic-sekiguchi.jp/
+  verified_at: '2026-12-20'
+- id: PC0124
+  name_cn: 东京复活大圣堂 尼古拉堂
+  name_ja: 東京復活大聖堂（ニコライ堂）
+  grade: 4
+  cat_id: T02-05-01
+  area_id: J01-09
+  highlight: 1891年落成的日本最大拜占庭复兴风格东正教大教堂，绿铜圆顶矗立御茶之水高台，列为国家重要文化财，午后指定时段可入内瞻仰肃穆圣像壁与穹顶。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区神田駿河台4-1-3
+  tags:
+  - 教堂
+  - 建筑
+  - 历史
+  - 文化财
+  - 室内
+  - 交通便利
+  transport: JR中央・总武线 御茶之水站 圣桥口 步行约2分钟；东京Metro 新御茶之水站 步行约2分钟
+  hours: 4-9月13:00-16:00，10-3月13:00-15:30（周一及教会仪式日休）
+  fee: 拜观献金300日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 圣堂内严禁摄影、录像，请脱帽并保持安静
+  source_name: 运营方／机构
+  source_url: https://nikolaido.org/
+  verified_at: '2026-12-22'
+  aliases: Holy Resurrection Cathedral Nikolai-do 尼古拉堂 御茶之水大教堂
+- id: P00097
+  name_cn: 天主教神田教堂
+  name_ja: カトリック神田教会
+  grade: 3
+  cat_id: T02-05-01
+  area_id: J01-06
+  highlight: 神保町站附近可安排天主教神田教堂（教堂），适合顺着参访路线了解地方沿革。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都千代田区 西神田1-1-12
+  tags:
+  - 传统
+  - 散步
+  - 步行
+  - 地铁
+  transport: 神保町站 东京Metro地铁半藏门线 都营三田线 都营新宿线 A5出口 步行7分钟
+  hours: 10:00～16:00 周二至周五 周六 9:00～16:00 周日 ※因季节或时期而有所变动
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/97/index.html
+  extra_url: https://catholickandachurch.org/en/
+  verified_at: '2026-12-20'
+- id: PR036
+  name_cn: 轻井泽圣保罗天主教堂
+  name_ja: 軽井沢聖パウロカトリック教会
+  grade: 3
+  cat_id: T02-05-01
+  area_id: R59-01
+  highlight: 商业街附近可看木构教堂，遇礼拜请保留安静空间。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 长野县轻井泽町 · 軽井沢聖パウロカトリック教会
+  map_url: https://www.google.com/maps/search/?api=1&query=%E8%BB%BD%E4%BA%95%E6%B2%A2%E8%81%96%E3%83%91%E3%82%A6%E3%83%AD%E3%82%AB%E3%83%88%E3%83%AA%E3%83%83%E3%82%AF%E6%95%99%E4%BC%9A%20%E9%95%BF%E9%87%8E%E5%8E%BF
+  tags:
+  - 传统
+  - 散步
+  - 待核交通
+  - 步行
+  - 新干线
+  - 巴士
+  transport: 东京站搭北陆新干线约1小时，旧轻井泽另转巴士或步行。
+  notes: 已核常规去程，返程班次与末段接驳待按出行日确认。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/destinations/beyond-tokyo/karuizawa.html
+  verified_at: '2026-12-20'
+- id: PC0125
+  name_cn: 东京大清真寺
+  name_ja: 東京ジャーミイ・ディヤーナト トルコ文化センター
+  grade: 5
+  cat_id: T02-05-02
+  area_id: J13-04
+  highlight: 日本规模最宏伟的奥斯曼土耳其风格清真寺，穹顶与繁复几何彩绘玻璃光影璀璨，欢迎非穆斯林访客免费参观，周末设免费导览并附土耳其文化市集。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区大山町1-19
+  tags:
+  - 宗教建筑
+  - 清真寺
+  - 建筑
+  - 文化
+  - 室内
+  - 雨天可玩
+  - 免费
+  transport: 小田急线・东京Metro千代田线 代代木上原站 步行约5分钟
+  hours: 10:00-18:00（周五礼拜时段等局部调整，以官网为准）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 入内需端庄着装，女性进入礼拜堂需佩戴头巾（现场提供免费借用）
+  source_name: 运营方／机构
+  source_url: https://tokyocamii.org/ja/visit/
+  verified_at: '2026-12-22'
+  aliases: Tokyo Camii Diyanet Turkish Culture Center 代代木上原清真寺
+- id: PC0126
+  name_cn: 大塚清真寺
+  name_ja: マスジド大塚
+  grade: 3
+  cat_id: T02-05-02
+  area_id: J16-03
+  highlight: 创立于1999年的丰岛区社区型核心清真寺，由日本伊斯兰文化信托运营，不仅服务周边多元穆斯林社群，亦积极开展社区赈济与跨文化交流参观。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区南大塚3-42-7
+  tags:
+  - 宗教建筑
+  - 清真寺
+  - 多元文化
+  - 免费
+  transport: JR山手线 大塚站 南口 步行约3分钟
+  hours: 礼拜时间外可咨询静肃参观（建议提前联系预约）
+  fee: 免费
+  reservation: 建议预约
+  status: 正常开放
+  notes: 为日常活跃礼拜场所，参访前宜提前联络并着装得体
+  source_name: 运营方／机构
+  source_url: https://islam.or.jp/
+  verified_at: '2026-12-22'
+  aliases: Masjid Otsuka Japan Islamic Trust 大塚清真寺
+- id: PC0127
+  name_cn: 御徒町清真寺
+  name_ja: マスジド・アッサラーム 御徒町
+  grade: 3
+  cat_id: T02-05-02
+  area_id: J06-04
+  highlight: 毗邻上野御徒町与秋叶原商圈的都市清真寺，周边清真餐厅云集，建筑外观带有淡雅伊斯兰拱窗元素，是东京东部最具代表性的穆斯林礼拜中心之一。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都台東区台東4-6-7
+  tags:
+  - 宗教建筑
+  - 清真寺
+  - 多元文化
+  - 免费
+  - 交通便利
+  transport: JR山手线 御徒町站 步行约5分钟；东京Metro日比谷线 仲御徒町站 步行约2分钟
+  hours: 每日随五次礼拜开放，访客参观建议避开礼拜高峰并现场询问
+  fee: 免费
+  status: 正常开放
+  notes: 请尊重礼拜秩序，避免在礼拜进行中拍照或喧哗
+  source_name: 当地观光／商店街协会
+  source_url: https://halalgourmet.jp/blog/2026/11/19/akihabara-muslim-friendly-food-and-mosques/
+  verified_at: '2026-12-22'
+  aliases: Masjid As-Salaam Okachimachi 上野御徒町清真寺
+- id: PC0128
+  name_cn: 横滨关帝庙
+  name_ja: 横浜関帝廟
+  grade: 4
+  cat_id: T02-05-03
+  area_id: R01-02
+  highlight: 横滨中华街创立逾160年的传统道教庙宇，供奉忠义商神关圣帝君，雕龙石柱、琉璃瓦檐与金碧辉煌牌楼极具闽粤工艺之美，入夜灯火通明尤为华丽。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市中区山下町140
+  tags:
+  - 宗教建筑
+  - 历史
+  - 中华文化
+  - 摄影
+  - 免费
+  - 一日游
+  transport: 港未来线 元町・中华街站 3号口 步行约6分钟；JR石川町站 步行约7分钟
+  hours: 9:00-19:00
+  fee: 院内免费（购买线香入本殿参拜500日元）
+  reservation: 无需预约
+  related_id: PR003
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://yokohama-kanteibyo.com/
+  verified_at: '2026-12-22'
+  aliases: Yokohama Kanteibyo Guan Yu Temple 横滨中华街关帝庙
+- id: PC0129
+  name_cn: 横滨妈祖庙
+  name_ja: 横浜媽祖廟
+  grade: 4
+  cat_id: T02-05-03
+  area_id: R01-02
+  highlight: 2006年横滨开港150周年之际于中华街南侧落成的道教海神庙，色彩绚丽的剪黏飞檐与五柱线香台湾式参拜仪式别具一格，求姻缘与平安口碑极佳。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市中区山下町136
+  tags:
+  - 宗教建筑
+  - 中华文化
+  - 摄影
+  - 免费
+  - 一日游
+  transport: 港未来线 元町・中华街站 3号口 步行约3分钟
+  hours: 9:00-19:00
+  fee: 院内免费（本殿参拜或购线香100-500日元）
+  reservation: 无需预约
+  related_id: PR003
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: http://www.yokohama-masobyo.jp/
+  extra_url: https://www.welcome.city.yokohama.jp/chinatown/
+  verified_at: '2026-12-22'
+  aliases: Yokohama Ma Zhu Miao 天后宫 横滨妈祖庙
+- id: PC0130
+  name_cn: 东京妈祖庙
+  name_ja: 東京媽祖廟
+  grade: 3
+  cat_id: T02-05-03
+  area_id: J04-04
+  highlight: 隐身于新大久保百人町街区的四层楼道教妈祖庙，2013年由在日华侨建起，自一楼顺道拜至顶层妈祖殿、月下老人与观音厅，香火鼎盛且充满闽台风情。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区百人町1-24-12
+  tags:
+  - 宗教建筑
+  - 中华文化
+  - 小众
+  - 免费
+  - 交通便利
+  transport: JR中央・总武线 大久保站 南口 步行约1分钟；JR新大久保站 步行约4分钟
+  hours: 9:00-18:00
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 当地观光／商店街协会
+  source_url: https://san-tatsu.jp/articles/88252/
+  verified_at: '2026-12-22'
+  aliases: Tokyo Mazu Temple 新宿妈祖庙 大久保妈祖庙

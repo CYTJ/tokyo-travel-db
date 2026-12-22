@@ -1,0 +1,1952 @@
+- id: PB151
+  name_cn: 东京站丸之内站舍
+  name_ja: 東京駅 丸の内駅舎
+  grade: 5
+  cat_id: T15-01-01
+  area_id: J01-01
+  highlight: 从站前广场看红砖立面，再走近南北圆顶观察穹顶细节，可串联丸之内仲通和皇居外苑。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区丸の内1丁目 東京駅丸の内側
+  tags:
+  - 学习
+  - 拍照
+  transport: 东京站丸之内侧
+  source_name: 运营方／机构
+  source_url: https://www.tokyostationcity.com/learning/
+  verified_at: '2026-12-20'
+  aliases: 东京车站 东京站红砖站舍 Tokyo Station 东京火车站
+- id: P01840
+  name_cn: 大泉学园站
+  name_ja: 大泉学園駅
+  grade: 3
+  cat_id: T15-01-01
+  area_id: J20-05
+  highlight: 大泉学园站附近可安排大泉学园站（特色车站），喜欢交通或产业史可留时间细看。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都练马区东大泉1-29-7
+  tags:
+  - 学习
+  transport: 大泉学园站 西武池袋线 剪票口内
+  hours: '休息日: 全年无休'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1840/index.html
+  extra_url: https://animation-nerima.jp/map/
+  verified_at: '2026-12-20'
+- id: P01841
+  name_cn: 京成电铁 四木站
+  name_ja: 京成電鉄・四ツ木駅
+  grade: 3
+  cat_id: T15-01-01
+  area_id: J22-01
+  highlight: 京成电铁 四木站的看点包括足球、动漫，喜欢交通或产业史可留时间细看。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都葛饰区四木1-1-1
+  tags:
+  - 学习
+  - 步行
+  transport: 四木站 京成押上线 步行0分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1841/index.html
+  extra_url: https://www.keisei.co.jp/campaign/
+  verified_at: '2026-12-20'
+- id: PC0879
+  name_cn: 京王高尾山口站
+  name_ja: 高尾山口駅
+  grade: 3
+  cat_id: T15-01-01
+  area_id: J24-03
+  highlight: 隈研吾以多摩产杉木打造的木结构山岳玄关站舍，屋顶呼应药王院参道杉木林，出站即可衔接高尾山缆车与温泉。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都八王子市高尾町2241
+  tags:
+  - 建筑
+  - 交通
+  - 户外
+  - 自然
+  - 步行
+  transport: 京王高尾线 高尾山口站直达
+  hours: 首班车至末班车
+  fee: 免费（进站需车票）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 红叶季周末站前人流密集
+  source_name: 自治体官网
+  source_url: https://www.rinya.maff.go.jp/j/kikaku/forest_act_challenge/report2025_01.html
+  verified_at: '2026-12-22'
+  aliases: Takaosanguchi Station 京王高尾山口 高尾山车站
+- id: PC0880
+  name_cn: 高轮Gateway站
+  name_ja: 高輪ゲートウェイ駅
+  grade: 3
+  cat_id: T15-01-01
+  area_id: J03-10
+  highlight: 隈研吾团队设计的折纸膜结构木顶站舍，自然采光通透，站内设有无人便利店与观景露台，可连同站前新街区一起参观。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区港南2-1-220
+  tags:
+  - 建筑
+  - 交通
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR山手线、京滨东北线 高轮Gateway站直达
+  hours: 首班车至末班车（站内商铺以各店为准）
+  fee: 入站需车票或入场券（站外免费）
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 运营方／机构
+  source_url: https://www.takanawagateway-city.com/facilities/
+  verified_at: '2026-12-22'
+  aliases: Takanawa Gateway Station 高轮门户站 隈研吾车站
+- id: P00069
+  name_cn: 羽田机场第3航站楼
+  name_ja: 羽田空港第3ターミナル
+  grade: 3
+  cat_id: T15-01-02
+  area_id: J11-01
+  highlight: 羽田机场第3航站附近可安排羽田机场第3航站楼（机场航站楼），喜欢交通或产业史可留时间细看。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都大田区羽田机场2-6-5
+  tags:
+  - 学习
+  - 步行
+  transport: 羽田机场第3航站楼站 京急线 步行1分钟
+  hours: '※因店铺、设施或楼层而异 ※24小时营业 / 休息日: 全年无休'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/69/index.html
+  extra_url: https://tokyo-haneda.com/zh-CHS/
+  verified_at: '2026-12-20'
+- id: PC0881
+  name_cn: 羽田机场第1航站楼
+  name_ja: 羽田空港第1ターミナル
+  grade: 3
+  cat_id: T15-01-02
+  area_id: J11-01
+  highlight: 以日航国内线为主的航站楼，六层及屋顶展望台视野开阔，晴日可远眺富士山与A跑道起降，楼内土特产与航空周边齐全。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都大田区羽田空港3-3-2
+  tags:
+  - 观景
+  - 交通
+  - 室内
+  - 雨天可玩
+  - 亲子
+  transport: 东京单轨电车 羽田机场第1航站楼站直达；京急线 第1·第2航站楼站步行约3分钟
+  hours: 航站楼5:00-24:00；展望台6:30-22:00
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 恶劣天气时展望台可能临时关闭
+  source_name: 运营方／机构
+  source_url: https://tokyo-haneda.com/
+  verified_at: '2026-12-22'
+  aliases: Haneda Airport Terminal 1 HND T1 羽田第一航站楼
+- id: PC0882
+  name_cn: 羽田机场第2航站楼
+  name_ja: 羽田空港第2ターミナル
+  grade: 3
+  cat_id: T15-01-02
+  area_id: J11-01
+  highlight: 全日空主力航站楼，五层室内外展望台面向东京湾与C跑道，夜间设有星光灯饰与机场餐厅，适合傍晚看飞机起降。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都大田区羽田空港3-4-2
+  tags:
+  - 观景
+  - 夜景
+  - 交通
+  - 室内
+  - 亲子
+  transport: 东京单轨电车 羽田机场第2航站楼站直达；京急线 第1·第2航站楼站步行约3分钟
+  hours: 航站楼5:00-24:00；展望台6:30-22:00
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 恶劣天气时室外展望台可能临时关闭
+  source_name: 运营方／机构
+  source_url: https://tokyo-haneda.com/
+  verified_at: '2026-12-22'
+  aliases: Haneda Airport Terminal 2 HND T2 羽田第二航站楼
+- id: PC0883
+  name_cn: 成田国际机场第1航站楼
+  name_ja: 成田国際空港 第1ターミナル
+  grade: 2
+  cat_id: T15-01-02
+  area_id: R17-02
+  highlight: 成田机场主力国际航站楼，五层免费展望台紧邻4000米A跑道，可近距离拍摄大型宽体客机起降，四层商店街适合候机逛买。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 千葉県成田市三里塚御料牧場1-1
+  tags:
+  - 观景
+  - 交通
+  - 室内
+  - 购物
+  - 亲子
+  transport: JR、京成电铁 成田机场站直达
+  hours: 航站楼24小时；展望台7:00-21:00（冬季7:00-20:30）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 雷雨强风时展望台可能临时封闭
+  source_name: 运营方／机构
+  source_url: https://www.narita-airport.jp/ja/
+  verified_at: '2026-12-22'
+  aliases: Narita International Airport Terminal 1 NRT T1 成田第一航站楼
+- id: PC0884
+  name_cn: 成田国际机场第2航站楼
+  name_ja: 成田国際空港 第2ターミナル
+  grade: 2
+  cat_id: T15-01-02
+  area_id: R17-02
+  highlight: 日航及寰宇一家航司主要使用航站楼，四层南北两侧均设免费参观露台，可俯瞰停机坪作业流程并逛四层免税前商业街。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 千葉県成田市古込1-1
+  tags:
+  - 观景
+  - 交通
+  - 室内
+  - 购物
+  - 亲子
+  transport: JR、京成电铁 机场第2大楼站直达
+  hours: 航站楼24小时；参观露台7:00-21:00（冬季7:00-20:30）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 恶劣天气时参观露台可能临时关闭
+  source_name: 运营方／机构
+  source_url: https://www.narita-airport.jp/ja/
+  verified_at: '2026-12-22'
+  aliases: Narita International Airport Terminal 2 NRT T2 成田第二航站楼
+- id: P00265
+  name_cn: 水上巴士 浅草乘船码头
+  name_ja: 水上バス 浅草乗船場
+  grade: 4
+  cat_id: T15-01-03
+  area_id: J06-01
+  highlight: 从浅草寺步行到隅田川乘船，可以由水面看沿岸桥梁。先查航线和发船时间。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区花川户1-1-1
+  tags:
+  - 学习
+  - 步行
+  - 地铁
+  - 信用卡
+  transport: 浅草站 东京Metro地铁银座线 步行1分钟
+  hours: '10:00～17:15 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前05分钟 / 休息日: ※遇恶劣天气、防灾演习或举办河川及港湾活动时可能暂停运营'
+  fee: 费用因体验内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/265/index.html
+  extra_url: https://www.suijobus.co.jp/en/
+  verified_at: '2026-12-20'
+- id: P00485
+  name_cn: 竹芝客船总站
+  name_ja: 竹芝客船ターミナル
+  grade: 4
+  cat_id: T15-01-03
+  area_id: J03-04
+  highlight: 竹芝站附近可安排竹芝客船总站（观光码头），喜欢交通或产业史可留时间细看。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区海岸1-16-3 竹芝桟桥
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  transport: 竹芝站 百合海鸥号 步行1分钟
+  hours: '7:00～22:00 ※因季节或时期而有所变动 / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/485/index.html
+  extra_url: https://www.tptc.co.jp/terminal/guide/takeshiba
+  verified_at: '2026-12-20'
+- id: P00266
+  name_cn: 水上巴士 丰洲乘船码头
+  name_ja: 水上バス 豊洲乗船場
+  grade: 3
+  cat_id: T15-01-03
+  area_id: J08-01
+  highlight: 丰洲海边的水上交通入口，适合用船程连接商业区和浅草。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区丰洲2-4-9
+  tags:
+  - 学习
+  - 步行
+  - 地铁
+  transport: 丰洲站 东京Metro地铁有乐町线 步行5分钟
+  hours: '10:00～16:40 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前05分钟 / 休息日: 年末年初 ※每月第2个周二及第二天'
+  fee: 费用因体验内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/266/index.html
+  extra_url: https://www.suijobus.co.jp/en/
+  verified_at: '2026-12-20'
+- id: P00357
+  name_cn: 水上巴士 日之出栈桥乘船码头
+  name_ja: 水上バス 日の出桟橋乗船場
+  grade: 3
+  cat_id: T15-01-03
+  area_id: J03-04
+  highlight: 从日之出栈桥接入湾区水上路线，适合想从水面看东京湾的人。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区海岸2-7-104
+  tags:
+  - 学习
+  - 步行
+  transport: 滨松町站 JR山手线 南出口 步行8分钟
+  hours: '9:15～17:30 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前05分钟 / 休息日: 周二 第2个周二及第二天停驶'
+  fee: 费用因体验内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/357/index.html
+  extra_url: https://www.suijobus.co.jp/en/
+  verified_at: '2026-12-20'
+- id: PC0885
+  name_cn: JR东海 大井车辆基地
+  name_ja: 大井車両基地
+  grade: 3
+  cat_id: T15-01-04
+  area_id: J09-04
+  highlight: 东海道新干线在东京的大型车辆基地群，从大井中央陆桥人行道可一览数十列N700S新干线并排停靠的壮观画面。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都品川区八潮3-2-92
+  tags:
+  - 铁道
+  - 观景
+  - 户外
+  - 亲子
+  - 免费
+  transport: 东京单轨电车 大井赛马场前站 步行约12分钟
+  hours: 外部跨线桥全天可观景（基地内部仅特定活动开放）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 仅限公道与陆桥安全区域眺望拍摄，严禁进入基地内部
+  source_name: 多源信息
+  source_url: https://iko-yo.net/facilities/24037
+  verified_at: '2026-12-22'
+  aliases: Oi Shinkansen Depot Tokyo Shinkansen Depot 新干线大井基地
+- id: PC0886
+  name_cn: 荒川电车营业所（都电回忆广场）
+  name_ja: 都電おもいで広場（荒川電車営業所）
+  grade: 3
+  cat_id: T15-01-04
+  area_id: J18-04
+  highlight: 位于都电荒川线车辆基地内，可近距离看现役路面电车进出车库，广场免费展出5500形与7500形两辆复古名车并可登车参观。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都荒川区西尾久8-33-7
+  tags:
+  - 铁道
+  - 亲子
+  - 户外
+  - 免费
+  - 步行
+  transport: 东京樱花电车（都电荒川线） 荒川车库前停留场 步行约1分钟
+  hours: 周末及节假日10:00-16:00（年末年始休）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 仅周末及节假日开放车厢内部参观，平日可于外部观看车库
+  source_name: 运营方／机构
+  source_url: https://www.kotsu.metro.tokyo.jp/toden/kanren/omoide.html
+  verified_at: '2026-12-22'
+  aliases: Toden Omoide Hiroba Arakawa Tram Depot 都电荒川车库 荒川车库
+- id: PC0887
+  name_cn: JR东日本 尾久车辆中心
+  name_ja: JR東日本 尾久車両センター
+  grade: 2
+  cat_id: T15-01-04
+  area_id: J17-04
+  highlight: JR东日本主力客车与在来线列车停放检修基地，从上中里侧跨线天桥与周边公道可俯瞰多条股道列车编组与调车作业。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都北区上中里2-43-1
+  tags:
+  - 铁道
+  - 观景
+  - 户外
+  - 免费
+  - 步行
+  transport: JR宇都宫线·高崎线 尾久站 步行约5分钟；JR京滨东北线 上中里站 步行约8分钟
+  hours: 周边公道全天可观景（基地内部仅特定开放日入内）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 平时仅限外围公道与天桥观赏，年度开放日需提前查公告
+  source_name: 多源信息
+  source_url: https://iko-yo.net/facilities/4023
+  verified_at: '2026-12-22'
+  aliases: Oku Rolling Stock Center 尾久车库 尾久车辆基地
+- id: PC0888
+  name_cn: 东京单轨电车 昭和岛车辆基地
+  name_ja: 東京モノレール 昭和島車両基地
+  grade: 2
+  cat_id: T15-01-04
+  area_id: J11-01
+  highlight: 东京单轨电车核心检车与检修基地，在昭和岛站站台及西口道路可近距离看跨座式单轨列队停放与快速列车高速通过。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 東京都大田区昭和島2-1-2
+  tags:
+  - 铁道
+  - 观景
+  - 户外
+  - 亲子
+  - 免费
+  transport: 东京单轨电车 昭和岛站 步行约2分钟
+  hours: 外部全天可观景（基地内见学仅限不定期预约活动）
+  fee: 免费（站台观赏需车票）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 仅普通列车停靠昭和岛站，基地内部非公开区域不可擅入
+  source_name: 运营方／机构
+  source_url: https://www.tokyo-monorail.co.jp/
+  verified_at: '2026-12-22'
+  aliases: Showajima Depot Tokyo Monorail Yard 昭和岛车辆区
+- id: PC0889
+  name_cn: 旧新桥停车场 铁道历史展示室
+  name_ja: 旧新橋停車場 鉄道歴史展示室
+  grade: 4
+  cat_id: T15-01-05
+  area_id: J03-06
+  highlight: 按1872年日本首条铁路起点站原址复原站舍，展示当年石砌站台遗构、零公里起点标志与近代铁道史料，免费开放。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区東新橋1-5-3
+  tags:
+  - 历史
+  - 铁道
+  - 室内
+  - 雨天可玩
+  - 免费
+  transport: JR、东京地铁 新桥站 步行约5分钟；百合海鸥号 汐留站 步行约3分钟
+  hours: 10:00-17:00（16:45截止入馆）；周一及年末年始休
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 周一逢节假日则开馆、次日休馆
+  source_name: 运营方／机构
+  source_url: https://www.ejrcf.or.jp/shinbashi/
+  verified_at: '2026-12-22'
+  aliases: Old Shimbashi Station Railway History Exhibition Hall 旧新桥站
+- id: PC0890
+  name_cn: 横滨汽车道（旧临港铁道遗址）
+  name_ja: 汽車道
+  grade: 4
+  cat_id: T15-01-05
+  area_id: R01-01
+  highlight: 由1911年开通的旧横滨临港铁道改建的海上步道，保留三座百年钢铁桁架桥与嵌入路面的旧铁轨，直连樱木町与红砖仓库。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市中区新港2丁目〜桜木町
+  tags:
+  - 历史
+  - 铁道
+  - 夜景
+  - 散步
+  - 免费
+  transport: JR、市营地铁 樱木町站 步行约2分钟
+  hours: 全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  source_name: 当地观光／商店街协会
+  source_url: https://www.kanagawa-kankou.or.jp/kanagawayokohamadc/spot/87
+  verified_at: '2026-12-22'
+  aliases: Kishamichi Promenade 汽车道 横滨临港线遗址
+- id: PC0891
+  name_cn: 碓冰第三桥梁（眼镜桥）
+  name_ja: 碓氷第三橋梁（めがね橋）
+  grade: 4
+  cat_id: T15-01-05
+  area_id: R55-01
+  highlight: 明治25年建成的日本最大级砖砌四连拱铁道桥，现为旧信越本线废线步道一部分，可登桥漫步，秋季红叶映衬红砖极具看点。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 群馬県安中市松井田町坂本
+  tags:
+  - 历史
+  - 铁道
+  - 摄影
+  - 红叶
+  - 免费
+  transport: JR信越本线 横川站转乘JR关东巴士约13分钟至眼镜桥站
+  hours: 全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 地处群马县安中市碓冰峠，冬季路面易结冰需注意防滑
+  source_name: 自治体官网
+  source_url: https://www.city.annaka.lg.jp/page/2018.html
+  verified_at: '2026-12-22'
+  aliases: Usui Third Bridge Megane Bridge 碓冰眼镜桥
+- id: PC0892
+  name_cn: 青梅铁道公园
+  name_ja: 青梅鉄道公園
+  grade: 4
+  cat_id: T15-01-05
+  area_id: J28-01
+  highlight: 2026年3月焕新重开的户外铁道历史公园，实车展示0系新干线、多台蒸汽机车及中央线201系等珍贵车辆，适合亲子与铁道迷。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都青梅市勝沼2-155
+  tags:
+  - 铁道
+  - 历史
+  - 亲子
+  - 户外
+  - 步行
+  transport: JR青梅线 青梅站 步行约15分钟
+  hours: 10:00-17:00（具体休馆日与冬季时间出发前核实官网）
+  fee: 需购票（详见官网）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 2026年3月已完成翻新重开，坡道较多建议穿好走鞋
+  source_name: 运营方／机构
+  source_url: https://www.jreast.co.jp/hachioji/ome-itsukaichi/spot/detail423087.html
+  verified_at: '2026-12-22'
+  aliases: Ome Railway Park 青梅铁路公园
+- id: PC0893
+  name_cn: 京成电铁 旧博物馆动物园站
+  name_ja: 京成電鉄旧博物館動物園駅
+  grade: 3
+  cat_id: T15-01-05
+  area_id: J06-03
+  highlight: 建于1933年的西洋穹顶式复古地铁入口，1997年停运后作为东京都选定历史建筑保存，外观随时可看，偶有艺术特展开放内部。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都台東区上野公園13-23
+  tags:
+  - 历史
+  - 建筑
+  - 铁道
+  - 散步
+  - 免费
+  transport: JR上野站公园口、京成上野站 步行约12分钟
+  hours: 外观全天可参观（站内仅限特别活动期间开放）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 常态仅开放外观参观，入内需关注京成电铁或东京艺大活动公告
+  source_name: 自治体官网
+  source_url: https://t-navi.city.taito.lg.jp/spot/1099
+  verified_at: '2026-12-22'
+  aliases: Former Hakubutsukan-Dobutsuen Station 旧博物馆动物园车站
+- id: PC0894
+  name_cn: 犬吠埼灯塔
+  name_ja: 犬吠埼灯台
+  grade: 4
+  cat_id: T15-01-06
+  area_id: R25-01
+  highlight: 1874年建成的日本重要文化财白砖灯塔，可攀登99级螺旋阶梯登顶俯瞰太平洋壮阔海岬，也是本州最早迎接元旦日出之地。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 千葉県銚子市犬吠埼9576
+  tags:
+  - 海景
+  - 历史
+  - 观景
+  - 摄影
+  - 步行
+  transport: 铫子电铁 犬吠站 步行约7分钟
+  hours: 3-9月8:30-17:00；10-2月8:30-16:00（恶天候休）
+  fee: 参观捐助金300日元（中学生以上）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 强风等恶劣天气时可能暂停登塔
+  source_name: 运营方／机构
+  source_url: https://www.tokokai.org/tourlight/tourlight03/
+  verified_at: '2026-12-22'
+  aliases: Inubosaki Lighthouse 犬吠崎灯塔
+- id: PQ003
+  name_cn: 江之岛海蜡烛展望灯塔
+  name_ja: 江の島シーキャンドル
+  grade: 4
+  cat_id: T15-01-06
+  area_id: R04-01
+  highlight: 在岛上高处看湘南海岸，黄昏到访可兼顾海天色彩和灯光。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 神奈川县藤泽市 · 江の島シーキャンドル
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%B1%9F%E3%81%AE%E5%B3%B6%E3%82%B7%E3%83%BC%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%89%E3%83%AB%20%E7%A5%9E%E5%A5%88%E5%B7%9D%E5%8E%BF
+  tags:
+  - 学习
+  - 待核交通
+  transport: 新宿搭小田急往片濑江之岛方向，过桥后上坡。
+  notes: 核对常规交通方向。车次、接驳、游玩时长和返程待按出行日核实。
+  source_name: 日本国家旅游局
+  source_url: https://www.japan.travel/en/spot/1594/
+  verified_at: '2026-12-20'
+- id: P00408
+  name_cn: 伊豆岬灯塔
+  name_ja: 伊豆岬灯台
+  grade: 3
+  cat_id: T15-01-06
+  area_id: J58-01
+  highlight: 伊豆岬灯塔的看点包括富士山、夜景、夕阳，喜欢交通或产业史可留时间细看。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都三宅村
+  tags:
+  - 学习
+  - 富士山
+  - 待核交通
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/408/index.html
+  extra_url: https://www.miyakejima.gr.jp/see/izumisaki/
+  verified_at: '2026-12-20'
+- id: PC0895
+  name_cn: 城岛灯塔
+  name_ja: 城ヶ島灯台
+  grade: 3
+  cat_id: T15-01-06
+  area_id: R08-02
+  highlight: 矗立于三浦半岛最南端高台的白色灯塔，周边城岛灯塔公园视野开阔，晴日可远望富士山、伊豆大岛与相模湾日落。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 神奈川県三浦市三崎町城ヶ島689-1
+  tags:
+  - 海景
+  - 观景
+  - 摄影
+  - 散步
+  - 免费
+  transport: 京急久里滨线 三崎口站乘京急巴士至城岛站步行约5分钟
+  hours: 周边公园全天开放（灯塔内部平时不开放）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 灯塔内部仅限特别公开日入内，外围可自由观景
+  source_name: 运营方／机构
+  source_url: https://www.tokokai.org/tourlight/tourlight04/
+  verified_at: '2026-12-22'
+  aliases: Jogashima Lighthouse 城之岛灯塔 城ヶ島灯台
+- id: PC0896
+  name_cn: 观音埼灯塔
+  name_ja: 観音埼灯台
+  grade: 3
+  cat_id: T15-01-06
+  area_id: R07-03
+  highlight: 日本首座洋式灯塔诞生地（现为第三代白色灯塔），登塔可眺望浦贺水道来往巨轮与房总半岛，馆内附设灯塔历史资料室。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横須賀市鴨居4-1187
+  tags:
+  - 海景
+  - 历史
+  - 观景
+  - 步行
+  transport: 京急线 浦贺站或马堀海岸站乘京急巴士至观音崎下车步行约15分钟
+  hours: 9:00-16:30（5-9月周末至17:00，冬季至16:00）
+  fee: 参观捐助金300日元（中学生以上）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 恶劣天气时暂停登塔
+  source_name: 当地观光／商店街协会
+  source_url: https://www.cocoyoko.net/spot/kannonzaki-toudai.html
+  verified_at: '2026-12-22'
+  aliases: Kannonzaki Lighthouse 观音崎灯塔
+- id: PC0897
+  name_cn: ANA Blue Hangar Tour（全日空机体工厂）
+  name_ja: ANA Blue Hangar Tour
+  grade: 5
+  cat_id: T15-02-01
+  area_id: J11-01
+  highlight: 深入羽田机场全日空大型机库近距离观摩真机检修，并配航空维修科普展厅与纪念品店，免费但名额极抢手，须提前30天官网抢约。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都大田区羽田空港3-5-4
+  tags:
+  - 工厂参观
+  - 航空
+  - 室内
+  - 雨天可玩
+  - 亲子
+  transport: 东京单轨电车 新整备场站 步行约15分钟
+  hours: 周二至周六分场次举办（周日、周一及节假日休）
+  fee: 免费
+  reservation: 需预约
+  status: 正常开放
+  notes: 提前30天9:30官网放号，入场需出示有效身份证明，小学生以上方可参加
+  source_name: 运营方／机构
+  source_url: https://www.anahd.co.jp/group/tour/ana-blue-hangar/access/
+  verified_at: '2026-12-22'
+  aliases: ANA Maintenance Center Tour 全日空机库参观 ANA工厂参观
+- id: PQ016
+  name_cn: 富冈制丝厂
+  name_ja: 富岡製糸場
+  grade: 5
+  cat_id: T15-02-01
+  area_id: R57-01
+  highlight: 在保存下来的近代工厂了解制丝技术和工业史，适合专程看建筑。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 群马县富冈市 · 富岡製糸場
+  map_url: https://www.google.com/maps/search/?api=1&query=%E5%AF%8C%E5%B2%A1%E8%A3%BD%E7%B3%B8%E5%A0%B4%20%E7%BE%A4%E9%A9%AC%E5%8E%BF
+  tags:
+  - 学习
+  - 待核交通
+  - 步行
+  - 新干线
+  transport: 东京站新干线至高崎约50分钟，换上信电铁约40分钟到上州富冈，步行约10分钟。
+  notes: 核对常规交通方向。车次、接驳、游玩时长和返程待按出行日核实。
+  source_name: 日本国家旅游局
+  source_url: https://www.japan.travel/en/experiences-in-japan/2114/
+  verified_at: '2026-12-20'
+- id: PC0898
+  name_cn: 味之素 川崎工场
+  name_ja: 味の素株式会社 川崎工場
+  grade: 4
+  cat_id: T15-02-01
+  area_id: R02-02
+  highlight: 味之素集团历史最悠久的核心工厂，设有味觉体验馆与多条免费主题参观路线（如鲜味、调味料等），并可购入限定周边。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県川崎市川崎区鈴木町3-4
+  tags:
+  - 工厂参观
+  - 美食文化
+  - 室内
+  - 雨天可玩
+  - 亲子
+  transport: 京急大师线 铃木町站 步行约1分钟
+  hours: 周二至周六分场次导览（1楼体验馆免预约时段详见官网）
+  fee: 免费
+  reservation: 需预约
+  status: 正常开放
+  notes: 工厂见学路线须官网提前预约，仅1楼鲜味体验馆部分展区可免预约参观
+  source_name: 运营方／机构
+  source_url: https://www.ajinomoto.co.jp/kfb/kengaku/kawasaki/
+  verified_at: '2026-12-22'
+  aliases: Ajinomoto Kawasaki Plant 味之素川崎工厂 味之素体验馆
+- id: PC0899
+  name_cn: 崎阳轩 横滨工场
+  name_ja: 崎陽軒 横浜工場
+  grade: 4
+  cat_id: T15-02-01
+  area_id: R01-05
+  highlight: 横滨名产烧卖与便当的制造基地，可免费参观烧卖生产线、瓷瓶酱油瓶“葫芦酱”展墙并现场品尝刚出炉的热腾腾烧卖。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市都筑区川向町675-1
+  tags:
+  - 工厂参观
+  - 美食文化
+  - 室内
+  - 雨天可玩
+  - 亲子
+  transport: JR横滨线·市营地铁 新横滨站乘市营巴士至港北IC前步行约2分钟
+  hours: 周二、三、五、六分场次举办（每月末及年末年始休）
+  fee: 免费
+  reservation: 需预约
+  status: 正常开放
+  notes: 极热门的免费见学，通常提前3个月开放官网预约
+  source_name: 运营方／机构
+  source_url: https://kiyoken.com/factory/
+  verified_at: '2026-12-22'
+  aliases: Kiyoken Yokohama Factory 崎阳轩烧卖工厂
+- id: PC0900
+  name_cn: 丘比 Mayonnaise Terrace
+  name_ja: キユーピー マヨテラス
+  grade: 3
+  cat_id: T15-02-01
+  area_id: J31-03
+  highlight: 丘比美乃滋主题见学设施，通过巨型蛋黄酱穹顶与互动展区讲解百年历史、乳化原理与调味创意，含试吃环节且全程免费。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都調布市仙川町2-5-7 仙川キユーポート
+  tags:
+  - 工厂参观
+  - 美食文化
+  - 室内
+  - 雨天可玩
+  - 亲子
+  transport: 京王线 仙川站 步行约7分钟
+  hours: 10:00-17:00（分场次导览；周六日、节假日及临时休馆日以官网为准）
+  fee: 免费
+  reservation: 需预约
+  status: 正常开放
+  notes: 完全预约制，每月定期开放下月名额
+  source_name: 运营方／机构
+  source_url: https://www.kewpie.co.jp/entertainment/mayoterrace/
+  verified_at: '2026-12-22'
+  aliases: Kewpie Mayo Terrace 丘比蛋黄酱见学馆 马约露台
+- id: PC0901
+  name_cn: 小泽酒造（泽乃井）
+  name_ja: 小澤酒造（澤乃井）
+  grade: 5
+  cat_id: T15-02-02
+  area_id: J28-04
+  highlight: 创立于1702年的奥多摩代表性老铺酒藏，可预约免费参观江户时代土藏酿酒库，随后在多摩川溪畔清流庭园泽乃井园小酌试饮。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都青梅市沢井2-770
+  tags:
+  - 品酒
+  - 工厂参观
+  - 历史
+  - 自然
+  - 步行
+  transport: JR青梅线 泽井站 步行约5分钟
+  hours: 酒藏参观每日分场次（约11:00-15:00）；周一休（逢节假日顺延）
+  fee: 参观免费（试饮另付费）
+  reservation: 需预约
+  status: 正常开放
+  notes: 酒藏见学须提前预约，泽乃井园试饮与庭园休憩无需预约；未满20岁不可饮酒
+  source_name: 运营方／机构
+  source_url: https://www.sawanoi-sake.com/service/kengaku/
+  verified_at: '2026-12-22'
+  aliases: Ozawa Sake Brewery Sawanoi 泽乃井酒造 小泽酒造
+- id: PC0902
+  name_cn: 田村酒造场（嘉泉）
+  name_ja: 田村酒造場
+  grade: 4
+  cat_id: T15-02-02
+  area_id: J39-01
+  highlight: 文政5年（1822年）创业的福生名门酒藏，完整保留红砖烟囱、田村分水与江户藏群，可预约含试饮的酿造参观及品酒体验。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都福生市福生626
+  tags:
+  - 品酒
+  - 工厂参观
+  - 历史
+  - 建筑
+  - 步行
+  transport: JR青梅线 福生站 步行约10分钟
+  hours: 参观依预约时段举办；周日、周一及节假日休（详见官网）
+  fee: 付费参观（约2700日元起，以官网为准）
+  reservation: 需预约
+  status: 正常开放
+  notes: 参观需官网提前预约；未满20岁不可饮酒
+  source_name: 运营方／机构
+  source_url: https://www.tamurashuzojo.com/page/tour
+  verified_at: '2026-12-22'
+  aliases: Tamura Sake Brewery Kasen 嘉泉酒造
+- id: PC0903
+  name_cn: 石川酒造（多满自慢）
+  name_ja: 石川酒造
+  grade: 4
+  cat_id: T15-02-02
+  area_id: J39-02
+  highlight: 1863年创业的“酒客主题园”，院内保存六座国家登录有形文化财土藏，既能参观清酒酿造，也设有精酿啤酒工坊与直营卖店。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都福生市熊川1
+  tags:
+  - 品酒
+  - 工厂参观
+  - 历史
+  - 建筑
+  - 步行
+  transport: JR青梅线 拜岛站步行约20分钟或乘出租车约5分钟；JR五日市线 熊川站步行约12分钟
+  hours: 直卖店10:00-18:00（酒藏见学场次以官网为准）；周二及年末年始休
+  fee: 入园免费（付费导览见学含试饮详见官网）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 酒藏导览须提前预约；未满20岁不可饮酒
+  source_name: 运营方／机构
+  source_url: https://www.tamajiman.co.jp/tour/
+  verified_at: '2026-12-22'
+  aliases: Ishikawa Brewery Tamajiman 多满自慢酒造
+- id: PC0904
+  name_cn: 秩父锦 酒造之森（矢尾本店）
+  name_ja: 秩父錦 酒づくりの森
+  grade: 3
+  cat_id: T15-02-02
+  area_id: R30-01
+  highlight: 创业逾270年的秩父老字号矢尾本店观光酒藏，坐落于山林之间，集酿造工厂、酒藏资料馆与直卖试饮区于一体，交通便达。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 埼玉県秩父市別所字久保ノ入1432
+  tags:
+  - 品酒
+  - 工厂参观
+  - 历史
+  - 室内
+  - 雨天可玩
+  transport: 西武秩父站乘出租车约15分钟，或乘西武观光巴士至酒造之森站
+  hours: 9:00-16:30（年末年始休）
+  fee: 酒藏资料馆200日元（卖店及试饮区按实际消费）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 驾车者与未满20岁不可试饮
+  source_name: 运营方／机构
+  source_url: https://chichibunishiki.com/mori/
+  verified_at: '2026-12-22'
+  aliases: Chichibu Nishiki Sakezukuri no Mori Yao Honten 矢尾本店
+- id: PC0905
+  name_cn: 麒麟啤酒 横滨工场
+  name_ja: キリンビール 横浜工場
+  grade: 5
+  cat_id: T15-02-03
+  area_id: R01-04
+  highlight: 麒麟啤酒发源地横滨的大型见学工厂，体验“一番榨”麦汁对比品鉴、发酵罐与高速灌装线参观，最后可在大厅现打试饮三杯鲜啤。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市鶴見区生麦1-17-1
+  tags:
+  - 工厂参观
+  - 品酒
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 京急本线 生麦站 步行约10分钟
+  hours: 10:00-17:00（周一休，逢节假日开馆次日休）
+  fee: 20岁以上500日元（含试饮），未满20岁免费
+  reservation: 需预约
+  status: 正常开放
+  notes: 参观名额提前1个月1日8:00开放官网预约；驾车及未满20岁提供无酒精饮品
+  source_name: 运营方／机构
+  source_url: https://www.kirin.co.jp/experience/factory/yokohama/
+  verified_at: '2026-12-22'
+  aliases: Kirin Beer Yokohama Factory 麒麟横滨啤酒厂
+- id: PC0906
+  name_cn: VERTERE 奥多摩酿造所
+  name_ja: VERTERE Brewery & Bottle Shop
+  grade: 4
+  cat_id: T15-02-03
+  area_id: J53-03
+  highlight: 以奥多摩清泉酿造的东京人气精酿厂牌，2023年新建大型酿造厂区并于周末开放瓶装直卖店，也可顺访奥多摩站前直营Taproom。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都西多摩郡奥多摩町氷川1099
+  tags:
+  - 品酒
+  - 精酿
+  - 自然
+  - 户外
+  - 购物
+  transport: JR青梅线 奥多摩站 步行约20分钟
+  hours: 酿造所直卖店仅周六、周日11:00-16:00（周一至周五休）
+  fee: 入场免费（购买及品饮另付费）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 酿造所直卖店仅周末营业，出发前建议核对官方SNS休业公告
+  source_name: 运营方／机构
+  source_url: http://verterebrew.com/shoplist/
+  verified_at: '2026-12-22'
+  aliases: Vertere Okutama Brewery バテレ 奥多摩精酿啤酒厂
+- id: PS027
+  name_cn: 三得利武藏野啤酒厂
+  name_ja: サントリー〈天然水のビール工場〉東京・武蔵野
+  grade: 4
+  cat_id: T15-02-03
+  area_id: J29-03
+  highlight: 可结合府中行程参观啤酒生产过程，先确认当天是否有开放场次。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都府中市矢崎町3-1
+  tags:
+  - 学习
+  source_name: 运营方／机构
+  source_url: https://www.suntory.co.jp/factory/musashino/access/index.html
+  verified_at: '2026-12-20'
+- id: PS028
+  name_cn: 惠比寿啤酒酿造馆
+  name_ja: YEBISU BREWERY TOKYO
+  grade: 4
+  cat_id: T15-02-03
+  area_id: J13-05
+  highlight: 在品牌发源地看酿造设备和历史，能把惠比寿的街名与啤酒故事串起来。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区恵比寿4-20-1
+  tags:
+  - 学习
+  source_name: 运营方／机构
+  source_url: https://www.sapporobeer.jp/yebisu/communication/yebisu-brewery-tokyo/
+  verified_at: '2026-12-20'
+- id: PC0907
+  name_cn: 横滨啤酒 本店酿造所 UMAYA
+  name_ja: 横浜ビール 本店レストラン UMAYA
+  grade: 3
+  cat_id: T15-02-03
+  area_id: R01-01
+  highlight: 横滨老牌地方精酿“横滨啤酒”的酿造所直营据点，一楼酿酒罐近在咫尺，可边看酿造设施边立饮刚出罐的多款限定鲜啤。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市中区住吉町6-68-1 横浜関内地所ビル1・2F
+  tags:
+  - 品酒
+  - 精酿
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR·市营地铁 樱木町站或关内站 步行约5分钟；港未来线 马车道站 步行约3分钟
+  hours: 1F酿造所酒站 平日16:00-22:00，周六11:30-22:00，周日节假日11:30-21:00（无休）
+  fee: 按杯消费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 原名“驿之食卓”，二楼用餐建议预约
+  source_name: 运营方／机构
+  source_url: https://yokohamabeer.com/restaurant/
+  verified_at: '2026-12-22'
+  aliases: Yokohama Beer Brewery UMAYA 驿之食卓 横滨啤酒厂
+- id: PC0908
+  name_cn: Chateau Mercian 胜沼酿酒厂
+  name_ja: シャトー・メルシャン 勝沼ワイナリー
+  grade: 5
+  cat_id: T15-02-04
+  area_id: R39-01
+  highlight: 日本葡萄酒发祥地胜沼的代表性名庄，拥有日本现存最古木造酿酒所改建的资料馆、祝村葡萄园与品鉴长廊，适合深度酒庄游。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 山梨県甲州市勝沼町下岩崎1425-1
+  tags:
+  - 品酒
+  - 工厂参观
+  - 历史
+  - 自然
+  - 购物
+  transport: JR中央本线 胜沼葡萄乡站乘出租车约10分钟
+  hours: 10:00-16:30；周三休（具体参观日与冬季休业以官网为准）
+  fee: 资料馆及画廊免费（品鉴与导览团付费）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 酒窖深度导览须提前预约；驾车者及未满20岁不可品酒
+  source_name: 当地观光／商店街协会
+  source_url: https://www.yamanashi-kankou.jp/kankou/spot/p1_3777.html
+  verified_at: '2026-12-22'
+  aliases: Chateau Mercian Katsunuma Winery 玛斯胜沼酒庄 默仙胜沼酒庄
+- id: PC0909
+  name_cn: 曼斯葡萄酒 胜沼酿酒厂
+  name_ja: マンズワイン 勝沼ワイナリー
+  grade: 4
+  cat_id: T15-02-04
+  area_id: R39-01
+  highlight: 龟甲万旗下知名酒庄，拥有开阔葡萄园、地下熟成酒窖与日本庭园“万寿园”，提供自由参观与付费品鉴，适合与胜沼各酒庄串联。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 山梨県甲州市勝沼町山400
+  tags:
+  - 品酒
+  - 工厂参观
+  - 庭园
+  - 室内
+  - 购物
+  transport: JR中央本线 盐山站乘出租车约7分钟，或胜沼葡萄乡站乘出租车约10分钟
+  hours: 9:00-17:00（具体参观与休馆日出发前核实官网）
+  fee: 入场免费（地下酒窖导览与试饮付费）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 地下酒窖导览需预约；驾车者与未满20岁不可试饮
+  source_name: 当地观光／商店街协会
+  source_url: https://www.yamanashi-kankou.jp/kankou/specialty/n_6933.html
+  verified_at: '2026-12-22'
+  aliases: Manns Wines Katsunuma Winery 曼斯胜沼酒庄
+- id: PC0910
+  name_cn: 东京酿酒厂
+  name_ja: 東京ワイナリー
+  grade: 3
+  cat_id: T15-02-04
+  area_id: J20-05
+  highlight: 东京都首家取得酿造许可的都市微型酒庄，使用高尾与日本各地葡萄在小巧酿造空间内手工酿制，店内可品鉴并购入东京产葡萄酒。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都練馬区大泉学園町2-8-7
+  tags:
+  - 品酒
+  - 都市产业
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 西武池袋线 大泉学园站北口 步行约10分钟
+  hours: 11:00-17:00（具体营业日以官网及月历为准）
+  fee: 入店免费（品鉴与购买另付费）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 营业日不固定且空间小巧，前往前务必确认官网营业日历
+  source_name: 运营方／机构
+  source_url: https://www.wine.tokyo.jp/
+  verified_at: '2026-12-22'
+  aliases: Tokyo Winery 练马葡萄酒庄
+- id: PC0911
+  name_cn: 深川酿酒厂东京
+  name_ja: 深川ワイナリー東京
+  grade: 3
+  cat_id: T15-02-04
+  area_id: J08-04
+  highlight: 藏身江东区下町街区的都市酿酒所，透过玻璃可见酿造发酵罐，并设品鉴实验室提供无过滤自然派及海底熟成等特色小批次酒款。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区古石場1-4-10 高畠ビル1F
+  tags:
+  - 品酒
+  - 都市产业
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京地铁东西线、都营大江户线 门前仲町站 步行约6分钟
+  hours: 品鉴实验室12:00-17:00（营业日及休业日以官网为准）
+  fee: 入店免费（品鉴与购买另付费）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 仅提供瓶装零售与品鉴（非正餐餐厅），营业日以官网公告为准
+  source_name: 运营方／机构
+  source_url: https://fukagawine.tokyo/
+  verified_at: '2026-12-22'
+  aliases: Fukagawa Winery Tokyo 深川葡萄酒庄
+- id: P00477
+  name_cn: 新岛玻璃艺术中心
+  name_ja: 新島ガラスアートセンター
+  grade: 4
+  cat_id: T15-02-05
+  area_id: J56-01
+  highlight: 新岛玻璃艺术中心（传统作坊），喜欢交通或产业史可留时间细看。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新岛村本村间间下海岸道
+  tags:
+  - 学习
+  - 待核交通
+  - 免费
+  - 信用卡
+  - 现金
+  hours: '10:00～12:00 周一 周三 周四 周五 周六 周日 节假日 13:00～16:30 周一 周三 周四 周五 周六 周日 节假日 ※入场截止时间为营业结束前05分钟 / 休息日: 周二 年末年初'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/477/index.html
+  extra_url: https://www.niijimaglass.org/contents/centerEn.html
+  verified_at: '2026-12-20'
+- id: P00564
+  name_cn: 大和模型制作所
+  name_ja: 食品サンプルづくり（大和サンプル製作所）
+  grade: 4
+  cat_id: T15-02-05
+  area_id: J16-01
+  highlight: 食品模型制作（大和模型制作所）的看点包括拉面，喜欢交通或产业史可留时间细看。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都丰岛区上池袋4-18-2立松大厦101
+  tags:
+  - 学习
+  - 亲子
+  - 步行
+  - 现金
+  transport: 北池袋站 东武东上线 步行5分钟
+  hours: '9:00～17:00 周一 周二 周五 周六 周日 节假日 ※因店铺、设施或楼层而异 ※因季节或时期而有所变动 ※入场截止时间为营业结束前60分钟 / 休息日: 周三 周四 年末年初 不定期休息 若周三、周四逢节假日则闭馆 ※请咨询确认'
+  fee: 普通费用:1,870日元 · 费用因体验内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/564/index.html
+  extra_url: https://www.yamato-sample.com/
+  verified_at: '2026-12-20'
+- id: PS042
+  name_cn: 道明神乐坂工坊
+  name_ja: 道明 神楽坂
+  grade: 4
+  cat_id: T15-02-05
+  area_id: J04-05
+  highlight: 通过编绳台和丝线了解组纽的结构，还可另约手作课程。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区神楽坂6-75
+  tags:
+  - 学习
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/new-and-now/new-and-trending/250428/topics.html
+  verified_at: '2026-12-20'
+- id: PS043
+  name_cn: 茂上工艺
+  name_ja: 茂上工芸
+  grade: 4
+  cat_id: T15-02-05
+  area_id: J06-06
+  highlight: 关注江户木作的旅客可把这里和藏前其他手艺店串起来，先确认接待时间。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都台東区蔵前4-37-10
+  tags:
+  - 学习
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/new-and-now/new-and-trending/250428/topics.html
+  verified_at: '2026-12-20'
+- id: PC0912
+  name_cn: 宫濑水坝
+  name_ja: 宮ヶ瀬ダム
+  grade: 4
+  cat_id: T15-03-01
+  area_id: R13-01
+  highlight: 首都圈最大级重力式混凝土大坝，高156米，4月至11月定期举行震撼的观光泄洪，可乘斜行缆车下至坝底并免费参观水与能源馆。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県愛甲郡愛川町半原字大沢5157
+  tags:
+  - 水坝
+  - 工程参观
+  - 观景
+  - 户外
+  - 亲子
+  transport: 小田急线 本厚木站乘神奈中巴士至半原，转乘出租车或步行前往
+  hours: 水与能源馆9:30-16:30（周一休，逢节假日顺延）
+  fee: 免费（斜行缆车单程300日元、往返500日元）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 观光放流主要在4-11月周三、第2及第4周五与第2周日举行，须核实官网排期
+  source_name: 运营方／机构
+  source_url: https://www.ktr.mlit.go.jp/sagami/
+  verified_at: '2026-12-22'
+  aliases: Miyagase Dam 宫之濑水坝 宫ヶ瀬大坝
+- id: PC0913
+  name_cn: 浦山水坝
+  name_ja: 浦山ダム
+  grade: 4
+  cat_id: T15-03-01
+  area_id: R30-01
+  highlight: 秩父山谷间高达156米的巨型混凝土大坝，最难得的是无需预约即可乘电梯深入坝体内部审计廊参观，并附设防灾资料馆。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 埼玉県秩父市荒川久那4041
+  tags:
+  - 水坝
+  - 工程参观
+  - 观景
+  - 免费
+  - 亲子
+  transport: 西武秩父站乘秩父市营巴士至浦山水坝站即达
+  hours: 坝内参观及资料馆9:00-17:00（冬季或维护期可能有变）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 坝体内部常年凉爽，夏季也建议备薄外套
+  source_name: 运营方／机构
+  source_url: https://www.water.go.jp/kanto/arakawa/urayama/kengaku.html
+  verified_at: '2026-12-22'
+  aliases: Urayama Dam 秩父樱花湖水坝
+- id: P00798
+  name_cn: 羽村取水堰
+  name_ja: 羽村取水堰
+  grade: 3
+  cat_id: T15-03-01
+  area_id: J47-03
+  highlight: 羽村取水堰的看点包括江户时代，喜欢交通或产业史可留时间细看。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都羽村市羽东3-8-32
+  tags:
+  - 学习
+  - 步行
+  transport: 羽村站 JR青梅线 步行10分钟
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/798/index.html
+  extra_url: https://www.waterworks.metro.tokyo.lg.jp/kouhou/meisho/hamura
+  verified_at: '2026-12-20'
+- id: PC0914
+  name_cn: 村山储水池堰堤（多摩湖堤坝）
+  name_ja: 村山貯水池（多摩湖）堰堤
+  grade: 3
+  cat_id: T15-03-01
+  area_id: J41-02
+  highlight: 支撑东京供水的历史土石坝堤，湖中矗立被誉为“日本最美取水塔”的新文艺复兴式圆顶取水塔，晴日在堤上可同时拍到塔与富士山。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都東大和市多摩湖4丁目
+  tags:
+  - 水坝
+  - 建筑
+  - 观景
+  - 散步
+  - 免费
+  transport: 西武多摩湖线 多摩湖站 步行约5分钟
+  hours: 堤坝步道全天开放（夜间照明有限）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 可连同狭山公园与多摩湖骑行道一并游览
+  source_name: 自治体官网
+  source_url: https://www.waterworks.metro.tokyo.lg.jp/kouhou/meisho/murayama
+  verified_at: '2026-12-22'
+  aliases: Murayama Reservoir Dam Lake Tama Dam 多摩湖大坝
+- id: PC0915
+  name_cn: 首都圈外郭放水路（龙Q馆）
+  name_ja: 首都圏外郭放水路（龍Q館）
+  grade: 5
+  cat_id: T15-03-02
+  area_id: R32-01
+  highlight: 世界最大级地下防洪工程，高达18米、由59根巨柱撑起的调压水槽宛如“地下神殿”，提供多条付费导览路线，需官网提前预约。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 埼玉県春日部市上金崎720
+  tags:
+  - 工程参观
+  - 地下空间
+  - 建筑
+  - 室内
+  - 雨天可玩
+  transport: 东武野田线 南樱井站乘春巴士至龙Q馆，或乘出租车约7分钟
+  hours: 见学会分时段举办（约10:00-16:00，年末年始休）
+  fee: 地下神殿路线1000日元起（依路线不同）
+  reservation: 需预约
+  status: 正常开放
+  notes: 地处埼玉县春日部市，需上下约百级阶梯，豪雨排洪运转时参观中止
+  source_name: 运营方／机构
+  source_url: https://gaikaku.jp/
+  verified_at: '2026-12-22'
+  aliases: G-Cans Metropolitan Area Outer Underground Discharge Channel 地下神殿 龙Q馆
+- id: PC0916
+  name_cn: 神田川·环状七号线地下调节池
+  name_ja: 神田川・環状七号線地下調節池
+  grade: 4
+  cat_id: T15-03-02
+  area_id: J15-05
+  highlight: 埋设于环七大道地下约40米、直径12.5米长达4.5公里的防洪蓄水巨型隧道，东京都定期举办预约制地下基建见学团。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都杉並区和泉1-35-14（善福寺川取水施設）
+  tags:
+  - 工程参观
+  - 地下空间
+  - 防灾
+  - 室内
+  transport: 京王线 代田桥站 步行约10分钟；京王井之头线 明大前站 步行约15分钟
+  hours: 依东京都建设局公布见学日程举办
+  fee: 免费（部分合作导览团收费）
+  reservation: 需预约
+  status: 正常开放
+  notes: 须按东京都建设局开放周期提前申请，降雨储水期间取消参观
+  source_name: 自治体官网
+  source_url: https://www.kensetsu.metro.tokyo.lg.jp/jimusho/sanken/kasen_kanri_00001
+  verified_at: '2026-12-22'
+  aliases: Kandagawa Ring Road 7 Underground Regulating Reservoir 环七地下调节池
+- id: P00987
+  name_cn: 旧岩渊水门
+  name_ja: 旧岩淵水門
+  grade: 3
+  cat_id: T15-03-02
+  area_id: J17-02
+  highlight: 旧岩渊水门的看点包括隅田川，喜欢交通或产业史可留时间细看。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都北区志茂5-41-1
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  transport: 赤羽站 JR线 步行20分钟
+  hours: '※无营业时间限制（公园等设施） / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/987/index.html
+  extra_url: http://www.kanko.city.kita.tokyo.jp/ch/akabane-en/
+  verified_at: '2026-12-20'
+- id: PC0917
+  name_cn: 荒川知水资料馆 amoa
+  name_ja: 荒川知水資料館 amoa
+  grade: 3
+  cat_id: T15-03-02
+  area_id: J17-02
+  highlight: 紧邻新旧岩渊水门的国土交通省治水展示馆，系统介绍荒川放水路开凿史与首都防洪机制，并可登堤近距离对比红蓝两座水门。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都北区志茂5-41-1
+  tags:
+  - 工程参观
+  - 防灾
+  - 室内
+  - 雨天可玩
+  - 免费
+  transport: 东京地铁南北线 志茂站或赤羽岩渊站 步行约15分钟
+  hours: 平日9:30-17:00，周末节假日10:00-17:00（11-2月至16:30）；周一及年末年始休
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 可与旧岩渊水门一并游览
+  source_name: 运营方／机构
+  source_url: https://www.ara-amoa.com/
+  verified_at: '2026-12-22'
+  aliases: Arakawa Museum of Aqua amoa 荒川治水资料馆
+- id: PC0918
+  name_cn: 武藏野清洁中心
+  name_ja: 武蔵野クリーンセンター
+  grade: 4
+  cat_id: T15-03-03
+  area_id: J26-02
+  highlight: 荣获多项建筑大奖的现代垃圾焚烧与发电设施，陶板格栅外观优雅，设玻璃观摩长廊，可免费俯瞰巨型机械抓斗作业与环保展陈。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都武蔵野市緑町3-1-5
+  tags:
+  - 工程参观
+  - 建筑
+  - 环保
+  - 室内
+  - 雨天可玩
+  - 免费
+  transport: JR中央线 三鹰站北口乘关东巴士约10分钟至武藏野市役所前步行约2分钟
+  hours: 个人自由参观及导览时段以官网为准（周日、节假日及年末年始休）
+  fee: 免费
+  reservation: 建议预约
+  status: 正常开放
+  notes: 专人讲解团须提前预约，参观路线含阶梯
+  source_name: 自治体官网
+  source_url: https://www.city.musashino.lg.jp/shisetsu_annai/musashinoshi_kanren/kurashi_seiso_kankyo/1000385.html
+  verified_at: '2026-12-22'
+  aliases: Musashino Clean Center 武藏野垃圾处理厂
+- id: PC0919
+  name_cn: 新江东清扫工场
+  name_ja: 新江東清掃工場
+  grade: 3
+  cat_id: T15-03-03
+  area_id: J08-08
+  highlight: 东京23区规模最大的垃圾焚烧与发电厂之一，日处理能力1800吨，提供预约导览，可近距离了解超大都市废弃物处理与余热利用。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区夢の島3-1-1
+  tags:
+  - 工程参观
+  - 环保
+  - 室内
+  - 雨天可玩
+  - 免费
+  transport: JR京叶线、有乐町线、临海线 新木场站 步行约10分钟
+  hours: 周一至周五及指定周六（依预约时段）
+  fee: 免费
+  reservation: 需预约
+  status: 正常开放
+  notes: 须提前预约，紧邻梦之岛公园与东京梦之岛码头
+  source_name: 自治体官网
+  source_url: https://www.union.tokyo23-seisou.lg.jp/kojo/shinkoto/index.html
+  verified_at: '2026-12-22'
+  aliases: Shinkoto Incineration Plant 新江东垃圾处理厂
+- id: PC0920
+  name_cn: 有明清扫工场
+  name_ja: 有明清掃工場
+  grade: 3
+  cat_id: T15-03-03
+  area_id: J08-02
+  highlight: 位于临海副都心的东京23区大型垃圾处理与余热发电设施，开放预约参观垃圾坑抓斗、焚烧炉控制室及资源循环展厅，毗邻彩虹下水道馆。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区有明2-3-10
+  tags:
+  - 工程参观
+  - 环保
+  - 室内
+  - 雨天可玩
+  - 免费
+  transport: 临海线 国际展示场站 步行约8分钟；百合海鸥号 有明网球之森站 步行约7分钟
+  hours: 周一至周五及指定周六（9:00-16:30，依预约安排）
+  fee: 免费
+  reservation: 需预约
+  status: 正常开放
+  notes: 须提前向东京23区清扫一部事务组合电话或网上预约
+  source_name: 自治体官网
+  source_url: https://www.union.tokyo23-seisou.lg.jp/kojo/ariake/index.html
+  verified_at: '2026-12-22'
+  aliases: Ariake Incineration Plant 有明垃圾焚烧厂
+- id: PC0921
+  name_cn: 横滨港大栈桥国际客船中心
+  name_ja: 横浜港大さん橋国際客船ターミナル
+  grade: 5
+  cat_id: T15-03-04
+  area_id: R01-02
+  highlight: 标志性无柱木甲板屋顶广场“鲸之背”全天免费开放，是同时饱览港未来摩天楼夜景、海湾大桥与豪华邮轮靠泊的最佳港湾地标。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市中区海岸通1-1-4
+  tags:
+  - 港湾
+  - 建筑
+  - 夜景
+  - 海景
+  - 免费
+  transport: 港未来线 日本大通站3号出口 步行约7分钟
+  hours: 屋顶广场24小时开放（馆内9:00-21:30）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 海风较大，傍晚赏夜景建议添衣
+  source_name: 运营方／机构
+  source_url: https://osanbashi.jp/
+  verified_at: '2026-12-22'
+  aliases: Osanbashi Yokohama International Passenger Terminal 横滨大栈桥 鲸之背
+- id: PC0922
+  name_cn: 东京国际邮轮码头
+  name_ja: 東京国際クルーズターミナル
+  grade: 3
+  cat_id: T15-03-04
+  area_id: J08-03
+  highlight: 可停靠世界最大级豪华邮轮的东京新海上门户，四层宽阔送迎甲板平时免费对外开放，可远眺彩虹大桥、品川埠头与往来船只。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区青海2丁目地先
+  tags:
+  - 海景
+  - 观景
+  - 港湾
+  - 免费
+  - 步行
+  transport: 百合海鸥号 东京国际邮轮码头站 步行约8分钟
+  hours: 9:00-17:00（邮轮靠泊日可能调整；12/29-1/3休）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 国际邮轮停靠期间部分区域可能限制非乘船游客进入
+  source_name: 运营方／机构
+  source_url: https://www.tptc.co.jp/terminal/guide/cruise
+  verified_at: '2026-12-22'
+  aliases: Tokyo International Cruise Terminal 东京国际游轮码头
+- id: PC0923
+  name_cn: 川崎玛丽安（川崎港振兴会馆）
+  name_ja: 川崎マリエン
+  grade: 3
+  cat_id: T15-03-04
+  area_id: R02-01
+  highlight: 坐落于川崎港东扇岛的市民交流与港湾展示中心，十层免费展望室可360度俯瞰京滨工业地带工厂夜景、集装箱码头与羽田起降机群。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県川崎市川崎区東扇島38-1
+  tags:
+  - 港湾
+  - 夜景
+  - 观景
+  - 室内
+  - 免费
+  transport: JR川崎站东口乘市营巴士川05系统约30分钟至川崎玛丽安前即达
+  hours: 9:00-21:00（年末年始及设备检修日休）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 日本夜景遗产之一，公车末班车较早需留意返程时刻
+  source_name: 运营方／机构
+  source_url: https://www.kawasakiport.or.jp/
+  verified_at: '2026-12-22'
+  aliases: Kawasaki Marien 川崎港交流馆
+- id: P01743
+  name_cn: 东京都中央批发市场（丰洲市场）
+  name_ja: 東京都中央卸売市場・豊洲市場
+  grade: 4
+  cat_id: T15-03-05
+  area_id: J08-01
+  highlight: 东京都中央批发市场（丰洲市场）的看点包括彩虹大桥、东京塔，喜欢交通或产业史可留时间细看。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区丰洲6-6-1
+  tags:
+  - 学习
+  - 必须预约
+  - 免费
+  - 步行
+  transport: 市场前站 百合海鸥号 步行3分钟
+  hours: '5:00～17:00 ※因店铺、设施或楼层而异 / 休息日: 周三 周日 节假日 不定期休息'
+  fee: 免费
+  reservation: 需预约
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1743/index.html
+  extra_url: https://www.english.metro.tokyo.lg.jp/directory-of-bureaus/central-wholesale-market
+  verified_at: '2026-12-20'
+- id: PC0924
+  name_cn: 东京都中央批发市场 足立市场
+  name_ja: 東京都中央卸売市場 足立市場
+  grade: 3
+  cat_id: T15-03-05
+  area_id: J21-04
+  highlight: 除丰洲外东京都唯一的水产专业中央批发市场，平日可参观食堂区，逢奇数月第2周六“足立市场之日”向一般民众开放仲卸采购。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都足立区千住橋戸町50
+  tags:
+  - 市场
+  - 在地生活
+  - 美食文化
+  - 室内
+  - 步行
+  transport: 京成本线 千住大桥站 步行约4分钟
+  hours: 休市日为周日、节假日及部分周三；一般开放日通常9:00-11:00
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 平日仲卸卖场仅供业者采购，一般游客建议选“足立市场之日”或仅访食堂栋
+  source_name: 运营方／机构
+  source_url: https://www.adachi-shijyo.or.jp/review/
+  verified_at: '2026-12-22'
+  aliases: Adachi Market Tokyo Central Wholesale Market 足立鱼市场
+- id: PC0925
+  name_cn: 横滨市中央批发市场 本场
+  name_ja: 横浜市中央卸売市場 本場
+  grade: 3
+  cat_id: T15-03-05
+  area_id: R01-04
+  highlight: 始于1931年的日本最早中央批发市场之一，原则上每周六上午向公众开放水产仲卸栋，可体验热闹采购氛围及市场关联食堂。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市神奈川区山内町1
+  tags:
+  - 市场
+  - 在地生活
+  - 海鲜
+  - 室内
+  - 步行
+  transport: JR横滨站东口乘市营巴士至中央市场前即达，或京急神奈川站步行约15分钟
+  hours: 水产仲卸栋一般开放：原则每周六8:00-10:00（详见横滨市官网日程）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 一般开放仅限指定周六上午，出发前须核对横滨市官网开放日历
+  source_name: 自治体官网
+  source_url: https://www.city.yokohama.lg.jp/business/kigyoshien/chuoshijo/promotion/gyoshokufukyu.html
+  verified_at: '2026-12-22'
+  aliases: Yokohama Central Wholesale Market 横滨中央批发市场
+- id: PC0926
+  name_cn: 东京都中央批发市场 食肉市场（肉类信息馆）
+  name_ja: 東京都中央卸売市場 食肉市場（お肉の情報館）
+  grade: 2
+  cat_id: T15-03-05
+  area_id: J03-11
+  highlight: 品川站旁日本重要食肉流通据点，中心大楼六楼“肉类信息馆”免费开放，介绍肉类流通、部位知识与芝浦市场历史。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区港南2-7-19 東京都中央卸売市場食肉市場センタービル6F
+  tags:
+  - 市场
+  - 产业科普
+  - 室内
+  - 雨天可玩
+  - 免费
+  transport: JR品川站港南口 步行约3分钟
+  hours: 周一至周五10:00-17:00（周末、节假日及年末年始休）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 仅平日开放，市场作业区不对外开放
+  source_name: 自治体官网
+  source_url: https://www.shijou.metro.tokyo.lg.jp/about/syokuniku/rekisi-keihatu/rekisi-keihatu-03-01
+  verified_at: '2026-12-22'
+  aliases: Tokyo Meat Market Information Center Oniku no Johokan 芝浦食肉市场
+- id: PC0927
+  name_cn: 世田谷草莓熟
+  name_ja: 世田谷いちご熟
+  grade: 3
+  cat_id: T15-04-01
+  area_id: J12-05
+  highlight: 位于东京23区世田谷住宅区内的稀有高架草莓采摘园，无需远行即可品尝章姬、红脸颊等完熟现摘草莓，冬春季周末需提前抢约。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都世田谷区中町4-32-1
+  tags:
+  - 采摘
+  - 农业
+  - 亲子
+  - 室内温室
+  - 雨天可玩
+  transport: 东急大井町线 上野毛站 步行约10分钟
+  hours: 1-5月周三及周日10:00起（依草莓熟度调整，预约满额即止）
+  fee: 中学生以上3000日元前后（依季节以官网为准）
+  reservation: 需预约
+  status: 正常开放
+  notes: 季节限定（约1月至5月），仅指定开放日营业并采预约制
+  source_name: 运营方／机构
+  source_url: https://setagaya1519.wixsite.com/setagaya1519
+  verified_at: '2026-12-22'
+  aliases: Setagaya Ichigojuku 世田谷草莓园
+- id: PC0928
+  name_cn: 府中草莓采摘园
+  name_ja: 府中いちご狩り園
+  grade: 3
+  cat_id: T15-04-01
+  area_id: J29-03
+  highlight: 距新宿约半小时电车车程的城市型草莓观光农园，全园采用高架无障碍种植，轮椅与婴儿车也能轻松通行，体验30分钟现摘现吃。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都府中市美好町3-16-2
+  tags:
+  - 采摘
+  - 农业
+  - 亲子
+  - 室内温室
+  - 雨天可玩
+  transport: JR南武线·京王线 分倍河原站 步行约8分钟
+  hours: 约1-5月营业（分场次，完全预约制）
+  fee: 依季节与方案约2500-3500日元
+  reservation: 需预约
+  status: 正常开放
+  notes: 无专用停车场，仅冬春草莓季营业，须官网提前预约
+  source_name: 运营方／机构
+  source_url: https://fuchu-ichigogari.com/ja/
+  verified_at: '2026-12-22'
+  aliases: Fuchu Ichigogarien 府中草莓园
+- id: PC0929
+  name_cn: 大渊笹场茶园
+  name_ja: 大淵笹場
+  grade: 5
+  cat_id: T15-04-02
+  area_id: R45-01
+  highlight: 富士山南麓视野毫无电线遮挡的经典茶园景观点，层叠翠绿茶垄与雪顶富士山同框构图震撼，四月下旬至五月上旬新茶季最佳。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 静岡県富士市大淵1376-1
+  tags:
+  - 茶园
+  - 摄影
+  - 观景
+  - 自然
+  - 免费
+  transport: JR东海道线 富士站或新干线新富士站乘出租车约25分钟
+  hours: 全天可观景（茶农私有地，请在观景步道内文明拍摄）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 地处静冈县富士市，严禁踏入茶垄内，清晨光线与富士山可见率较高
+  source_name: 自治体官网
+  source_url: https://www.city.fuji.shizuoka.jp/1015059042/p001240.html
+  verified_at: '2026-12-22'
+  aliases: Obuchi Sasaba Tea Plantation 富士山茶园 大渊笹场
+- id: PC0930
+  name_cn: 东京茶工房 西村园
+  name_ja: 東京の茶工房 西村園
+  grade: 3
+  cat_id: T15-04-02
+  area_id: J50-01
+  highlight: 东京都最大茶叶产地瑞穗町的代表性狭山茶茶园与直卖工房，周边丘陵茶田连绵，可采购荣获瑞穗品牌的东京煎茶与东京红茶。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都西多摩郡瑞穂町長岡長谷部52
+  tags:
+  - 茶园
+  - 农业
+  - 特产购物
+  - 自然
+  transport: JR八高线 箱根崎站乘出租车约8分钟
+  hours: 待核实（前往前建议电话或官网确认营业日）
+  fee: 入园免费（购茶另付费）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 东京狭山茶核心产区，可顺访附近瑞穗生态公园与狭山池公园
+  source_name: 自治体官网
+  source_url: https://www.town.mizuho.tokyo.jp/bunka/004/p010024.html
+  verified_at: '2026-12-22'
+  aliases: Nishimuraen Tokyo Tea Farm 瑞穗茶园 东京狭山茶
+- id: PC0931
+  name_cn: 狭山茶 宫野园
+  name_ja: 宮野園
+  grade: 3
+  cat_id: T15-04-02
+  area_id: R28-02
+  highlight: 日本三大茶之一“狭山茶”产地的体验型老牌茶园，春至秋季可穿传统茶娘服饰采摘新叶、体验制茶及抹茶石臼研磨与试饮。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 埼玉県狭山市北入曽25-2
+  tags:
+  - 茶园
+  - 传统文化
+  - 体验
+  - 农业
+  - 亲子
+  transport: 西武新宿线 入曾站乘出租车约10分钟（步行约30分钟）
+  hours: 9:30-18:00（采茶体验视季节预约，不定期休）
+  fee: 入园免费（采茶及制茶体验另付费）
+  reservation: 需预约
+  status: 正常开放
+  notes: 地处埼玉县狭山市，采茶等各类体验项目须官网提前预约
+  source_name: 运营方／机构
+  source_url: https://miyanoen.com/interest/
+  verified_at: '2026-12-22'
+  aliases: Miyanoen Sayama Tea Farm 狭山茶园 宫野园茶园
+- id: PC0932
+  name_cn: 三崎渔港（Urari Marche）
+  name_ja: 三崎漁港（うらりマルシェ）
+  grade: 4
+  cat_id: T15-04-03
+  area_id: R08-01
+  highlight: 日本著名的远洋金枪鱼卸货渔港，港畔产直中心Urari Marche汇聚新鲜金枪鱼与三浦野菜，还可搭乘半潜水观光船游览港湾。
+  verify: 多源核实
+  loc_basis: 地址／地标
+  address: 神奈川県三浦市三崎5-3-1
+  tags:
+  - 渔港
+  - 海鲜
+  - 市场
+  - 观光
+  - 步行
+  transport: 京急久里滨线 三崎口站乘京急巴士约15分钟至三崎港站即达
+  hours: Urari Marche 9:00-17:00（周日7:00起，无休）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 可搭配京急“三崎金枪鱼通票”一日游览
+  source_name: 当地观光／商店街协会
+  source_url: https://miurahantou.jp/urari/
+  verified_at: '2026-12-22'
+  aliases: Misaki Fishing Port Urari Marche 三崎港 三崎金枪鱼港
+- id: PC0933
+  name_cn: 小田原渔港（早川渔港）
+  name_ja: 小田原漁港（早川漁港）
+  grade: 4
+  cat_id: T15-04-03
+  area_id: R09-02
+  highlight: 面向相模湾的活络渔港，距东京电车约80分钟即达，港边云集渔港之站TOTOCO小田原与早川渔村，适合看渔船卸货与购海产干货。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県小田原市早川1-9-6
+  tags:
+  - 渔港
+  - 海鲜
+  - 市场
+  - 散步
+  - 步行
+  transport: JR东海道本线 早川站 步行约5分钟
+  hours: 渔港周边全天开放（TOTOCO小田原9:00-17:00）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 可与小田原城组合安排半日至一日行程
+  source_name: 当地观光／商店街协会
+  source_url: https://www.odawara-kankou.com/spot/spot_area/gyokou.html
+  verified_at: '2026-12-22'
+  aliases: Odawara Fishing Port Hayakawa Fishing Port 早川渔港
+- id: PC0934
+  name_cn: 那珂凑渔港（那珂凑鱼市场）
+  name_ja: 那珂湊漁港（那珂湊おさかな市場）
+  grade: 4
+  cat_id: T15-04-03
+  area_id: R51-02
+  highlight: 关东人气极高的海产渔港市场，面向太平洋那珂凑渔港，鲜鱼店、干物铺一字排开，生蚝现开与平价时令海鲜极具烟火气。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 茨城県ひたちなか市湊本町19-8
+  tags:
+  - 渔港
+  - 海鲜
+  - 市场
+  - 购物
+  - 步行
+  transport: 常陆那珂海滨铁道凑线 那珂凑站 步行约10分钟
+  hours: 约7:00-16:00（依各店不同，基本无休）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 可与国营常陆海滨公园串联一日游，周末午间车流人流较多
+  source_name: 运营方／机构
+  source_url: https://www.nakaminato-osakanaichiba.jp/
+  verified_at: '2026-12-22'
+  aliases: Nakaminato Fish Market Nakaminato Port 那珂凑鱼市场
+- id: PC0935
+  name_cn: 铫子渔港
+  name_ja: 銚子漁港
+  grade: 4
+  cat_id: T15-04-03
+  area_id: R25-01
+  highlight: 连续多年稳居日本渔获量前列的代表性大渔港，可预约参观第一卸卖市场晨间震撼水扬与竞拍，并顺访港畔海产支援设施万祝。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 千葉県銚子市飯沼町186
+  tags:
+  - 渔港
+  - 市场
+  - 产业参观
+  - 海鲜
+  transport: 铫子电铁 观音站步行约10分钟，或JR铫子站乘巴士约5分钟
+  hours: 鱼市场参观需按渔协平日晨间日程预约（渔港外围全天可见）
+  fee: 免费
+  reservation: 建议预约
+  status: 正常开放
+  notes: 卸卖市场参观须向铫子市渔协提前预约，休市日无竞拍
+  source_name: 运营方／机构
+  source_url: https://www.choshi-gyokyo.jp/
+  verified_at: '2026-12-22'
+  aliases: Choshi Fishing Port 铫子港 铫子鱼市场
+- id: PC0936
+  name_cn: 镰仓市农协连即卖所（Renbai）
+  name_ja: 鎌倉市農協連即売所（レンバイ）
+  grade: 4
+  cat_id: T15-04-04
+  area_id: R03-01
+  highlight: 1928年创立的镰仓传奇农夫直卖市场，由当地四组农户轮班售卖色彩缤纷的时令“镰仓野菜”，连同场内人气面包房与咖啡熟食店值得一逛。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県鎌倉市小町1-13-10
+  tags:
+  - 市场
+  - 农产品
+  - 在地生活
+  - 购物
+  - 步行
+  transport: JR横须贺线·江之电 镰仓站东口 步行约3分钟
+  hours: 约8:00起售完为止（1/1-1/4休）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 蔬菜摊位上午最热闹，午后部分农户会收摊
+  source_name: 当地观光／商店街协会
+  source_url: https://www.trip-kamakura.com/facility/detail.php?id=119
+  verified_at: '2026-12-22'
+  aliases: Kamakura Farmers Market Renbai 镰仓农贸市场 镰仓蔬菜市场
+- id: PC0937
+  name_cn: 轻井泽发地市庭
+  name_ja: 軽井沢発地市庭
+  grade: 3
+  cat_id: T15-04-04
+  area_id: R59-03
+  highlight: 轻井泽当地代表性高原农产品直卖所，汇集雾下高原蔬菜、本地奶酪、果酱与手作荞麦面，还能远望浅间山并顺游发地田园风光。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 長野県北佐久郡軽井沢町大字発地2564-1
+  tags:
+  - 市场
+  - 农产品
+  - 购物
+  - 室内
+  - 亲子
+  transport: JR北陆新干线 轻井泽站乘町内循环巴士或出租车约15分钟
+  hours: 9:00-17:00（11-3月原则周三休，详见官网）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 冬季11月至3月周三定休，夏秋高原蔬果最丰盛
+  source_name: 运营方／机构
+  source_url: https://hotch-ichiba.com/
+  verified_at: '2026-12-22'
+  aliases: Karuizawa Hotchi Ichiba 轻井泽农产直卖所
+- id: PC0938
+  name_cn: 道路驿站 八王子泷山
+  name_ja: 道の駅 八王子滝山
+  grade: 3
+  cat_id: T15-04-04
+  area_id: J24-01
+  highlight: 东京都唯一的国土交通省认定“道之驿”，主打八王子本地晨采蔬菜、多摩乳制品与手工艺品，适合自驾或郊游补给特产。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都八王子市滝山町1-592-2
+  tags:
+  - 购物
+  - 农产品
+  - 在地生活
+  - 室内
+  - 雨天可玩
+  transport: JR八王子站北口或京王八王子站乘西东京巴士约15分钟至道之驿八王子泷山入口
+  hours: 9:00-19:00（无休，元旦等可能调整）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 东京都唯一道之驿，新鲜蔬菜上午品种最全
+  source_name: 自治体官网
+  source_url: https://www.city.hachioji.tokyo.jp/kurashi/sangyo/004/003/p006476.html
+  verified_at: '2026-12-22'
+  aliases: Michi-no-Eki Hachioji Takiyama 道の駅八王子滝山 八王子泷山驿站
+- id: PS047
+  name_cn: 羽村市农产品直卖所
+  name_ja: 羽村市農産物直売所
+  grade: 2
+  cat_id: T15-04-04
+  area_id: J47-03
+  highlight: 适合寻找本地农产和冬季达摩市，专程前往需核实市集日期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都羽村市羽加美1-32-1
+  tags:
+  - 学习
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/ev116/index.html
+  verified_at: '2026-12-20'

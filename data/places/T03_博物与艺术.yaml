@@ -1,0 +1,6049 @@
+- id: P00001
+  name_cn: 根津美术馆
+  name_ja: 根津美術館
+  grade: 5
+  cat_id: T03-01-01
+  area_id: J03-07
+  highlight: 隈研吾设计的展馆、东亚古美术和池泉庭园可以一并看，换展期间先核实开馆日。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区南青山6-5-1
+  tags:
+  - 学习
+  - 必须预约
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 表参道站 银座线 千代田线 半藏门线 步行8分钟
+  hours: '10:00～17:00 周二至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※因上映或展示日程而异 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※展览结束后的10天～2周左右会因换展闭馆 ※采用预约制，请提前网上预订日期与时段（详情请确认官网）'
+  fee: 费用因展览会或上映内容而异
+  reservation: 需预约
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1/index.html
+  extra_url: https://www.nezu-muse.or.jp/en/index.html
+  verified_at: '2026-12-20'
+- id: PC0131
+  name_cn: MOA美术馆
+  name_ja: MOA美術館
+  grade: 5
+  cat_id: T03-01-01
+  area_id: R41-01
+  highlight: 热海山丘上的东洋古美术殿堂，藏有尾形光琳国宝红白梅图屏风与黄金茶室，杉本博司改造大厅可俯瞰相模湾。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 静岡県熱海市桃山町26-2
+  tags:
+  - 看展
+  - 艺术
+  - 建筑
+  - 海景
+  - 室内
+  - 雨天可玩
+  - 一日游
+  transport: JR热海站 乘开往MOA美术馆方向巴士约7分钟终点下车
+  hours: 9:30–16:30（最后入馆16:00）；周四及换展期休馆
+  fee: 一般2,000日元（官网预购优惠）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 红白梅图屏风多于每年2月限定展出，换展期间闭馆
+  source_name: 运营方／机构
+  source_url: https://www.moaart.or.jp/
+  verified_at: '2026-12-22'
+  aliases: MOA Museum of Art 热海MOA美术馆
+- id: PC0132
+  name_cn: 皇居三之丸尚藏馆
+  name_ja: 皇居三の丸尚蔵館
+  grade: 5
+  cat_id: T03-01-01
+  area_id: J01-03
+  highlight: 皇居东御苑内专展皇室传世书画与工艺品的新馆，常轮展伊藤若冲、狩野永德等国宝名作，实行时段预约制。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区千代田1-8 皇居東御苑内
+  tags:
+  - 看展
+  - 艺术
+  - 室内
+  - 雨天可玩
+  - 预约
+  - 步行
+  transport: 大手町站 C13a出口 步行约5分钟（经大手门入园）
+  hours: 9:30–17:00（周五、周六延长至20:00）；周一及换展期休馆
+  fee: 一般1,000日元（特别展另计）
+  reservation: 需预约
+  status: 正常开放
+  notes: 入皇居东御苑需过安检，建议提前在官网购票预约时段
+  source_name: 运营方／机构
+  source_url: https://shozokan.nich.go.jp/
+  verified_at: '2026-12-22'
+  aliases: The Museum of the Imperial Collections Sannomaru Shozokan 皇居三之丸尚藏馆 三之丸尚藏馆
+- id: P00129
+  name_cn: 三得利美术馆
+  name_ja: サントリー美術館
+  grade: 4
+  cat_id: T03-01-01
+  area_id: J03-01
+  highlight: 三得利美术馆的看点包括隈研吾、陶瓷、茶室，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区赤坂9-7-4 东京中城室内商业街3层
+  tags:
+  - 学习
+  - 夜间
+  - 地铁
+  - 信用卡
+  - 现金
+  transport: 六本木站 都营大江户线（直达8号出口） 东京Metro地铁日比谷线（直通地下通道）
+  hours: '10:00～18:00 周一 周三 周四 周六 周日 10:00～20:00 周五 ※入场截止时间为营业结束前30分钟 / 休息日: 周二 年末年初 ※换展期间'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/129/index.html
+  extra_url: https://www.suntory.com/sma/
+  verified_at: '2026-12-20'
+- id: P00130
+  name_cn: 太田纪念美术馆
+  name_ja: 太田記念美術館
+  grade: 4
+  cat_id: T03-01-01
+  area_id: J13-03
+  highlight: 太田纪念美术馆的看点包括葛饰北斋、浮世绘、版画，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都涩谷区 神宫前1-10-10
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 明治神宫前站 千代田线 副都心线 5号出口 步行3分钟
+  hours: '10:30～17:30 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/130/index.html
+  extra_url: http://www.ukiyoe-ota-muse.jp/eng
+  verified_at: '2026-12-20'
+- id: P00133
+  name_cn: 三井纪念美术馆
+  name_ja: 三井記念美術館
+  grade: 4
+  cat_id: T03-01-01
+  area_id: J02-02
+  highlight: 三井纪念美术馆的看点包括刀剑、江户时代，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都中央区日本桥室町2-1-1 三井本馆7楼
+  tags:
+  - 学习
+  - 步行
+  - 地铁
+  - 信用卡
+  - 现金
+  transport: 三越前站 东京Metro地铁半藏门线 东京Metro地铁银座线 A7出口 步行1分钟
+  hours: '10:00～17:00 周二至周五 周六 周日 节假日 ※因上映或展示日程而异 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※换展期间 ※建筑的法定检查日'
+  fee: 普通费用:1,200日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/133/index.html
+  extra_url: https://www.mitsui-museum.jp/english/english.html
+  verified_at: '2026-12-20'
+- id: P00138
+  name_cn: 墨田北斋美术馆
+  name_ja: すみだ北斎美術館
+  grade: 4
+  cat_id: T03-01-01
+  area_id: J07-03
+  highlight: 墨田北斋美术馆的看点包括葛饰北斋、浮世绘、版画，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都墨田区龟泽2-7-2
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 两国站 大江户线 步行5分钟
+  hours: '9:30～17:30 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 此外还有临时闭馆'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/138/index.html
+  extra_url: https://hokusai-museum.jp/?lang=cn
+  verified_at: '2026-12-20'
+- id: P00601
+  name_cn: 五岛美术馆
+  name_ja: 五島美術館
+  grade: 4
+  cat_id: T03-01-01
+  area_id: J12-03
+  highlight: 五岛美术馆的看点包括陶瓷、书法，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都世田谷区上野毛3-9-25
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 上野毛站 大井町线 北出口 步行5分钟
+  hours: '10:00～17:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 不定期休息 休息日逢节假日则次日休息 ※换展期间 ※夏季整备期间'
+  fee: 普通费用:1,100日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/601/index.html
+  extra_url: https://www.gotoh-museum.or.jp/en/info_visitors-en/
+  verified_at: '2026-12-20'
+- id: P00605
+  name_cn: 山种美术馆
+  name_ja: 山種美術館
+  grade: 4
+  cat_id: T03-01-01
+  area_id: J13-05
+  highlight: 山种美术馆的看点包括浮世绘、日本画、西洋画，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都涩谷区 广尾3-12-36
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 惠比寿站 JR山手线 JR埼京线 JR湘南新宿线 日比谷线 2号出口 步行10分钟
+  hours: '10:00～17:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※换展期间'
+  fee: 普通费用:1,400日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/605/index.html
+  extra_url: http://www.yamatane-museum.jp/english/index.html
+  verified_at: '2026-12-20'
+- id: PC0133
+  name_cn: 冈田美术馆
+  name_ja: 岡田美術館
+  grade: 4
+  cat_id: T03-01-01
+  area_id: R10-02
+  highlight: 箱根小涌谷五层展馆集中呈现日本、中国与韩国古美术珍品，馆外有大型风神雷神壁画与源泉足汤咖啡席。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県足柄下郡箱根町小涌谷493-1
+  tags:
+  - 看展
+  - 艺术
+  - 室内
+  - 足汤
+  - 雨天可玩
+  - 一日游
+  transport: 箱根登山电车 小涌谷站 乘巴士至小涌园下车即达
+  hours: 9:00–17:00（最后入馆16:30）；12/31、1/1及换展期休馆
+  fee: 一般2,800日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 展厅内严格禁止携带手机与相机，入馆前需免费寄存
+  source_name: 运营方／机构
+  source_url: https://www.okada-museum.com/
+  verified_at: '2026-12-22'
+  aliases: Okada Museum of Art 箱根冈田美术馆
+- id: PC0134
+  name_cn: 镰仓国宝馆
+  name_ja: 鎌倉国宝館
+  grade: 4
+  cat_id: T03-01-01
+  area_id: R03-01
+  highlight: 位于鹤冈八幡宫境内的老牌古典美术馆，集中展出镰仓时代佛像雕塑、绘卷与漆艺珍品，参拜八幡宫时可顺路同游。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県鎌倉市雪ノ下2-1-1 鶴岡八幡宮境内
+  tags:
+  - 看展
+  - 历史
+  - 艺术
+  - 室内
+  - 雨天可玩
+  - 步行
+  - 一日游
+  transport: JR镰仓站 东口 步行约12分钟
+  hours: 9:00–16:30（最后入馆16:00）；周一及换展期休馆
+  fee: 一般400–1,000日元（依展期而定）
+  reservation: 无需预约
+  related_id: PR009
+  status: 正常开放
+  notes: 换展期间可能临时闭馆，出发前请核对官网日程
+  source_name: 自治体官网
+  source_url: https://www.city.kamakura.kanagawa.jp/kokuhoukan/
+  verified_at: '2026-12-22'
+  aliases: Kamakura Museum of National Treasures 镰仓国宝馆
+- id: PC0135
+  name_cn: 静嘉堂文库美术馆（静嘉堂@丸之内）
+  name_ja: 静嘉堂文庫美術館（静嘉堂＠丸の内）
+  grade: 4
+  cat_id: T03-01-01
+  area_id: J01-01
+  highlight: 迁入重要文化财产明治生命馆一楼，以国宝曜变天目茶碗和东亚古美术典藏著称，换展与建筑本身都值得一看。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区丸の内2-1-1 明治生命館1F
+  tags:
+  - 看展
+  - 艺术
+  - 建筑
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 二重桥前站 3号出口直通；JR东京站 丸之内南口 步行约5分钟
+  hours: 10:00–17:00（周五至18:00）；周一及换展期休馆
+  fee: 一般1,500日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 曜变天目并非每期展出，出行前先查官网展期表
+  source_name: 运营方／机构
+  source_url: https://www.seikado.or.jp/
+  verified_at: '2026-12-22'
+  aliases: Seikado Bunko Art Museum Seikado at Marunouchi 静嘉堂 曜变天目
+- id: P00436
+  name_cn: 永青文库
+  name_ja: 永青文庫
+  grade: 3
+  cat_id: T03-01-01
+  area_id: J05-03
+  highlight: 江户川桥站附近可安排永青文库（日本古典美术馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都文京区目白台1-1-1
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 江户川桥站 有乐町线 2A出口 步行15分钟
+  hours: '10:00～16:30 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 换展期间'
+  fee: 普通费用:1000日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/436/index.html
+  extra_url: https://www.eiseibunko.com/chinese/index.html
+  verified_at: '2026-12-20'
+- id: P00554
+  name_cn: 荏原 畠山美术馆
+  name_ja: 荏原 畠山美術館
+  grade: 3
+  cat_id: T03-01-01
+  area_id: J03-09
+  highlight: 荏原 畠山美术馆的看点包括茶室，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区白金台2-20-12
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  transport: 高轮台站 都营浅草线 A2出口左转 步行5分钟
+  hours: '10:00～16:30 周二至周五 周六 周日 节假日 10:00～17:00 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 休息日逢节假日则次日休息'
+  fee: 普通费用:1,500日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/554/index.html
+  extra_url: https://www.hatakeyama-museum.org/en/
+  verified_at: '2026-12-20'
+- id: P00674
+  name_cn: 松冈美术馆
+  name_ja: 松岡美術館
+  grade: 3
+  cat_id: T03-01-01
+  area_id: J03-09
+  highlight: 松冈美术馆的看点包括西洋画、陶瓷，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区白金台5-12-6
+  tags:
+  - 学习
+  - 步行
+  - 地铁
+  - 信用卡
+  - 现金
+  transport: 白金台站 东京Metro地铁南北线 都营地铁三田线 1号出口 步行7分钟
+  hours: '10:00～17:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※换展期间关闭'
+  fee: 普通费用:1,400日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/674/index.html
+  extra_url: https://www.matsuoka-museum.jp/chinese/
+  verified_at: '2026-12-20'
+- id: P00907
+  name_cn: 户栗美术馆
+  name_ja: 戸栗美術館
+  grade: 3
+  cat_id: T03-01-01
+  area_id: J13-01
+  highlight: 户栗美术馆的看点包括陶瓷，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都涩谷区 松涛1-11-3 户栗美术馆
+  tags:
+  - 学习
+  - 夜间
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 神泉站 井之头线 步行10分钟
+  hours: '10:00～17:00 周三 周四 周日 节假日 10:00～20:00 周五 周六 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 周二 年末年初 ※若周一、周二逢节假日则开馆，仅当两日均逢节假日时次日工作日闭馆 ※换展期间闭馆'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/907/index.html
+  extra_url: https://www.toguri-museum.or.jp/
+  verified_at: '2026-12-20'
+- id: P00120
+  name_cn: 国立西洋美术馆
+  name_ja: 国立西洋美術館
+  grade: 5
+  cat_id: T03-01-02
+  area_id: J06-03
+  highlight: 西洋绘画、雕塑与勒·柯布西耶的建筑能一起欣赏，适合从这里开始上野艺术之旅。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区上野公园7-7
+  tags:
+  - 学习
+  - 夜间
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 上野站 JR山手线 JR京滨东北线 JR常磐线 JR东北本线 JR高崎线 公园出口 步行1分钟
+  hours: '9:30～17:30 周二 周三 周四 周日 节假日 9:30～20:00 周五 周六 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※可能会临时闭馆'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/120/index.html
+  extra_url: https://www.nmwa.go.jp/zh/
+  verified_at: '2026-12-20'
+- id: PB155
+  name_cn: 京桥 Artizon 美术馆
+  name_ja: アーティゾン美術館
+  grade: 5
+  cat_id: T03-01-02
+  area_id: J02-03
+  highlight: 从东京站步行可看石桥财团的近现代艺术收藏。按当期展览选时段，先比较网络票和现场票。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 東京都中央区京橋1-7-2
+  tags:
+  - 学习
+  - 必须预约
+  - 步行
+  - 室内
+  - 雨天可玩
+  transport: 东京站八重洲中央口、京桥站或日本桥站步行约5分钟
+  reservation: 指定时段预约
+  notes: 片区仅供索引，实际位置请按地址和交通栏查找。
+  source_name: 运营方／机构
+  source_url: https://www.artizon.museum/user-guide/
+  verified_at: '2026-12-20'
+  aliases: 石桥美术馆 普利司通美术馆 Artizon Museum 石桥财团
+- id: PC0136
+  name_cn: 箱根 POLA 美术馆
+  name_ja: ポーラ美術館
+  grade: 5
+  cat_id: T03-01-02
+  area_id: R10-05
+  highlight: 隐于箱根仙石原山林中的玻璃建筑，以莫奈、雷诺阿等印象派与近代绘画收藏闻名，馆外森林步道点缀户外雕塑。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県足柄下郡箱根町仙石原小塚山1285
+  tags:
+  - 看展
+  - 艺术
+  - 建筑
+  - 自然
+  - 室内
+  - 雨天可玩
+  - 一日游
+  transport: 箱根登山电车 强罗站 乘免费接驳巴士约8分钟
+  hours: 9:00–17:00（最后入馆16:30）；换展期可能临时休馆
+  fee: 一般2,200日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 冬季下雪时森林步道可能部分封闭，建议留意官网公告
+  source_name: 运营方／机构
+  source_url: https://www.polamuseum.or.jp/
+  verified_at: '2026-12-22'
+  aliases: Pola Museum of Art 箱根波拉美术馆 宝丽美术馆
+- id: P00121
+  name_cn: 东京都庭园美术馆
+  name_ja: 東京都庭園美術館
+  grade: 4
+  cat_id: T03-01-02
+  area_id: J03-09
+  highlight: 东京都庭园美术馆的看点包括雕塑、日本庭园、茶室，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区白金台五丁目21番9号
+  tags:
+  - 学习
+  - 步行
+  transport: 目黑站 JR山手线 东京Metro南北线 都营三田线 东急目黑线 东出口 正面出口 步行7分钟
+  hours: '10:00～18:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 不定期休息 休息日逢节假日则次日休息 ※展会准备期间仅开放庭园'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/121/index.html
+  extra_url: https://www.teien-art-museum.ne.jp/zh-cn/
+  verified_at: '2026-12-20'
+- id: P00126
+  name_cn: 三菱一号馆美术馆
+  name_ja: 三菱一号館美術館
+  grade: 4
+  cat_id: T03-01-02
+  area_id: J01-01
+  highlight: 三菱一号馆美术馆的看点包括玫瑰，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都千代田区 丸之内2-6-2
+  tags:
+  - 学习
+  - 夜间
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 东京站 JR线 丸之内南出口 步行5分钟
+  hours: '10:00～18:00 周二 周三 周四 周六 周日 节假日 10:00～20:00 周五 ※因上映或展示日程而异 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 展览期间最后一周的周一开馆 ※逢节假日及串休日则开馆'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/126/index.html
+  extra_url: https://mimt.jp/english/
+  verified_at: '2026-12-20'
+- id: P00128
+  name_cn: 东京站画廊
+  name_ja: 東京ステーションギャラリー
+  grade: 4
+  cat_id: T03-01-02
+  area_id: J01-01
+  highlight: 换展时留意休馆日，参观时能同时看到东京站舍内部的历史砖墙。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都千代田区 丸之内1-9-1
+  tags:
+  - 学习
+  - 新干线
+  - 信用卡
+  - 现金
+  transport: 东京站 JR新干线 JR山手线 JR中央线 JR总武线 丸之内北出口检票口前
+  hours: '10:00～18:00 周二 周三 周四 周六 周日 节假日 10:00～20:00 周五 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※换展期间'
+  fee: 费用因展览会或上映内容而异
+  related_id: PB151
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/128/index.html
+  extra_url: https://www.ejrcf.or.jp/gallery/english/
+  verified_at: '2026-12-20'
+- id: P00142
+  name_cn: 东京国立近代美术馆
+  name_ja: 東京国立近代美術館
+  grade: 4
+  cat_id: T03-01-02
+  area_id: J01-08
+  highlight: 竹桥站附近可安排东京都国立近代美术馆（近现代美术馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都千代田区 北之丸公园3-1
+  tags:
+  - 学习
+  - 夜间
+  - 步行
+  - 地铁
+  - 信用卡
+  - 现金
+  transport: 竹桥站 东京Metro地铁东西线 1b出口 步行3分钟
+  hours: '10:00～17:00 周二 周三 周四 周日 10:00～20:00 周五 周六 ※因上映或展示日程而异 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※换展期间'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/142/index.html
+  extra_url: https://www.momat.go.jp/sc
+  verified_at: '2026-12-20'
+  aliases: 东京都国立近代美术馆 MOMAT
+- id: P00614
+  name_cn: 世田谷美术馆
+  name_ja: 世田谷美術館
+  grade: 4
+  cat_id: T03-01-02
+  area_id: J12-03
+  highlight: 用贺站附近可安排世田谷美术馆（近现代美术馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都世田谷区砧公园1-2
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 用贺站 田园都市线 北出口 步行17分钟
+  hours: '10:00～18:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/614/index.html
+  extra_url: https://www.setagayaartmuseum.or.jp/zh-cn/?set_lang=true
+  verified_at: '2026-12-20'
+- id: P01746
+  name_cn: 东京都美术馆
+  name_ja: 東京都美術館
+  grade: 4
+  cat_id: T03-01-02
+  area_id: J06-03
+  highlight: 上野站附近可安排东京都美术馆（近现代美术馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区上野公园8-36
+  tags:
+  - 学习
+  - 夜间
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 上野站 JR山手线 公园检票口 步行7分钟
+  hours: 9:30～17:30 周一至周五 周六 周日 节假日 9:30～20:00 周五
+  fee: 免费 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1746/index.html
+  extra_url: https://www.tobikan.jp/cn/index.html
+  verified_at: '2026-12-20'
+- id: PC0137
+  name_cn: 山梨县立美术馆
+  name_ja: 山梨県立美術館
+  grade: 4
+  cat_id: T03-01-02
+  area_id: R40-01
+  highlight: 以收藏让-弗朗索瓦·米勒《播种者》《落穗拾者》等名作闻名，被誉为“米勒之馆”，馆外艺术之森公园散布罗丹等雕塑。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 山梨県甲府市貢川1-4-27
+  tags:
+  - 看展
+  - 艺术
+  - 自然
+  - 室内
+  - 雨天可玩
+  - 一日游
+  transport: JR甲府站 南口 乘巴士约15分钟至山梨县立美术馆下车
+  hours: 9:00–17:00（最后入馆16:30）；周一及换展期休馆
+  fee: 常设展一般520日元（特别展另计）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 毗邻山梨县立文学馆，天气好时可在艺术之森公园远眺富士山
+  source_name: 运营方／机构
+  source_url: https://www.art-museum.pref.yamanashi.jp/
+  verified_at: '2026-12-22'
+  aliases: Yamanashi Prefectural Museum of Art 米勒美术馆
+- id: PC0138
+  name_cn: 横滨美术馆
+  name_ja: 横浜美術館
+  grade: 4
+  cat_id: T03-01-02
+  area_id: R01-01
+  highlight: 丹下健三设计的横滨代表性美术馆，完成大规模整修后重新开放，馆藏涵盖达利、毕加索、马格利特与横滨近代美术。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市西区みなとみらい3-4-1
+  tags:
+  - 看展
+  - 艺术
+  - 建筑
+  - 室内
+  - 雨天可玩
+  - 步行
+  - 一日游
+  transport: 港未来线 港未来站 3号出口 步行约3分钟
+  hours: 10:00–18:00（最后入馆17:30）；周四及年末年初休馆
+  fee: 常设展一般500日元（企划展另计）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 具体企划展票价及休馆安排请以官网为准
+  source_name: 运营方／机构
+  source_url: https://yokohama.art.museum/
+  verified_at: '2026-12-22'
+  aliases: Yokohama Museum of Art 横滨美术馆
+- id: PC0139
+  name_cn: 横须贺美术馆
+  name_ja: 横須賀美術館
+  grade: 4
+  cat_id: T03-01-02
+  area_id: R07-03
+  highlight: 山本理显设计的纯白玻璃盒美术馆，背靠观音崎森林、面朝东京湾，除日本近现代美术外还设有谷内六郎常设馆。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横須賀市鴨居4-1
+  tags:
+  - 看展
+  - 艺术
+  - 建筑
+  - 海景
+  - 室内
+  - 雨天可玩
+  - 一日游
+  transport: 京急线 马堀海岸站 乘巴士约10分钟至横须贺美术馆前下车
+  hours: 10:00–18:00；每月第一个周一及年末年初休馆
+  fee: 常设展一般380日元起（企划展另计）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 2026年4月起票价调整，具体以官网当期公告为准
+  source_name: 运营方／机构
+  source_url: https://www.yokosuka-moa.jp/
+  verified_at: '2026-12-22'
+  aliases: Yokosuka Museum of Art 横须贺美术馆
+- id: PC0140
+  name_cn: 神奈川县立近代美术馆 叶山馆
+  name_ja: 神奈川県立近代美術館 葉山
+  grade: 4
+  cat_id: T03-01-02
+  area_id: R06-02
+  highlight: 紧邻一色海岸的海景美术馆，建筑与相模湾海天相接，馆内主打日本及海外近现代美术，庭园与餐厅观海视野极佳。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県三浦郡葉山町一色2208-1
+  tags:
+  - 看展
+  - 艺术
+  - 海景
+  - 建筑
+  - 室内
+  - 一日游
+  transport: JR逗子站或京急逗子·叶山站 乘巴士至三丘下车即达
+  hours: 9:30–17:00（最后入馆16:30）；周一及换展期休馆
+  fee: 依展览而定（庭园及图书馆免费）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 换展期间展厅关闭，可先确认当期展览日程
+  source_name: 运营方／机构
+  source_url: https://www.moma.pref.kanagawa.jp/hayama/
+  verified_at: '2026-12-22'
+  aliases: The Museum of Modern Art, Kamakura & Hayama 叶山美术馆
+- id: PC0141
+  name_cn: 轻井泽千住博美术馆
+  name_ja: 軽井沢千住博美術館
+  grade: 4
+  cat_id: T03-01-02
+  area_id: R59-02
+  highlight: 西泽立卫顺应地形缓坡设计的自然采光美术馆，集中展示日本画家千住博代表作《瀑布》系列，周边环绕彩叶花园。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 長野県北佐久郡軽井沢町長倉815
+  tags:
+  - 看展
+  - 艺术
+  - 建筑
+  - 自然
+  - 室内
+  - 一日游
+  transport: 轻井泽站 乘町内循环巴士或西武巴士至盐泽交叉口附近
+  hours: 9:30–17:00（最后入馆16:30）；周二及冬季12月末至2月末休馆
+  fee: 一般1,500日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 每年冬季有约两个月长期休馆，出行前请查官网开馆日历
+  source_name: 运营方／机构
+  source_url: https://www.senju-museum.jp/
+  verified_at: '2026-12-22'
+  aliases: Hiroshi Senju Museum Karuizawa 轻井泽千住博美术馆
+- id: P00321
+  name_cn: 练马区立美术馆
+  name_ja: 練馬区立美術館
+  grade: 3
+  cat_id: T03-01-02
+  area_id: J20-01
+  highlight: 练马区立美术馆的看点包括浮世绘、西洋画，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都练马区贯井1-36-16
+  tags:
+  - 学习
+  - 步行
+  transport: 中村桥站 西武池袋线 步行3分钟
+  hours: 10:00～18:00 周二至周五 周六 周日 节假日 ※因季节或时期而有所变动
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/321/index.html
+  extra_url: https://www.neribun.or.jp/eng/museum.html
+  verified_at: '2026-12-20'
+- id: P00322
+  name_cn: 目黑区美术馆
+  name_ja: 目黒区美術館
+  grade: 3
+  cat_id: T03-01-02
+  area_id: J10-01
+  highlight: 目黑站附近可安排目黑区美术馆（近现代美术馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都目黑区目黑2-4-36
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 目黑站 JR山手线 目黑线 南北线 三田线 步行10分钟
+  hours: '10:00～18:00 周二至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/322/index.html
+  extra_url: https://mmat.jp/en/
+  verified_at: '2026-12-20'
+- id: P00335
+  name_cn: 府中市美术馆
+  name_ja: 府中市美術館
+  grade: 3
+  cat_id: T03-01-02
+  area_id: J29-01
+  highlight: 府中市美术馆的看点包括江户时代，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都府中市浅间町1-3
+  tags:
+  - 学习
+  - 现金
+  transport: 东府中站 京王线
+  hours: '10:00～17:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 休息日逢节假日则次日休息 年末年初、换展期间'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/335/index.html
+  extra_url: http://www.city.fuchu.tokyo.jp/art/
+  verified_at: '2026-12-20'
+- id: P00337
+  name_cn: 板桥区立美术馆
+  name_ja: 板橋区立美術館
+  grade: 3
+  cat_id: T03-01-02
+  area_id: J19-03
+  highlight: 板桥区立美术馆的看点包括壁画，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都板桥区赤冢5-34-27
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 西高岛平站 三田线 南出口 步行14分钟
+  hours: '9:30～17:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※有临时闭馆'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/337/index.html
+  extra_url: https://www.city.itabashi.tokyo.jp/artmuseum/
+  verified_at: '2026-12-20'
+- id: P00350
+  name_cn: SOMPO美术馆
+  name_ja: ＳＯＭＰＯ美術館
+  grade: 3
+  cat_id: T03-01-02
+  area_id: J04-02
+  highlight: 新宿站附近可安排SOMPO美术馆（近现代美术馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新宿区西新宿1-26-1
+  tags:
+  - 学习
+  - 步行
+  - 地铁
+  - 信用卡
+  - 现金
+  transport: 新宿站 JR线东 东京Metro地铁 都营线 小田急线 京王线 西武线 西出口 步行5分钟
+  hours: '10:00～18:00 周二至周五 周六 周日 节假日 ※因上映或展示日程而异 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 休息日逢节假日则次日休息 ※换展期间'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/350/index.html
+  extra_url: https://www.sompo-museum.org/cn/
+  verified_at: '2026-12-20'
+- id: P00462
+  name_cn: 弥生美术馆
+  name_ja: 弥生美術館
+  grade: 3
+  cat_id: T03-01-02
+  area_id: J05-04
+  highlight: 弥生美术馆的看点包括昭和时代，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都文京区弥生2-4-3
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 根津站 千代田线 1号出口 步行8分钟
+  hours: '10:00～17:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※换展期间'
+  fee: 普通费用:1,200日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/462/index.html
+  extra_url: https://www.yayoi-yumeji-museum.jp/index.html
+  verified_at: '2026-12-20'
+- id: P00488
+  name_cn: 东京富士美术馆
+  name_ja: 東京富士美術館
+  grade: 3
+  cat_id: T03-01-02
+  area_id: J24-01
+  highlight: 东京富士美术馆的看点包括版画、陶瓷、刀剑，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都八王子市谷野町492-1
+  tags:
+  - 学习
+  - 信用卡
+  - 现金
+  transport: 八王子站 JR中央本线 JR横滨线 JR八高线
+  hours: '10:00～17:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 不定期休息 休息日逢节假日则次日休息 ※换展期间'
+  fee: 普通费用:1,500日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/488/index.html
+  extra_url: https://www.fujibi.or.jp/en/
+  verified_at: '2026-12-20'
+- id: P00610
+  name_cn: 涩谷区立 松涛美术馆
+  name_ja: 渋谷区立松濤美術館
+  grade: 3
+  cat_id: T03-01-02
+  area_id: J13-01
+  highlight: 涩谷区立 松涛美术馆的看点包括喷泉，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都涩谷区 松涛2-14-14
+  tags:
+  - 学习
+  - 夜间
+  - 步行
+  transport: 神泉站 井之头线 西出口 步行5分钟
+  hours: '10:00～18:00 周二 周三 周四 周六 周日 节假日 10:00～20:00 周五 ※因季节或时期而有所变动 ※因上映或展示日程而异 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※国民的节假日或休息日会开馆，第二天会闭馆（第二天逢周六周日则开馆）、年末年初、不定期闭馆（换展期间）'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/610/index.html
+  extra_url: https://shoto-museum.jp/en/
+  verified_at: '2026-12-20'
+- id: P00656
+  name_cn: 知弘美术馆・东京
+  name_ja: ちひろ美術館・東京
+  grade: 3
+  cat_id: T03-01-02
+  area_id: J20-01
+  highlight: 知弘美术馆・东京的看点包括日本画，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都练马区下石神井4-7-2
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 上井草站 西武新宿线 步行7分钟
+  hours: '10:00～17:00 周二至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 不定期休息 休息日逢节假日则次日休息 ※换展期间'
+  fee: 普通费用:1,200日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/656/index.html
+  extra_url: https://chihiro.jp/ch/tokyo/
+  verified_at: '2026-12-20'
+- id: P00847
+  name_cn: 东京艺术大学大学美术馆
+  name_ja: 東京藝術大学大学美術館
+  grade: 3
+  cat_id: T03-01-02
+  area_id: J06-03
+  highlight: 上野站附近可安排东京艺术大学大学美术馆（近现代美术馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区上野公园12-8
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 上野站 JR山手线 JR京滨东北线 JR常磐线 JR东北线 JR高崎线 东京Metro银座线 东京Metro日比谷线 京成本线 公园出口 步行10分钟
+  hours: '10:00～17:00 周二至周五 周六 周日 节假日 ※因上映或展示日程而异 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 由于无常设展，展览期间以外的时间皆闭馆'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/847/index.html
+  extra_url: https://museum.geidai.ac.jp/en/
+  verified_at: '2026-12-20'
+- id: P00854
+  name_cn: 玉堂美术馆
+  name_ja: 玉堂美術館
+  grade: 3
+  cat_id: T03-01-02
+  area_id: J28-03
+  highlight: 玉堂美术馆的看点包括日本画，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都青梅市御岳1-75
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 御狱站 JR青梅线 步行5分钟
+  hours: '10:00～17:00 周二至周五 周六 周日 节假日 10:00～16:30 周二至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※有可能临时闭馆'
+  fee: 普通费用:600日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/854/index.html
+  extra_url: http://www.gyokudo.jp/
+  verified_at: '2026-12-20'
+- id: P00857
+  name_cn: 八王子市梦美术馆
+  name_ja: 八王子市夢美術館
+  grade: 3
+  cat_id: T03-01-02
+  area_id: J24-01
+  highlight: 八王子市梦美术馆的看点包括版画，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都八王子市八日町8-1 VIEW TOWER八王子2楼
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 八王子站 JR各线 步行15分钟
+  hours: '10:00～19:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/857/index.html
+  extra_url: https://www.yumebi.com/
+  verified_at: '2026-12-20'
+- id: P00892
+  name_cn: 中村研一纪念小金井市立HAKE森林美术馆
+  name_ja: 小金井市立はけの森美術館
+  grade: 3
+  cat_id: T03-01-02
+  area_id: J33-02
+  highlight: 中村研一纪念小金井市立HAKE森林美术馆的看点包括日本画、西洋画，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都小金井市中町1-11-3
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 武藏小金井站 JR中央线 南出口 步行15分钟
+  hours: '10:00～16:30 周三 周四 周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 周二 年末年初 不定期休息 休息日逢节假日则次日休息 ※换展期间'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/892/index.html
+  extra_url: https://www.hakenomori-art-museum.jp/english
+  verified_at: '2026-12-20'
+- id: P00911
+  name_cn: 丰岛区立 熊谷守一美术馆
+  name_ja: 豊島区立 熊谷守一美術館
+  grade: 3
+  cat_id: T03-01-02
+  area_id: J16-01
+  highlight: 丰岛区立 熊谷守一美术馆的看点包括西洋画、书法，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都丰岛区千早2-27-6
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 要町站 有乐町线 副都心线 1、2号出口 步行10分钟
+  hours: '10:30～17:30 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 不定期休息'
+  fee: 普通费用:500日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/911/index.html
+  extra_url: http://kumagai-morikazu.jp/
+  verified_at: '2026-12-20'
+- id: P00980
+  name_cn: 松下汐留美术馆
+  name_ja: パナソニック汐留美術館
+  grade: 3
+  cat_id: T03-01-02
+  area_id: J03-05
+  highlight: 松下汐留美术馆的看点包括版画，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区东新桥 1-5-1 松下东京汐留大厦4楼
+  tags:
+  - 学习
+  - 信用卡
+  - 现金
+  transport: 汐留站 大江户线 3号出口 5分钟
+  hours: '10:00～18:00 周一 周二 周四 周五 周六 周日 节假日 ※因上映或展示日程而异 ※入场截止时间为营业结束前30分钟 / 休息日: 周三 年末年初 不定期休息 休息日逢节假日则次日休息 ※暑假闭馆 ※依据展会不同，周三可能开馆'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/980/index.html
+  extra_url: https://panasonic.co.jp/ew/museum/en/
+  verified_at: '2026-12-20'
+- id: P00986
+  name_cn: 久米美术馆
+  name_ja: 久米美術館
+  grade: 3
+  cat_id: T03-01-02
+  area_id: J09-02
+  highlight: 久米美术馆的看点包括西洋画、明治时代，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都品川区上大崎 2-25-5 久米大厦8楼
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 目黑站 JR山手线 南北线 三田线 目黑线 JR目黑站西出口 步行2分钟
+  hours: '10:00～17:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 不定期休息 休息日逢节假日则次日休息 ※换展期间'
+  fee: 普通费用:500日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/986/index.html
+  extra_url: https://www.kume-museum.com/
+  verified_at: '2026-12-20'
+- id: P00989
+  name_cn: 小平市平栉田中雕刻美术馆
+  name_ja: 小平市平櫛田中彫刻美術館
+  grade: 3
+  cat_id: T03-01-02
+  area_id: J34-02
+  highlight: 小平市平栉田中雕刻美术馆（近现代美术馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都小平市学园西町 1-7-5
+  tags:
+  - 学习
+  - 现金
+  hours: '10:00～16:00 周一 周三 周四 周五 周六 周日 节假日 / 休息日: 周二 年末年初 休息日逢节假日则次日休息'
+  fee: 普通费用:300日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/989/index.html
+  extra_url: http://www.city.kodaira.tokyo.jp/dencyu/
+  verified_at: '2026-12-20'
+- id: P00993
+  name_cn: 中村屋沙龙美术馆
+  name_ja: 中村屋サロン美術館
+  grade: 3
+  cat_id: T03-01-02
+  area_id: J04-01
+  highlight: 新宿站附近可安排中村屋沙龙美术馆（近现代美术馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新宿区新宿 3-26-13 新宿中村屋大厦3楼
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 新宿站 JR各线 丸之内线 东出口 A6出口 步行1分钟
+  hours: '10:30～18:00 周一 周三 周四 周五 周六 周日 节假日 ※入场截止时间为营业结束前20分钟 / 休息日: 周二 年末年初 休息日逢节假日则次日休息 ※换展期间'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/993/index.html
+  extra_url: http://www.nakamuraya.co.jp/museum/
+  verified_at: '2026-12-20'
+- id: P00998
+  name_cn: Musée 滨口阳三：Yamasa Collection
+  name_ja: ミュゼ浜口陽三・ヤマサコレクション
+  grade: 3
+  cat_id: T03-01-02
+  area_id: J02-02
+  highlight: Musée 滨口阳三：Yamasa Colle的看点包括版画，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都中央区日本桥蛎壳町 1-35-7
+  tags:
+  - 学习
+  - 步行
+  transport: 水天宫前站 半藏门线 3号出口 步行1分钟
+  hours: '11:00～17:00 周二至周五 10:00～17:00 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: ※换展期间闭馆'
+  fee: 普通费用:600日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/998/index.html
+  extra_url: https://www.yamasa.com/musee/en/
+  verified_at: '2026-12-20'
+- id: P01198
+  name_cn: 青梅市立美术馆
+  name_ja: 青梅市立美術館
+  grade: 3
+  cat_id: T03-01-02
+  area_id: J28-01
+  highlight: 青梅市立美术馆的看点包括版画，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都青梅市泷之上町1346-1
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 青梅站 JR青梅线 南出口 步行6分钟
+  hours: '9:00～17:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 不定期休息 休息日逢节假日则次日休息 ※换展期间'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1198/index.html
+  extra_url: https://www.city.ome.tokyo.jp/site/art-museum/
+  verified_at: '2026-12-20'
+- id: P01256
+  name_cn: 村内美术馆
+  name_ja: 村内美術館
+  grade: 3
+  cat_id: T03-01-02
+  area_id: J24-01
+  highlight: 八王子站附近可安排村内美术馆（近现代美术馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都八王子市左入町787
+  tags:
+  - 学习
+  - 巴士
+  - 现金
+  transport: 八王子站 JR中央线 乘坐免费接送巴士10分钟
+  hours: '10:30～17:30 周一 周二 周四 周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 周三 年末年初 休息日逢节假日则次日休息'
+  fee: 普通费用:600日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1256/index.html
+  extra_url: https://www.murauchi.net/museum/
+  verified_at: '2026-12-20'
+- id: P00324
+  name_cn: 圣德纪念绘画馆
+  name_ja: 聖徳記念絵画館
+  grade: 1
+  cat_id: T03-01-02
+  area_id: J04-06
+  highlight: 整修闭馆预计至2027年5月底。想看明治时期壁画，等复开公告发布后再安排。
+  verify: 多源核实
+  loc_basis: 同区索引
+  address: 东京都新宿区霞丘町1-1
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 信浓町站 JR中央线 JR总武线 步行5分钟
+  hours: 暂停开放，复开日期待核实
+  status: 暂停开放
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/324/index.html
+  extra_url: https://www.meijijingugaien.jp/art-culture/seitoku-gallery/important/032714.html
+  verified_at: '2026-12-20'
+- id: P00037
+  name_cn: 森美术馆
+  name_ja: 森美術館
+  grade: 5
+  cat_id: T03-01-03
+  area_id: J03-02
+  highlight: 在六本木高层看当代艺术，展期与城市夜景可一起规划。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区六本木6-10-1六本木Hills森塔53楼
+  tags:
+  - 学习
+  - 夜间
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 六本木站 日比谷线 1C出口 步行3分钟
+  hours: '10:00～22:00 周一 周三 周四 周五 周六 周日 节假日 10:00～17:00 周二 ※入场截止时间为营业结束前30分钟 / 休息日: ※展会期间无休'
+  fee: 费用因展览会或上映内容而异
+  related_id: P00081
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/37/index.html
+  extra_url: https://art-view.roppongihills.com/cn/
+  verified_at: '2026-12-20'
+- id: P00141
+  name_cn: 东京都现代美术馆
+  name_ja: 東京都現代美術館
+  grade: 5
+  cat_id: T03-01-03
+  area_id: J08-05
+  highlight: 适合追踪日本当代艺术，预留换展间隔并和清澄白河咖啡店串联。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区三好4-1-1
+  tags:
+  - 学习
+  - 步行
+  - 地铁
+  - 信用卡
+  - 现金
+  transport: 清澄白河站 东京Metro地铁半藏门线 B2出口 步行9分钟
+  hours: '10:00～18:00 周二至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※换展期间'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/141/index.html
+  extra_url: https://www.mot-art-museum.jp/zh-cn/
+  verified_at: '2026-12-20'
+- id: PB102
+  name_cn: 草间弥生美术馆
+  name_ja: 草間彌生美術館
+  grade: 5
+  cat_id: T03-01-03
+  area_id: J04-08
+  highlight: 馆内按时段限额参观，单场90分钟。以艺术家作品为核心，先拿到指定日期门票再安排行程。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 東京都新宿区弁天町107
+  tags:
+  - 学习
+  - 必须预约
+  - 步行
+  - 室内
+  - 雨天可玩
+  transport: 牛込柳町站东口步行约6分钟，早稻田站1号口约7分钟
+  hours: 通常周四至周日及日本法定节假日11:00–17:30，换展另查。
+  reservation: 指定时段预约
+  notes: 片区仅供索引，实际位置请按地址和交通栏查找。
+  source_name: 运营方／机构
+  source_url: https://yayoikusamamuseum.jp/access/
+  verified_at: '2026-12-20'
+  aliases: Yayoi Kusama Museum 草间弥生博物馆
+- id: P00050
+  name_cn: 国立新美术馆
+  name_ja: 国立新美術館
+  grade: 4
+  cat_id: T03-01-03
+  area_id: J03-02
+  highlight: 国立新美术馆的看点包括黑川纪章，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区六本木7-22-2
+  tags:
+  - 学习
+  - 夜间
+  - 信用卡
+  - 现金
+  transport: 乃木坂站 千代田线 6号出口 直达
+  hours: '10:00～18:00 周一 周三 周四 周五 周六 周日 节假日 ※因季节或时期而有所变动 ※因上映或展示日程而异 ※入场截止时间为营业结束前30分钟 / 休息日: 周二 年末年初 休息日逢节假日则次日休息'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/50/index.html
+  extra_url: https://www.nact.jp/zh-cmn-Hans/info.html
+  verified_at: '2026-12-20'
+- id: P00169
+  name_cn: 瓦塔利美术馆
+  name_ja: ワタリウム美術館
+  grade: 4
+  cat_id: T03-01-03
+  area_id: J13-03
+  highlight: 外苑前站附近可安排瓦塔利美术馆（当代艺术馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都涩谷区 神宫前3-7-6
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 外苑前站 银座线 步行7分钟
+  hours: '11:00～19:00 周二 周四 周五 周六 周日 节假日 / 休息日: 周一 年末年初 ※若定休日逢节假日则开馆'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/169/index.html
+  extra_url: http://www.watarium.co.jp/en/
+  verified_at: '2026-12-20'
+- id: PC0142
+  name_cn: 水户艺术馆
+  name_ja: 水戸芸術館
+  grade: 4
+  cat_id: T03-01-03
+  area_id: R50-01
+  highlight: 矶崎新设计的文化复合设施，百米高螺旋金属高塔是水户地标，当代艺术画廊策展水准极高，兼有音乐厅与剧场。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 茨城県水戸市五軒町1-6-8
+  tags:
+  - 看展
+  - 艺术
+  - 建筑
+  - 室内
+  - 雨天可玩
+  - 一日游
+  transport: JR水户站 北口 乘巴士约10分钟至泉町一丁目下车步行约2分钟
+  hours: 9:30–18:00；周一休馆（遇节假日顺延至次日）
+  fee: 现代美术画廊一般约900日元、登塔200日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 可与偕乐园安排为水户一日游，换展期间画廊休馆
+  source_name: 运营方／机构
+  source_url: https://www.arttowermito.or.jp/
+  verified_at: '2026-12-22'
+  aliases: Art Tower Mito 水户艺术塔
+- id: PC0143
+  name_cn: 麻布台之丘画廊
+  name_ja: 麻布台ヒルズ ギャラリー
+  grade: 4
+  cat_id: T03-01-03
+  area_id: J03-03
+  highlight: 麻布台之丘核心文化展厅，频繁策划国际级当代艺术、动漫游戏跨界与设计大展，可与同区的teamLab无界串联游览。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区虎ノ門5-8-1 麻布台ヒルズ ガーデンプラザA MB階
+  tags:
+  - 看展
+  - 艺术
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 神谷町站 5号出口直通
+  hours: 依展览而定（通常10:00–18:00，换展期休馆）
+  fee: 依展览而定
+  reservation: 建议预约
+  related_id: PB008
+  status: 正常开放
+  notes: 无常设展，展期与票价随特展变动，建议提前查询并购票
+  source_name: 运营方／机构
+  source_url: https://www.azabudai-hills.com/azabudaihillsgallery/
+  verified_at: '2026-12-22'
+  aliases: Azabudai Hills Gallery 麻布台之丘美术馆
+- id: P00557
+  name_cn: 上野之森美术馆
+  name_ja: 上野の森美術館
+  grade: 3
+  cat_id: T03-01-03
+  area_id: J06-03
+  highlight: 上野之森美术馆的看点包括浮世绘、版画，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区上野公园1-2
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 上野站 JR山手线 JR京滨东北线 JR常磐线 JR东北线 JR高崎线 银座线 日比谷线 京成线 公园出口 步行3分钟
+  hours: '10:00～17:00 周一至周五 周六 周日 节假日 ※因上映或展示日程而异 ※入场截止时间为营业结束前30分钟 / 休息日: 年末年初 不定期休息'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/557/index.html
+  extra_url: https://www.ueno-mori.org/about/?zhhanslang
+  verified_at: '2026-12-20'
+- id: P01778
+  name_cn: PLAY! MUSEUM
+  name_ja: PLAY! MUSEUM
+  grade: 3
+  cat_id: T03-01-03
+  area_id: J25-01
+  highlight: 立川站附近可安排PLAY! MUSEUM（当代艺术馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都立川市绿町3-1 GREEN SPRINGS W3
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 立川站 JR中央线 北口 步行5分钟
+  hours: '10:00～18:00 周一至周五 周六 周日 ※因店铺、设施或楼层而异 ※入场截止时间为营业结束前30分钟 / 休息日: 年末年初 ※展品更换日 ※营业时间／SHOP 10:00～18:30 CAFE 10:00～19:00（L.O 18:30）'
+  related_id: PB139
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1778/index.html
+  extra_url: https://play2020.jp/
+  verified_at: '2026-12-20'
+- id: P01845
+  name_cn: 东京都涩谷公园大道美术馆
+  name_ja: 東京都渋谷公園通りギャラリー
+  grade: 3
+  cat_id: T03-01-03
+  area_id: J13-01
+  highlight: 涩谷站附近可安排东京都涩谷公园大道美术馆（当代艺术馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都涩谷区 神南1-19-8 涩谷区立勤劳福祉会馆1楼
+  tags:
+  - 学习
+  - 雨天可玩
+  - 免费
+  - 步行
+  - 地铁
+  transport: 涩谷站 东急东横线 东急田园都市线 东京Metro地铁半藏门线 东京Metro地铁副都心线 B1出口 步行5分钟
+  hours: '11:00～19:00 周二至周五 周六 周日 节假日 / 休息日: 周一 年末年初 不定期休息 ※周一逢节假日则照常营业，隔日休息。 ※换展期间休息'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1845/index.html
+  extra_url: https://inclusion-art.jp/cn/
+  verified_at: '2026-12-20'
+- id: P01744
+  name_cn: 东京都写真美术馆
+  name_ja: 東京都写真美術館
+  grade: 4
+  cat_id: T03-01-04
+  area_id: J10-01
+  highlight: 惠比寿站附近可安排东京都写真美术馆（摄影美术馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都目黑区三田1-13-3 惠比寿花园广场内
+  tags:
+  - 学习
+  - 夜间
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 惠比寿站 JR山手线 东口 步行约7分钟
+  hours: '10:00～18:00 周二 周三 周六 周日 节假日 10:00～20:00 周四 周五 ※因上映或展示日程而异 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 费用因展览会或上映内容而异
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1744/index.html
+  extra_url: https://topmuseum.jp/chi/contents/index.html
+  verified_at: '2026-12-20'
+- id: PC0144
+  name_cn: 东京工艺大学 写大画廊
+  name_ja: 東京工芸大学 写大ギャラリー
+  grade: 3
+  cat_id: T03-01-04
+  area_id: J14-03
+  highlight: 拥有百年摄影教育历史的大学专业摄影画廊，馆藏逾万幅海内外名家原作，定期策划高质量摄影史与专题特展。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中野区本町2-4-7 東京工芸大学中野キャンパス 5号館2F
+  tags:
+  - 看展
+  - 摄影
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 中野坂上站 1号出口 步行约7分钟
+  hours: 10:00–19:00；周四、周日及展期外休馆
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 换展期间及大学休假期间闭馆，行前先查官网展期
+  source_name: 运营方／机构
+  source_url: https://www.shadai.t-kougei.ac.jp/
+  verified_at: '2026-12-22'
+  aliases: Shadai Gallery Tokyo Polytechnic University 写大画廊
+- id: PC0145
+  name_cn: 富士胶片广场（照片历史博物馆）
+  name_ja: FUJIFILM SQUARE（写真歴史博物館）
+  grade: 3
+  cat_id: T03-01-04
+  area_id: J03-02
+  highlight: 东京中城内的免费摄影文化据点，设有多间摄影画廊及照片历史博物馆，可看经典古董相机与高水准纪实、艺术摄影展。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区赤坂9-7-3 東京ミッドタウン・ウエスト1F
+  tags:
+  - 看展
+  - 摄影
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 六本木站 8号出口直通；乃木坂站 步行约5分钟
+  hours: 10:00–19:00（最后入馆18:50）；年末年初休馆
+  fee: 免费
+  reservation: 无需预约
+  related_id: P00008
+  status: 正常开放
+  notes: 每周展览常有更换，适合逛六本木美术馆金三角时顺路免费看展
+  source_name: 运营方／机构
+  source_url: https://fujifilmsquare.jp/
+  verified_at: '2026-12-22'
+  aliases: FUJIFILM SQUARE Photo History Museum 富士摄影广场
+- id: PC0146
+  name_cn: 尼康博物馆
+  name_ja: ニコンミュージアム
+  grade: 3
+  cat_id: T03-01-04
+  area_id: J09-04
+  highlight: 2024年迁至品川西大井总部焕新开馆，系统展出尼康百年相机、镜头、光学仪器及摄影作品，器材与摄影迷必访。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都品川区西大井1-5-20 株式会社ニコン 本社/イノベーションセンター1F
+  tags:
+  - 看展
+  - 摄影
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR横须贺线 西大井站 步行约4分钟；大井町站 步行约12分钟
+  hours: 10:00–17:00（最后入馆16:30）；周日、周一及节假日休馆
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 周日周一闭馆，馆内商店有尼康限定周边
+  source_name: 运营方／机构
+  source_url: https://www.jp.nikon.com/company/corporate/museum/
+  verified_at: '2026-12-22'
+  aliases: Nikon Museum 尼康博物馆西大井
+- id: PC0147
+  name_cn: 索尼影像画廊 银座
+  name_ja: ソニーイメージングギャラリー 銀座
+  grade: 3
+  cat_id: T03-01-04
+  area_id: J02-01
+  highlight: 位于银座四丁目路口GINZA PLACE六楼，持续举办知名摄影师与新锐创作者的高精度影像作品展，免费入场且氛围安静。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区銀座5-8-1 GINZA PLACE 6F
+  tags:
+  - 看展
+  - 摄影
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 银座站 A4出口直通
+  hours: 11:00–19:00；休馆日以官网公告为准
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 同楼层可顺路逛索尼银座直营店体验相机器材
+  source_name: 运营方／机构
+  source_url: https://www.sony.jp/camera/imaging-gallery/
+  verified_at: '2026-12-22'
+  aliases: Sony Imaging Gallery Ginza 索尼摄影画廊
+- id: P00064
+  name_cn: 21_21 DESIGN SIGHT
+  name_ja: 21_21 DESIGN SIGHT
+  grade: 4
+  cat_id: T03-01-05
+  area_id: J03-01
+  highlight: 21_21 DESIGN SIGHT的看点包括安藤忠雄，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区赤坂9-7-6 东京中城 中城・花园
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 六本木站 日比谷线 大江户线 步行5分钟
+  hours: '10:00～19:00 周一 周三 周四 周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周二 年末年初'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/64/index.html
+  extra_url: https://www.2121designsight.jp/ch/
+  verified_at: '2026-12-20'
+- id: P00186
+  name_cn: 银座图形画廊
+  name_ja: ギンザ・グラフィック・ギャラリー
+  grade: 3
+  cat_id: T03-01-05
+  area_id: J02-01
+  highlight: 银座站附近可安排银座图形画廊（设计馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都中央区银座7-7-2 DNP银座大楼首层
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  transport: 银座站 东京Metro银座线 东京Metro丸之内线 东京Metro日比谷线 A2出口 步行5分钟
+  hours: '11:00～19:00 周一至周五 周六 / 休息日: 周日 节假日 不定期休息 ※换展期间'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/186/index.html
+  extra_url: https://www.dnpfcp.jp/gallery/ggg_e/
+  verified_at: '2026-12-20'
+- id: PC0148
+  name_cn: ATELIER MUJI GINZA
+  name_ja: ATELIER MUJI GINZA
+  grade: 3
+  cat_id: T03-01-05
+  area_id: J02-01
+  highlight: 无印良品银座旗舰店六楼的复合设计文化空间，包含两间免费展厅、设计图书室与沙龙，聚焦生活器物与日常设计美学。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区銀座3-3-5 無印良品 銀座6F
+  tags:
+  - 看展
+  - 设计
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 银座一丁目站 5号出口 步行约2分钟；银座站 步行约3分钟
+  hours: 11:00–21:00；不定休
+  fee: 免费
+  reservation: 无需预约
+  related_id: PB034
+  status: 正常开放
+  notes: 可与楼下无印良品旗舰店、MUJI Diner一并安排
+  source_name: 运营方／机构
+  source_url: https://atelier.muji.com/jp-ja/ginza/
+  verified_at: '2026-12-22'
+  aliases: ATELIER MUJI GINZA 无印良品银座美术馆
+- id: PC0149
+  name_cn: AXIS 设计中心
+  name_ja: AXIS（アクシス）
+  grade: 3
+  cat_id: T03-01-05
+  area_id: J03-02
+  highlight: 六本木老牌设计复合大楼，汇聚AXIS GALLERY、设计书店、生活设计选物店与Taka Ishii摄影画廊，设计爱好者必逛。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区六本木5-17-1 AXISビル
+  tags:
+  - 看展
+  - 设计
+  - 购物
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 六本木站 3号出口 步行约8分钟；六本木一丁目站 步行约8分钟
+  hours: 11:00–19:00（各楼层店铺与展厅时间不同）
+  fee: 入馆免费（特展视情况收费）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 部分画廊周日周一休馆，建议周二至周六造访
+  source_name: 运营方／机构
+  source_url: https://center.axisinc.co.jp/
+  verified_at: '2026-12-22'
+  aliases: AXIS Building AXIS Gallery 六本木AXIS
+- id: PC0150
+  name_cn: 东京中城设计中心
+  name_ja: 東京ミッドタウン・デザインハブ
+  grade: 3
+  cat_id: T03-01-05
+  area_id: J03-02
+  highlight: 由日本设计振兴会等三大机构联合运营的设计発信据点，全年举办平面、工业、社会设计展与Good Design专题展。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区赤坂9-7-1 ミッドタウン・タワー5F
+  tags:
+  - 看展
+  - 设计
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 六本木站 8号出口直通
+  hours: 11:00–19:00（依展期调整）；展期外休馆
+  fee: 免费
+  reservation: 无需预约
+  related_id: P00008
+  status: 正常开放
+  notes: 与21_21 DESIGN SIGHT同在东京中城，可打包看设计展
+  source_name: 运营方／机构
+  source_url: https://www.designhub.jp/
+  verified_at: '2026-12-22'
+  aliases: Tokyo Midtown Design Hub 东京中城设计枢纽
+- id: PC0151
+  name_cn: 松屋银座 设计画廊 1953
+  name_ja: デザインギャラリー1953
+  grade: 3
+  cat_id: T03-01-05
+  area_id: J02-01
+  highlight: 日本设计委员会自1964年起在松屋银座七楼运营的经典微型设计展厅，由顶尖设计师轮流策展，旁接精选设计品卖场。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区銀座3-6-1 松屋銀座7F
+  tags:
+  - 看展
+  - 设计
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 银座站 A12出口直通
+  hours: 11:00–20:00（周日或连休最后一日至19:30，依松屋银座营业时间）
+  fee: 免费
+  reservation: 无需预约
+  related_id: PB047
+  status: 正常开放
+  notes: 展厅虽小但策展密度极高，适合逛银座百货时顺路打卡
+  source_name: 运营方／机构
+  source_url: https://designcommittee.jp/gallery/
+  verified_at: '2026-12-22'
+  aliases: Design Gallery 1953 Matsuya Ginza 设计画廊1953
+- id: P00125
+  name_cn: 资生堂艺廊
+  name_ja: 資生堂ギャラリー
+  grade: 3
+  cat_id: T03-01-06
+  area_id: J02-01
+  highlight: 银座站附近可安排资生堂艺廊（独立画廊），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都中央区银座8-8-3 东京银座资生堂大楼B1
+  tags:
+  - 学习
+  - 夜间
+  - 免费
+  - 步行
+  transport: 银座站 银座线 丸之内线 日比谷线 A2出口 步行7分钟
+  hours: '11:00～19:00 周二至周五 周六 11:00～18:00 周日 节假日 ※无营业时间限制（公园等设施） / 休息日: 周一 ※换展期间'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/125/index.html
+  extra_url: https://gallery.shiseido.com/en/
+  verified_at: '2026-12-20'
+- id: P00158
+  name_cn: Tokyo Arts and Space 本乡
+  name_ja: トーキョーアーツアンドスペース本郷
+  grade: 3
+  cat_id: T03-01-06
+  area_id: J05-02
+  highlight: 御茶水站附近可安排Tokyo Arts and Space 本乡（独立画廊），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都文京区本乡2-4-16
+  tags:
+  - 学习
+  - 步行
+  transport: 御茶水站 JR中央线 JR总武线 丸之内线 御茶水桥出口 1号出口 步行7分钟
+  hours: '11:00～19:00 周二至周五 周六 周日 节假日 ※因上映或展示日程而异 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※换展期间 ※若定休日逢节假日则下一个工作日关闭'
+  fee: 免费 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/158/index.html
+  extra_url: https://www.tokyoartsandspace.jp/cn/location/hongo.html
+  verified_at: '2026-12-20'
+- id: P00501
+  name_cn: 原宿DESIGN FESTA GALLERY
+  name_ja: デザインフェスタギャラリー原宿
+  grade: 3
+  cat_id: T03-01-06
+  area_id: J13-03
+  highlight: 原宿DESIGN FESTA GALLERY的看点包括壁画，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都涩谷区 神宫前3-20-18（WEST）、神宫前3-20-2（EAST）
+  tags:
+  - 学习
+  - 步行
+  transport: 明治神宫前站 步行5分钟
+  hours: '11:00～20:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 / 休息日: 年末年初 Design Festa活动日'
+  fee: 免费 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/501/index.html
+  extra_url: https://designfestagallery.com/
+  verified_at: '2026-12-20'
+- id: P00672
+  name_cn: 森艺术中心画廊
+  name_ja: 森アーツセンターギャラリー
+  grade: 3
+  cat_id: T03-01-06
+  area_id: J03-02
+  highlight: 森艺术中心画廊的看点包括观景台，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区六本木6-10-1六本木Hills森塔52楼
+  tags:
+  - 学习
+  - 夜间
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 六本木站 日比谷线 1C出口 步行3分钟
+  hours: '※因上映或展示日程而异 / 休息日: 不定期休息 ※各展会不同'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/672/index.html
+  extra_url: https://macg.roppongihills.com/en/index.html
+  verified_at: '2026-12-20'
+- id: P00966
+  name_cn: ○美术馆
+  name_ja: O美術館
+  grade: 3
+  cat_id: T03-01-06
+  area_id: J09-02
+  highlight: 大崎站附近可安排○美术馆（独立画廊），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都品川区大崎 1-6-2 大崎NEW CITY 2号馆2楼
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 大崎站 JR山手线 临海线 北检票口・东出口 步行2分钟
+  hours: '10:00～18:30 周一 周二 周三 周五 周六 周日 节假日 ※因季节或时期而有所变动 ※因上映或展示日程而异 ※入场截止时间为营业结束前30分钟 / 休息日: 周四 年末年初'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/966/index.html
+  extra_url: https://www.shinagawa-culture.or.jp/o-art/
+  verified_at: '2026-12-20'
+- id: P01784
+  name_cn: 咯咯咯画廊
+  name_ja: ゲゲゲギャラリー
+  grade: 3
+  cat_id: T03-01-06
+  area_id: J31-02
+  highlight: 调布站附近可安排咯咯咯画廊（独立画廊），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都调布市小岛町2-33-1 调布市文化会馆Tadsukuri1F
+  tags:
+  - 学习
+  - 步行
+  transport: 调布站 京王线 步行4分钟
+  hours: '8:30～22:00 / 休息日: ※第四个周一（第二天如果是节假日，则休其前后周）'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1784/index.html
+  extra_url: https://csa.gr.jp.c.adt.hp.transer.com/contents/19521
+  verified_at: '2026-12-20'
+- id: P01862
+  name_cn: GALLERY ZENON
+  name_ja: GALLERY ZENON
+  grade: 3
+  cat_id: T03-01-06
+  area_id: J26-01
+  highlight: GALLERY ZENON（独立画廊），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都武蔵野市吉祥寺2-11-1
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 吉祥寺 JR中央线 京王井之头线 步行6分钟
+  hours: '11:00～18:00 周一 周三 周四 周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周二 年末年初 由于展览内容的变更，除了固定休息日以外也可能临时休馆。'
+  fee: 普通费用:1,300日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1862/index.html
+  extra_url: https://gallery-zenon.jp/
+  verified_at: '2026-12-20'
+- id: P01742
+  name_cn: teamLab无界：森大厦数字艺术美术馆
+  name_ja: 森ビル デジタルアート ミュージアム：エプソン チームラボボーダレス
+  grade: 5
+  cat_id: T03-02-01
+  area_id: J03-03
+  highlight: 数字作品在展室间流动，适合留出不按固定动线探索的时间。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都港区麻布台1-2-4 麻布台Hills Garden Plaza B B1F
+  tags:
+  - 学习
+  - 步行
+  - 地铁
+  - 信用卡
+  - 现金
+  transport: 神谷町站 东京Metro地铁日比谷线 5号出口 步行2分钟
+  hours: '9:00～21:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前60分钟 / 休息日: 不定期休息'
+  related_id: PB008
+  notes: 实际位于麻布台之丘。片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1742/index.html
+  extra_url: https://www.teamlab.art/zh-hans/e/tokyo/
+  verified_at: '2026-12-20'
+- id: P01825
+  name_cn: teamLab Planets TOKYO DMM
+  name_ja: チームラボプラネッツ TOKYO DMM
+  grade: 5
+  cat_id: T03-02-01
+  area_id: J08-01
+  highlight: 赤足水域与沉浸光影是核心玩法，提前确认时段、服装和同行人的行动便利。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区丰洲6-1-16 teamLab Planets TOKYO
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 新丰洲站 百合鸥线 步行1分钟
+  hours: '※因季节或时期而有所变动 ※入场截止时间为营业结束前60分钟 / 休息日: 不定期休息'
+  fee: 普通费用:3,200日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1825/index.html
+  extra_url: https://www.teamlab.art/zh-hans/e/planets/
+  verified_at: '2026-12-20'
+- id: PC0152
+  name_cn: RÊVE DES LUMIÈRES 有明
+  name_ja: RÊVE DES LUMIÈRES（レーヴ・デ・リュミエール）
+  grade: 4
+  cat_id: T03-02-01
+  area_id: J08-02
+  highlight: 朝日电视台东京梦公园8楼的沉浸式数字艺术馆，引入巴黎光之工坊体系，以巨幅墙面与地面光影声效动态呈现梵高名画。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区有明3-3-8 東京ドリームパーク8F
+  tags:
+  - 看展
+  - 数字艺术
+  - 拍照
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 百合海鸥线 东京国际展示场站 步行约5分钟；临海线 国际展示场站 步行约9分钟
+  hours: 依排期而定（请核对官网当月营业时间）
+  fee: 待核实（官网分时段售票）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 2026年有明新开大型复合设施内场馆，建议提前购票
+  source_name: 运营方／机构
+  source_url: https://tdp.tv-asahi.co.jp/reve-lumieres/
+  verified_at: '2026-12-22'
+  aliases: REVE DES LUMIERES Tokyo Dream Park 东京梦公园 光之工坊
+- id: PC0153
+  name_cn: THE MOVEUM YOKOHAMA
+  name_ja: THE MOVEUM YOKOHAMA by TOYOTA GROUP
+  grade: 4
+  cat_id: T03-02-01
+  area_id: R01-02
+  highlight: 丰田集团在横滨山下埠头打造的新型沉浸式数字艺术空间，以大尺度墙地联动投影与环绕音响演绎印象派与浮世绘名作。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市中区山下町279-9
+  tags:
+  - 看展
+  - 数字艺术
+  - 拍照
+  - 室内
+  - 雨天可玩
+  - 一日游
+  transport: 港未来线 元町·中华街站 4号出口 步行或乘免费接驳车
+  hours: 依场次而定（请核对官网上映时间表）
+  fee: 依场次与票种而定（官网售票）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 每场核心影像节目约45分钟，建议提前查好放映时段
+  source_name: 运营方／机构
+  source_url: https://global.toyota/info/themoveum/
+  verified_at: '2026-12-22'
+  aliases: THE MOVEUM YOKOHAMA 横滨沉浸式艺术馆
+- id: PC0154
+  name_cn: Wonderia 横滨
+  name_ja: ワンダリア横浜 Supported by Umios
+  grade: 4
+  cat_id: T03-02-01
+  area_id: R01-02
+  highlight: 关内站前BASEGATE内2026年开业的全室内沉浸式体验馆，主打日本最大级常设LED光影隧道、香氛与手机互动自然生态映像。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市中区港町1-1-1 BASEGATE横浜関内
+  tags:
+  - 看展
+  - 数字艺术
+  - 亲子
+  - 拍照
+  - 室内
+  - 雨天可玩
+  - 一日游
+  transport: JR根岸线 关内站 南口 步行约1分钟
+  hours: 依官网排期（全室内全年营业）
+  fee: 官网购票（3岁以下免费）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 可下载官方App在馆内与虚拟生物互动，适合雨天亲子行程
+  source_name: 运营方／机构
+  source_url: https://wonderia.jp/
+  verified_at: '2026-12-22'
+  aliases: Wonderia YOKOHAMA BASEGATE横滨关内
+- id: PC0155
+  name_cn: NTT 交互通信中心 ICC
+  name_ja: NTTインターコミュニケーション・センター［ICC］
+  grade: 4
+  cat_id: T03-02-02
+  area_id: J04-02
+  highlight: 位于东京歌剧城四楼的日本媒体艺术重镇，常年展出声音、光影、交互科技与实验装置作品，设有无响室等独特体验展项。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区西新宿3-20-2 東京オペラシティタワー4F
+  tags:
+  - 看展
+  - 数字艺术
+  - 光影
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 京王新线 初台站 东口 步行约2分钟
+  hours: 11:00–18:00（入馆至17:30）；周一及换展期休馆
+  fee: 常设展免费（企划展一般500–800日元左右）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 部分无响室等装置体验可能需要现场整理券，可顺路逛同楼歌剧城美术馆
+  source_name: 运营方／机构
+  source_url: https://www.ntticc.or.jp/ja/
+  verified_at: '2026-12-22'
+  aliases: NTT InterCommunication Center ICC 初台媒体艺术中心
+- id: PC0156
+  name_cn: TOKYO NODE
+  name_ja: TOKYO NODE
+  grade: 4
+  cat_id: T03-02-02
+  area_id: J03-04
+  highlight: 虎之门之丘车站塔顶层45至49楼的跨界创意与光影装置展览空间，经常与知名艺术家及科技团队推出大型沉浸体验展。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区虎ノ門2-6-2 虎ノ門ヒルズ ステーションタワー8F・45F〜49F
+  tags:
+  - 看展
+  - 光影
+  - 建筑
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 日比谷线 虎之门之丘站 直通（8楼为专属入口大厅）
+  hours: 依当期展览与活动而定
+  fee: 依展览而定
+  reservation: 建议预约
+  status: 正常开放
+  notes: 无固定常设展，造访前需在官网确认展期并购票
+  source_name: 运营方／机构
+  source_url: https://www.tokyonode.jp/
+  verified_at: '2026-12-22'
+  aliases: TOKYO NODE Toranomon Hills 虎之门之丘节点
+- id: PC0157
+  name_cn: TOKYO Night & Light 都厅光影投影
+  name_ja: TOKYO Night & Light（東京都庁プロジェクションマッピング）
+  grade: 4
+  cat_id: T03-02-02
+  area_id: J04-02
+  highlight: 吉尼斯认证的全球最大建筑常设投影秀，除恶劣天气外每晚在东京都厅第一本厅舍东侧巨幅立面免费上演光影艺术节目。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区西新宿2-8-1 東京都庁第一本庁舎 都民広場
+  tags:
+  - 夜景
+  - 光影
+  - 免费
+  - 户外
+  - 拍照
+  - 步行
+  transport: 都厅前站 步行约1分钟；JR新宿站 西口 步行约10分钟
+  hours: 每日日落后至21:30左右（每30分钟一场，恶劣天气停演）
+  fee: 免费
+  reservation: 无需预约
+  related_id: P00074
+  status: 正常开放
+  notes: 平日与周末节目内容不同（含哥斯拉等限定主题），可与免费展望室串联
+  source_name: 自治体官网
+  source_url: https://tokyoprojectionmappingproject.jp/
+  verified_at: '2026-12-22'
+  aliases: Tokyo Projection Mapping 都厅灯光秀 东京夜间光影
+- id: PC0158
+  name_cn: 银座索尼公园
+  name_ja: Ginza Sony Park
+  grade: 4
+  cat_id: T03-02-02
+  area_id: J02-01
+  highlight: 2025年全新落成的都市留白实验艺术建筑，以粗犷清水混凝土空间定期呈现索尼声光交互、音乐与当代设计装置企划。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区銀座5-3-1
+  tags:
+  - 看展
+  - 光影
+  - 建筑
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 银座站 B9出口直通；JR有乐町站 步行约5分钟
+  hours: 11:00–19:00（依活动调整）
+  fee: 入园免费（部分特展需购票或预约）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 地下与地上多层均有免费开放休息与活动空间，特展日程详见官网
+  source_name: 运营方／机构
+  source_url: https://www.ginzasonypark.com/
+  verified_at: '2026-12-22'
+  aliases: Ginza Sony Park 银座Sony Park
+- id: PC0159
+  name_cn: 银座艺术水族馆美术馆
+  name_ja: アートアクアリウム美術館 GINZA
+  grade: 4
+  cat_id: T03-02-02
+  area_id: J02-01
+  highlight: 银座三越新馆内的和风金鱼光影装置艺术馆，结合百花、灯笼、镜面灯光与音乐营造华丽幻想空间，适合雨天室内打卡。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区銀座4-6-16 銀座三越 新館8F・9F
+  tags:
+  - 看展
+  - 光影
+  - 拍照
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 银座站 直通（银座三越新馆9楼入口）
+  hours: 10:00–19:00（最后入场18:00）；休馆日同银座三越
+  fee: Web票2,500日元 / 现场当日券2,700日元
+  reservation: 建议预约
+  related_id: P00678
+  status: 正常开放
+  notes: 官网已预告银座馆迎来收官企划展，行前请务必核实最新展期
+  source_name: 运营方／机构
+  source_url: https://artaquarium.jp/
+  verified_at: '2026-12-22'
+  aliases: ART AQUARIUM MUSEUM GINZA 银座金鱼艺术馆
+- id: PQ012
+  name_cn: 箱根雕刻之森美术馆
+  name_ja: 彫刻の森美術館
+  grade: 5
+  cat_id: T03-02-03
+  area_id: R10-02
+  highlight: 大型雕塑分散在山间草地上，晴天更适合慢慢走。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 神奈川县箱根町 · 彫刻の森美術館
+  map_url: https://www.google.com/maps/search/?api=1&query=%E5%BD%AB%E5%88%BB%E3%81%AE%E6%A3%AE%E7%BE%8E%E8%A1%93%E9%A4%A8%20%E7%A5%9E%E5%A5%88%E5%B7%9D%E5%8E%BF
+  tags:
+  - 学习
+  - 待核交通
+  - 步行
+  transport: 东京站至小田原，转登山铁路经箱根汤本至雕刻之森站后步行。
+  notes: 核对常规交通方向。车次、接驳、游玩时长和返程待按出行日核实。
+  source_name: 日本国家旅游局
+  source_url: https://www.japan.travel/en/spot/1564/
+  verified_at: '2026-12-20'
+- id: PC0160
+  name_cn: 原美术馆 ARC
+  name_ja: 原美術館 ARC
+  grade: 4
+  cat_id: T03-02-03
+  area_id: R56-01
+  highlight: 矶崎新在赤城山麓设计的黑木建筑现代美术馆，广袤草坪上散布大型户外雕塑，同时设有可赏古美术的观海庵展室。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 群馬県渋川市金井2855-1
+  tags:
+  - 看展
+  - 艺术
+  - 户外
+  - 建筑
+  - 自然
+  - 一日游
+  transport: JR涩川站 乘关越交通伊香保温泉方向巴士约15分钟至绿色牧场前步行约7分钟
+  hours: 9:30–16:30（最后入馆16:00）；周四及1月中旬至3月上旬休馆
+  fee: 一般1,800日元（在线购票优惠）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 冬季休馆期较长，可与伊香保温泉排为群马一日或两日游
+  source_name: 运营方／机构
+  source_url: https://www.haramuseum.or.jp/
+  verified_at: '2026-12-22'
+  aliases: Hara Museum ARC 群马原美术馆
+- id: PC0161
+  name_cn: 法雷立川艺术区
+  name_ja: ファーレ立川アート
+  grade: 3
+  cat_id: T03-02-03
+  area_id: J25-01
+  highlight: 立川站北口街区将109件来自36国艺术家的户外雕塑巧妙融入通风口、长椅与路灯中，是无需门票的开放式街头美术馆。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都立川市曙町2丁目 ファーレ立川エリア
+  tags:
+  - 看展
+  - 艺术
+  - 户外
+  - 免费
+  - 拍照
+  - 步行
+  transport: JR立川站 北口 步行约3分钟
+  hours: 全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 可在周边设施或官网下载艺术地图按图索骥，可与PLAY! MUSEUM同游
+  source_name: 运营方／机构
+  source_url: https://www.faretart.jp/
+  verified_at: '2026-12-22'
+  aliases: FARET Tachikawa Art 法雷立川公共艺术
+- id: PC0162
+  name_cn: 笠间艺术之森公园
+  name_ja: 笠間芸術の森公園
+  grade: 3
+  cat_id: T03-02-03
+  area_id: R54-01
+  highlight: 以笠间烧陶艺为主题的丘陵户外艺术公园，园内散布大型陶瓷与石材户外雕塑，串联茨城县陶艺美术馆与陶艺工坊。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 茨城県笠間市笠間2345
+  tags:
+  - 艺术
+  - 户外
+  - 自然
+  - 免费
+  - 亲子
+  - 一日游
+  transport: JR水户线 笠间站 乘周游巴士约10分钟至工艺之丘下车
+  hours: 8:30–17:00（公园区域免费开放）
+  fee: 免费（园内美术馆另收费）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 每年黄金周举办大型陶炎祭，平时环境清幽适合散步看雕塑
+  source_name: 自治体官网
+  source_url: https://www.city.kasama.lg.jp/sp/page/page000122.html
+  verified_at: '2026-12-22'
+  aliases: Kasama Geijutsu no Mori Park 笠间艺术之森
+- id: PC0163
+  name_cn: 藤野艺术之道
+  name_ja: 藤野芸術の道
+  grade: 3
+  cat_id: T03-02-03
+  area_id: R13-01
+  highlight: 相模原藤野山谷间由艺术村居民创作的户外环境雕塑散步道，沿途散布28件融入田园与森林的大型装置，包括山腰巨型绿信封。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県相模原市緑区名倉・牧野周辺（JR藤野駅周辺）
+  tags:
+  - 艺术
+  - 户外
+  - 徒步
+  - 自然
+  - 免费
+  - 一日游
+  transport: JR中央本线 藤野站 下车步行或乘巴士串联各雕塑点
+  hours: 全天开放
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 路线多为山间乡道，建议穿好走运动鞋并在车站拿取免费地图
+  source_name: 自治体官网
+  source_url: https://www.city.sagamihara.kanagawa.jp/kankou/1026674/1026704/1026705/1014492.html
+  verified_at: '2026-12-22'
+  aliases: Fujino Art Trail 藤野艺术之路 绿色的拉链
+- id: P00123
+  name_cn: 东京国立博物馆
+  name_ja: 東京国立博物館
+  grade: 5
+  cat_id: T03-03-01
+  area_id: J06-03
+  highlight: 从考古到刀剑、绘画都可按兴趣选馆，建议至少留出半天。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区，上野公园13-9
+  tags:
+  - 学习
+  - 步行
+  - 地铁
+  - 信用卡
+  - 现金
+  transport: 上野站 JR山手线 JR京滨东北线 JR常磐线 JR东北本线 JR高崎线 东京Metro地铁银座线 东京Metro地铁日比谷线 京成线 公园出口 步行10分钟
+  hours: '9:30～17:00 周二至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 普通费用:1,000日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/123/index.html
+  extra_url: https://www.tnm.jp/modules/r_free_page/index.php?id=162&amp;lang=en
+  verified_at: '2026-12-20'
+- id: P01745
+  name_cn: 东京都江户东京博物馆
+  name_ja: 東京都江戸東京博物館
+  grade: 5
+  cat_id: T03-03-01
+  area_id: J07-03
+  highlight: 通过街町复原场景与模型理解江户如何变成现代东京，适合在两国安排半日。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都墨田区横纲1-4-1
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 两国站 JR总武线 西出口 步行3分钟
+  hours: '9:30～17:30 周二至周五 周日 节假日 9:30～19:30 周六 ※因店铺、设施或楼层而异 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 普通费用:800日元 · 费用因店铺或设施而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1745/index.html
+  extra_url: https://www.edo-tokyo-museum.or.jp/zh-cn
+  verified_at: '2026-12-20'
+- id: PC0164
+  name_cn: 大谷资料馆
+  name_ja: 大谷資料館
+  grade: 5
+  cat_id: T03-03-01
+  area_id: R47-02
+  highlight: 深入地下30米的巨大大谷石采石场遗迹博物馆，宛如神殿般的幽暗空间常年约8至10度，是众多电影MV与艺术装置取景地。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 栃木県宇都宮市大谷町909
+  tags:
+  - 历史
+  - 奇观
+  - 拍照
+  - 室内
+  - 雨天可玩
+  - 一日游
+  transport: JR宇都宫站 西口乘关东巴士45号（立岩行）约30分钟至资料馆入口步行约5分钟
+  hours: 4–11月 9:00–17:00；12–3月 9:30–16:30（冬季周二休馆）
+  fee: 一般800日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 坑道内常年低温潮湿，夏季也务必携带薄外套并穿防滑鞋
+  source_name: 当地观光／商店街协会
+  source_url: https://www.utsunomiya-cvb.org/spot/detail_10001.html
+  verified_at: '2026-12-22'
+  aliases: Oya History Museum 大谷石地下采石场 宇都宫大谷资料馆
+- id: P00631
+  name_cn: 江东区深川江户资料馆
+  name_ja: 江東区深川江戸資料館
+  grade: 4
+  cat_id: T03-03-01
+  area_id: J08-07
+  highlight: 江东区深川江户资料馆的看点包括江户时代，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区白河1-3-28
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 清澄白河站 半藏门线 大江户线 A3号出口 步行3分钟
+  hours: '9:30～17:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 年末年初 不定期休息 ※第2、第4个周一闭馆（逢节假日则开馆）'
+  fee: 普通费用:400日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/631/index.html
+  extra_url: https://www.kcf.or.jp/fukagawa/
+  verified_at: '2026-12-20'
+- id: P00697
+  name_cn: 府中市乡土之森博物馆
+  name_ja: 府中市郷土の森博物館
+  grade: 4
+  cat_id: T03-03-01
+  area_id: J29-01
+  highlight: 分倍河原站附近可安排府中市乡土之森博物馆（历史博物馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都府中市南町6-32
+  tags:
+  - 学习
+  - 步行
+  - 巴士
+  - 现金
+  transport: 分倍河原站 京王线 JR南武线 乡土之森正门前巴士站 步行1分钟
+  hours: '9:00～17:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前60分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 普通费用:300日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/697/index.html
+  extra_url: https://www-fuchu--cpf-or-jp.translate.goog/museum/?_x_tr_sch=http&_x_tr_sl=ja&_x_tr_tl=zh-CN&_x_tr_hl=zh-CN
+  verified_at: '2026-12-20'
+- id: P00271
+  name_cn: 古迹 汤岛圣堂
+  name_ja: 史跡 湯島聖堂
+  grade: 3
+  cat_id: T03-03-01
+  area_id: J05-06
+  highlight: 古迹 汤岛圣堂的看点包括江户时代，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都文京区汤岛1-4-25
+  tags:
+  - 学习
+  - 步行
+  - 地铁
+  - 现金
+  transport: 御茶水站 JR线 东京Metro地铁丸之内线 步行5分钟
+  hours: '9:30～17:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 / 休息日: 年末年初 ※有夏季定休'
+  fee: 费用因店铺或设施而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/271/index.html
+  extra_url: http://www.seido.or.jp/
+  verified_at: '2026-12-20'
+- id: P00347
+  name_cn: 邮票博物馆
+  name_ja: 切手の博物館
+  grade: 3
+  cat_id: T03-03-01
+  area_id: J16-04
+  highlight: 目白站附近可安排邮票博物馆（历史博物馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都丰岛区目白1-4-23
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 目白站 JR山手线 步行3分钟
+  hours: '10:30～17:00 周二至周五 周六 周日 节假日 / 休息日: 周一 年末年初'
+  fee: 普通费用:200日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/347/index.html
+  extra_url: http://kitte-museum.jp/english/
+  verified_at: '2026-12-20'
+- id: P00356
+  name_cn: 东京都自来水历史馆
+  name_ja: 東京都水道歴史館
+  grade: 3
+  cat_id: T03-03-01
+  area_id: J05-02
+  highlight: 东京都自来水历史馆的看点包括江户时代，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都文京区本乡2-7-1
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  - 地铁
+  transport: 御茶水站 JR中央・总武线 东京Metro地铁丸之内线 步行8分钟
+  hours: '9:30～17:00 周一至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 休息日逢节假日则次日休息 ※每月第4个周一'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/356/index.html
+  extra_url: https://www.suidorekishi.jp/cn/
+  verified_at: '2026-12-20'
+- id: P00437
+  name_cn: 驹泽大学 禅文化历史博物馆
+  name_ja: 駒澤大学 禅文化歴史博物館
+  grade: 3
+  cat_id: T03-03-01
+  area_id: J12-07
+  highlight: 驹泽大学 禅文化历史博物馆的看点包括屏风，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都世田谷区驹泽1-23-1
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  transport: 驹泽大学站 东急田园都市线 驹泽公园出口 步行10分钟
+  hours: 10:00～16:30 周一至周五 ※因季节或时期而有所变动 ※入场截止时间为营业结束前15分钟
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/437/index.html
+  extra_url: https://www.komazawa-u.ac.jp/s-chinese/facilities/museum.html
+  verified_at: '2026-12-20'
+- id: P00457
+  name_cn: 印刷博物馆
+  name_ja: 印刷博物館
+  grade: 3
+  cat_id: T03-03-01
+  area_id: J05-03
+  highlight: 江户川桥站附近可安排印刷博物馆（历史博物馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都文京区水道1-3-3 Toppan小石川总部大楼
+  tags:
+  - 学习
+  - 步行
+  - 地铁
+  - 信用卡
+  - 现金
+  transport: 江户川桥站 东京Metro地铁有乐町线 4号出口 步行8分钟
+  hours: '10:00～18:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※换展期间'
+  fee: 普通费用:500日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/457/index.html
+  extra_url: https://www.printing-museum.org/en/
+  verified_at: '2026-12-20'
+- id: P00458
+  name_cn: 两国烟花资料馆
+  name_ja: 両国花火資料館
+  grade: 3
+  cat_id: T03-03-01
+  area_id: J07-03
+  highlight: 两国烟花资料馆的看点包括隅田川、江户时代，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都墨田区两国2-10-8住友房地产两国大厦1楼
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  transport: 两国站 JR总武线 西出口 步行5分钟
+  hours: '12:00～16:00 周四 周五 周六 周日 ※因季节或时期而有所变动 / 休息日: 周一 周二 周三 节假日 年末年初 黄金周 休息日逢节假日则次日休息'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/458/index.html
+  extra_url: https://visit-sumida.jp/spot/6036/
+  verified_at: '2026-12-20'
+- id: P00608
+  name_cn: 众议院宪政纪念馆
+  name_ja: 衆議院憲政記念館
+  grade: 3
+  cat_id: T03-03-01
+  area_id: J01-12
+  highlight: 永田町站附近可安排众议院宪政纪念馆（历史博物馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都千代田区 永田町1-8-1
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  transport: 永田町站 有乐町线 半藏门线 南北线 2号出口 步行5分钟
+  hours: '9:30～17:00 周一至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 年末年初 不定期休息 ※每月最后一天'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/608/index.html
+  extra_url: https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/kensei/kensei.htm
+  verified_at: '2026-12-20'
+- id: P00646
+  name_cn: 昭和馆
+  name_ja: 昭和館
+  grade: 3
+  cat_id: T03-03-01
+  area_id: J01-10
+  highlight: 九段下站附近可安排昭和馆（历史博物馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都千代田区 九段南1-6-1
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 九段下站 东西线 半藏门线 都营新宿线 4号出口 步行1分钟
+  hours: '10:00～17:30 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 普通费用:400日元 · 费用因体验内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/646/index.html
+  extra_url: https://www.showakan.go.jp/
+  verified_at: '2026-12-20'
+- id: P00675
+  name_cn: 纸博物馆
+  name_ja: 紙の博物館
+  grade: 3
+  cat_id: T03-03-01
+  area_id: J17-01
+  highlight: 纸博物馆的看点包括涩泽荣一，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都北区王子1-1-3
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 王子站 京滨东北线 步行5分钟
+  hours: '10:00～17:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※法定节假日的下一个工作日闭馆。其他时间也可能会临时闭馆。'
+  fee: 普通费用:400日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/675/index.html
+  extra_url: https://papermuseum.jp/ja/
+  verified_at: '2026-12-20'
+- id: P00775
+  name_cn: 国立乡土文化馆
+  name_ja: くにたち郷土文化館
+  grade: 3
+  cat_id: T03-03-01
+  area_id: J38-02
+  highlight: 国立乡土文化馆的看点包括多摩川，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都国立市谷保6231
+  tags:
+  - 学习
+  - 步行
+  transport: 矢川站 JR南武线 南出口 步行10分钟
+  hours: '9:00～17:00 周一至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: ※第2、第4个周四'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/775/index.html
+  extra_url: https://kuzaidan.or.jp/province/
+  verified_at: '2026-12-20'
+- id: P00842
+  name_cn: NHK广播博物馆
+  name_ja: NHK放送博物館
+  grade: 3
+  cat_id: T03-03-01
+  area_id: J03-04
+  highlight: NHK广播博物馆的看点包括东京塔，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区爱宕2-1-1
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  transport: 神谷町站 日比谷线 3号出口 步行8分钟
+  hours: '9:30～16:30 周二至周五 周六 周日 节假日 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/842/index.html
+  extra_url: https://www.nhk.or.jp/museum/english/about.html
+  verified_at: '2026-12-20'
+- id: P00872
+  name_cn: 文京区故乡博物馆
+  name_ja: 文京ふるさと歴史館
+  grade: 3
+  cat_id: T03-03-01
+  area_id: J05-02
+  highlight: 文京区故乡博物馆的看点包括江户时代，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都文京区本乡4-9-29
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 本乡三丁目站 丸之内线 大江户线 步行5分钟
+  hours: '10:00～17:00 周二至周五 周六 周日 节假日 / 休息日: 周一 年末年初 不定期休息 休息日逢节假日则次日休息 ※第4个周二、熏蒸期间'
+  fee: 普通费用:100日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/872/index.html
+  extra_url: https://www.city.bunkyo.lg.jp/bunka/kanko/spot/museum/rekishikan.html
+  verified_at: '2026-12-20'
+- id: P00903
+  name_cn: 邮政博物馆
+  name_ja: 郵政博物館
+  grade: 3
+  cat_id: T03-03-01
+  area_id: J07-02
+  highlight: 邮政博物馆的看点包括东京晴空塔、江户时代，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都墨田区押上1-1-2 东京晴空塔城天空町9楼
+  tags:
+  - 学习
+  - 晴空塔
+  - 步行
+  - 地铁
+  - 现金
+  transport: 押上站（晴空塔前） 东京Metro地铁半藏门线 都营浅草线 东武晴空塔线 京成押上线 步行1分钟
+  hours: '10:00～17:30 周一至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 不定期休息'
+  fee: 普通费用:300日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/903/index.html
+  extra_url: https://www.postalmuseum.jp/english/
+  verified_at: '2026-12-20'
+- id: P00942
+  name_cn: 品川区立品川历史馆
+  name_ja: 品川区立品川歴史館
+  grade: 3
+  cat_id: T03-03-01
+  area_id: J09-03
+  highlight: 品川区立品川历史馆的看点包括茶室，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都品川区大井 6-11-1
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 大森站 JR京滨东北线 北出口 步行10分钟
+  hours: '9:00～17:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※节假日逢周日则开馆'
+  fee: 普通费用:100日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/942/index.html
+  extra_url: https://www.city.shinagawa.tokyo.jp/jigyo/06/historyhp/hsindex.html
+  verified_at: '2026-12-20'
+- id: P00947
+  name_cn: 新宿历史博物馆
+  name_ja: 新宿歴史博物館
+  grade: 3
+  cat_id: T03-03-01
+  area_id: J04-06
+  highlight: 四谷三丁目站附近可安排新宿历史博物馆（历史博物馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新宿区四谷三荣町12-16
+  tags:
+  - 学习
+  - 步行
+  - 地铁
+  - 现金
+  transport: 四谷三丁目站 东京Metro地铁丸之内线 4号出口 步行8分钟
+  hours: '9:30～17:30 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 年末年初 不定期休息 ※第2、4个周日'
+  fee: 普通费用:300日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/947/index.html
+  extra_url: https://www.regasu-shinjuku.or.jp/rekihaku/
+  verified_at: '2026-12-20'
+- id: P01094
+  name_cn: 港区立乡土历史馆
+  name_ja: 港区立郷土歴史館
+  grade: 3
+  cat_id: T03-03-01
+  area_id: J03-09
+  highlight: 白金台站附近可安排港区立乡土历史馆（历史博物馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区白金台4-6-2 怀之杜内
+  tags:
+  - 学习
+  - 步行
+  - 地铁
+  - 信用卡
+  - 现金
+  transport: 白金台站 东京Metro地铁南北线 都营地铁三田线 2号出口 步行1分钟
+  hours: '9:00～17:00 周一至周五 周日 节假日 9:00～20:00 周六 ※入场截止时间为营业结束前30分钟 / 休息日: 年末年初 ※第3个周四（逢节假日则于前一天的周三闭馆）、特别整理期间'
+  fee: 普通费用:300日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1094/index.html
+  extra_url: https://www.minato-rekishi.com/ch/
+  verified_at: '2026-12-20'
+- id: P01146
+  name_cn: 高丽博物馆
+  name_ja: 高麗博物館
+  grade: 3
+  cat_id: T03-03-01
+  area_id: J04-04
+  highlight: 东新宿站附近可安排高丽博物馆（历史博物馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新宿区大久保1-12-1
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 东新宿站 副都心线 大江户线 步行5分钟
+  hours: '12:00～17:00 周三 周四 周五 周六 周日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 周二'
+  fee: 普通费用:400日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1146/index.html
+  extra_url: https://kouraihakubutsukan.org/
+  verified_at: '2026-12-20'
+- id: P01249
+  name_cn: 大田区立乡土博物馆
+  name_ja: 大田区立郷土博物館
+  grade: 3
+  cat_id: T03-03-01
+  area_id: J11-01
+  highlight: 大田区立乡土博物馆的看点包括考古，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都大田区南马込5-11-13
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 西马込站 浅草线 步行7分钟
+  hours: '9:00～17:00 周二至周五 周六 周日 节假日 / 休息日: 周一 ※周一逢节假日则开馆'
+  fee: 免费 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1249/index.html
+  extra_url: http://www.city.ota.tokyo.jp/seikatsu/manabu/hakubutsukan/index.html
+  verified_at: '2026-12-20'
+- id: P01271
+  name_cn: 新撰组故乡历史馆
+  name_ja: 新選組のふるさと歴史館
+  grade: 3
+  cat_id: T03-03-01
+  area_id: J35-03
+  highlight: 日野站附近可安排新撰组故乡历史馆（历史博物馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都日野市神明4-16-1
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 日野站 JR中央线 步行15分钟
+  hours: '9:30～17:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 普通费用:200日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1271/index.html
+  extra_url: https://www.city.hino.lg.jp/shinsenr/
+  verified_at: '2026-12-20'
+- id: PC0165
+  name_cn: 川越祭会馆
+  name_ja: 川越まつり会館
+  grade: 3
+  cat_id: T03-03-01
+  area_id: R26-01
+  highlight: 常设展出两台气势恢宏的川越祭真实山车并配以大银幕祭典影像，逛藏造老街时可一站式了解这项联合国非遗山车文化。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 埼玉県川越市元町2-1-10
+  tags:
+  - 历史
+  - 文化
+  - 室内
+  - 雨天可玩
+  - 步行
+  - 一日游
+  transport: 西武新宿线 本川越站 步行约15分钟；川越站乘巴士至札之辻下车
+  hours: 4–9月 9:30–18:30；10–3月 9:30–17:30；每月第2、4周三休馆
+  fee: 一般300日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 周末及节假日通常有现场祭典囃子乐器演奏演示
+  source_name: 运营方／机构
+  source_url: https://kawagoematsuri.jp/matsurimuseum/
+  verified_at: '2026-12-22'
+  aliases: Kawagoe Festival Museum 川越祭典会馆
+- id: P00478
+  name_cn: 新岛村博物馆
+  name_ja: 新島村博物館
+  grade: 3
+  cat_id: T03-03-02
+  area_id: J56-01
+  highlight: 新岛村博物馆的看点包括冲浪、江户时代，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新岛村本村2-36-3
+  tags:
+  - 学习
+  - 待核交通
+  hours: '9:00～17:00 周二至周五 周六 周日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一'
+  fee: 普通费用:300日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/478/index.html
+  extra_url: https://www.niijima.com/facility/community/hakubutsukan/
+  verified_at: '2026-12-20'
+- id: P00593
+  name_cn: 早稻田大学坪内博士纪念演剧博物馆
+  name_ja: 早稲田大学坪内博士記念演劇博物館
+  grade: 3
+  cat_id: T03-03-02
+  area_id: J04-08
+  highlight: 早稻田站附近可安排早稻田大学坪内博士纪念演剧博物馆（民俗资料馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新宿区西早稻田1-6-1
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  - 地铁
+  transport: 早稻田站 东京Metro地铁东西线 3B出口 步行7分钟
+  hours: '10:00～17:00 周一 周三 周四 周六 周日 10:00～19:00 周二 周五 ※因季节或时期而有所变动 / 休息日: 不定期休息'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/593/index.html
+  extra_url: https://enpaku.w.waseda.jp/cn/
+  verified_at: '2026-12-20'
+- id: P00654
+  name_cn: 利岛村乡土资料馆
+  name_ja: 利島村郷土資料館
+  grade: 3
+  cat_id: T03-03-02
+  area_id: J55-01
+  highlight: 利岛村乡土资料馆的看点包括绳文时代，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都利岛村248
+  tags:
+  - 学习
+  - 待核交通
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/654/index.html
+  extra_url: https://tokyogrown.jp/nature/detail?id=572182
+  verified_at: '2026-12-20'
+- id: P00873
+  name_cn: 物流博物馆
+  name_ja: 物流博物館
+  grade: 3
+  cat_id: T03-03-02
+  area_id: J03-10
+  highlight: 物流博物馆的看点包括江户时代，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区高轮4-7-15
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 品川站 JR线 京滨急行线 步行7分钟
+  hours: '10:00～17:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※第4个周二闭馆'
+  fee: 普通费用:200日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/873/index.html
+  extra_url: https://www.lmuse.or.jp/english/
+  verified_at: '2026-12-20'
+- id: P01213
+  name_cn: 葛饰区乡土与天文博物馆
+  name_ja: 葛飾区郷土と天文の博物館
+  grade: 3
+  cat_id: T03-03-02
+  area_id: J22-01
+  highlight: 葛饰区乡土与天文博物馆的看点包括宇宙，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都葛饰区白鸟3-25-1
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 御花茶屋站 京成本线 步行9分钟
+  hours: '9:00～17:00 周二 周三 周四 周日 节假日 9:00～21:00 周五 周六 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※第2、第4个周二闭馆 ※年末年初闭馆日为12月28日至31日、1月1日及4日（1月2日、3日开放时间为12:00-17:00）'
+  fee: 普通费用:100日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1213/index.html
+  extra_url: https://www.museum.city.katsushika.lg.jp/
+  verified_at: '2026-12-20'
+- id: P01838
+  name_cn: 练马区立石神井公园故乡文化馆
+  name_ja: 練馬区立石神井公園ふるさと文化館
+  grade: 3
+  cat_id: T03-03-02
+  area_id: J20-04
+  highlight: 石神井公园站附近可安排练马区立石神井公园故乡文化馆（民俗资料馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都练马区石神井町5-12-16
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 石神井公园站 西部池袋线 中央出口 步行15分钟
+  hours: '9:00～18:00 周二至周五 周六 周日 节假日 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 免费 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1838/index.html
+  extra_url: https://www.neribun.or.jp/furusato.html
+  verified_at: '2026-12-20'
+- id: P00508
+  name_cn: 台东区立朝仓雕塑馆
+  name_ja: 台東区立朝倉彫塑館
+  grade: 4
+  cat_id: T03-03-03
+  area_id: J06-05
+  highlight: 台东区立朝仓雕塑馆的看点包括陶器，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区谷中7-18-10
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 日暮里站 JR山手线 JR京滨东北线 JR常磐线 京成线 日暮里・舍人线 北检票口西出口 步行5分钟
+  hours: '9:30～16:30 周二 周三 周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 周四 ※定休日逢节假日则下一个工作日闭馆 ※换展期间 ※12月29日～1月3日'
+  fee: 普通费用:500日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/508/index.html
+  extra_url: https://www.taitogeibun.net/asakura/
+  verified_at: '2026-12-20'
+- id: P00985
+  name_cn: 葛饰柴又寅次郎纪念馆
+  name_ja: 葛飾柴又寅さん記念館
+  grade: 4
+  cat_id: T03-03-03
+  area_id: J22-01
+  highlight: 柴又站附近可安排葛饰柴又寅次郎纪念馆（人物纪念馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都葛饰区柴又6-22-19
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 柴又站 金町线 步行8分钟
+  hours: '9:00～17:00 周一至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 休息日逢节假日则次日休息 ※第3个周二及12月第3个周二、三、四'
+  fee: 普通费用:500日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/985/index.html
+  extra_url: https://www.katsushika-kanko.com/tora/
+  verified_at: '2026-12-20'
+- id: P00160
+  name_cn: 冈本太郎纪念馆
+  name_ja: 岡本太郎記念館
+  grade: 3
+  cat_id: T03-03-03
+  area_id: J03-07
+  highlight: 冈本太郎纪念馆的看点包括壁画，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区南青山6-1-19
+  tags:
+  - 学习
+  - 步行
+  - 地铁
+  - 信用卡
+  - 现金
+  transport: 表参道站 东京Metro地铁银座线 东京Metro地铁千代田线 东京Metro地铁半藏门线 步行8分钟
+  hours: '10:00～18:00 周一 周三 周四 周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周二 年末年初 逢法定节假日则开馆'
+  fee: 普通费用:900日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/160/index.html
+  extra_url: https://taro-okamoto.or.jp/
+  verified_at: '2026-12-20'
+- id: P00345
+  name_cn: 日之出山庄 中曾根康弘 罗纳德·里根 日美首脑会谈纪念馆
+  name_ja: 日の出山荘 中曽根康弘・ロナルド レーガン 日米首脳会談記念館
+  grade: 3
+  cat_id: T03-03-03
+  area_id: J51-03
+  highlight: 武藏五日市站附近可安排日之出山庄 中曾根康弘 罗纳德·里根 日美首脑会谈纪念馆（人物纪念馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都日之出町 大久野5270
+  tags:
+  - 学习
+  - 现金
+  transport: 武藏五日市站 JR五日市线 乘坐出租车15分钟
+  hours: '10:00～15:30 周三 周四 周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 周二 年末年初 休息日逢节假日则次日休息'
+  fee: 普通费用:300日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/345/index.html
+  extra_url: https://www.town.hinode.tokyo.jp/0000000582.html
+  verified_at: '2026-12-20'
+- id: P00538
+  name_cn: 鲁斯纪念馆
+  name_ja: ロース記念館
+  grade: 3
+  cat_id: T03-03-03
+  area_id: J62-02
+  highlight: 鲁斯纪念馆（人物纪念馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都小笠原村 母岛字元地
+  tags:
+  - 学习
+  - 需要过夜
+  - 免费
+  hours: '8:30～16:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 / 休息日: 不定期休息 ※母岛丸号停驶日'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/538/index.html
+  extra_url: https://hahajima.com/sights/site/?postid=247
+  verified_at: '2026-12-20'
+- id: P00569
+  name_cn: 竹久梦二美术馆
+  name_ja: 竹久夢二美術館
+  grade: 3
+  cat_id: T03-03-03
+  area_id: J05-04
+  highlight: 竹久梦二美术馆的看点包括大正时代，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都文京区弥生2-4-2
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 根津站 千代田线 1号出口 步行7分钟
+  hours: '10:00～17:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※换展期间'
+  fee: 普通费用:1200日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/569/index.html
+  extra_url: https://www.yayoi-yumeji-museum.jp/
+  verified_at: '2026-12-20'
+- id: P00882
+  name_cn: 土方岁三资料馆
+  name_ja: 土方歳三資料館
+  grade: 3
+  cat_id: T03-03-03
+  area_id: J35-03
+  highlight: 土方岁三资料馆的看点包括武士，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都日野市石田2-1-3
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 万愿寺站 多摩单轨电车 步行2分钟
+  hours: '12:00～16:00 ※入场截止时间为营业结束前10分钟 / 休息日: 周日 不定期休息 ※通常仅在第1、3个周日开馆'
+  fee: 普通费用:800日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/882/index.html
+  extra_url: https://www.hijikata-toshizo.jp/
+  verified_at: '2026-12-20'
+- id: P00884
+  name_cn: 台东区立一叶纪念馆
+  name_ja: 台東区立一葉記念館
+  grade: 3
+  cat_id: T03-03-03
+  area_id: J06-01
+  highlight: 台东区立一叶纪念馆的看点包括明治时代，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区龙泉3-18-4
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 三之轮站 日比谷线 B1出口 步行10分钟
+  hours: '9:00～16:30 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 普通费用:300日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/884/index.html
+  extra_url: https://www.taitogeibun.net/english/ichiyo/
+  verified_at: '2026-12-20'
+- id: P00904
+  name_cn: 大田区立熊谷恒子纪念馆
+  name_ja: 大田区立熊谷恒子記念館
+  grade: 3
+  cat_id: T03-03-03
+  area_id: J11-01
+  highlight: 大田区立熊谷恒子纪念馆的看点包括书法，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都大田区南马込4-5-15
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 西马込站 浅草线 南出口 步行10分钟
+  hours: '9:00～16:30 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 普通费用:100日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/904/index.html
+  extra_url: https://zh-cn.ota-bunka.or.jp/facilities/kumagai
+  verified_at: '2026-12-20'
+- id: P00905
+  name_cn: 大田区立龙子纪念馆
+  name_ja: 大田区立龍子記念館
+  grade: 3
+  cat_id: T03-03-03
+  area_id: J11-01
+  highlight: 大田区立龙子纪念馆的看点包括日本画、大正时代，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都大田区中央4-2-1
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 西马込站 浅草线 南出口 步行15分钟
+  hours: '9:00～16:30 周二至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 普通费用:200日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/905/index.html
+  extra_url: https://zh-cn.ota-bunka.or.jp/facilities/ryushi
+  verified_at: '2026-12-20'
+- id: P00906
+  name_cn: 涩泽史料馆
+  name_ja: 渋沢史料館
+  grade: 3
+  cat_id: T03-03-03
+  area_id: J17-03
+  highlight: 涩泽史料馆的看点包括涩泽荣一，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都北区西原2-16-1
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 飞鸟山站 都电荒川线 步行4分钟
+  hours: '10:00～17:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 普通费用:500日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/906/index.html
+  extra_url: https://www.shibusawa.or.jp/english/index.html
+  verified_at: '2026-12-20'
+- id: P00913
+  name_cn: 贺川丰彦纪念·松泽资料馆
+  name_ja: 賀川豊彦記念・松沢資料館
+  grade: 3
+  cat_id: T03-03-03
+  area_id: J12-01
+  highlight: 上北泽站附近可安排贺川丰彦纪念·松泽资料馆（人物纪念馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都世田谷区上北泽3-8-19
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 上北泽站 京王线 南出口 步行3分钟
+  hours: '10:00～16:30 周二至周五 周六 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 周日 年末年初 不定期休息 ※暑假闭馆'
+  fee: 普通费用:330日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/913/index.html
+  extra_url: https://www.t-kagawa.or.jp/en
+  verified_at: '2026-12-20'
+- id: P00946
+  name_cn: 佐伯祐三工作室纪念馆
+  name_ja: 佐伯祐三アトリエ記念館
+  grade: 3
+  cat_id: T03-03-03
+  area_id: J04-01
+  highlight: 佐伯祐三工作室纪念馆的看点包括西洋画，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新宿区中落合 2-4-21
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  transport: 下落合站 西武新宿线 步行10分钟
+  hours: '10:00～16:00 周二至周五 周六 周日 节假日 ※因季节或时期而有所变动 / 休息日: 周一 年末年初'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/946/index.html
+  extra_url: https://www.regasu-shinjuku.or.jp/rekihaku/saeki/1667/
+  verified_at: '2026-12-20'
+- id: P00948
+  name_cn: 林芙美子纪念馆
+  name_ja: 林芙美子記念館
+  grade: 3
+  cat_id: T03-03-03
+  area_id: J04-01
+  highlight: 中井站附近可安排林芙美子纪念馆（人物纪念馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新宿区中井 2-20-1
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 中井站 大江户线 西武新宿线 北出口 步行7分钟
+  hours: '10:00～16:30 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 ※若周一逢节假日，则下一个工作日'
+  fee: 普通费用:150日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/948/index.html
+  extra_url: https://www.regasu-shinjuku.or.jp/rekihaku/en-fumiko/103960/
+  verified_at: '2026-12-20'
+- id: P00976
+  name_cn: 大田区立山王草堂纪念馆
+  name_ja: 大田区立山王草堂記念館
+  grade: 3
+  cat_id: T03-03-03
+  area_id: J11-03
+  highlight: 大田区立山王草堂纪念馆的看点包括昭和时代，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都大田区山王 1-41-21
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  transport: 大森站 JR京滨东北线 西出口 步行15分钟
+  hours: '9:00～16:30 周一至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 年末年初'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/976/index.html
+  extra_url: https://zh-cn.ota-bunka.or.jp/facilities/sanno
+  verified_at: '2026-12-20'
+- id: P00979
+  name_cn: 根岸三平堂
+  name_ja: ねぎし三平堂
+  grade: 3
+  cat_id: T03-03-03
+  area_id: J06-09
+  highlight: 根岸三平堂的看点包括落语、昭和时代，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区根岸 2-10-12
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 莺谷站 JR山手线 步行5分钟
+  hours: '11:00～16:00 周三 周日 / 休息日: 周一 周二 周四 周五 周六'
+  fee: 普通费用:1,000日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/979/index.html
+  extra_url: https://t-navi.city.taito.lg.jp/spot/1096
+  verified_at: '2026-12-20'
+- id: P00995
+  name_cn: 宫城道雄纪念馆
+  name_ja: 宮城道雄記念館
+  grade: 3
+  cat_id: T03-03-03
+  area_id: J04-05
+  highlight: 牛込神乐坂站附近可安排宫城道雄纪念馆（人物纪念馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新宿区中町 35
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 牛込神乐坂站 大江户线 步行3分钟
+  hours: '10:00～16:30 周三 周四 周五 周六 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 周二 周日 节假日 年末年初 黄金周 不定期休息 ※3/25～27、8/1～10、12/25～1/5，其他时间根据纪念馆的情况可能会临时闭馆。'
+  fee: 普通费用:400日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/995/index.html
+  extra_url: https://www.miyagikai.gr.jp/eng-top
+  verified_at: '2026-12-20'
+- id: P01061
+  name_cn: 文京区立森鸥外纪念馆
+  name_ja: 文京区立森鷗外記念館
+  grade: 3
+  cat_id: T03-03-03
+  area_id: J05-05
+  highlight: 千駄木站附近可安排文京区立森鸥外纪念馆（人物纪念馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都文京区千驮木1-23-4
+  tags:
+  - 学习
+  - 步行
+  - 地铁
+  - 信用卡
+  - 现金
+  transport: 千駄木站 东京Metro地铁千代田线 1号出口 步行5分钟
+  hours: '10:00～18:00 周一至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 每月第4个周一、周二（逢节假日照常开放，另有例外情况） 年末年初、展品更换期间、熏蒸期间等'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1061/index.html
+  extra_url: https://moriogai-kinenkan.jp/
+  verified_at: '2026-12-20'
+- id: P01120
+  name_cn: 古贺政男音乐博物馆
+  name_ja: 古賀政男音楽博物館
+  grade: 3
+  cat_id: T03-03-03
+  area_id: J13-04
+  highlight: 代代木上原站附近可安排古贺政男音乐博物馆（人物纪念馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都涩谷区 上原3-6-12
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 代代木上原站 千代田线 小田急线 步行5分钟
+  hours: '10:00～17:00 周二至周五 周六 周日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※换展期间'
+  fee: 普通费用:550日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1120/index.html
+  extra_url: https://www.koga.or.jp/
+  verified_at: '2026-12-20'
+- id: P01216
+  name_cn: 植村冒险馆
+  name_ja: 植村冒険館
+  grade: 3
+  cat_id: T03-03-03
+  area_id: J19-02
+  highlight: 板桥区政府前站附近可安排植村冒险馆（人物纪念馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 东京都板桥区加贺 1-10-5 植村纪念加贺体育中心内
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  transport: 板桥区政府前站 三田线 步行7分钟
+  hours: '10:00～18:00 周二至周五 周六 周日 节假日 ※因店铺、设施或楼层而异 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 免费
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1216/index.html
+  extra_url: https://www.uemura-museum-tokyo.jp/about-museum.html
+  verified_at: '2026-12-20'
+- id: P01243
+  name_cn: 山田洋次博物馆
+  name_ja: 山田洋次ミュージアム
+  grade: 3
+  cat_id: T03-03-03
+  area_id: J22-01
+  highlight: 柴又站附近可安排山田洋次博物馆（人物纪念馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都葛饰区柴又6-22-19
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 柴又站 金町线 步行8分钟
+  hours: '9:00～17:00 周一至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 休息日逢节假日则次日休息 ※每月第3个周二及12月第3个周二、三、四'
+  fee: 普通费用:500日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1243/index.html
+  extra_url: http://www.katsushika-kanko.com/yamada-yoji-museum/
+  verified_at: '2026-12-20'
+- id: P01269
+  name_cn: 调布市武者小路实笃纪念馆
+  name_ja: 調布市武者小路実篤記念館
+  grade: 3
+  cat_id: T03-03-03
+  area_id: J31-02
+  highlight: 杜鹃丘站附近可安排调布市武者小路实笃纪念馆（人物纪念馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都调布市若叶町1-8-30
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 杜鹃丘站 京王线 步行10分钟
+  hours: '9:00～17:00 周二至周五 周六 周日 节假日 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 普通费用:200日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1269/index.html
+  extra_url: https://www.mushakoji.org/index.html
+  verified_at: '2026-12-20'
+- id: P01831
+  name_cn: 长谷川町子纪念馆（长谷川町子美术馆分馆）
+  name_ja: 長谷川町子記念館（長谷川町子美術館分館）
+  grade: 3
+  cat_id: T03-03-03
+  area_id: J12-08
+  highlight: 樱新町站附近可安排长谷川町子纪念馆（长谷川町子美术馆分馆）（人物纪念馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都世田谷区樱新町1-30-6
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 樱新町站 东急田园都市线 西出口 步行7分钟
+  hours: '10:00～17:30 周二至周五 周六 周日 节假日 ※因上映或展示日程而异 ※入场截止时间为营业结束前60分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 展示更换期间'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1831/index.html
+  extra_url: https://www.hasegawamachiko.jp/
+  verified_at: '2026-12-20'
+- id: P00632
+  name_cn: 江东区芭蕉纪念馆
+  name_ja: 江東区芭蕉記念館
+  grade: 3
+  cat_id: T03-03-04
+  area_id: J08-05
+  highlight: 森下站附近可安排江东区芭蕉纪念馆（文学馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区常盘1-6-3
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 森下站 都营新宿线 大江户线 A1号出口 步行7分钟
+  hours: '9:30～17:00 周一至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 休息日逢节假日则次日休息 ※每月第2、4个周一及年末年初闭馆'
+  fee: 普通费用:200日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/632/index.html
+  extra_url: https://www.kcf.or.jp/basho/
+  verified_at: '2026-12-20'
+- id: P00818
+  name_cn: 日本近代文学馆
+  name_ja: 日本近代文学館
+  grade: 3
+  cat_id: T03-03-04
+  area_id: J10-05
+  highlight: 日本近代文学馆的看点包括夏目漱石，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都目黑区驹场4-3-55
+  tags:
+  - 学习
+  - 必须预约
+  - 步行
+  - 现金
+  transport: 驹场东大前站 京王井之头线 西出口 步行7分钟
+  hours: '9:30～16:30 周二至周五 周六 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 周日 年末年初 不定期休息 休息日逢节假日则次日休息 ※第4个周四闭馆，2月及6月的第3周闭馆（特别整理期间）'
+  fee: 普通费用:300日元
+  reservation: 需预约
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/818/index.html
+  extra_url: https://www.bungakukan.or.jp/
+  verified_at: '2026-12-20'
+- id: P01246
+  name_cn: 世田谷文学馆
+  name_ja: 世田谷文学館
+  grade: 3
+  cat_id: T03-03-04
+  area_id: J12-01
+  highlight: 芦花公园站附近可安排世田谷文学馆（文学馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都世田谷区南乌山1-10-10
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 芦花公园站 京王线 南出口 步行5分钟
+  hours: '10:00～18:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1246/index.html
+  extra_url: https://www.setabun.or.jp/language/museum_guide_zh-cn.pdf
+  verified_at: '2026-12-20'
+- id: P01252
+  name_cn: 池波正太郎纪念文库
+  name_ja: 池波正太郎記念文庫
+  grade: 3
+  cat_id: T03-03-04
+  area_id: J06-01
+  highlight: 浅草站附近可安排池波正太郎纪念文库（文学馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区西浅草3-25-16 台东区生涯学习中心1楼 台东区中央图书馆内
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  transport: 浅草站 筑波快线 A2出口 步行8分钟
+  hours: '9:00～20:00 周一至周五 周六 9:00～17:00 周日 节假日 ※因上映或展示日程而异 / 休息日: 年末年初 ※第3个周四'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1252/index.html
+  extra_url: https://library.city.taito.lg.jp/ikenami/index.html
+  verified_at: '2026-12-20'
+- id: PC0166
+  name_cn: 国学院大学博物馆
+  name_ja: 國學院大學博物館
+  grade: 4
+  cat_id: T03-03-05
+  area_id: J13-01
+  highlight: 聚焦日本考古与神道文化的专业大学博物馆，免费展出火炎土器、铜铎、埴轮与神社祭具，展陈现代清晰且英文解说完善。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都渋谷区東4-10-28 國學院大學渋谷キャンパス 学術メディアセンターB1F
+  tags:
+  - 历史
+  - 考古
+  - 文化
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR涩谷站 东口 步行约13分钟或乘都营巴士至国学院大学前即达
+  hours: 10:00–18:00（最后入馆17:30）；休馆日依官网日历
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 藏品品质媲美国立馆，适合从涩谷或表参道散步前往
+  source_name: 运营方／机构
+  source_url: https://museum.kokugakuin.ac.jp/
+  verified_at: '2026-12-22'
+  aliases: Kokugakuin University Museum 国学院大学博物馆
+- id: PC0167
+  name_cn: 埼玉县立さきたま史迹之博物馆
+  name_ja: 埼玉県立さきたま史跡の博物館
+  grade: 4
+  cat_id: T03-03-05
+  area_id: R33-02
+  highlight: 坐落于埼玉古坟群内的重量级考古博物馆，常设展出国宝“金错铭铁剑”与丰富埴轮文物，馆外九座大型古坟可登顶俯瞰。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 埼玉県行田市埼玉4834
+  tags:
+  - 历史
+  - 考古
+  - 室内
+  - 雨天可玩
+  - 一日游
+  transport: JR高崎线 吹上站 北口乘朝日巴士约10分钟至产业道路下车步行约15分钟
+  hours: 9:00–16:30（7–8月至17:00）；周一休馆（节假日顺延）
+  fee: 一般200日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 春季古坟公园樱花盛开时风景极佳，国宝展室全年可免费配语音导览
+  source_name: 运营方／机构
+  source_url: https://sakitama-muse.spec.ed.jp/
+  verified_at: '2026-12-22'
+  aliases: Saitama Prefectural Museum of the Sakitama Ancient Burial Mounds 埼玉古坟博物馆
+- id: PC0168
+  name_cn: 明治大学博物馆
+  name_ja: 明治大学博物館
+  grade: 4
+  cat_id: T03-03-05
+  area_id: J01-09
+  highlight: 口碑极佳的免费大学博物馆，分为考古、商品与刑事三大展区，不仅有旧石器至古坟时代国宝级文物，也陈列罕见刑具史料。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区神田駿河台1-1 明治大学アカデミーコモンB1F
+  tags:
+  - 历史
+  - 考古
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR御茶之水站 御茶之水桥口 步行约5分钟；神保町站 步行约5分钟
+  hours: 平日 10:00–17:00；周六 10:00–16:00；周日及节假日休馆（部分周日特开）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 刑事展区含铁处女与断头台复原模型，带低龄儿童入场请斟酌
+  source_name: 运营方／机构
+  source_url: https://www.meiji.ac.jp/museum/
+  verified_at: '2026-12-22'
+  aliases: Meiji University Museum 明治大学考古博物馆
+- id: P00354
+  name_cn: 东京都埋藏文化财产中心
+  name_ja: 東京都埋蔵文化財センター
+  grade: 3
+  cat_id: T03-03-05
+  area_id: J45-01
+  highlight: 东京都埋藏文化财产中心的看点包括绳文时代、陶器，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都多摩市落合1-14-2
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  transport: 京王多摩中心站 京王相模原线 东出口 步行5分钟
+  hours: '9:30～17:00 周一至周五 周六 周日 节假日 9:30～16:30 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 / 休息日: 年末年初 3月中旬有换展闭馆 每年3次不定期闭馆（维修关闭）'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/354/index.html
+  extra_url: https://www.tomaibun.jp.e.arv.hp.transer.com/
+  verified_at: '2026-12-20'
+- id: P00628
+  name_cn: 古代东方博物馆
+  name_ja: 古代オリエント博物館
+  grade: 3
+  cat_id: T03-03-05
+  area_id: J16-01
+  highlight: 东池袋站附近可安排古代东方博物馆（考古馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都丰岛区东池袋3-1-4太阳城文化会馆7楼
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 东池袋站 有乐町线 6号出口 步行6分钟
+  hours: '10:00～17:00 周一至周五 周六 周日 节假日 ※因上映或展示日程而异 ※入场截止时间为营业结束前30分钟 / 休息日: 年末年初 ※换展期间'
+  fee: 普通费用:600日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/628/index.html
+  extra_url: https://aom-tokyo.com/chinese/
+  verified_at: '2026-12-20'
+- id: PC0169
+  name_cn: 千叶市立加曾利贝冢博物馆
+  name_ja: 千葉市立加曽利貝塚博物館
+  grade: 3
+  cat_id: T03-03-05
+  area_id: R15-02
+  highlight: 依托日本最大级特别史迹绳文贝冢而建，不仅展出丰富绳文土器与贝层断面，公园内还能免费参观竖穴住居复原村落。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 千葉県千葉市若葉区桜木8-33-1
+  tags:
+  - 历史
+  - 考古
+  - 免费
+  - 室内
+  - 户外
+  - 一日游
+  transport: 千叶都市单轨电车 樱木站 步行约15分钟
+  hours: 9:00–17:00（最后入馆16:30）；周一及节假日次日休馆
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 可免费参加志愿者导览或观摩真实贝层断面展示馆
+  source_name: 自治体官网
+  source_url: https://www.city.chiba.jp/kasori/
+  verified_at: '2026-12-22'
+  aliases: Kasori Shell Mounds Site Museum 加曾利贝冢博物馆
+- id: P00417
+  name_cn: 江户东京建筑园
+  name_ja: 江戸東京たてもの園
+  grade: 4
+  cat_id: T03-03-06
+  area_id: J33-02
+  highlight: 武藏小金井站附近可安排江户东京建筑园（建筑博物馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都小金井市樱町3-7-1
+  tags:
+  - 学习
+  - 步行
+  - 巴士
+  - 信用卡
+  - 现金
+  transport: 武藏小金井站 JR中央线 小金井公园西出口巴士站 步行5分钟
+  hours: '9:30～17:30 周二至周五 周六 周日 节假日 9:30～16:30 周二至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 普通费用:400日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/417/index.html
+  extra_url: https://www.tatemonoen.jp/zh-cn/
+  verified_at: '2026-12-20'
+- id: PC0170
+  name_cn: TOTO GALLERY·MA
+  name_ja: TOTOギャラリー・間
+  grade: 4
+  cat_id: T03-03-06
+  area_id: J03-07
+  highlight: 日本最具影响力的建筑与空间设计专门画廊，由安藤忠雄等名家担任运营委员，每年推出国际大师深度建筑个展且免费入场。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区南青山1-24-3 TOTO乃木坂ビル3F・4F
+  tags:
+  - 看展
+  - 建筑
+  - 设计
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 千代田线 乃木坂站 3号出口 步行约1分钟
+  hours: 11:00–18:00；周一、节假日及换展期休馆
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 二楼附设Bookshop TOTO专业建筑书店，与国立新美术馆仅隔数分钟步程
+  source_name: 运营方／机构
+  source_url: https://info.jp.toto.com/gallerma/
+  verified_at: '2026-12-22'
+  aliases: TOTO GALLERY MA 乃木坂建筑画廊
+- id: PC0171
+  name_cn: WHAT MUSEUM（建筑仓库）
+  name_ja: WHAT MUSEUM（建築倉庫）
+  grade: 4
+  cat_id: T03-03-06
+  area_id: J09-03
+  highlight: 寺田仓库在天王洲运河畔打造的艺术与建筑模型博物馆，核心“建筑仓库”陈列数百件日本建筑大师的珍贵实寸研究模型。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都品川区東品川2-6-10 寺田倉庫G号
+  tags:
+  - 看展
+  - 建筑
+  - 艺术
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东京单轨电车 天王洲岛站 步行约5分钟；临海线 天王洲岛站 步行约4分钟
+  hours: 11:00–18:00（最后入馆17:00）；周一及换展期休馆
+  fee: 建筑仓库单票800日元 / 联票1,500日元左右
+  reservation: 建议预约
+  status: 正常开放
+  notes: 2025年扩建体验型建筑模型展区，可顺路漫步天王洲运河咖啡区
+  source_name: 运营方／机构
+  source_url: https://what.warehouseofart.org/
+  extra_url: https://archi-depot.com/
+  verified_at: '2026-12-22'
+  aliases: WHAT MUSEUM ARCHI-DEPOT 寺田仓库建筑模型博物馆
+- id: PC0172
+  name_cn: 国立近现代建筑资料馆
+  name_ja: 文化庁 国立近現代建築資料館
+  grade: 3
+  cat_id: T03-03-06
+  area_id: J05-06
+  highlight: 紧邻旧岩崎邸庭园的文化厅直属建筑档案展馆，保存并展出丹下健三等日本近现代建筑大师手绘图纸与建筑模型。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都文京区湯島4-6-15 湯島地方合同庁舎内
+  tags:
+  - 看展
+  - 建筑
+  - 历史
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 千代田线 汤岛站 步行约8分钟
+  hours: 10:00–16:30（展期中开馆）；换展期休馆
+  fee: 免费（周末经旧岩崎邸侧入口需庭园门票）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 平日从合同厅舍正门免费入场，周末需由旧岩崎邸庭园侧进入
+  source_name: 自治体官网
+  source_url: https://www.bunka.go.jp/nama/
+  verified_at: '2026-12-22'
+  aliases: National Archives of Modern Architecture NAMA 建筑资料馆
+- id: P00005
+  name_cn: 日本科学未来馆
+  name_ja: 日本科学未来館
+  grade: 5
+  cat_id: T03-04-01
+  area_id: J08-03
+  highlight: 把机器人、地球和前沿科技展览串成互动路线，尤其适合亲子留出半天。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区青海2-3-6
+  tags:
+  - 学习
+  - 亲子
+  - 雨天可玩
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 电讯中心站 百合海鸥号 步行4分钟
+  hours: '10:00～17:00 周一 周三 周四 周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 周二 年末年初 ※周二（春假、暑假、寒假期间等有可能开馆） ※年末年初（12/28～1/1）'
+  fee: 普通费用:630日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/5/index.html
+  extra_url: https://www.miraikan.jst.go.jp/zh/
+  verified_at: '2026-12-20'
+- id: PC0173
+  name_cn: Space Travelium TeNQ
+  name_ja: Space Travelium TeNQ
+  grade: 4
+  cat_id: T03-04-01
+  area_id: J05-01
+  highlight: 东京巨蛋城黄色大楼6楼2024年末全新开业的宇宙探索体验馆，主打自由漫游月球VR、星际展陈与宇宙主题休息区。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都文京区後楽1-3-61 東京ドームシティ 黄色いビル6F
+  tags:
+  - 科普
+  - 宇宙
+  - 亲子
+  - VR
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR水道桥站 西口 步行约5分钟；后乐园站 步行约6分钟
+  hours: 平日 11:00–21:00；周末及节假日 10:00–21:00（最终入馆20:00）
+  fee: 一般2,500–3,000日元（含VR体验，分平假日）
+  reservation: 建议预约
+  status: 正常开放
+  notes: VR体验有年龄限制（通常7岁以上），建议提前官网购票锁定VR时段
+  source_name: 运营方／机构
+  source_url: https://www.tokyo-dome.co.jp/tenq
+  verified_at: '2026-12-22'
+  aliases: Space Travelium TeNQ 东京巨蛋宇宙博物馆
+- id: P00435
+  name_cn: 科学技术馆
+  name_ja: 科学技術館
+  grade: 3
+  cat_id: T03-04-01
+  area_id: J01-10
+  highlight: 科学技术馆的看点包括自行车，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都千代田区 北之丸公园2番1号
+  tags:
+  - 学习
+  - 步行
+  - 地铁
+  - 信用卡
+  - 现金
+  transport: 九段下站 东京Metro地铁东西线 东京Metro地铁半藏门线 都营地铁新宿线 2号出口 步行8分钟
+  hours: '9:30～16:50 周一至周五 周六 周日 ※入场截止时间为营业结束前50分钟 / 休息日: 年末年初 休息日逢节假日则次日休息 ※周三不定期休息'
+  fee: 普通费用:950日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/435/index.html
+  extra_url: http://www.jsf.or.jp/en/
+  verified_at: '2026-12-20'
+- id: P00517
+  name_cn: 柯尼卡美能达科学巨蛋（八王子市儿童科学馆）
+  name_ja: コニカミノルタ サイエンスドーム（八王子市子ども科学館）
+  grade: 3
+  cat_id: T03-04-01
+  area_id: J24-01
+  highlight: 柯尼卡美能达科学巨蛋（八王子市儿童科学馆）的看点包括宇宙，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都八王子市大横町9-13
+  tags:
+  - 学习
+  - 亲子
+  - 巴士
+  - 现金
+  transport: 八王子站 JR中央线 京王线 搭乘巴士10分钟
+  hours: '12:00～17:00 周二至周五 10:00～17:00 周六 周日 节假日 ※因季节或时期而有所变动 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※周一逢法定节假日则周二、周三闭馆'
+  fee: 费用因体验内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/517/index.html
+  extra_url: https://www.city.hachioji.tokyo.jp/shisetsu/003/p011705.html
+  verified_at: '2026-12-20'
+- id: P00621
+  name_cn: 多摩六都科学馆
+  name_ja: 多摩六都科学館
+  grade: 3
+  cat_id: T03-04-01
+  area_id: J49-01
+  highlight: 多摩六都科学馆的看点包括宇宙、星空，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都西东京市芝久保町5-10-64
+  tags:
+  - 学习
+  - 巴士
+  - 信用卡
+  - 现金
+  transport: 花小金井站 西武新宿线 花小金井站北出口 乘坐巴士8分钟
+  hours: '9:30～17:00 周二至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前60分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 节假日的第二天 可能因设备维修而不定期闭馆'
+  fee: 普通费用:520日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/621/index.html
+  extra_url: https://www.tamarokuto.or.jp/english/
+  verified_at: '2026-12-20'
+- id: P00633
+  name_cn: 东京都彩虹下水道馆
+  name_ja: 東京都虹の下水道館
+  grade: 3
+  cat_id: T03-04-01
+  area_id: J08-02
+  highlight: 台场海滨公园站附近可安排东京都彩虹下水道馆（科学馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区有明2-3-5有明水再生中心5楼
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  transport: 台场海滨公园站 百合海鸥号 步行8分钟
+  hours: '9:30～16:30 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※暑假期间无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/633/index.html
+  extra_url: https://www.nijinogesuidoukan.jp/ch/
+  verified_at: '2026-12-20'
+- id: P00641
+  name_cn: TEPIA先端技术馆
+  name_ja: TEPIA先端技術館
+  grade: 3
+  cat_id: T03-04-01
+  area_id: J03-07
+  highlight: 外苑前站附近可安排TEPIA先端技术馆（科学馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区北青山2-8-44、1楼 2楼
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  transport: 外苑前站 东京Metro银座线 2b号出口 步行4分钟
+  hours: '9:30～17:00 周二至周五 周六 周日 节假日 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/641/index.html
+  extra_url: https://www.tepia.jp/exhibition
+  verified_at: '2026-12-20'
+- id: P00978
+  name_cn: 小平市亲近下水道馆
+  name_ja: 小平市ふれあい下水道館
+  grade: 3
+  cat_id: T03-04-01
+  area_id: J34-02
+  highlight: 鹰之台站附近可安排小平市亲近下水道馆（科学馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都小平市上水本町1-25-31
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  transport: 鹰之台站 西武国分寺线 步行7分钟
+  hours: '10:00～16:00 周二至周五 周六 周日 节假日 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/978/index.html
+  extra_url: https://www.city.kodaira.tokyo.jp/kurashi/070/070022.html
+  verified_at: '2026-12-20'
+- id: P01066
+  name_cn: 板桥区立教育科学馆
+  name_ja: 板橋区立教育科学館
+  grade: 3
+  cat_id: T03-04-01
+  area_id: J19-04
+  highlight: 板桥区立教育科学馆的看点包括动漫，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都板桥区常盘台4-14-1
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  - 现金
+  transport: 上板桥站 东武东上线 北出口 步行5分钟
+  hours: '9:00～16:30 周二至周五 周六 周日 ※因季节或时期而有所变动 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 *7月18、19日'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1066/index.html
+  extra_url: https://www.itbs-sem.jp/
+  verified_at: '2026-12-20'
+- id: PC0174
+  name_cn: 东京都水之科学馆
+  name_ja: 東京都水の科学館
+  grade: 3
+  cat_id: T03-04-01
+  area_id: J08-02
+  highlight: 东京都水道局运营的免费体感型科普馆，通过水实验剧场、戏水区和真实地下给水站导览，深入浅出介绍东京供水系统。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区有明3-1-8
+  tags:
+  - 科普
+  - 亲子
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 百合海鸥线 东京国际展示场站 步行约8分钟；国际展示场站 步行约8分钟
+  hours: 9:30–17:00（入馆至16:30）；周一及年末年初休馆
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 地下有明给水站参观团需现场登记时段，极适合亲子雨天备选
+  source_name: 运营方／机构
+  source_url: https://www.mizunokagaku.jp/
+  verified_at: '2026-12-22'
+  aliases: Tokyo Water Science Museum 东京水科学馆
+- id: P00140
+  name_cn: 国立科学博物馆
+  name_ja: 国立科学博物館
+  grade: 5
+  cat_id: T03-04-02
+  area_id: J06-03
+  highlight: 自然史、化石和科学展品适合不同年龄，雨天也能安排半日。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区上野公园7-20
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 上野站 JR线 公园出口 步行5分钟
+  hours: '9:00～17:00 周二至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※6月下旬为熏蒸期间 ※最新信息请确认官网。'
+  fee: 普通费用:630日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/140/index.html
+  extra_url: https://www.kahaku.go.jp/chinese/
+  verified_at: '2026-12-20'
+- id: P00252
+  name_cn: 高尾599博物馆
+  name_ja: TAKAO 599 MUSEUM
+  grade: 4
+  cat_id: T03-04-02
+  area_id: J24-03
+  highlight: 高尾599博物馆的看点包括昆虫、登山，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都八王子市高尾町2435-3
+  tags:
+  - 学习
+  - 亲子
+  - 免费
+  - 步行
+  transport: 高尾山口站 京王高尾线 步行4分钟
+  hours: '8:00～17:00 周一至周五 周六 周日 节假日 8:00～16:00 周一至周五 周六 周日 节假日 ※因季节或时期而有所变动 / 休息日: 不定期休息 ※可能会由于维修等闭馆'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/252/index.html
+  extra_url: https://www.takao599museum.jp/?lang=cs
+  verified_at: '2026-12-20'
+- id: P00890
+  name_cn: 日原森林馆
+  name_ja: 日原森林館
+  grade: 3
+  cat_id: T03-04-02
+  area_id: J53-04
+  highlight: 日原森林馆的看点包括梅花，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都奥多摩町日原819
+  tags:
+  - 学习
+  - 梅花
+  - 步行
+  - 巴士
+  - 现金
+  transport: 奥多摩站 JR青梅线 东日原巴士站 步行3分钟
+  hours: '10:00～17:00 周二至周五 周六 周日 节假日 10:00～16:00 周二至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前15分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 普通费用:200日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/890/index.html
+  extra_url: http://www.kyoju.jp/
+  verified_at: '2026-12-20'
+- id: P00575
+  name_cn: 涩谷宇宙天象仪
+  name_ja: コスモプラネタリウム渋谷
+  grade: 4
+  cat_id: T03-04-03
+  area_id: J13-01
+  highlight: 涩谷宇宙天象仪的看点包括星空，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都涩谷区 樱丘町23-21涩谷区综合文化中心大和田12楼
+  tags:
+  - 学习
+  - 夜间
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 涩谷站 JR山手线 半藏门线 银座线 副都心线 井之头线 东横线 西出口 步行5分钟
+  hours: '12:00～20:00 周二至周五 10:00～20:00 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前60分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 其他会有因设备检查等而临时闭馆'
+  fee: 普通费用:800日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/575/index.html
+  extra_url: https://shibu-cul.jp/planetarium
+  verified_at: '2026-12-20'
+- id: PC0175
+  name_cn: 柯尼卡美能达 PLANETARIA TOKYO
+  name_ja: コニカミノルタプラネタリアTOKYO
+  grade: 4
+  cat_id: T03-04-03
+  area_id: J01-04
+  highlight: 有乐町Marion九楼的双穹顶旗舰天文馆，可同时体验沉浸式LED数字穹顶与星空音乐演出，馆内附设星空主题咖啡酒吧。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都千代田区有楽町2-5-1 有楽町マリオン9F
+  tags:
+  - 科普
+  - 星空
+  - 约会
+  - 光影
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR有乐町站 中央口或银座口 步行约3分钟；银座站 步行约2分钟
+  hours: 10:30–21:30（依每日上映场次而定）
+  fee: 一般席1,600日元起（银河席等特别席另计）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 部分场次允许在穹顶内小酌特调饮品，具体排片见官网
+  source_name: 运营方／机构
+  source_url: https://planetarium.konicaminolta.jp/planetariatokyo/
+  verified_at: '2026-12-22'
+  aliases: Konica Minolta Planetaria TOKYO 有乐町天文馆
+- id: P00650
+  name_cn: 新宿Cosmic Center天象仪
+  name_ja: 新宿コズミックセンタープラネタリウム
+  grade: 3
+  cat_id: T03-04-03
+  area_id: J04-04
+  highlight: 新宿Cosmic Center天象仪的看点包括星空，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新宿区大久保3-1-2
+  tags:
+  - 学习
+  - 亲子
+  - 雨天可玩
+  - 步行
+  - 现金
+  transport: 西早稻田站 副都心线 3号出口 步行3分钟
+  hours: ※因上映或展示日程而异
+  fee: 普通费用:300日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/650/index.html
+  extra_url: https://www.regasu-shinjuku.or.jp/?page_id=116732
+  verified_at: '2026-12-20'
+- id: P01238
+  name_cn: 五反田文化中心天象馆
+  name_ja: 五反田文化センタープラネタリウム
+  grade: 3
+  cat_id: T03-04-03
+  area_id: J09-01
+  highlight: 不动前站附近可安排五反田文化中心天象馆（天文馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都品川区西五反田6-5-1
+  tags:
+  - 学习
+  - 亲子
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 不动前站 目黑线 步行7分钟
+  hours: '8:30～21:30 周一至周五 周六 8:30～17:00 周日 节假日 / 休息日: 年末年初 ※第4个周一闭馆'
+  fee: 普通费用:200日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1238/index.html
+  extra_url: https://shinagawa-gotanda-planetarium.com/
+  verified_at: '2026-12-20'
+- id: P00996
+  name_cn: 东京消防厅消防防灾资料中心（消防博物馆）
+  name_ja: 東京消防庁消防防災資料センター（消防博物館）
+  grade: 4
+  cat_id: T03-04-04
+  area_id: J04-06
+  highlight: 东京消防厅消防防灾资料中心（消防博物馆）的看点包括浮世绘、江户时代，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新宿区四谷 3-10 消防博物馆
+  tags:
+  - 学习
+  - 免费
+  transport: 四谷三丁目站 丸之内线 2号出口 直达
+  hours: '9:30～17:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: ※馆内整备日闭馆'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/996/index.html
+  extra_url: https://www.tfd.metro.tokyo.lg.jp/taiken/hkkan/index.html
+  verified_at: '2026-12-20'
+- id: PC0176
+  name_cn: Sona Area 东京（防灾体验学习设施）
+  name_ja: そなエリア東京
+  grade: 4
+  cat_id: T03-04-04
+  area_id: J08-02
+  highlight: 日本国家级防灾据点内的沉浸式体验馆，核心项目“东京直下72小时TOUR”以逼真震后街景与平板问答教授避险自救知识。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都江東区有明3-8-35 東京臨海広域防災公園内
+  tags:
+  - 科普
+  - 亲子
+  - 防灾
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 临海线 国际展示场站 步行约4分钟；百合海鸥线 有明站 步行约2分钟
+  hours: 9:30–17:00（最终入场16:30）；周一及年末年初休馆
+  fee: 免费
+  reservation: 无需预约
+  related_id: P00484
+  status: 正常开放
+  notes: 平板导览支持多语言，体验约30至45分钟，非常推荐带娃顺路前往
+  source_name: 运营方／机构
+  source_url: https://www.tokyorinkai-koen.jp/sonaarea/
+  verified_at: '2026-12-22'
+  aliases: Sona Area Tokyo Tokyo Rinkai Disaster Prevention Park 东京防灾体验馆
+- id: PC0177
+  name_cn: 本所防灾馆
+  name_ja: 東京消防庁 本所防災館
+  grade: 3
+  cat_id: T03-04-04
+  area_id: J07-05
+  highlight: 东京消防厅直属大型防灾体验设施，可免费实景体验强震模拟、暴风雨、烟雾逃生、都市水灾与初期灭火等逼真项目。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都墨田区横川4-6-6
+  tags:
+  - 科普
+  - 亲子
+  - 防灾
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR锦丝町站 北口 步行约10分钟；押上站 步行约10分钟
+  hours: 9:00–17:00；周三、每月第3个周四及年末年初休馆
+  fee: 免费
+  reservation: 建议预约
+  status: 正常开放
+  notes: 导览体验团建议官网提前预约时段，穿裤装与平底鞋体验更安全
+  source_name: 自治体官网
+  source_url: https://www.tfd.metro.tokyo.lg.jp/taiken/honjo/index.html
+  verified_at: '2026-12-22'
+  aliases: Honjo Life Safety Learning Center 本所防灾学习馆
+- id: PC0178
+  name_cn: 横滨市民防灾中心
+  name_ja: 横浜市民防災センター
+  grade: 3
+  cat_id: T03-04-04
+  area_id: R01-04
+  highlight: 横滨市消防局打造的综合防灾体验馆，透过地震模拟器、火灾逃生影院与真实消防车展示让游客直观掌握城市灾害应对。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市神奈川区沢渡4-7
+  tags:
+  - 科普
+  - 亲子
+  - 防灾
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 一日游
+  transport: JR横滨站 西口 步行约10分钟
+  hours: 9:15–17:00；周一及年末年初休馆
+  fee: 免费
+  reservation: 建议预约
+  status: 正常开放
+  notes: 部分互动体验团需提前预约，可与横滨站周边购物同日安排
+  source_name: 自治体官网
+  source_url: https://www.welcome.city.yokohama.jp/spot/details.php?bbid=805
+  verified_at: '2026-12-22'
+  aliases: Yokohama Disaster Risk Reduction Learning Center 横滨防灾中心
+- id: PC0179
+  name_cn: 池袋防灾馆
+  name_ja: 東京消防庁 池袋防災館
+  grade: 3
+  cat_id: T03-04-04
+  area_id: J16-01
+  highlight: 距池袋站西口仅约5分钟的免费防灾学习馆，涵盖震度7级地震模拟、烟雾走廊逃生、灭火器实操及急救体验课程。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区西池袋2-37-8 池袋消防署4F・5F
+  tags:
+  - 科普
+  - 亲子
+  - 防灾
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR池袋站 西口（南）或大都会口 步行约5分钟
+  hours: 9:00–17:00；周二、每月第3个周三及年末年初休馆
+  fee: 免费
+  reservation: 建议预约
+  status: 正常开放
+  notes: 可提前官网预约免费体验团，提供多语种语音协助
+  source_name: 自治体官网
+  source_url: https://www.tfd.metro.tokyo.lg.jp/taiken/ikebukuro/index.html
+  verified_at: '2026-12-22'
+  aliases: Ikebukuro Life Safety Learning Center 池袋防灾学习馆
+- id: P00434
+  name_cn: 目黑寄生虫馆
+  name_ja: 目黒寄生虫館
+  grade: 4
+  cat_id: T03-04-05
+  area_id: J10-01
+  highlight: 目黑站附近可安排目黑寄生虫馆（医学博物馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都目黑区下目黑4-1-1
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 目黑站 JR山手线 南北线 三田线 目黑线 西出口 步行12分钟
+  hours: '10:00～17:00 周三 周四 周五 周六 周日 节假日 / 休息日: 周一 周二 年末年初 休息日逢节假日则次日休息'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/434/index.html
+  extra_url: https://www.kiseichu.org/e-top
+  verified_at: '2026-12-20'
+- id: PC0180
+  name_cn: 第一三共药品博物馆
+  name_ja: Daiichi Sankyo くすりミュージアム
+  grade: 4
+  cat_id: T03-04-05
+  area_id: J02-02
+  highlight: 日本桥“药之街”上的现代互动医药科普馆，通过体感投影与交互装置生动呈现药物研发流程与人体作用机理，适合亲子参观。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区日本橋本町3-5-1 第一三共本社ビルA館1F・2F
+  tags:
+  - 科普
+  - 医学
+  - 亲子
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 银座线/半藏门线 三越前站 A10出口 步行约2分钟；JR新日本桥站 步行约1分钟
+  hours: 10:00–17:30（最后入馆17:00）；周一及年末年初休馆
+  fee: 免费
+  reservation: 建议预约
+  status: 正常开放
+  notes: 个人参观建议在官网预约入馆时段，确保顺利体验互动装置
+  source_name: 运营方／机构
+  source_url: https://kusuri-museum.com/
+  verified_at: '2026-12-22'
+  aliases: Daiichi Sankyo Kusuri Museum 第一三共医药博物馆
+- id: PC0181
+  name_cn: 东京大学 健康与医学博物馆
+  name_ja: 東京大学 健康と医学の博物館
+  grade: 3
+  cat_id: T03-04-05
+  area_id: J05-02
+  highlight: 位于东京大学本乡校区医学部中央馆内，以常设展与医学专题特展回顾日本近代医学发展史，逛东大校园时可免费顺访。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都文京区本郷7-3-1 東京大学本郷キャンパス 医学部総合中央館B1F
+  tags:
+  - 科普
+  - 医学
+  - 历史
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 丸之内线/大江户线 本乡三丁目站 步行约8分钟
+  hours: 10:00–17:00（入馆至16:30）；周三、年末年初及换展期休馆
+  fee: 免费
+  reservation: 无需预约
+  related_id: PB103
+  status: 正常开放
+  notes: 周三闭馆，可与安田讲堂、赤门漫步一同游览
+  source_name: 运营方／机构
+  source_url: https://mhm.m.u-tokyo.ac.jp/
+  verified_at: '2026-12-22'
+  aliases: Museum of Health and Medicine University of Tokyo 东大医学博物馆
+- id: PC0182
+  name_cn: 国立汉生病资料馆
+  name_ja: 国立ハンセン病資料館
+  grade: 3
+  cat_id: T03-04-05
+  area_id: J36-03
+  highlight: 深度记录日本麻风病医疗史与人权反思的国家级医学人文博物馆，展陈庄重详实，并保存大量历史实物与患者文学艺术作品。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都東村山市青葉町4-1-13
+  tags:
+  - 历史
+  - 医学
+  - 人文
+  - 免费
+  - 室内
+  - 雨天可玩
+  transport: 西武池袋线 清濑站 南口乘西武巴士约10分钟至汉生病资料馆下车
+  hours: 9:30–16:30（入馆至16:00）；周一、节假日次日及年末年初休馆
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 位于多摩全生园旁，馆内参观需保持安静与尊重
+  source_name: 运营方／机构
+  source_url: https://www.nhdm.jp/
+  verified_at: '2026-12-22'
+  aliases: National Hansen's Disease Museum 日本国立麻风病资料馆
+- id: PC0183
+  name_cn: 初代南极观测船 宗谷
+  name_ja: 船の科学館 初代南極観測船「宗谷」
+  grade: 4
+  cat_id: T03-04-06
+  area_id: J08-03
+  highlight: 船之科学馆永久停泊公开的传奇破冰船，曾六赴南极执行科考任务，可登船细看驾驶室、机舱与极地科考生活舱原貌。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都品川区東八潮3-1
+  tags:
+  - 海洋
+  - 科普
+  - 历史
+  - 户外
+  - 室内
+  - 步行
+  transport: 百合海鸥线 东京国际邮轮码头站 步行约3分钟
+  hours: 10:00–17:00（乘船截止16:30）；周一及年末年初休馆
+  fee: 免费（建议自愿捐赠保存基金）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 船之科学馆本馆已拆除，但宗谷号本体持续对外开放参观
+  source_name: 运营方／机构
+  source_url: https://funenokagakukan.or.jp/soya
+  verified_at: '2026-12-22'
+  aliases: Antarctic Observation Ship SOYA 船之科学馆 宗谷号
+- id: PC0184
+  name_cn: 帆船日本丸·横滨港博物馆
+  name_ja: 帆船日本丸・横浜みなと博物館
+  grade: 4
+  cat_id: T03-04-06
+  area_id: R01-01
+  highlight: 港未来水岸地标，可登上素有“太平洋天鹅”之称的重要文化财产帆船日本丸，并逛横滨港博物馆及操船模拟器体验区。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市西区みなとみらい2-1-1
+  tags:
+  - 海洋
+  - 历史
+  - 亲子
+  - 室内
+  - 户外
+  - 雨天可玩
+  - 一日游
+  transport: JR/市营地铁 樱木町站 步行约5分钟；港未来站 步行约5分钟
+  hours: 10:00–17:00（入馆至16:30）；周一及年末年初休馆
+  fee: 两馆联票一般800日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 每年特定日期会举行帆船日本丸“总帆展帆”活动，气势壮观
+  source_name: 运营方／机构
+  source_url: https://www.nippon-maru.or.jp/
+  verified_at: '2026-12-22'
+  aliases: Sail Training Ship Nippon Maru Yokohama Port Museum 日本丸纪念公园
+- id: PC0185
+  name_cn: 日本邮船冰川丸
+  name_ja: 日本郵船氷川丸
+  grade: 4
+  cat_id: T03-04-06
+  area_id: R01-02
+  highlight: 停泊于山下公园岸边的1930年建造豪华远洋客轮，国家重要文化财产，保留装饰艺术风格头等舱、餐厅与完整柴油机舱。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市中区山下町 山下公園地先
+  tags:
+  - 海洋
+  - 历史
+  - 建筑
+  - 拍照
+  - 室内
+  - 雨天可玩
+  - 一日游
+  transport: 港未来线 元町·中华街站 4号出口 步行约3分钟
+  hours: 10:00–17:00（最后入馆16:30）；周一及年末年初休馆
+  fee: 一般300日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 船内楼梯较陡，逛完山下公园和中华街可轻松登船参观
+  source_name: 运营方／机构
+  source_url: https://hikawamaru.nyk.com/
+  verified_at: '2026-12-22'
+  aliases: NYK Hikawa Maru 冰川丸邮轮博物馆
+- id: PC0186
+  name_cn: 纪念舰三笠
+  name_ja: 世界三大記念艦「三笠」
+  grade: 4
+  cat_id: T03-04-06
+  area_id: R07-01
+  highlight: 永久保存于横须贺三笠公园内的明治时期铁甲战列舰，现作为海事历史博物馆开放，可登甲板并参观舰内指挥室与海战史料。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横須賀市稲岡町82-19 三笠公園内
+  tags:
+  - 海洋
+  - 历史
+  - 军事
+  - 户外
+  - 室内
+  - 一日游
+  transport: 京急线 横须贺中央站 步行约15分钟
+  hours: 4–9月 9:00–17:30；3/10月 9:00–17:00；11–2月 9:00–16:30
+  fee: 一般600日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 紧邻前往猿岛的渡轮码头，可安排横须贺海港一日游
+  source_name: 运营方／机构
+  source_url: https://www.kinenkan-mikasa.or.jp/
+  verified_at: '2026-12-22'
+  aliases: Memorial Ship Mikasa 横须贺三笠舰
+- id: P00246
+  name_cn: 小笠原海洋中心
+  name_ja: 小笠原海洋センター
+  grade: 3
+  cat_id: T03-04-06
+  area_id: J62-01
+  highlight: 小笠原海洋中心的看点包括海龟，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都小笠原村 父岛字屏风谷
+  tags:
+  - 学习
+  - 亲子
+  - 需要过夜
+  - 免费
+  - 信用卡
+  - 现金
+  hours: '9:00～12:00 13:30～16:00 ※因季节或时期而有所变动 / 休息日: 不定期休息 ※小笠原丸号出航期间（旺季进出航次出航时每天营业）'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/246/index.html
+  extra_url: https://bonin-ocean.net/
+  verified_at: '2026-12-20'
+- id: P00725
+  name_cn: 重要文化财产 明治丸
+  name_ja: 重要文化財 明治丸
+  grade: 3
+  cat_id: T03-04-06
+  area_id: J08-07
+  highlight: 越中岛站附近可安排重要文化财产 明治丸（海洋科学馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都江东区越中岛2-1-6
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  transport: 越中岛站 JR京叶线 JR武藏野线 步行2分钟
+  hours: 10:00～16:00 周二 周四 周六 10:00～15:00 周二 周四 周六
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/725/index.html
+  extra_url: https://www.kaiyodai.ac.jp/zh-CN/overview/facility/meijimaru/
+  verified_at: '2026-12-20'
+- id: PC0187
+  name_cn: 东京海洋大学 海洋科学博物馆
+  name_ja: 東京海洋大学 マリンサイエンスミュージアム
+  grade: 3
+  cat_id: T03-04-06
+  area_id: J03-11
+  highlight: 东京海洋大学品川校区内的宝藏免费博物馆，馆藏大量珍稀鱼类与海洋生物标本，附设鲸鱼画廊展出巨型露脊鲸完整骨骼。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区港南4-5-7 東京海洋大学品川キャンパス内
+  tags:
+  - 海洋
+  - 科普
+  - 自然
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR品川站 港南口 步行约10分钟
+  hours: 平日 10:00–16:00（周六仅鲸鱼画廊部分开放，周日节假日休馆）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 开放日以大学校历为准，周末参观前务必先查官网日历
+  source_name: 运营方／机构
+  source_url: https://www.s.kaiyodai.ac.jp/msm/
+  verified_at: '2026-12-22'
+  aliases: Museum of Marine Science Tokyo University of Marine Science and Technology 东京海洋大学博物馆
+- id: PQ006
+  name_cn: 大宫铁道博物馆
+  name_ja: 鉄道博物館
+  grade: 5
+  cat_id: T03-05-01
+  area_id: R27-04
+  highlight: 历史列车、模型和驾驶原理适合铁路迷安排半天以上。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 埼玉县埼玉市 · 鉄道博物館
+  map_url: https://www.google.com/maps/search/?api=1&query=%E9%89%84%E9%81%93%E5%8D%9A%E7%89%A9%E9%A4%A8%20%E5%9F%BC%E7%8E%89%E5%8E%BF
+  tags:
+  - 学习
+  - 待核交通
+  transport: 东京站至大宫约30分钟，换新都市交通至铁道博物馆站。
+  notes: 核对常规交通方向。车次、接驳、游玩时长和返程待按出行日核实。
+  source_name: 日本国家旅游局
+  source_url: https://www.japan.travel/en/spot/321/
+  verified_at: '2026-12-20'
+- id: P00349
+  name_cn: 交通与文化东武博物馆
+  name_ja: 交通と文化の東武博物館
+  grade: 4
+  cat_id: T03-05-01
+  area_id: J07-04
+  highlight: 交通与文化东武博物馆的看点包括蒸汽机车，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都墨田区东向岛4-28-16
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 东向岛站 东武晴空塔线 步行1分钟（车站附近）
+  hours: '10:00～16:30 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 休息日逢节假日则次日休息'
+  fee: 普通费用:200日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/349/index.html
+  extra_url: https://www.tobu.co.jp/museum/cn/
+  verified_at: '2026-12-20'
+- id: PQ020
+  name_cn: 东京地铁博物馆
+  name_ja: 地下鉄博物館
+  grade: 4
+  cat_id: T03-05-01
+  area_id: J23-02
+  highlight: 从早期车辆到指令系统，可以了解地下铁如何运作。实际在葛西站。
+  verify: 官方核实
+  loc_basis: 同区索引
+  address: 東京都江戸川区東葛西六丁目3番1号
+  tags:
+  - 学习
+  - 亲子
+  - 室内
+  - 雨天可玩
+  - 铁轨列车
+  transport: 东京Metro东西线葛西站高架下
+  notes: 片区仅作同一市区町村检索入口，请按实际地址定位。
+  source_name: 运营方／机构
+  source_url: https://www.chikahaku.jp/about/access.html
+  extra_url: https://chikahaku.jp/facilities/index.html
+  verified_at: '2026-12-20'
+- id: PC0188
+  name_cn: 京王铁道乐园
+  name_ja: 京王れーるランド
+  grade: 3
+  cat_id: T03-05-01
+  area_id: J35-02
+  highlight: 京王电铁运营的亲子友好型铁道博物馆，户外陈列五辆历代京王实车，馆内有驾驶模拟器、巨型铁道模型与迷你环园小火车。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都日野市程久保3-36-39
+  tags:
+  - 铁道
+  - 亲子
+  - 科普
+  - 室内
+  - 户外
+  - 雨天可玩
+  transport: 京王动物园线/多摩单轨 多摩动物公园站 出站即达
+  hours: 9:30–17:30（最后入馆17:00）；周三及年末年初休馆
+  fee: 3岁以上400日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 与多摩动物公园仅一路之隔，适合亲子一日联游
+  source_name: 运营方／机构
+  source_url: https://www.keio-rail-land.jp/
+  verified_at: '2026-12-22'
+  aliases: Keio Rail-Land 京王铁道博物馆
+- id: PC0189
+  name_cn: JAXA 筑波宇宙中心
+  name_ja: JAXA 筑波宇宙センター
+  grade: 5
+  cat_id: T03-05-02
+  area_id: R52-02
+  highlight: 日本航天研发核心基地，户外矗立50米长H-II实机火箭，空间巨蛋展厅免费展出国际空间站“希望号”实寸模型与卫星实机。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 茨城県つくば市千現2-1-1
+  tags:
+  - 航空航天
+  - 科普
+  - 亲子
+  - 免费
+  - 室内
+  - 一日游
+  transport: 筑波快线 筑波站 乘关东铁道巴士约10分钟至物质材料研究机构下车
+  hours: 10:00–17:00；休馆日依官网日历（不定期周一休馆）
+  fee: 展厅免费（深度园区导览团成人500日元）
+  reservation: 建议预约
+  status: 正常开放
+  notes: 参观宇航员训练栋等限制区导览团需提前官网预约并携带护照等证件
+  source_name: 运营方／机构
+  source_url: https://visit-tsukuba.jaxa.jp/
+  verified_at: '2026-12-22'
+  aliases: JAXA Tsukuba Space Center 筑波航天中心
+- id: P00139
+  name_cn: 日本航空 SKY MUSEUM
+  name_ja: JAL工場見学SKY MUSEUM
+  grade: 4
+  cat_id: T03-05-02
+  area_id: J11-01
+  highlight: 能把航空展品和实际机库参观放在一起，需先核实预约及参加条件。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都大田区羽田机场3-5-1
+  tags:
+  - 学习
+  - 必须预约
+  - 步行
+  transport: 新整备场站 东京单轨电车 步行2分钟
+  hours: '※因季节或时期而有所变动 / 休息日: 周三 周五 年末年初 此外，还可能会临时休息。'
+  reservation: 需预约
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/139/index.html
+  extra_url: https://www.jal.com/ja/kengaku/en/
+  verified_at: '2026-12-20'
+- id: PC0190
+  name_cn: JAXA 相模原园区 宇宙科学探查交流栋
+  name_ja: JAXA相模原キャンパス 宇宙科学探査交流棟
+  grade: 4
+  cat_id: T03-05-02
+  area_id: R13-01
+  highlight: JAXA宇宙科学研究所常设免费展馆，展出隼鸟号小行星探测器全尺寸模型、月球着陆器SLIM资料与M-V实机火箭，航天迷必看。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県相模原市中央区由野台3-1-1
+  tags:
+  - 航空航天
+  - 科普
+  - 亲子
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 一日游
+  transport: JR横滨线 渊野边站 南口乘神奈川中央交通巴士约10分钟至市立博物馆前下车
+  hours: 10:00–17:00；休馆日依官网日历（不定期休馆）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 毗邻相模原市立博物馆（内有天文馆），适合顺路安排宇宙主题半日游
+  source_name: 运营方／机构
+  source_url: https://www.isas.jaxa.jp/visit/
+  verified_at: '2026-12-22'
+  aliases: JAXA Sagamihara Campus ISAS 隼鸟号博物馆
+- id: PC0191
+  name_cn: 航空科学博物馆
+  name_ja: 航空科学博物館
+  grade: 4
+  cat_id: T03-05-02
+  area_id: R17-02
+  highlight: 紧邻成田机场A跑道的专业航空博物馆，可在五楼展望室近距离看大型客机起降，馆内陈列波音747断面实机与多款飞行模拟器。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 千葉県山武郡芝山町岩山111-3
+  tags:
+  - 航空航天
+  - 科普
+  - 亲子
+  - 室内
+  - 户外
+  - 雨天可玩
+  - 一日游
+  transport: 成田机场第2航站楼或JR成田站 乘路线巴士约15–25分钟
+  hours: 10:00–17:00（入馆截止16:30）；周一及年末休馆
+  fee: 一般900日元（模拟器体验另付费）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 极适合抵离成田机场前后安排半日游，12月偶有维护休馆请先查官网
+  source_name: 运营方／机构
+  source_url: https://www.aeromuseum.or.jp/
+  verified_at: '2026-12-22'
+  aliases: Museum of Aeronautical Sciences Narita 成田航空科学博物馆
+- id: P00342
+  name_cn: 日本银行金融研究所货币博物馆
+  name_ja: 日本銀行金融研究所貨幣博物館
+  grade: 4
+  cat_id: T03-05-03
+  area_id: J02-02
+  highlight: 日本银行金融研究所货币博物馆的看点包括江户时代，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都中央区日本桥本石町1-3-1
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  transport: 三越前站 半藏门线 B1出口 步行1分钟
+  hours: '9:30～16:30 周二至周五 周六 周日 节假日 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 ※逢法定节假日则开馆'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/342/index.html
+  extra_url: https://www.imes.boj.or.jp/cm/english/
+  verified_at: '2026-12-20'
+- id: PC0192
+  name_cn: 东京证券交易所 TSE Arrows
+  name_ja: 東証Arrows（東京証券取引所）
+  grade: 4
+  cat_id: T03-05-03
+  area_id: J02-02
+  highlight: 日本金融心脏兜町的证券交易所参观区，可俯瞰环形电子行情屏大厅、参观证券史料展示并免费体验模拟股票交易游戏。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都中央区日本橋兜町2-1 東京証券取引所
+  tags:
+  - 科普
+  - 金融
+  - 历史
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东西线/日比谷线 茅场町站 11号出口 步行约5分钟；日本桥站 步行约7分钟
+  hours: 平日 9:00–16:30（最后入场16:00）；周末、节假日及年末年初休馆
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 仅工作日开放，入馆需经西口安检并出示护照等身份证明
+  source_name: 运营方／机构
+  source_url: https://www.jpx.co.jp/corporate/learning/tour/arrows/01.html
+  verified_at: '2026-12-22'
+  aliases: TSE Arrows Tokyo Stock Exchange 东京证交所
+- id: P00876
+  name_cn: 钞票与邮票博物馆（国立印刷局博物馆）
+  name_ja: お札と切手の博物館（国立印刷局博物館）
+  grade: 3
+  cat_id: T03-05-03
+  area_id: J17-01
+  highlight: 王子站附近可安排钞票与邮票博物馆（国立印刷局博物馆）（货币金融馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都北区王子1-6-1
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  transport: 王子站 JR京滨东北线 南北线 都电荒川线 步行3分钟
+  hours: '9:30～17:00 周二至周五 周六 周日 节假日 / 休息日: 周一 年末年初 休息日逢节假日则次日休息'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/876/index.html
+  extra_url: https://www.npb.go.jp/en/museum/index.html
+  verified_at: '2026-12-20'
+- id: PC0193
+  name_cn: 造币埼玉博物馆
+  name_ja: 造幣さいたま博物館
+  grade: 3
+  cat_id: T03-05-03
+  area_id: R27-01
+  highlight: 日本造币局埼玉支局附设的免费货币勋章博物馆，陈列历代古钱、纪念硬币与国家级勋章实物，还可隔窗观看硬币压制生产线。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 埼玉県さいたま市大宮区北袋町1-190-22
+  tags:
+  - 科普
+  - 金融
+  - 历史
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 一日游
+  transport: JR埼玉新都心站 东口 步行约12分钟
+  hours: 9:00–16:30（入馆至16:00）；每月第3个周三及年末年初休馆
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 生产线仅工作日运转，可与大宫铁道博物馆同日安排埼玉行程
+  source_name: 运营方／机构
+  source_url: https://www.mint.go.jp/enjoy/plant/plant-saitama/plant_visit_museum_saitama.html
+  verified_at: '2026-12-22'
+  aliases: Mint Museum Saitama 埼玉造币博物馆
+- id: PC0194
+  name_cn: 日本民艺馆
+  name_ja: 日本民藝館
+  grade: 5
+  cat_id: T03-05-04
+  area_id: J10-05
+  highlight: 民艺之父柳宗悦于1936年创立的殿堂级工艺馆，大谷石与木构古建本身极富韵味，常年展出来自日本各地的陶艺、染织与日常器物。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都目黒区駒場4-3-33
+  tags:
+  - 看展
+  - 工艺
+  - 建筑
+  - 文化
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 京王井之头线 驹场东大前站 西口 步行约7分钟
+  hours: 10:00–17:00（入馆至16:30）；周一及换展期休馆
+  fee: 一般1,200日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 马路对面为柳宗悦旧居西馆（特定日开放），馆内需脱鞋换拖鞋参观
+  source_name: 运营方／机构
+  source_url: https://mingeikan.or.jp/
+  verified_at: '2026-12-22'
+  aliases: The Japan Folk Crafts Museum Nihon Mingeikan 驹场民艺馆
+- id: P00619
+  name_cn: 御茶水折纸会馆
+  name_ja: お茶の水おりがみ会館
+  grade: 4
+  cat_id: T03-05-04
+  area_id: J05-06
+  highlight: 御茶水站附近可安排御茶水折纸会馆（工艺博物馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都文京区汤岛1-7-14
+  tags:
+  - 学习
+  - 必须预约
+  - 步行
+  - 地铁
+  transport: 御茶水站 JR线 东京Metro地铁丸之内线 圣桥出口 步行7分钟
+  hours: '9:30～16:30 周一至周五 周六 / 休息日: 周日 节假日 年末年初 ※暑假闭馆'
+  reservation: 需预约
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/619/index.html
+  verified_at: '2026-12-20'
+- id: P00622
+  name_cn: 江户台东传统工艺馆
+  name_ja: 江戸たいとう伝統工芸館
+  grade: 4
+  cat_id: T03-05-04
+  area_id: J06-01
+  highlight: 浅草站附近可安排江户台东传统工艺馆（工艺博物馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区浅草2-22-13
+  tags:
+  - 学习
+  - 步行
+  - 地铁
+  transport: 浅草站 东武伊势崎线 东京Metro地铁银座线 筑波快线 步行5分钟
+  hours: '10:00～18:00 周一至周五 周六 周日 / 休息日: ※每月第2、第4个周二除外 ※若当日逢节假日则顺延至次日'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/622/index.html
+  extra_url: https://www.city.taito.lg.jp/bunka_kanko/tiikidentou/tradition/kogeikan/index.html
+  verified_at: '2026-12-20'
+- id: PC0195
+  name_cn: 箱根玻璃之森美术馆
+  name_ja: 箱根ガラスの森美術館
+  grade: 4
+  cat_id: T03-05-04
+  area_id: R10-05
+  highlight: 箱根仙石原以威尼斯玻璃艺术为主打的欧式庭园美术馆，馆内珍藏15至19世纪古董玻璃器，户外水晶玻璃树在阳光下熠熠生辉。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県足柄下郡箱根町仙石原940-48
+  tags:
+  - 看展
+  - 工艺
+  - 拍照
+  - 庭园
+  - 室内
+  - 户外
+  - 一日游
+  transport: 箱根汤本站乘箱根登山巴士约25分钟至俵石·箱根玻璃之森前下车即达
+  hours: 10:00–17:30（入馆至17:00）；1月中旬有冬季维护休馆
+  fee: 一般1,800日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 馆内可预约体验喷砂或熔合玻璃手作，冬季常设大型水晶圣诞树装置
+  source_name: 运营方／机构
+  source_url: https://www.hakone-garasunomori.jp/
+  verified_at: '2026-12-22'
+  aliases: Hakone Venetian Glass Museum 箱根威尼斯玻璃美术馆
+- id: PC0196
+  name_cn: 茨城县陶艺美术馆
+  name_ja: 茨城県陶芸美術館
+  grade: 4
+  cat_id: T03-05-04
+  area_id: R54-01
+  highlight: 东日本首座公立陶艺专门美术馆，集中展示人间国宝板谷波山、松井康成作品及现当代陶瓷工艺，坐落于笠间艺术之森公园内。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 茨城県笠間市笠間2345 笠間芸術の森公園内
+  tags:
+  - 看展
+  - 工艺
+  - 艺术
+  - 室内
+  - 雨天可玩
+  - 一日游
+  transport: JR水户线 笠间站 乘周游巴士约10分钟至工艺之丘下车步行约5分钟
+  hours: 9:30–17:00（入馆至16:30）；周一及年末年初休馆
+  fee: 常设展一般320日元（企划展另计）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 周边聚集大量笠间烧窑元与咖啡器物店，适合喜欢日本器物的旅人
+  source_name: 运营方／机构
+  source_url: https://www.tougei.museum.ibk.ed.jp/
+  verified_at: '2026-12-22'
+  aliases: Ibaraki Ceramic Art Museum 笠间陶艺美术馆
+- id: P00143
+  name_cn: 文化学园服饰博物馆
+  name_ja: 文化学園服飾博物館
+  grade: 3
+  cat_id: T03-05-04
+  area_id: J13-04
+  highlight: 新宿站附近可安排文化学园服饰博物馆（工艺博物馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都涩谷区 代代木3-22-7新宿文化昆特大厦
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 新宿站 JR线 都营新宿线 大江户线 京王新线 小田急线 南出口 步行7分钟
+  hours: '10:00～16:30 周一至周五 10:00～15:00 周六 ※入场截止时间为营业结束前30分钟 / 休息日: 周日 节假日 年末年初 黄金周 ※换展期间 ※暑假闭馆'
+  fee: 普通费用:1,000日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/143/index.html
+  extra_url: https://museum.bunka.ac.jp/chinese/
+  verified_at: '2026-12-20'
+- id: P00502
+  name_cn: 花簪博物馆
+  name_ja: つまみかんざし博物館
+  grade: 3
+  cat_id: T03-05-04
+  area_id: J04-07
+  highlight: 花簪博物馆的看点包括和服、传统工艺，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都新宿区高田马场4-23-28 石田之丘401号
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  transport: 高田马场站 JR山手线 东西线 西武新宿线 户山出口 1号出口 步行3分钟
+  hours: '10:00～16:00 周三 周六 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 周二 周四 周五 周日 年末年初'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/502/index.html
+  extra_url: https://kanzashi.org/en/e-frame.html
+  verified_at: '2026-12-20'
+- id: P00516
+  name_cn: 青梅和服博物馆
+  name_ja: 青梅きもの博物館
+  grade: 3
+  cat_id: T03-05-04
+  area_id: J28-01
+  highlight: 青梅和服博物馆的看点包括大正时代、江户时代，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都青梅市梅乡4-629
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 日向和田站 JR青梅线 步行15分钟
+  hours: '10:00～16:00 周五 周六 周日 / 休息日: 12月至2月、7月、8月按定休日安排'
+  fee: 普通费用:800日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/516/index.html
+  extra_url: https://www.omekanko.gr.jp/spot/07201/
+  verified_at: '2026-12-20'
+- id: P00566
+  name_cn: 太皷馆
+  name_ja: 太皷館
+  grade: 3
+  cat_id: T03-05-04
+  area_id: J06-01
+  highlight: 田原町站附近可安排太皷馆（工艺博物馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区西浅草2-1-1 宫本卯之助商店西浅草店4F
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 田原町站 银座线 3号出口 步行2分钟
+  hours: '11:00～16:00 周三 周四 周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 周二 年末年初 ※周一逢节假日则开馆'
+  fee: 普通费用:500日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/566/index.html
+  extra_url: https://www.miyamoto-unosuke.co.jp/pages/museum
+  verified_at: '2026-12-20'
+- id: P00673
+  name_cn: 菊池宽实纪念 智美术馆
+  name_ja: 菊池寛実記念 智美術館
+  grade: 3
+  cat_id: T03-05-04
+  area_id: J03-02
+  highlight: 神谷町站附近可安排菊池宽实纪念 智美术馆（工艺博物馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区虎之门4-1-35
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 神谷町站 日比谷线 4B出口 步行6分钟
+  hours: '11:00～18:00 周二至周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※换展期间'
+  fee: 普通费用:1000日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/673/index.html
+  extra_url: https://www.musee-tomo.or.jp/en/information.html
+  verified_at: '2026-12-20'
+- id: P00714
+  name_cn: 红博物馆
+  name_ja: 紅ミュージアム
+  grade: 3
+  cat_id: T03-05-04
+  area_id: J03-07
+  highlight: 红博物馆的看点包括江户时代，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区南青山6-6-20 K's南青山大楼1F
+  tags:
+  - 学习
+  - 步行
+  - 地铁
+  - 信用卡
+  - 现金
+  transport: 表参道站 东京Metro地铁银座线 东京Metro地铁千代田线 东京Metro地铁半藏门线 B1出口 步行12分钟
+  hours: '10:00～17:00 周二至周五 周六 ※因季节或时期而有所变动 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 周日 年末年初 创立纪念日（7月7日）'
+  fee: 免费 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/714/index.html
+  extra_url: https://www.isehan-beni.co.jp/en/
+  verified_at: '2026-12-20'
+- id: P00875
+  name_cn: 皮革产业资料馆
+  name_ja: 皮革産業資料館
+  grade: 3
+  cat_id: T03-05-04
+  area_id: J06-01
+  highlight: 皮革产业资料馆的看点包括隅田川、江户时代，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区桥场1-36-2
+  tags:
+  - 学习
+  - 免费
+  hours: '9:00～17:00 周二至周五 周六 周日 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 节假日 年末年初 周一逢法定节假日则第二天闭馆'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/875/index.html
+  extra_url: https://t-navi.city.taito.lg.jp/spot/1089
+  verified_at: '2026-12-20'
+- id: P00910
+  name_cn: NTT DOCOMO历史展示广场
+  name_ja: NTTドコモ歴史展示スクエア
+  grade: 3
+  cat_id: T03-05-04
+  area_id: J07-03
+  highlight: 两国站附近可安排NTT DOCOMO历史展示广场（工艺博物馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都墨田区横网1-9-2 NTT DOCOMO墨田大厦1楼
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  transport: 两国站 大江户线 A1出口 步行3分钟
+  hours: '10:00～17:00 周二至周五 周六 / 休息日: 周一 周日 节假日 年末年初'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/910/index.html
+  extra_url: http://history-s.nttdocomo.co.jp/
+  verified_at: '2026-12-20'
+- id: P00940
+  name_cn: 台东区立书道博物馆
+  name_ja: 台東区立書道博物館
+  grade: 3
+  cat_id: T03-05-04
+  area_id: J06-09
+  highlight: 台东区立书道博物馆的看点包括西洋画、书法、佛像，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区根岸 2-10-4
+  tags:
+  - 学习
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 莺谷站 JR山手线 京滨东北线 北出口 步行5分钟
+  hours: '9:30～16:30 周二至周五 周六 周日 节假日 ※因上映或展示日程而异 ※入场截止时间为营业结束前30分钟 / 休息日: 周一 年末年初 休息日逢节假日则次日休息 ※换展期间'
+  fee: 普通费用:500日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/940/index.html
+  extra_url: https://www.taitogeibun.net/english/shodou/
+  verified_at: '2026-12-20'
+- id: P01245
+  name_cn: 衫野学园衣裳博物馆
+  name_ja: 杉野学園衣裳博物館
+  grade: 3
+  cat_id: T03-05-04
+  area_id: J09-02
+  highlight: 衫野学园衣裳博物馆的看点包括和服，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都品川区上大崎4-6-19
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 目黑站 JR山手线 南北线 三田线 目黑线 步行7分钟
+  hours: '10:00～16:00 周一至周五 / 休息日: 周日 节假日 不定期休息 ※大学的闭馆日 ※周六开馆时需确认官网'
+  fee: 普通费用:300日元 · 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1245/index.html
+  extra_url: https://www.costumemuseum.jp/english/index.html
+  verified_at: '2026-12-20'
+- id: PR004
+  name_cn: 新横滨拉面博物馆
+  name_ja: 新横浜ラーメン博物館
+  grade: 4
+  cat_id: T03-05-05
+  area_id: R01-05
+  highlight: 适合比较日本各地的拉面，实际从新横滨站步行约5分钟。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 神奈川县横滨市 · 新横浜ラーメン博物館
+  map_url: https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E6%A8%AA%E6%B5%9C%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E5%8D%9A%E7%89%A9%E9%A4%A8%20%E7%A5%9E%E5%A5%88%E5%B7%9D%E5%8E%BF
+  tags:
+  - 学习
+  - 待核交通
+  transport: 涩谷乘东横线约25分钟到横滨，再转市内交通。
+  notes: 已核常规去程，返程班次与末段接驳待按出行日确认。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/destinations/beyond-tokyo/yokohama.html
+  verified_at: '2026-12-20'
+- id: PR005
+  name_cn: 横滨杯面博物馆
+  name_ja: カップヌードルミュージアム 横浜
+  grade: 4
+  cat_id: T03-05-05
+  area_id: R01-01
+  highlight: 能看速食面的发明与生产历史，适合亲子。港未来站步行约8分钟。
+  verify: 官方核实
+  loc_basis: 地标检索
+  address: 神奈川县横滨市 · カップヌードルミュージアム 横浜
+  map_url: https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%83%E3%83%97%E3%83%8C%E3%83%BC%E3%83%89%E3%83%AB%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0%20%E6%A8%AA%E6%B5%9C%20%E7%A5%9E%E5%A5%88%E5%B7%9D%E5%8E%BF
+  tags:
+  - 学习
+  - 待核交通
+  transport: 涩谷乘东横线约25分钟到横滨，再转市内交通。
+  notes: 已核常规去程，返程班次与末段接驳待按出行日确认。
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/destinations/beyond-tokyo/yokohama.html
+  verified_at: '2026-12-20'
+- id: P00883
+  name_cn: 大森 海苔之故乡馆
+  name_ja: 大森 海苔のふるさと館
+  grade: 3
+  cat_id: T03-05-05
+  area_id: J11-03
+  highlight: 大森 海苔之故乡馆的看点包括江户时代，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都大田区平和之森公园2-2
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  transport: 平和岛站 京急本线 步行15分钟
+  hours: '9:00～17:00 周一至周五 周六 周日 节假日 0:00～0:00 ※因季节或时期而有所变动 ※入场截止时间为营业结束前05分钟 / 休息日: 年末年初 休息日逢节假日则次日休息 ※第3个周一闭馆'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/883/index.html
+  extra_url: https://www.norimuseum.com/english/
+  verified_at: '2026-12-20'
+- id: P00727
+  name_cn: NISSAN CROSSING
+  name_ja: NISSAN CROSSING
+  grade: 4
+  cat_id: T03-05-06
+  area_id: J02-01
+  highlight: 银座站附近可安排NISSAN CROSSING（企业展示馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都中央区银座5-8-1, 1楼、2楼
+  map_url: https://www.google.com/maps/search/?api=1&query=NISSAN%20CROSSING%20%E4%B8%9C%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%93%B6%E5%BA%A75-8-1,%201%E6%A5%BC%E3%80%812%E6%A5%BC
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  - 地铁
+  transport: 银座站 东京Metro地铁银座线 东京Metro地铁丸之内线 东京Metro地铁日比谷线 A3出口 步行1分钟
+  hours: 10:00～20:00 周一至周五 周六 周日 节假日
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/727/index.html
+  extra_url: https://www.nissan.co.jp/crossing/en/
+  verified_at: '2026-12-20'
+- id: P00307
+  name_cn: 日野汽车广场
+  name_ja: 日野オートプラザ
+  grade: 3
+  cat_id: T03-05-06
+  area_id: J24-01
+  highlight: 八王子南野站附近可安排日野汽车广场（企业展示馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都八王子市南野5丁目28−5
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  - 巴士
+  transport: 八王子南野站 JR横滨线 从八王子南野站乘坐巴士9分钟+步行5分钟
+  hours: '10:00～16:00 周一至周五 ※入场截止时间为营业结束前60分钟 / 休息日: 周六 周日 年末年初 黄金周 不定期休息 ※第1、第3、第5个周六闭馆，第2、第4个周六开馆 ※夏季连休期间闭馆'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/307/index.html
+  extra_url: https://www.hino.co.jp/corp/autoplaza/
+  verified_at: '2026-12-20'
+- id: P00551
+  name_cn: 东京广告博物馆
+  name_ja: アドミュージアム東京
+  grade: 3
+  cat_id: T03-05-06
+  area_id: J03-05
+  highlight: 东京广告博物馆的看点包括江户时代，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区东新桥1-8-2 Caretta汐留
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  - 信用卡
+  - 现金
+  transport: 汐留站 大江户线 百合海鸥号 步行1分钟
+  hours: '12:00～18:00 周二至周五 周六 ※因季节或时期而有所变动 / 休息日: 周一 周日 年末年初 ※换展期间'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/551/index.html
+  extra_url: https://www.admt.jp/en/
+  verified_at: '2026-12-20'
+- id: P00581
+  name_cn: 精工博物馆 银座
+  name_ja: セイコーミュージアム銀座
+  grade: 3
+  cat_id: T03-05-06
+  area_id: J02-01
+  highlight: 银座站附近可安排精工博物馆 银座（企业展示馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都中央区银座4-3-13
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  transport: 银座站 银座线 丸之内线 日比谷线 B2出口 | B4出口 | 步行1分钟
+  hours: '10:30～18:00 周二至周五 周六 周日 节假日 / 休息日: 周一 年末年初 提前在官网预约者优先'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/581/index.html
+  extra_url: https://museum.seiko.co.jp/ch/
+  verified_at: '2026-12-20'
+- id: P00586
+  name_cn: 朝日电视台
+  name_ja: テレビ朝日
+  grade: 3
+  cat_id: T03-05-06
+  area_id: J03-02
+  highlight: 朝日电视台的看点包括樱花，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区六本木6-9-1
+  tags:
+  - 学习
+  - 樱花
+  - 免费
+  - 步行
+  transport: 六本木站 日比谷线 大江户线 步行5～6分钟
+  hours: '9:30～19:00 周一至周五 周六 周日 节假日 10:00～19:00 ※因店铺、设施或楼层而异 / 休息日: 全年无休'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/586/index.html
+  extra_url: https://www.tv-asahi.co.jp/
+  verified_at: '2026-12-20'
+- id: P00637
+  name_cn: 日本照相机博物馆
+  name_ja: 日本カメラ博物館
+  grade: 3
+  cat_id: T03-05-06
+  area_id: J01-01
+  highlight: 半蔵门站附近可安排日本照相机博物馆（企业展示馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都千代田区 一番町25 JCII一番町大楼 地下1楼
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 半蔵门站 半藏门线 4号出口 步行1分钟
+  hours: '10:00～17:00 周二至周五 周六 周日 节假日 / 休息日: 年末年初 休息日逢节假日则次日休息'
+  fee: 普通费用:300日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/637/index.html
+  extra_url: https://www.jcii-cameramuseum.jp/top-e/
+  verified_at: '2026-12-20'
+- id: P00657
+  name_cn: 陆上自卫队宣传中心
+  name_ja: 陸上自衛隊広報センター りっくんランド
+  grade: 3
+  cat_id: T03-05-06
+  area_id: J20-05
+  highlight: 陆上自卫队宣传中心（企业展示馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都练马区大泉学园町
+  tags:
+  - 学习
+  - 亲子
+  - 免费
+  hours: '9:30～11:45 13:15～16:45 / 休息日: 周一 周二 年末年初 休息日逢节假日则次日休息'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/657/index.html
+  extra_url: https://www.mod.go.jp/gsdf/eae/prcenter/
+  verified_at: '2026-12-20'
+- id: P00703
+  name_cn: 佳能数码室银座
+  name_ja: キヤノンギャラリー銀座
+  grade: 3
+  cat_id: T03-05-06
+  area_id: J02-01
+  highlight: 东银座站附近可安排佳能数码室银座（企业展示馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都中央区银座3-9-7
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  transport: 东银座站 浅草线 A7、A8出口 步行2分钟
+  hours: '10:30～18:30 周一至周五 周六 ※因季节或时期而有所变动 / 休息日: 周日 节假日 年末年初 黄金周 ※夏季休假等设施关闭日'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/703/index.html
+  extra_url: https://personal.canon.jp/showroom/gallery/ginza
+  verified_at: '2026-12-20'
+- id: P01004
+  name_cn: 五十岚健治纪念洗衣资料馆
+  name_ja: 五十嵐健治記念洗濯資料館
+  grade: 3
+  cat_id: T03-05-06
+  area_id: J11-01
+  highlight: 下丸子站附近可安排五十岚健治纪念洗衣资料馆（企业展示馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都大田区下丸子2-11-8 白洋舍总公司大楼1楼
+  tags:
+  - 学习
+  - 步行
+  transport: 下丸子站 多摩川线 步行10分钟
+  hours: '10:00～17:00 周一至周五 / 休息日: 周六 周日 节假日 年末年初'
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1004/index.html
+  extra_url: https://www.hakuyosha.co.jp/company/museum/?stt_lang=zh-CN
+  verified_at: '2026-12-20'
+- id: PC0197
+  name_cn: 日本奥林匹克博物馆
+  name_ja: 日本オリンピックミュージアム
+  grade: 4
+  cat_id: T03-05-07
+  area_id: J13-07
+  highlight: 正对国立竞技场的奥运主题常设馆，珍藏历届东京及冬奥会火炬、奖牌与选手装备，二楼互动区可亲测跳远、射击等奥运体验。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区霞ヶ丘町4-2 JAPAN SPORT OLYMPIC SQUARE 1F・2F
+  tags:
+  - 体育
+  - 科普
+  - 亲子
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 银座线 外苑前站 3号出口 步行约5分钟；JR千驮谷站 步行约12分钟
+  hours: 10:00–17:00（最终入场16:30）；周一及年末年初休馆
+  fee: 一般500日元（1楼展区及户外奥运五环广场免费）
+  reservation: 无需预约
+  status: 正常开放
+  notes: 入口广场有大型奥运五环雕塑可免费合影，适合与明治神宫外苑同游
+  source_name: 运营方／机构
+  source_url: https://japan-olympicmuseum.jp/jp/
+  verified_at: '2026-12-22'
+  aliases: Japan Olympic Museum 日本奥运博物馆
+- id: PC0198
+  name_cn: 棒球殿堂博物馆
+  name_ja: 野球殿堂博物館
+  grade: 4
+  cat_id: T03-05-07
+  area_id: J05-01
+  highlight: 位于东京巨蛋21号门右侧，系统展示日本职业棒球与WBC冠军奖杯、大谷翔平与铃木一朗等球星装备，还可体验虚拟击球机。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都文京区後楽1-3-61 東京ドーム内
+  tags:
+  - 体育
+  - 历史
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR水道桥站 东口 步行约5分钟；后乐园站 步行约5分钟
+  hours: 10:00–17:00（东京巨蛋有职棒赛事日延长至18:00）；周一休馆
+  fee: 一般800日元
+  reservation: 无需预约
+  related_id: PS040
+  status: 正常开放
+  notes: 东京巨蛋看球前后的最佳顺游点，周一如遇赛事或节假日通常开馆
+  source_name: 运营方／机构
+  source_url: https://baseball-museum.or.jp/
+  verified_at: '2026-12-22'
+  aliases: The Baseball Hall of Fame and Museum 东京巨蛋棒球博物馆
+- id: P00381
+  name_cn: 相扑相片资料馆
+  name_ja: 相撲写真資料館
+  grade: 3
+  cat_id: T03-05-07
+  area_id: J07-03
+  highlight: 相扑相片资料馆的看点包括版画，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都墨田区两国3-13-2
+  tags:
+  - 学习
+  - 步行
+  transport: 两国站 JR线 步行3分钟
+  hours: 10:00～17:00
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/381/index.html
+  extra_url: https://www.city.sumida.lg.jp/sangyo_jigyosya/sangyo/pr_brand_hyousyo/sumida3m/tiiki/nanbu/sumousyasinn.html
+  verified_at: '2026-12-20'
+- id: PC0199
+  name_cn: JFA 足球文化创造据点 blue-ing!
+  name_ja: JFAサッカー文化創造拠点 blue-ing!
+  grade: 3
+  cat_id: T03-05-07
+  area_id: J05-01
+  highlight: 日本足球协会在东京巨蛋城打造的足球博物馆与球迷基地，通过AI互动体验、历史球衣展陈与大屏观赛咖啡区呈现日本足球文化。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都文京区後楽1-3-61 東京ドームシティ クリスタルアベニュー沿い
+  tags:
+  - 体育
+  - 科普
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR水道桥站 西口 步行约3分钟
+  hours: 11:00–21:00（周末及节假日10:00起，不定期休馆）
+  fee: PARK区免费 / DISCOVERY付费展区一般约500–1,000日元
+  reservation: 建议预约
+  status: 正常开放
+  notes: 取代原御茶之水旧日本足球博物馆的新据点，可顺路逛周边球衣商店
+  source_name: 运营方／机构
+  source_url: https://blueing.jfa.jp/
+  verified_at: '2026-12-22'
+  aliases: JFA blue-ing! Japan Football Museum 日本足球博物馆
+- id: PC0200
+  name_cn: 相扑博物馆
+  name_ja: 相撲博物館
+  grade: 3
+  cat_id: T03-05-07
+  area_id: J07-03
+  highlight: 两国国技馆一楼的日本相扑协会官方博物馆，免费轮展江户锦绘、历代横纲纲带与华丽化妆回兜裆布，深度了解国技相扑史。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都墨田区横網1-3-28 両国国技館1F
+  tags:
+  - 体育
+  - 历史
+  - 文化
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: JR总武线 两国站 西口 步行约2分钟
+  hours: 平日 10:30–16:00（仅平日开放；本场所赛事期间仅限购票观众入内）
+  fee: 免费
+  reservation: 无需预约
+  related_id: PS041
+  status: 正常开放
+  notes: 1/5/9月东京大相扑正赛期间需持观赛门票方可入内参观
+  source_name: 运营方／机构
+  source_url: https://www.sumo.or.jp/KokugikanSumoMuseum/
+  verified_at: '2026-12-22'
+  aliases: Sumo Museum Ryogoku Kokugikan 国技馆相扑博物馆
+- id: PB132
+  name_cn: 角川武藏野博物馆
+  name_ja: 角川武蔵野ミュージアム
+  grade: 5
+  cat_id: T03-06-01
+  area_id: R28-01
+  highlight: 岩石外墙与书架剧场形成鲜明对照，喜欢建筑和漫画的人先查可进入书架区的票种。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 埼玉県所沢市東所沢和田3-31-3
+  tags:
+  - 学习
+  - 步行
+  - 室内
+  - 雨天可玩
+  - 待核交通
+  transport: 从东京站乘往武藏野线方向列车至东所泽，必要时换乘，再步行。
+  notes: 周边一日游候选，出行前请按日期确认往返班次与末段接驳。
+  source_name: 运营方／机构
+  source_url: https://kadcul.com/guide/access
+  verified_at: '2026-12-20'
+  aliases: 角川武藏野美术馆 角川武藏野博物馆 角川书架剧场
+- id: P00648
+  name_cn: 国立国会图书馆国际儿童图书馆
+  name_ja: 国立国会図書館国際子ども図書館
+  grade: 4
+  cat_id: T03-06-01
+  area_id: J06-03
+  highlight: 上野站附近可安排国立国会图书馆国际儿童图书馆（特色图书馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都台东区上野公园12-49
+  tags:
+  - 学习
+  - 亲子
+  - 免费
+  - 步行
+  transport: 上野站 JR线 公园出口 步行10分钟
+  hours: '9:30～17:00 周二至周五 周六 周日 / 休息日: 周一 节假日 年末年初 ※第3个周三闭馆，但5月5日（儿童节）开馆'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/648/index.html
+  extra_url: https://www.kodomo.go.jp/chinese/index.html
+  verified_at: '2026-12-20'
+- id: PC0201
+  name_cn: 早稻田大学国际文学馆（村上春树图书馆）
+  name_ja: 早稲田大学国際文学館（村上春樹ライブラリー）
+  grade: 4
+  cat_id: T03-06-01
+  area_id: J04-08
+  highlight: 隈研吾操刀改造的木质阶梯书架文学馆，珍藏村上春树多语种著作与大量爵士黑胶唱片，附设复刻“彼得猫”氛围的橙猫咖啡。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区西早稲田1-6-1 早稲田大学早稲田キャンパス4号館
+  tags:
+  - 建筑
+  - 阅读
+  - 文学
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 东西线 早稻田站 步行约5分钟；都电荒川线 早稻田站 步行约5分钟
+  hours: 10:00–17:00；周三及大学冬季/夏季休业期闭馆
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 20人以下个人参观无需预约，每年12月下旬至1月中旬等大学假期闭馆请先查日历
+  source_name: 运营方／机构
+  source_url: https://www.waseda.jp/culture/wihl/
+  verified_at: '2026-12-22'
+  aliases: The Waseda International House of Literature Haruki Murakami Library 村上春树图书馆
+- id: P00323
+  name_cn: 明治大学 米泽嘉博纪念图书馆 现代漫画图书馆
+  name_ja: 明治大学 米沢嘉博記念図書館・現代マンガ図書館
+  grade: 3
+  cat_id: T03-06-01
+  area_id: J01-06
+  highlight: 明治大学 米泽嘉博纪念图书馆 现代漫画图书馆（特色图书馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都千代田区 神田猿乐町1-7-1
+  tags:
+  - 学习
+  - 现金
+  hours: '14:00～20:00 周一 周五 12:00～18:00 周六 周日 节假日 / 休息日: 周二 周三 周四 年末年初 图书检查期间及其他'
+  fee: 普通费用:330日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/323/index.html
+  extra_url: https://www.naiki-collection.jp/home
+  verified_at: '2026-12-20'
+- id: P00352
+  name_cn: 都立中央图书馆
+  name_ja: 東京都立中央図書館
+  grade: 3
+  cat_id: T03-06-01
+  area_id: J03-03
+  highlight: 都立中央图书馆的看点包括江户时代，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都港区南麻布5-7-13
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  - 地铁
+  transport: 广尾站 东京Metro地铁日比谷线 A1出口 步行8分钟
+  hours: '10:00～21:00 周一至周五 10:00～17:30 周六 周日 节假日 ※因店铺、设施或楼层而异 / 休息日: 年末年初 不定期休息 ※每月第1个周四、第3个周五（可能会有所变动）'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/352/index.html
+  extra_url: https://www.library.metro.tokyo.lg.jp/chinese/central_library/index.html
+  verified_at: '2026-12-20'
+- id: P00353
+  name_cn: 东京都立多摩图书馆
+  name_ja: 東京都立多摩図書館
+  grade: 3
+  cat_id: T03-06-01
+  area_id: J37-01
+  highlight: 西国分寺站附近可安排东京都立多摩图书馆（特色图书馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都国分寺市泉町2-2-26
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  transport: 西国分寺站 JR中央线 JR武藏野线 南出口 步行7分钟
+  hours: '10:00～21:00 周一至周五 10:00～17:30 周六 周日 节假日 / 休息日: 年末年初 不定期休息 ※每月第1个周四及第3个周五、特别整理期间'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/353/index.html
+  extra_url: https://www.library.metro.tokyo.lg.jp/chinese/tama_library/index.html
+  verified_at: '2026-12-20'
+- id: P00361
+  name_cn: 国立电影档案馆
+  name_ja: 国立映画アーカイブ（National Film Archive of Japan）
+  grade: 3
+  cat_id: T03-06-02
+  area_id: J02-01
+  highlight: 京桥站附近可安排国立电影档案馆（档案馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都中央区京桥3-7-6
+  tags:
+  - 学习
+  - 步行
+  - 现金
+  transport: 京桥站 银座线 出口1 步行1分钟
+  hours: '11:00～18:30 ※因上映或展示日程而异 / 休息日: 周一 年末年初 ※上映准备期间、换展期间'
+  fee: 费用因展览会或上映内容而异
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/361/index.html
+  extra_url: https://www.nfaj.go.jp/chi_top/
+  verified_at: '2026-12-20'
+- id: P00603
+  name_cn: 国立公文书馆
+  name_ja: 国立公文書館
+  grade: 3
+  cat_id: T03-06-02
+  area_id: J01-08
+  highlight: 竹桥站附近可安排国立公文书馆（档案馆），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都千代田区 北之丸公园3-2
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  - 地铁
+  - 现金
+  transport: 竹桥站 东京Metro地铁东西线 1b出口 步行5分钟
+  hours: '9:15～17:00 ※因店铺、设施或楼层而异 ※因上映或展示日程而异 ※入场截止时间为营业结束前30分钟 / 休息日: 不定期休息 展室：特别展、企划展举办期间原则上无休（部分日期除外），仅举办常设展期间每周日闭馆 阅览室：每周日、周一关闭'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/603/index.html
+  extra_url: https://www.archives.go.jp/english/
+  verified_at: '2026-12-20'
+- id: PC0202
+  name_cn: 外务省外交史料馆展示室
+  name_ja: 外務省外交史料館 展示室
+  grade: 3
+  cat_id: T03-06-02
+  area_id: J03-03
+  highlight: 2024年迁入麻布台之丘森JP塔5楼全新开放，免费展出幕末开国以来的日美修好通商条约、国书等珍贵近现代外交档案原件。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区麻布台1-3-1 麻布台ヒルズ 森JPタワー5F
+  tags:
+  - 历史
+  - 档案
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 步行
+  transport: 神谷町站 5号出口直通（森JP塔乘电梯P直达5楼）
+  hours: 10:00–17:30；周日、节假日及年末年初休室
+  fee: 免费
+  reservation: 无需预约
+  related_id: PB008
+  status: 正常开放
+  notes: 需乘森JP塔P号电梯前往5楼，可与麻布台之丘美术馆一并安排
+  source_name: 自治体官网
+  source_url: https://www.mofa.go.jp/mofaj/annai/honsho/shiryo/archive.html
+  verified_at: '2026-12-22'
+  aliases: Diplomatic Archives of the Ministry of Foreign Affairs 外交史料馆
+- id: PC0203
+  name_cn: 放送图书馆
+  name_ja: 放送ライブラリー
+  grade: 3
+  cat_id: T03-06-02
+  area_id: R01-02
+  highlight: 日本唯一依据放送法设立的广播电视专业档案馆，免费开放逾三万部经典日剧、动画、纪录片与怀旧广告供馆内点播观看。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市中区日本大通11 横浜情報文化センター8F
+  tags:
+  - 历史
+  - 影视
+  - 档案
+  - 免费
+  - 室内
+  - 雨天可玩
+  - 一日游
+  transport: 港未来线 日本大通站 3号出口直通
+  hours: 10:00–17:00；周一及年末年初休馆
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 同栋楼还有日本新闻博物馆（付费），适合影视媒体爱好者深度体验
+  source_name: 运营方／机构
+  source_url: https://www.bpcj.or.jp/
+  verified_at: '2026-12-22'
+  aliases: Broadcast Library Yokohama 放送档案库 横滨放送图书馆
+- id: PC0204
+  name_cn: 横滨开港资料馆
+  name_ja: 横浜開港資料館
+  grade: 3
+  cat_id: T03-06-02
+  area_id: R01-02
+  highlight: 以旧英国总领事馆红砖洋馆为展馆，中庭矗立着见证佩里叩关历史的“玉楠之木”，馆内典藏大量横滨开港浮世绘与历史文献。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 神奈川県横浜市中区日本大通3
+  tags:
+  - 历史
+  - 档案
+  - 建筑
+  - 室内
+  - 雨天可玩
+  - 一日游
+  transport: 港未来线 日本大通站 3号出口 步行约2分钟
+  hours: 9:30–17:00（入馆至16:30）；周一及年末年初休馆
+  fee: 一般200日元
+  reservation: 无需预约
+  status: 正常开放
+  notes: 阅览室调阅文献需提前电话预约，普通常设展购票即看
+  source_name: 运营方／机构
+  source_url: https://kaikou.yokohama-history.org/
+  verified_at: '2026-12-22'
+  aliases: Yokohama Archives of History 横滨开港资料馆
+- id: PB103
+  name_cn: 东京大学本乡校区
+  name_ja: 東京大学 本郷キャンパス
+  grade: 4
+  cat_id: T03-06-03
+  area_id: J05-02
+  highlight: 适合个人安静参观校园公共空间，教学楼和教室原则上不开放。赤门施工预计持续至2027年9月。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都文京区本郷7-3-1
+  tags:
+  - 学习
+  transport: 本乡三丁目站
+  hours: 入试等期间限制入校。2027年1月16、17日和2月25、26日不得入校。
+  notes: 校方仅允许符合规定的自由参观，考试日及其他入校限制请查校方公告。
+  source_name: 运营方／机构
+  source_url: https://www.u-tokyo.ac.jp/ja/about/campus-guide/public02_05.html
+  verified_at: '2026-12-20'
+  aliases: 东大本乡 东京大学本部
+- id: PC0205
+  name_cn: 早稻田大学早稻田校区
+  name_ja: 早稲田大学 早稲田キャンパス
+  grade: 4
+  cat_id: T03-06-03
+  area_id: J04-08
+  highlight: 东京最具人文气息的私立名校校园，地标大隈讲堂、大隈庭园、演剧博物馆、会津八一纪念博物馆与村上春树图书馆皆可免费漫步。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都新宿区西早稲田1-6-1
+  tags:
+  - 建筑
+  - 散步
+  - 文化
+  - 免费
+  - 户外
+  - 步行
+  transport: 东西线 早稻田站 步行约5分钟；都电荒川线 早稻田站 步行约5分钟
+  hours: 校园日间自由散步（各馆舍及学生食堂时间不同）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 考试季及部分节假日可能限制校外人士入校，参观请勿打扰教学
+  source_name: 运营方／机构
+  source_url: https://www.waseda.jp/top/access/waseda-campus
+  verified_at: '2026-12-22'
+  aliases: Waseda University Waseda Campus 早稻田大学
+- id: PC0206
+  name_cn: 一桥大学国立校区
+  name_ja: 一橋大学 国立キャンパス
+  grade: 3
+  cat_id: T03-06-03
+  area_id: J38-01
+  highlight: 沿国立站前浪漫樱花银杏大道“大学通”展开的静谧校园，罗马风石构兼松讲堂与旧本馆皆为国家登录有形文化财产。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都国立市中2-1
+  tags:
+  - 建筑
+  - 散步
+  - 自然
+  - 免费
+  - 户外
+  - 步行
+  transport: JR中央线 国立站 南口 沿大学通步行约6分钟
+  hours: 日间自由散步
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 春秋樱花与银杏季极美，周边大学通沿线有许多文艺咖啡馆与甜品店
+  source_name: 运营方／机构
+  source_url: https://www.hit-u.ac.jp/guide/campus/campus/
+  verified_at: '2026-12-22'
+  aliases: Hitotsubashi University Kunitachi Campus 一桥大学兼松讲堂
+- id: PC0207
+  name_cn: 庆应义塾大学三田校区
+  name_ja: 慶應義塾大学 三田キャンパス
+  grade: 3
+  cat_id: T03-06-03
+  area_id: J03-04
+  highlight: 福泽谕吉创立的名校发源地，校园内保存红砖哥特式图书馆旧馆（国家重要文化财产）、三田演说馆与野口勇设计花园空间。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都港区三田2-15-45
+  tags:
+  - 建筑
+  - 历史
+  - 散步
+  - 免费
+  - 户外
+  - 步行
+  transport: JR田町站 步行约8分钟；都营线 三田站 步行约7分钟
+  hours: 日间自由散步（图书馆旧馆福泽谕吉纪念馆另依开馆时间）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 校园位于坡丘上，距东京塔与芝公园不远可连线散步
+  source_name: 运营方／机构
+  source_url: https://www.keio.ac.jp/ja/maps/mita.html
+  verified_at: '2026-12-22'
+  aliases: Keio University Mita Campus 庆应大学三田校区
+- id: PC0208
+  name_cn: 立教大学池袋校区
+  name_ja: 立教大学 池袋キャンパス
+  grade: 3
+  cat_id: T03-06-03
+  area_id: J16-01
+  highlight: 闹市池袋西口闹中取静的红砖常春藤校园，大正时期落成的本馆莫里斯馆、礼拜堂与第一食堂宛如英伦学院，冬季圣诞树点灯迷人。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 東京都豊島区西池袋3-34-1
+  tags:
+  - 建筑
+  - 散步
+  - 拍照
+  - 免费
+  - 户外
+  - 步行
+  transport: JR/地铁 池袋站 西口 步行约7分钟
+  hours: 日间自由散步（部分教学楼禁止非校内人士进入）
+  fee: 免费
+  reservation: 无需预约
+  status: 正常开放
+  notes: 入学考试期间不对校外开放，校园内请遵守礼仪避免大声喧哗
+  source_name: 运营方／机构
+  source_url: https://www.rikkyo.ac.jp/access/ikebukuro/
+  verified_at: '2026-12-22'
+  aliases: Rikkyo University Ikebukuro Campus 立教大学
+- id: P00474
+  name_cn: JP塔学术文化综合博物馆 INTERMEDIATHEQUE
+  name_ja: JPタワー学術文化総合ミュージアム インターメディアテク
+  grade: 4
+  cat_id: T03-06-04
+  area_id: J01-01
+  highlight: JP塔学术文化综合博物馆 INTERMEDIA的看点包括考古，建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都千代田区 丸之内2-7-2 KITTE 2、3楼
+  tags:
+  - 学习
+  - 夜间
+  - 免费
+  - 步行
+  - 新干线
+  transport: 东京站 新干线 JR山手线 JR中央线 JR总武线 丸之内南出口 步行1分钟
+  hours: '11:00～18:00 周二 周三 周四 周日 11:00～20:00 周五 周六 ※因季节或时期而有所变动 / 休息日: 周一 年末年初 不定期休息 休息日逢节假日则次日休息'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/474/index.html
+  extra_url: http://www.intermediatheque.jp/en
+  verified_at: '2026-12-20'
+- id: P00862
+  name_cn: 东洋文库博物馆
+  name_ja: 東洋文庫ミュージアム
+  grade: 4
+  cat_id: T03-06-04
+  area_id: J05-03
+  highlight: 驹込站附近可安排东洋文库博物馆（学术展示室），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都文京区本驹込2-28-21
+  tags:
+  - 学习
+  - 步行
+  - 地铁
+  - 信用卡
+  - 现金
+  transport: 驹込站 JR山手线 东京Metro地铁 南北线 步行8分钟
+  hours: 10:00～17:00 周一 周三 周四 周五 周六 周日 节假日 ※入场截止时间为营业结束前30分钟
+  fee: 普通费用:900日元
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/862/index.html
+  extra_url: https://toyo-bunko.or.jp/en/museum/
+  verified_at: '2026-12-20'
+- id: P01040
+  name_cn: 武藏野美术大学 美术馆&图书馆
+  name_ja: 武蔵野美術大学 美術館·図書館
+  grade: 3
+  cat_id: T03-06-04
+  area_id: J34-03
+  highlight: 鹰之台站附近可安排武藏野美术大学 美术馆&图书馆（学术展示室），建议按感兴趣的展品选展期。
+  verify: 官方核实
+  loc_basis: 地址／地标
+  address: 东京都小平市小川町1-736
+  tags:
+  - 学习
+  - 免费
+  - 步行
+  transport: 鹰之台站 西武国分寺线 步行18分钟
+  hours: '11:00～19:00 周一 周二 周四 周五 10:00～17:00 周六 周日 节假日 / 休息日: 周三'
+  fee: 免费
+  source_name: 东京旅游官网
+  source_url: https://www.gotokyo.org/cn/spot/1040/index.html
+  extra_url: https://mauml.musabi.ac.jp/en/
+  verified_at: '2026-12-20'
